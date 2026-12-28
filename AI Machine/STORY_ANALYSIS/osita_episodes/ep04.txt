@@ -1,0 +1,758 @@
+================================================================================
+EPISODE 04 — "Vincent Breaks Up With Vero"
+Runtime: 11:18 | File: 04 - Episode 04 - Vincent Breaks Up With Vero [1905365420122139].mp4
+================================================================================
+
+## CRITICAL CONTINUITY NOTE — READ BEFORE THE REST OF THIS FILE
+Episode 03's analysis flagged a name collision: Vero's ORIGINAL boyfriend (the
+mechanic's apprentice, established since Episode 01, who poses to her as "Vincent")
+and a SEPARATE, second "billionaire" man Vero is also secretly seeing — who is
+addressed on-screen, repeatedly, as "Osita" — appear to share a name with the male
+lead's real identity ("Osita" per the story bible). Episode 03 did not resolve
+whether this is one man running two personas or two different men with a coincidental/
+reused name. Episode 04 does NOT resolve it either, but it gives strong new evidence
+that these are being written as TWO SEPARATE CHARACTERS:
+  - "VINCENT" appears only in the episode's final scene and in the end-card caption
+    ("Do you support the way VINCENT is trying to throw Vero out of his house?"). He
+    is dressed exactly as Vincent was in Episode 03 (plain red polo shirt), in a
+    modest home with ordinary family photos on a cabinet — visually the "real,"
+    unglamorous version of the character.
+  - "OSITA" is named repeatedly THIS episode — by an estate security guard directly
+    to his face ("Osita, I don't like what you do today"), and by the woman he takes
+    to bed (who calls the property "Osita, six stars" after he explains he coined
+    the estate's brand name from his own name). This "Osita" wears glasses, an
+    embroidered/diamond-pattern designer shirt, and is shown in a SEPARATE luxury
+    mechanic garage ("SILAS LUXURY MECHANIC," a Mercedes G-Wagon on the lift) taking
+    a phone call from Vero.
+  - The face/hairstyle of "Osita" (workshop + estate scenes) and "Vincent" (final
+    scene) read as visually distinct in the extracted frames — different hair
+    texture/length, different facial hair — though the video's low-budget, similar-
+    aged-actor casting makes 100% certainty impossible from stills alone.
+  - Given Episode 03 already established "Osita" as Vero's second, separate love
+    interest (with her best friend Celine plotting to steal him), this episode is
+    read here as CONTINUING that thread literally: Osita = the second boyfriend,
+    also revealed this episode to be running a mirrored wealth-lie (he's actually
+    a mechanic, not a UK/US/Canada/Dubai company owner) — and Vincent = the original
+    boyfriend, who appears only at the very end to end things with Vero at "his"
+    house. This is the most internally consistent reading, but it is an inference,
+    not something Episode 04 spells out explicitly — flagging honestly rather than
+    forcing certainty.
+  - The unnamed woman who seduces "Osita" in this episode, warns him that Vero is
+    cheating on him, and plans to trap him with a pregnancy is never named on-screen
+    in Episode 04's dialogue or captions. Given she matches Celine's plan beat-for-
+    beat from Episode 03 (expose Vero's existing relationship to Osita, position
+    herself as the loyal alternative, secure her future with him), she is almost
+    certainly Celine — but this episode itself never says her name, so this
+    identification is carried over from Episode 03's continuity, not confirmed here.
+
+## STORY PURPOSE
+This episode delivers on several threads Episode 03 planted rather than opening
+brand-new ones. It (1) directly resolves Episode 03's cliffhanger — the mystery
+woman whose CV was found wrapped around suya meat — by revealing Vero has been
+running an informal "my boyfriend can get you jobs abroad" CV-collection scheme
+using Osita's fake CEO persona, and that it nearly blows up publicly at her own
+workplace; (2) pays off Episode 03's suspicion that "Osita" (Vero's second,
+richer boyfriend) is running an identical wealth-performance con to Vincent's own,
+by cutting to him mid-lie at an actual mechanic garage while reassuring Vero by
+phone; (3) advances Celine's (or Celine-coded new woman's) scheme to steal Osita
+from Vero into its next phase — seduction, doubt-planting, and a deliberate
+pregnancy plan; and (4) delivers the title event — Vincent, Vero's original
+boyfriend, throwing her out of his house. The episode is structured as three
+cross-cut plotlines (Vero's workplace scandal / Osita-and-the-new-woman's estate
+seduction / the final Vincent-Vero breakup) that only converge thematically (everyone
+in this show is performing wealth they don't have, and everyone is lying to someone
+who loves them) rather than literally colliding on-screen yet.
+
+## OPENING HOOK
+The episode opens cold, mid-argument, with no recap or title card: a woman in
+office wear (sky-blue blouse, black trousers, ponytail, structured black handbag)
+is aggressively questioning a street "suya" (grilled meat) vendor: "Aboki, how did
+you get this paper? Who gave it to you?" The vendor, mid-slice with a large knife,
+is unbothered ("Madame, you come by Suya or you come ask me where I get paper").
+She then holds up the "paper" — visibly a printed CV/résumé with a passport
+photograph still glued to it — grease-stained from wrapping grilled meat: "This is
+a CV I submitted just two days ago. This is my name, Amanda Okafo... Even my
+passport photograph is still on it. What kind of embarrassment is this?"
+
+WHY IT WORKS PSYCHOLOGICALLY: the first thing on screen is a jarring mismatch — a
+smartly dressed young professional shouting at a street food vendor over a piece
+of wrapping paper. That mismatch alone is odd enough to hold attention for a beat.
+The reveal that the "paper" is her own job application, complete with her face on
+it, converts confusion into a genuine mystery hook: HOW does a résumé end up
+wrapping meat at a roadside stall? The viewer is not told anything about who
+submitted it, why, or who's responsible — the entire opening is designed around a
+withheld cause. For a returning viewer of the series, there's an added layer:
+Episode 03 ended on almost this exact image (an unnamed woman finding her CV in
+suya wrapping) as an unresolved cliffhanger, so this cold open reads as an
+immediate "the mystery from last time is finally being addressed" payoff-hook,
+which rewards continuous viewers specifically and is a strong reason not to scroll
+away in the first few seconds.
+FIRST 3 SECONDS: Confrontation already in progress — a professional woman
+demanding to know how the vendor got "this paper."
+FIRST 5 SECONDS: Vendor's dismissive, comic non-answer ("you come by Suya or you
+come ask me where I get paper"), establishing pidgin-comedy tone against the
+mystery.
+FIRST 10 SECONDS: The CV is explicitly named and shown — "This is my name, Amanda
+Okafo" — with the passport photo visible, converting a vague mystery into a
+concrete, personal one.
+FIRST 15-30 SECONDS: Amanda explains the CV was given to her friend "Vero," who
+promised her fiancé/boyfriend — described as owning UK/US/Canada/Dubai companies
+and recruiting for jobs abroad — would use it; cut to her outrage that instead it
+became meat-wrapping paper.
+HOOK TYPE: Direct cliffhanger-payoff / mystery-object cold open — picks up a
+question the previous episode deliberately left dangling and answers it
+immediately, rewarding series continuity while still being self-contained enough
+(the object itself, a CV-turned-meat-wrapper, is inherently absurd and shareable)
+to hook a first-time viewer too.
+
+---
+# SCENE 01 — The Suya Stand Confrontation
+TIME: 00:00–01:10 | LOCATION: Roadside "SUYA & COLD DRINKS" stall, open street market
+| CHARACTERS: Amanda Okafo (blue blouse, ponytail, black handbag), the suya vendor
+("Aboki" — used here as a generic address term for a Northern/Hausa trader, not
+necessarily his given name), a small crowd of other affected women who arrive
+mid-scene
+VISUAL ACTION: Amanda holds up a grease-marked printed CV over the meat skewers,
+gesturing furiously; the vendor keeps slicing suya, entirely unbothered, gesturing
+with his knife. More women arrive in professional/office dress (one in a maroon
+dress, one in a lilac blouse) as the confrontation escalates and a crowd forms.
+DIALOGUE (transcribed): AMANDA: "Aboki, how did you get this paper? Who gave it to
+you?" VENDOR: "Madame, you come by Suya or you come ask me where I get paper?"
+AMANDA: "Listen to me, this is a CV I submitted just two days ago. This is my
+name, Amanda Okafo... I submitted this CV to my friend Vero. She promised to give
+it to her fiancé or boyfriend... He said he owns companies in the UK, the US,
+Canada and Dubai and that he was recruiting people to work abroad. Now I come here
+to buy Suya and find my CV being used to wrap meat. Even my passport photograph is
+still on it. What kind of embarrassment is this?" VENDOR: "Madam, I don tell you, I
+don't know anything... I give am meat, na so I get am. Na the meat make the person
+give me your paper." AMANDA: "Wait, did I hear you correctly? You said you paid
+for this paper — with meat?" [Vendor confirms: someone traded him a stack of
+papers in exchange for suya meat.] AMANDA (to the gathering crowd): "So someone
+brought our CVs to you in exchange for Suya. You collected our CVs and gave the
+person meat. Even my friend's family member's visa [documents were] inside this
+bundle..." CROWD: "Vero! Vero!"
+INFORMATION REVEALED: Vero has been personally collecting CVs from multiple women
+(at least four are eventually shown), promising that her wealthy
+boyfriend/fiancé's international companies would secure them overseas jobs. The
+physical CVs were, at some point, handed off by an intermediary (implied to be a
+"gateman") to a street vendor in exchange for meat — meaning they were treated as
+worthless scrap by whoever was supposed to be safeguarding them.
+INFORMATION WITHHELD: Who exactly handed the CVs to the vendor and why; whether
+Vero personally profited from collecting the CVs or was doing it as an unpaid
+"favor"; whether the promised jobs were ever real.
+EMOTIONAL BEAT: Public humiliation and betrayal — women who trusted a friend with
+sensitive personal documents (identity photos, contact information) discover that
+trust was worthless, played for absurdist comedy via the "wrapped in suya" image.
+REALISM BEAT: This is a sharp, specific satire of real informal "my
+connect/relative abroad can get you a job" networks common in Nigeria — the
+comedy of the CV-as-meat-wrapper lands specifically because audiences recognize
+both the desperation behind such job schemes and the callousness with which
+paperwork gets discarded once it's no longer "useful" to whoever's holding it.
+DISCUSSION TRIGGER: "Whose fault is this — the vendor who didn't check what he was
+using, whoever handed the papers over, or Vero for outsourcing job-seekers' trust
+to a man she may not even really know?"
+RETENTION PURPOSE: Delivers on Episode 03's unresolved cliffhanger within the
+first minute, then immediately escalates by revealing there isn't just one victim
+but a whole group — raising stakes fast.
+TRANSITION: Hard cut — the crowd, CV in hand, marches to confront Vero directly.
+
+---
+# SCENE 02 — The Malvis Technology Lobby Confrontation
+TIME: 01:10–02:53 | LOCATION: Malvis Technology office lobby (backlit "Malvis
+Technology" logo wall, marble-look floor — matches the office established in
+Episode 01 as Vero's workplace) | CHARACTERS: Vero (black fitted top/trousers),
+Amanda and three other women (blue blouse, lilac/pink blouse, maroon dress)
+VISUAL ACTION: The four women confront Vero in her own office lobby, one holding
+up the stained CV; Vero, initially composed, grows visibly defensive and cornered
+as the accusation escalates in front of what appears to be her workplace.
+DIALOGUE: WOMAN: "And this is the game you've been playing with us — collecting
+our CVs and exchanging them for Suya?" ... WOMAN: "Vero, what is the meaning of
+this? Look at this paper! Explain yourself!" VERO: "What exactly do you mean?
+What's that dirty paper you're showing me?" WOMAN: "Vero, you collected our CVs
+and told us your boyfriend would secure international jobs for us. Today I went
+to buy Suya... and guess what he used to wrap my meat? My own CV! My name was
+there, my photograph was there, all our CVs were there. He told me someone
+exchanged them for Suya. How do you explain that? I don't understand." VERO:
+"Are you accusing me? Where did you even get that paper from? You're the one who
+should answer that question." WOMAN: "You're asking us how it got there, but we
+entrusted the CVs to you." VERO: "Wait — if I understand you correctly, you're
+saying the same CVs I submitted to the CEO somehow ended up with a Suya seller?
+Didn't any of you receive an email acknowledging receipt of your applications?"
+WOMEN: "No, none of us received any email." VERO: "This is confusing. Are you
+sure you didn't print another copy just to tarnish my image? I was only trying to
+help all of you." ANOTHER WOMAN (cautioning the group): "If Osita hears this
+accusation, he may even withdraw the opportunity completely." VERO (defensive):
+"Who is trying to sabotage me?" WOMAN: "Vero, I respect you so much. Please don't
+provoke me." [The group demands proof:] "Put the man you submitted the CVs to on
+speaker, let us hear directly from him." VERO: "Fine — but if he confirms none of
+this happened, all of you should forget about that job." WOMEN: "Please call him.
+We'd rather lose the opportunity than have our CVs treated like wrapping paper."
+INFORMATION REVEALED: The "CEO" Vero has been fronting for the women is named, in
+this scene's own dialogue, "Osita" — spoken by one of the accusing women herself,
+not just implied. Vero deflects blame onto the women and even suggests they may
+be sabotaging her image, rather than taking responsibility.
+INFORMATION WITHHELD: Whether Vero herself believes the recruitment scheme is
+real or already privately suspects it's a lie; the exact nature of her
+relationship to "Osita" (girlfriend? something more transactional?) is not spelled
+out here, only referenced.
+EMOTIONAL BEAT: Vero's polished, image-conscious persona (established since
+Episode 01) is under public threat in her own workplace — the same status anxiety
+that has always driven her decisions is now the thing being attacked.
+REALISM BEAT: Vero's defensive pivot — "did you print another copy to tarnish my
+image" — is a very recognizable deflection tactic (attacking the accuser's
+motives instead of addressing the accusation), which makes the scene land as
+believable interpersonal conflict rather than cartoonish villainy.
+DISCUSSION TRIGGER: "Is Vero a victim of her own boyfriend's lie here, or is she
+knowingly running a side hustle off desperate job-seekers?" — the scene is
+deliberately ambiguous about how much Vero herself knew.
+RETENTION PURPOSE: Raises the stakes of Scene 01's mystery into a live,
+in-progress crisis with a hard deadline (they demand a phone call right now),
+creating urgency into the next scene.
+TRANSITION: Vero dials the number; the show cuts away from the lobby to reveal who
+picks up.
+
+---
+# SCENE 03 — The Phone Call (Dramatic Irony Cutaway)
+TIME: 02:53–04:07 | LOCATION: Cross-cut between the Malvis lobby and "SILAS LUXURY
+MECHANIC" — a distinct luxury-car garage (black-and-gold signage, a Mercedes-AMG
+G-Wagon on a lift, other mechanics working in the background) | CHARACTERS: Vero
+and the women (lobby); "Osita" (dark coveralls, phone to ear, wrench in hand,
+visibly a working mechanic — NOT the same garage/branding referenced for Vincent
+in earlier episodes)
+VISUAL ACTION: The show cuts from the tense lobby directly to a man in mechanic's
+coveralls answering his phone mid-repair job, wrench still in hand, at a shop
+branded "Silas Luxury Mechanic." He composes himself and slips smoothly into a
+CEO-caliber tone of voice without ever putting down his tools.
+DIALOGUE: OSITA (answering): "Hello, baby... Hello babe, can you call me back? I'm
+in the middle of a meeting." VERO: "Spare us one minute. We have a serious issue
+here." OSITA: "What's going on?" VERO: "One of the ladies said she bought Suya
+today, and the Suya seller used her CV to wrap the meat." OSITA: "How is that even
+possible? What?" [feigned shock] ...OSITA: "Vero, listen carefully. I already
+entered all the information into our recruitment database. The important details —
+their names, phone numbers and email addresses — have already been saved. As for
+the printed CVs, I had over 2,000 applications in my office; there wasn't enough
+space, so I asked my gateman to keep the hard copies temporarily in his room. I
+honestly don't know how they ended up with a Suya seller. Perhaps the gateman gave
+some papers away without knowing what they were." VERO: "Okay babe, that's fine.
+The important thing is that their details have already been captured." OSITA:
+"Exactly." VERO: "But whoever did this has embarrassed me." OSITA: "I'm helping
+people free of charge. Nobody paid me anything. If my gateman is responsible for
+this, I will dismiss him immediately. He is damaging my reputation over something
+completely unnecessary." VERO: "Please don't be too angry. Thank you for
+explaining everything. Bye babe."
+INFORMATION REVEALED (dramatic irony — visible to the audience only): the man
+posing as an international CEO with a "recruitment database" and an office
+overflowing with 2,000 applications is, in the very same shot, a working-class
+mechanic answering a phone call mid-repair at a luxury car garage. The audience
+sees the lie constructed in real time — including a specific, plausible-sounding
+scapegoat ("my gateman mishandled the hard copies") invented on the spot to
+explain an impossible situation. Notably, this fabricated "gateman" excuse directly
+foreshadows/mirrors the REAL estate security guard he is later shown actually
+bribing in Scene 09 — the lie he tells here isn't random, it's built from the same
+playbook he actually uses.
+INFORMATION WITHHELD: Whether Vero can hear background noise (garage sounds,
+other mechanics) that might tip her off; whether this is the first time he's had
+to invent an excuse like this for her.
+EMOTIONAL BEAT: Pure dramatic irony — the audience is let in on a joke/tragedy
+neither Vero nor the CV women are aware of, generating tension about when (not
+if) the illusion collapses.
+REALISM BEAT: The specific, granular detail of the excuse ("2,000 applications, no
+space, gateman held the hard copies") reads as a believable improvised lie — vague
+enough to be unfalsifiable, specific enough to sound credible, which is exactly how
+real deception tends to work.
+DISCUSSION TRIGGER: "He was mid-repair job with a wrench in his hand — how does
+Vero not suspect anything from the background noise/context?" — invites viewers to
+either defend Vero's naivety (she trusts him) or mock it (how is this not obvious).
+RETENTION PURPOSE: This is the episode's central dramatic-irony engine — visually
+confirms a suspicion the audience (and Episode 03) has been building, without any
+in-story character learning the truth, which sustains tension rather than
+resolving it.
+TRANSITION: Cut back to the lobby for the resolution of the confrontation.
+
+---
+# SCENE 04 — Resolution at Malvis Technology
+TIME: 04:07–04:47 | LOCATION: Malvis Technology lobby | CHARACTERS: Vero, Amanda
+and the other women
+VISUAL ACTION: Vero relays the phone call's reassurances to the group; body
+language shifts from hostile to apologetic as the women back down.
+DIALOGUE: VERO: "You've all heard him. Your details have already been entered
+into the recruitment system. Most companies don't keep printed CVs forever — they
+capture your information digitally. It seems the gateman mishandled the hard
+copies. Please don't jump to conclusions next time." WOMEN: "Vero, we're sorry. If
+we were in your position, we would also have been upset. Please tell him not to
+cancel our opportunity. We reacted because we felt humiliated. And honestly, if
+the gateman is responsible, I support him being dismissed — what he did was very
+unprofessional." VERO: "No problem, I'll speak to him. Just make sure nothing like
+this happens again. Let's move forward."
+INFORMATION REVEALED: The crisis is defused entirely on the strength of one phone
+call and zero actual evidence — no email confirmations were ever shown, no
+recruitment portal, nothing beyond a voice on a phone. The women accept it anyway.
+EMOTIONAL BEAT: Uneasy relief for Vero (audience knows it's built on nothing) and
+genuine remorse from the women, who now feel they wronged her.
+DISCUSSION TRIGGER: "These women just apologized to Vero based on nothing but a
+phone call — would you have needed more proof?"
+RETENTION PURPOSE: Closes this specific mini-crisis cleanly (giving the episode a
+"resolved" beat) while leaving the underlying lie fully intact and unexposed —
+classic "illusion of closure" pacing.
+TRANSITION: Hard cut to a new location and a new tone — evening, upscale estate
+gates, romantic framing.
+
+---
+# SCENE 05 — Arrival at "6-Starz Height Estate"
+TIME: 04:47–05:35 | LOCATION: Exterior of a large gated residential estate at
+dusk, signage reads "6-STARZ HEIGHT ESTATE — ABUJA" | CHARACTERS: "Osita" (now in
+a white/olive diamond-pattern designer shirt, glasses, black trousers), an
+unnamed woman in a white cutout halter gown with long braids (see Continuity Note
+— almost certainly Celine per Episode 03's setup, but not named on-screen here)
+VISUAL ACTION: The couple walks arm-in-arm past the estate's grand signage at
+golden-hour lighting, presented as a romantic "reveal the wealth" establishing
+shot.
+DIALOGUE: OSITA: "As you can see, the name is 6-Starz Height Estate. I actually
+coined the name from my own name, Osita. I didn't want it to sound too direct, so
+I created something more modern and sophisticated — Osita, six stars." WOMAN:
+"Wow, honestly, when I saw the name I never imagined it came from your own name.
+Now that you've explained it, it makes perfect sense. Osita, six stars — that's
+brilliant. You're so intelligent and creative. How were you able to come up with
+something like this? Everything about it just fits perfectly." OSITA: "That's
+what I do. When you've traveled to more than 50 countries around the world, you
+experience different cultures, different technologies and different ways of
+thinking. Exposure changes a person — it becomes impossible not to think
+differently. I'm an international man. I don't spend naira, I spend pounds and
+dollars. That's the kind of life I've built."
+INFORMATION REVEALED: "Osita" claims personal ownership of an entire named estate
+development, explicitly ties the brand to his own real name (a detail he says
+directly to a woman who is not Vero — meaning he uses "Osita," not any alias,
+with this second woman), and doubles down on an "international billionaire"
+backstory almost identical in flavor to the "Prime Minister of Grenada" boasting
+Episode 03 recorded from this same character at the dinner scene.
+INFORMATION WITHHELD: Whether this estate is actually his in any capacity — this
+is answered later in Scene 09, undercutting everything said here.
+EMOTIONAL BEAT: Aspirational awe (from her) meeting practiced, performative
+confidence (from him) — a mirror of the exact dynamic Episode 01 established
+between "Vincent" and Vero.
+REALISM BEAT: The flattery loop here ("you're so intelligent and creative" over
+what is, on inspection, just a vain re-naming of a property after himself) is a
+recognizable pattern of status-signaling being validated uncritically by someone
+who wants to believe it.
+DISCUSSION TRIGGER: "He's using the exact same script on a second woman that he
+used on Vero and on Celine at the restaurant in Episode 03 — is this a serial con,
+and how many women is he running it on?"
+RETENTION PURPOSE: Visual reward beat (luxury estate, golden hour, romantic
+framing) functioning as a "breather"/aspirational pleasure beat after the tense
+office confrontation, while quietly continuing the same wealth-lie theme.
+TRANSITION: The woman shifts the mood, hesitating before raising a "difficult"
+topic.
+
+---
+# SCENE 06 — Planting the Doubt
+TIME: 05:35–06:23 | LOCATION: Same estate exterior | CHARACTERS: Osita, the
+unnamed woman
+DIALOGUE: WOMAN: "I've wanted to tell you, but I hope you won't think I'm
+betraying my friend." OSITA: "Go ahead, what is it?" WOMAN: "I'm sorry, but I can
+see you're genuinely a good man, and a good man doesn't deserve to suffer. I can
+see how much you truly love Vero, but the question is — does she really love you
+back?" OSITA: "Promise me one thing first." WOMAN: "What is it?" OSITA: "Promise
+me you won't tell Vero that I told you this." WOMAN: "I promise." [she continues:]
+"Did Vero ever tell you she's already in another relationship? She's cheating on
+you." OSITA: "What? Are you serious? I've spent so much money on that girl — and
+you're telling me she has another man?" WOMAN: "That's exactly why I said you're a
+good man. She doesn't deserve you. She's cheating on you, and she's been lying to
+you. In fact — she's living with her boyfriend." OSITA: "Alright, I'll find out
+myself. And once I catch her, it's over." WOMAN: "That's why I honestly believe
+I'd be a better woman for you. I'm not saying this to take my friend's place — I'm
+saying it because I'm truthful. I would never cheat on you, and I'll always stand
+by you."
+INFORMATION REVEALED: The woman explicitly names Vero as living with another
+boyfriend — which, if true, would confirm outright that Vero has a separate,
+cohabiting relationship (very likely with Vincent, given the episode's final
+scene shows a man ordering Vero to "leave MY house," implying she lives there).
+This is a major, if secondhand and motive-compromised, advancement of Episode 01's
+unresolved "who is Vero's other man / where does her unexplained money and Range
+Rover come from" loop.
+INFORMATION WITHHELD: Whether this accusation is actually true or a manipulation
+— the audience has independent reason (from Episode 03) to distrust this woman's
+motives entirely, so her claim, even if factually accurate, is not delivered in
+good faith.
+EMOTIONAL BEAT: Osita's shock reads as genuine (he immediately fixates on the
+money he's spent, a very telling priority), while the woman's comforting tone is
+laced with calculation the audience is primed to catch.
+REALISM BEAT: "I'm not saying this to take my friend's place, I'm saying it
+because I'm truthful" is a textbook manipulator's disclaimer — denying the exact
+motive the audience just watched her confirm having (in Episode 03's monologue).
+DISCUSSION TRIGGER: "Is she telling the truth about Vero cheating, or fabricating
+it to clear the field for herself — and does it matter which, if the outcome
+(breaking them up) is the same?"
+RETENTION PURPOSE: Directly activates the ticking clock Episode 03 planted
+(Celine's plan to expose Vero's relationship to Osita) — viewers who remember
+that setup get a payoff-in-progress; new viewers get a self-contained
+jealousy/seduction hook.
+TRANSITION: Evening transition — the two decide to spend the night together rather
+than part ways.
+
+---
+# SCENE 07 — The Seduction
+TIME: 06:23–08:29 | LOCATION: Estate exterior at night (valet greeting: "Good
+evening, sir") then a lavish bedroom with a crystal chandelier and floor-to-
+ceiling city-view windows | CHARACTERS: Osita, the unnamed woman
+VISUAL ACTION: A brief valet/car transition, then the pair seated close together
+on a bed in an opulent, chandelier-lit bedroom.
+DIALOGUE: OSITA: "Babe, ask me for anything and I'll give it to you." WOMAN: "Did
+you just call me babe?" OSITA: "Babe, I simply decided to bring you here and show
+you one of my estates." WOMAN: "Is that why you're already calling me babe? You
+should understand me, understand my business, and I should understand you too."
+OSITA: "Besides, I still need to confirm whether what you told me about Vero is
+true. If it turns out to be true... then maybe something beautiful can happen
+between us." WOMAN: "I'm sorry, we're not dating yet." OSITA: "But it's possible
+we can date someday, isn't it?" WOMAN: "Well, I don't rush things. I like taking
+things one step at a time. I want us to understand each other properly." OSITA:
+"But why can't something happen first? Then you can still go ahead and confirm
+whether she's cheating on you. If something happens between us today, is it a
+crime? You're a beautiful woman, there's no denying that." WOMAN: "Let's take
+things easy." OSITA: "Of course, we'll take it easy — maybe after today. I like
+you though." WOMAN: "I like you too."
+INFORMATION REVEALED: Osita explicitly conditions "something beautiful" between
+them on confirming Vero's infidelity — i.e., he is using the accusation as
+justification to pursue this woman immediately rather than waiting for any actual
+confirmation, undercutting his own "I'll find out myself" line from the previous
+scene within minutes.
+EMOTIONAL BEAT: A performative back-and-forth of reluctance/pursuit that both
+parties seem to know is theater — she token-resists, he pushes, both get what
+they came for.
+REALISM BEAT: "Why can't something happen first, then you can still go ahead and
+confirm" is a very recognizable rationalization pattern — using an unconfirmed
+grievance as moral cover for something one already wanted to do.
+DISCUSSION TRIGGER: "He didn't even wait to confirm the cheating accusation before
+sleeping with someone else — does that make him just as bad as what he's accusing
+Vero of?"
+RETENTION PURPOSE: Escalates the romantic/sexual tension the previous scene set up
+into payoff, while keeping the "is Vero really cheating" question explicitly
+unresolved on-screen — the accusation is never verified, only acted on.
+TRANSITION: Continues directly into intimacy and pillow talk.
+
+---
+# SCENE 08 — Pillow Talk: Protection, Children, and the Future
+TIME: 08:01–09:02 | LOCATION: Same bedroom | CHARACTERS: Osita, the unnamed woman
+DIALOGUE: OSITA: "I don't want you to use protection." WOMAN: "You don't want me
+to use protection? Why?" [she answers, or explains her own reasoning:] "...Because
+I want to carry your baby." OSITA: "No — I'm not in a hurry to have children. I
+want to become a father when I'm no longer traveling around the world so much.
+Right now I travel a lot. When I finally have children, I want to stay with them,
+play with them, watch them grow and give them beautiful childhood memories. I
+don't want to be a father who's always away." WOMAN: "That's okay — you can still
+travel. I'll stay home and take care of our baby." OSITA: "You don't have to worry
+about that. Even if you come home once or twice every month, I'll understand. The
+most important thing is that you're working and making money. I'll take good care
+of the children until you return." OSITA: "Life-changing decisions shouldn't be
+rushed. Some decisions deserve patience." WOMAN: "You think too much. Don't worry,
+you're very handsome — imagine having a son who's even more handsome than you,
+wouldn't you love that?" OSITA: "Look at me, I might not be beautiful enough to
+give you handsome children." [laughs] ... "That was awesome." "Wow. I never..."
+INFORMATION REVEALED: The woman is explicitly angling to have his child
+immediately and without protection, on their first night together — the audience
+already has independent reason (Episode 03's monologue pattern and this episode's
+own upcoming Scene 09 reveal) to read this as a calculated move to secure/trap
+him financially rather than a romantic impulse.
+EMOTIONAL BEAT: A performance of domestic-future intimacy (talk of children,
+travel, provision) built entirely on a lie about who "Osita" actually is and what
+he actually has to provide.
+REALISM BEAT: The specific "I'll stay home, you can still travel and make money"
+exchange mirrors real gendered-provider negotiation scripts, made ironic by the
+audience's knowledge that there is no real money behind any of it.
+DISCUSSION TRIGGER: "Is she deliberately trying to get pregnant on a first night
+to trap a man she believes is a billionaire — and does that make her worse than
+Osita's own lie?"
+RETENTION PURPOSE: Sets up the direct confirmation of her scheme in the very next
+scene — the pillow talk plants exactly what her internal monologue then admits
+outright.
+TRANSITION: Hard cut from intimacy to her alone, breaking into internal monologue.
+
+---
+# SCENE 09 — Dueling Internal Monologues
+TIME: 09:02–09:35 | LOCATION: Cuts from the bedroom to what appears to be the
+woman's own, comparatively modest apartment (ordinary living room, framed photos,
+plain furniture — a visual contrast to the estate) | CHARACTERS: The unnamed
+woman, alone, addressing herself/the audience directly
+DIALOGUE: "Even I [didn't know] taking Osita away from Vero would be this easy.
+Now I won't waste any more time — I need to get pregnant for him as quickly as
+possible. Once that happens, I'll face Vero directly. I'll make sure she loses
+his life completely." ...continuing: "Vero, I'm sorry — you're not the only one
+who likes good things. I like a handsome man with money, international connections
+and successful businesses. I don't need to struggle anymore. He'll take good care
+of me. And that's the kind of life I want. And he's good in bed."
+INFORMATION REVEALED: The woman confirms, in her own words, exactly what Episode
+03's monologue predicted: a deliberate plan to get pregnant as leverage, then
+confront Vero and take Osita for herself. The cut to her own plainer apartment
+(rather than the estate) visually undercuts her own "he'll take good care of me,
+I don't need to struggle" line — the audience can see she is, herself, not
+currently living in luxury, mirroring the exact wealth-performance dynamic every
+other character in this show is running.
+EMOTIONAL BEAT: A villain-confirmation beat — any ambiguity about her intentions
+from Scene 06 is fully removed.
+DISCUSSION TRIGGER: "She's doing to Vero exactly what Vero (via Vincent) has
+arguably had done to her — is this poetic justice, or does it just make everyone
+in this love triangle equally unsympathetic?"
+RETENTION PURPOSE: Confirms suspicion built across three prior scenes without any
+in-story character (Vero or Osita) learning it — pure dramatic irony fuel for
+future episodes.
+TRANSITION: Cut to Osita, now alone, dealing with a different problem back at the
+estate.
+
+---
+# SCENE 10 — The Estate Guard Confronts Osita
+TIME: 09:35–10:41 | LOCATION: The estate's front gate | CHARACTERS: Osita (back in
+the diamond-pattern shirt, now alone) and a uniformed private security
+guard/"gateman" (black uniform, cap, epaulettes, estate crest patch)
+VISUAL ACTION: The two men argue at the gate; the guard is animated and visibly
+aggrieved, Osita alternates between defensive and placating.
+DIALOGUE: GUARD: "Osita, I don't like what you do today." [explaining:] "You told
+me you wanted to come and take pictures inside my oga's [boss's] room because he
+traveled abroad. You never told me you were bringing a woman. You even told me to
+remove all my oga's family pictures from the room so they wouldn't appear in your
+pictures. After everything, you only gave me 10,000 naira." OSITA: "Calm down,
+money isn't everything — let's build this friendship. By the time I blow, I will
+change your life. Tell me, how much is your oga paying you? Is it even up to
+200,000 naira? I will take care of you." GUARD: "Osita, stop all this story — I
+won't be brainwashed, I'll be watching closely. We should do things according to
+our agreement. You said you wanted to snap pictures inside my oga's room; I
+removed all his family pictures because you begged me. You came with one fine
+woman and took her straight into my oga's bedroom. I don't like that at all."
+OSITA: "Okay, okay, I'm sorry — next time if I'm coming with a woman, I'll let you
+know first." GUARD: "No, I don't even want you to tell me — just don't bring any
+woman here again. If you want to come and see me, snap pictures, or look around
+the beautiful house, no problem, but don't bring any woman here again. You are my
+friend, but you're going to spoil my own work." OSITA: "No wahala, I hear you. Bye
+bye."
+INFORMATION REVEALED (major mechanism reveal): "6-Starz Height Estate" is not
+Osita's property at all — it belongs to the guard's actual employer ("my oga"),
+and Osita has been paying the guard (only 10,000 naira so far, with a vague
+promise of up to 200,000) to let him stage romantic photos and bring women into
+the boss's own bedroom while the real owner is traveling. This is a third distinct
+method of performing fake wealth in this series — alongside Episode 01's rented
+luxury cars and rented designer clothes — bribing household/security staff for
+unauthorized access to someone else's real property as a photo-op backdrop.
+INFORMATION WITHHELD: Whether Osita will actually pay the guard more, or whether
+this arrangement collapses (the guard is clearly near a breaking point); who "my
+oga" (the actual estate owner) is, and whether he'll ever discover this.
+EMOTIONAL BEAT: A power struggle between two men who both need each other (Osita
+needs the location; the guard needs the money) but where the guard's patience is
+visibly running out.
+REALISM BEAT: The guard's complaint is entirely reasonable and specific (a
+one-time photo favor turned into unauthorized romantic/sexual use of his
+employer's actual bedroom) — the audience is invited to sympathize with the
+accomplice, not just judge him as complicit.
+DISCUSSION TRIGGER: "The security guard is risking his actual job for 10,000
+naira — is he a fool, a victim, or just as much a schemer as Osita for going along
+with it in the first place?"
+RETENTION PURPOSE: Reveals the mechanics behind Scene 05's luxury reveal
+retroactively, converting an earlier "wow" beat into an "oh, it was fake" beat —
+and plants a new, unresolved risk (an underpaid, unhappy accomplice with leverage
+over the scam).
+TRANSITION: Hard cut to a different location and a colder tone — the episode's
+final domestic scene.
+
+---
+# SCENE 11 — Vincent Breaks Up With Vero
+TIME: 10:41–10:53 | LOCATION: A modest home interior — plain patterned couch,
+wood cabinet with ordinary framed family photographs (a visual return to
+unglamorous "real life," matching Episode 03's established look for Vincent, not
+the estate's luxury) | CHARACTERS: Vincent (plain red polo shirt, matching his
+Episode 03 wardrobe) and Vero
+DIALOGUE: VINCENT: "So it has gotten to the point where you return from work
+without even greeting me." VERO: "Greet who — you? God forbid." VINCENT: "Enough
+is enough, Vero. Pack your bags and leave my house right now." VERO: "Is that how
+you want it?" [Screen cuts to black immediately after — no reaction, no
+resolution shown.]
+INFORMATION REVEALED: This confirms, for the first time on-screen this episode,
+that Vero lives in a house that Vincent considers his own ("MY house") — directly
+supporting Scene 06's secondhand claim that Vero is "living with her boyfriend."
+It also delivers the episode's title event literally: Vincent is the one ending
+things, not Vero.
+INFORMATION WITHHELD: Vincent's actual reason for reaching a breaking point (is
+it just accumulated resentment over being ignored, or does he know something
+specific — about Osita, about the CV scandal, about anything?) is never stated.
+Vero's response ("Is that how you want it?") is left completely open — defiance?
+A threat? Acceptance? The scene cuts before any of it plays out.
+EMOTIONAL BEAT: Cold, clipped, and abrupt — a stark tonal contrast to the
+warmth/glamour of the estate scenes just before it, landing as a hard, unresolved
+gut-punch rather than a cathartic confrontation.
+REALISM BEAT: "Greet who, you, God forbid" as a first response to being confronted
+about emotional distance is a recognizably real deflection — meeting a complaint
+about neglect with contempt rather than an actual answer.
+DISCUSSION TRIGGER: This is the episode's built-in, explicitly stated discussion
+trigger (see end card): "Do you support the way Vincent is trying to throw Vero
+out of his house?"
+RETENTION PURPOSE: Delivers the title's promised event in the final seconds,
+cutting to black immediately after the most dramatic line — maximum cliffhanger
+compression, leaving Vero's response, Vincent's motive, and the fallout entirely
+for the next episode.
+TRANSITION: Hard cut to black, then the end-card graphic.
+
+---
+# SCENE 12 — End Card / Discussion Prompt
+TIME: 10:53–11:18 | LOCATION: Black screen, white text overlay, red "SHARE THIS
+VIDEO" button graphic, "EPISODE 4 SOONEST" banner | CHARACTERS: None (text only)
+ON-SCREEN TEXT: "Do you support the way Vincent is trying to throw Vero out of his
+house?" / "SHARE THIS VIDEO" / "EPISODE 4 SOONEST"
+NOTE: This is the only place in the entire episode where the name "Vincent" is
+used at all — every spoken instance of the male lead's name elsewhere in this
+episode (phone call, estate scenes, guard confrontation) is "Osita." The end
+card's own "EPISODE 4 SOONEST" label is also worth flagging literally: this
+episode IS Episode 4, so the banner text reads as either a reused/mistimed
+template asset from the channel's editing process, or an as-transcribed
+production error — reported here exactly as seen rather than corrected.
+DISCUSSION TRIGGER: This is a literal, built-in comment-bait mechanism —
+the show directly asks viewers to take a side and share.
+RETENTION PURPOSE: Explicit call-to-action engineered for algorithm-friendly
+engagement (shares/comments) rather than narrative purpose.
+
+================================================================================
+RETENTION MAP — EPISODE 04
+================================================================================
+00:00 — Cold open: CV found wrapped around suya meat (direct payoff of Episode 03's cliffhanger)
+00:33 — "Even my passport photograph is still on it" — concrete personal stakes established
+01:10 — Crowd chant "Vero! Vero!" — confrontation escalates to a named target
+01:32 — Vero confronted with the physical evidence in her own office lobby
+02:17 — "None of us received any email" — Vero's story starts to crack publicly
+02:47 — Women demand a live phone call as proof — ticking-clock ultimatum set
+02:53 — Cut to "Osita" answering the phone mid-repair job at a mechanic garage (dramatic irony reveal)
+03:47 — Fabricated "gateman mishandled the hard copies" excuse invented on the spot
+04:07 — Crisis defused; women apologize to Vero based on nothing but a phone call
+04:47 — Tonal reset: romantic estate arrival, "6-Starz Height Estate, Abuja"
+04:52 — "I coined the name from my own name, Osita" — self-branding flex
+05:41 — New woman plants the seed: "does she [Vero] really love you back?"
+06:02 — "She's cheating on you... she's living with her boyfriend" — major claim about Vero dropped
+06:23 — New woman positions herself as the "better," more loyal alternative
+07:04 — Bedroom scene begins; Osita conditions intimacy on confirming Vero's infidelity
+08:03 — "I don't want you to use protection" — pregnancy-trap groundwork laid live
+09:02 — "That was awesome" — post-intimacy button
+09:05 — Cut to solo monologue: her scheme confirmed outright ("I need to get pregnant for him")
+09:35 — Guard confronts Osita: the estate is not his — full scam-mechanism reveal
+10:07 — Osita tries to buy the guard's silence/loyalty with a bigger promised payment
+10:38 — Guard's ultimatum: "don't bring any woman here again"
+10:41 — Hard cut: Vincent, in modest home, confronts Vero over emotional distance
+10:48 — "Enough is enough, Vero. Pack your bags and leave my house right now."
+10:52 — "Is that how you want it?" — cut to black, unresolved
+10:53–11:18 — End card: explicit discussion prompt + next-episode tease
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 04
+================================================================================
+FROM THE STORY BIBLE (Episode 01) / EPISODE 03:
+1. Vero's real/unexplained money source (Range Rover Velar, VIP Uber) — NOT
+   directly confirmed, but this episode provides its strongest circumstantial
+   support yet: it's now established Vero has a second, separate wealthy-seeming
+   boyfriend ("Osita") in addition to Vincent, which is a very plausible
+   explanation for lifestyle spending Vincent alone couldn't account for. Still
+   not stated outright on-screen, and complicated by the reveal that "Osita" is
+   himself apparently also just a mechanic — so even this doesn't fully explain
+   real, unexplained money.
+2. Will Vincent/Osita's lie collapse — ESCALATED SIGNIFICANTLY. This episode
+   shows, via dramatic irony, that the "billionaire CEO" persona used to placate
+   the CV-scandal women is fully improvised and fully false; it also reveals a
+   THIRD wealth-performance mechanism (bribing an estate's security guard for
+   unauthorized access), adding a new, unstable pressure point (the underpaid,
+   fed-up guard) that could expose the lie at any time.
+3. Will Vero's lie to her manager/employer collapse — Not directly revisited (no
+   scene with her manager specifically), but a close variant plays out publicly at
+   her own workplace lobby (the CV scandal) and is narrowly defused, not resolved.
+4. Will the Chief report Osita to his boss — NOT ADDRESSED this episode (no
+   workshop/Chief scene at all).
+5. The laundromat's "one more time" ultimatum — NOT ADDRESSED this episode (no
+   laundry/wardrobe-sourcing scene; wardrobe changes are shown but their origin
+   isn't discussed).
+
+FROM EPISODE 03 SPECIFICALLY:
+A. Celine's plan to expose Vero's existing relationship to "Osita" and steal him —
+   THIS IS THE EPISODE'S MAIN THROUGH-LINE. The unnamed woman (almost certainly
+   Celine, though not named on-screen here) executes exactly the plan Episode 03's
+   monologue described: tell Osita that Vero is cheating/living with a boyfriend,
+   position herself as the loyal alternative, sleep with him, and now add a new
+   escalation — a deliberate pregnancy plan to secure her position, explicitly
+   stated in her own monologue.
+B. "Osita" running an identical wealth-performance scam to Vincent's — CONFIRMED
+   this episode via the mechanic-garage phone call reveal (he is a working
+   mechanic, not a multinational CEO) and the estate-guard-bribery reveal (the
+   estate isn't his).
+C. The name collision between "Osita" (the story bible's name for the male lead)
+   and "Osita" (Vero's second boyfriend, per Episode 03) — NOT resolved, and this
+   episode adds more evidence on both sides rather than settling it definitively
+   (see Continuity Note at the top of this file).
+
+NEW LOOPS OPENED THIS EPISODE:
+D. Will the underpaid estate security guard retaliate or expose Osita, especially
+   given Osita only offered a vague future payment (up to 200,000 naira) rather
+   than immediate compensation?
+E. Will the new woman succeed in getting pregnant by Osita, and will she actually
+   follow through on confronting Vero once she does?
+F. What actually triggered Vincent's breaking point with Vero at the very end —
+   is it connected to anything the audience has seen this episode (the CV
+   scandal, suspicions about Osita), or something entirely off-screen?
+G. What will Vero's reaction be to being told to leave — "Is that how you want
+   it?" is left completely open, with real dramatic range (defiance, a
+   counter-accusation, a confession, simple departure).
+H. Will any of the CV-scandal job seekers ever discover their promised
+   international jobs were never real, given no actual proof of the recruitment
+   was ever shown on-screen?
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 04
+================================================================================
+1. THE CV-IN-SUYA SCANDAL (00:00-04:47): Vero ran a CV-collection scheme trading
+   on her boyfriend's fake international-CEO status, and it nearly blew up
+   publicly. Likely reaction: split blame between Vero (for outsourcing trust to
+   an unverified man), the vendor (for treating personal documents as scrap), and
+   whoever handed the papers off. Moral question: how much responsibility does
+   someone bear for damage caused by a lie they didn't know was a lie? Answer is
+   delayed — the episode resolves the social crisis but never confirms whether
+   the underlying recruitment scheme was ever real.
+2. THE MECHANIC PHONE CALL (02:53-04:07): The audience sees, in real time, that
+   the "CEO" reassuring Vero is a mechanic mid-repair-job. Likely reaction: viewers
+   flagging the obvious tells (background noise, timing) that Vero apparently
+   misses. Moral/logic question: is Vero willfully blind, genuinely deceived, or
+   complicit? Not answered.
+3. THE SEDUCTION AND UNCONFIRMED CHEATING ACCUSATION (05:35-08:29): Osita sleeps
+   with another woman based purely on her unverified claim that Vero is cheating,
+   without waiting to confirm it. Likely reaction: viewers arguing whether this
+   makes him just as bad as (or worse than) whatever Vero may or may not actually
+   be doing. Moral question: does a plausible grievance justify acting on it before
+   verifying it's true? Deliberately left open — the truth of the cheating claim
+   is never confirmed on-screen this episode.
+4. THE DELIBERATE PREGNANCY PLAN (08:03-09:35): The new woman explicitly plans, in
+   her own words, to get pregnant specifically to secure her position with Osita
+   and then confront Vero. Likely reaction: strong condemnation — this is
+   presented as unambiguously calculating, unlike Vero's more ambiguous CV-scandal
+   guilt. Moral question: is she a villain, or just playing the same wealth-
+   performance game every character in this show is playing, with higher stakes?
+5. THE ESTATE GUARD'S BRIBERY (09:35-10:41): Osita has been paying a security guard
+   a fraction of what he promises to secure unauthorized, romantic use of his
+   employer's real house. Likely reaction: sympathy for the guard, criticism of
+   both men for exploiting someone else's property and trust. Moral question: who
+   is more exploited here — the guard (underpaid, risking his job) or the women
+   being lied to (risking their hearts/finances)? Not resolved.
+6. VINCENT'S BREAKUP LINE — THE EPISODE'S OWN BUILT-IN TRIGGER (10:41-10:53): The
+   end card poses this directly to viewers: "Do you support the way Vincent is
+   trying to throw Vero out of his house?" This is designed explicitly for
+   pick-a-side comment engagement, with the answer deliberately withheld —
+   Vero's response and Vincent's true motive are both left for a future episode.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on a hard, unresolved cliffhanger cut to black immediately after
+Vincent tells Vero to leave his house, with her response ("Is that how you want
+it?") left completely open — no departure, no fight, no confession is shown. The
+end card explicitly weaponizes this by posing a direct discussion question to the
+audience and prompting shares, which functions as both a retention hook (viewers
+want to know what she does next) and a built-in engagement mechanism. Layered
+underneath that immediate cliffhanger are at least four still-live threads
+carried forward from this episode and Episode 03: whether the estate security
+guard exposes or retaliates against Osita over the unpaid/underpaid bribe;
+whether the new woman succeeds in getting pregnant and follows through on
+confronting Vero; whether Osita ever actually attempts to verify the cheating
+accusation he's been told (rather than simply accepting it as justification); and
+whether the CV-scandal job seekers ever discover the "recruitment opportunity"
+was never real. The persistent, unresolved ambiguity over whether "Osita" (Vero's
+second boyfriend) and the male lead's real name from the story bible are meant to
+be the same person or two different characters also remains a live continuity
+question this reconstruction cannot resolve — future episodes should be read with
+this ambiguity explicitly in mind rather than assuming either interpretation.

@@ -1,0 +1,574 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 12 "SHE IS MINE"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: CLARISSA'S DELIVERANCE, BRIGHT,
+NETFLIX-STANDARD, STEADY CAMERA, 3-4 ANGLES PER CLIP]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP12_She_Is_Mine.txt. This file is the
+  Grok production version only.
+- Grok does not remember earlier prompts. Every clip is fully self-
+  sufficient: every character's full attire, hair and (for Fiona) makeup,
+  and the named location, are repeated in full every time, on purpose.
+- PICTURE RULE — NETFLIX-STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, clean professional lighting, rich natural
+  colour, high-key and crisp. Daytime = bright Lagos daylight through floor-
+  to-ceiling windows. Night = bright white downlights, white LED lamp posts,
+  bright white underwater pool lights. The underwater visions are BRIGHT
+  and dreamlike: clear turquoise water, white and pearl light — eerie, never
+  horror. (Never write warm / amber / golden glow / grainy / dim / moody /
+  candlelit into a prompt.)
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld, not even in the manifestation. Every clip has at least
+  three and usually four angles, written SHOT 1-4 with timings and hard
+  cuts. Inserts on every detail (water, hands, the lift button, the watch,
+  the handbag). Cuts to the LISTENERS' reactions. No slow push-ins, no dead
+  holds. The only "zoom" allowed is the fast (1-second), smooth, steady zoom
+  into a face that opens a vision or a recollection, and the matching zoom
+  out that closes it.
+- RECOLLECTION RULE: nobody narrates. Fast steady zoom into the teller's
+  face -> the past is ACTED on screen -> back to her face and ZOOM OUT to the
+  group -> the listeners react out loud.
+- SKIN TONES (fixed, never deviate): Bella very light fair (lightest);
+  Clarissa light fair-honey; Precious smooth caramel; Fiona very deep dark
+  ebony — the ONLY dark-skinned woman on screen.
+- CRITICAL RULE — PHONE CALLS / ONE FACE ON SCREEN: the unseen caller is
+  labelled "(female V.O., audio-only)" and Bella's mouth is stated to stay
+  closed and not move during those lines.
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN: in the living room the four
+  women sit ON THE FLOOR on the cream rug in a loose semicircle, fixed LEFT
+  to RIGHT: PRECIOUS — FIONA — BELLA — CLARISSA. The position is restated
+  next to each name every time, and every spoken line is marked SPEAKING
+  with the other visible women ruled out.
+- VOICE RULE: lines marked "VOICE (through Clarissa)" are spoken by
+  CLARISSA'S OWN MOUTH in a low, doubled, flat, unhurried, male-sounding
+  register. Nobody else's mouth moves on those lines.
+- Generate IN ORDER, 1 through 29. Paste one "GROK PROMPT" block per
+  generation. Total runtime: 29 x 15s = 7:15.
+
+================================================================================
+MASTER CHARACTER SHEET — DAY 5 OF THE PRAYER WEEK
+================================================================================
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest of the four women), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage. DAY 5:
+hair piled in a high messy bun with a white scrunchie, no makeup, small
+gold stud earrings, a mint-green satin short-sleeve pyjama shirt with
+white piping and matching wide-leg pyjama trousers, barefoot. Tell: jaw
+sets hard, chin lifts, before tears. Voice: clear Lagos alto; short husky
+surprised laugh.
+
+CLARISSA ETIM, ~30 — Nigerian woman, soft curvy build, 5'4", light fair-
+honey skin, round open expressive face, deep dimples, a small gap in her
+front teeth. DAWN (Scenes 1-2): a pale-pink cotton knee-length nightdress,
+medium-length knotless box braids tied up inside a white silk scarf, small
+pearl studs, barefoot. PRAYER (Scenes 4-7): a sky-blue cotton kaftan with
+white embroidery round the neckline, knotless box braids gathered in a low
+ponytail over her right shoulder, small pearl studs, barefoot. NIGHT (Scene
+8): Bella's oversized white hoodie over the sky-blue kaftan, braids loose
+down her back, barefoot. Tell: palm pressed flat to her chest. Voice: soft,
+slightly hesitant, a quick nervous laugh.
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth caramel skin, full glam (bold wine-red lipstick, dramatic lashes,
+razor-sharp brows). DAY 5 (overdressed for a floor-mat fast, as always): a
+fuchsia-pink silk wide-leg jumpsuit with a gold chain belt, big gold hoop
+earrings, a stack of gold bangles, a long jet-black bone-straight middle-
+part lace-front wig, barefoot indoors; at night, oversized sunglasses
+pushed up on her head. Tell: fingers tick an invisible tally; laugh a half-
+beat too loud. Voice: loud, theatrical; fake British accent slipping into
+hard Lagos pidgin.
+
+FIONA BELLO, 36 — Nigerian woman, tall, statuesque, 5'9", very deep dark
+ebony skin, sculpted cheekbones, long neck, large almond eyes, full lips.
+Not classy: try-hard, clashing clothes. Her odd lightening makeup CHANGES
+EVERY SCENE:
+  LOOK A (dawn kitchen, Scene 2): bright yellow satin pyjama set with red
+  piping, three plastic bangles, barefoot; a cheap platinum-blonde bob wig
+  with a visible lace edge; foundation four shades too light, ashy-grey
+  against her dark neck, ears and hands; chalky white setting powder
+  visible under her eyes; brows drawn too thick and square; bright sky-blue
+  eyeshadow; pale lilac lipstick overlined in dark brown.
+  LOOK B (prayer, Scenes 4-7): a loud purple-and-lime-green Ankara peplum
+  top over a clashing zebra-print pencil skirt, big red plastic hoop
+  earrings, too many gold chains, a leopard-print handbag, barefoot; a
+  cheap ginger-orange curly wig with a visible lace edge; foundation four
+  shades too light ending in a harsh line at the jaw, orange concealer
+  patches under each eye, brows drawn thin and too high in surprised
+  arches, glitter-green eyeshadow, two bright pink circles of blusher, pale
+  pink lipstick overlined in dark brown.
+  LOOK C (pool, Scene 8): the same Look B outfit and ginger wig (slightly
+  crooked), but the makeup is tear-wrecked — long clean tracks down both
+  cheeks where tears washed away the pale foundation, her real deep dark
+  ebony skin showing through in stripes, the green glitter smudged.
+  Tell: pulls the wig hair over her cheek, turns her face from bright light,
+  eyes to the floor, one-word answers. Voice: soft, careful, defensive.
+
+THE MAN IN WHITE (visions only) — a very tall, handsome Nigerian man,
+ageless, smooth dark-brown skin, shaved head, a thin circlet of white
+pearls across his brow, a flowing floor-length white robe, cold unblinking
+eyes, perfectly still.
+THE THREE CHILDREN (visions only) — a boy of about eight, a girl of about
+six, a little boy of about four; light-honey skin exactly like Clarissa's,
+her dimples; all in flowing white.
+YOUNG CLARISSA, 7 (vision only) — light fair-honey skin, round face,
+dimples, gap-toothed smile, hair in two puffs with white bobbles, a red
+swimsuit.
+FUNKE ADEBAYO — heard only, by phone (female V.O., audio-only).
+
+================================================================================
+RECURRING SETTINGS
+================================================================================
+BELLA'S APARTMENT, LEKKI PHASE 1, LAGOS — a luxury high-rise apartment.
+LIVING ROOM: floor-to-ceiling windows looking over Lekki rooftops to the
+Atlantic, polished white marble floors, two long cream designer sofas
+pushed back to the walls, a glass coffee table moved aside, a big cream
+rug in the centre where the four women sit on the floor, open Bibles,
+clear water bottles, a tall vase of white orchids, large abstract art in
+blues and whites. Daytime: flooded with bright daylight.
+GUEST BATHROOM: white marble, a white vessel basin, chrome tap, a round
+backlit mirror, white towels on a chrome rail.
+KITCHEN: a white quartz island, chrome fittings, glass-fronted cabinets, a
+tall glass jar of chin-chin, a filter tap, morning sun on the sea.
+BALCONY: glass balustrade, white lounge chairs, potted palms, bright
+midday view over Lekki to the ocean.
+LIFT LOBBY: bright polished marble, brushed-steel lift doors, a lit call
+button, a potted palm.
+ROOFTOP POOL: the building's rooftop infinity pool, turquoise water lit
+bright by white underwater lights, white loungers, white LED lamp posts,
+glass edge, the lit Lekki skyline and the Lekki-Ikoyi Link Bridge beyond.
+THE PALACE UNDER THE WATER (visions): clear turquoise water, a palace of
+white coral and pearl, pale white light falling through the surface in
+ribbons, a throne of white stone, a white sand floor — bright, dreamlike.
+
+================================================================================
+SCENE 1 — "MAMA" (Clips 1-3 | 0:00-0:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The voice in the tap water
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key morning lighting, crisp clean vivid natural colour, steady camera
+(tripod and slider, no handheld shake), fast social-media editing, four
+distinct angles with hard cuts, no slow push-ins.
+LOCATION: INTERIOR — the guest bathroom of Bella's luxury high-rise
+apartment, Lekki Phase 1, Lagos, 7:00 a.m.: white marble walls and floor, a
+white vessel basin, a chrome tap, a round backlit mirror, white towels on a
+chrome rail, bright morning daylight from a frosted window.
+SHOT 1 (0-3s) — EXTREME CLOSE-UP INSERT: the chrome tap gushing clear water
+into the white basin, bright light sparkling on the stream. From inside the
+running water, a small child's voice, clear: CHILD (off-screen, from the
+water): "Mama!"
+SHOT 2 (3-7s) — MEDIUM CLOSE-UP, mirror angle: CLARISSA ETIM, ~30, Nigerian
+woman — soft curvy build, light fair-honey skin, round open face, deep
+dimples, small gap in her front teeth; a pale-pink cotton knee-length
+nightdress, knotless box braids tied up inside a white silk scarf, small
+pearl studs — jerks upright from splashing her face, water dripping off her
+chin, eyes wide.
+SHOT 3 (7-11s) — CLOSE-UP on the round mirror: behind Clarissa's reflection,
+for one beat, the white marble wall ripples like the surface of a pool,
+bright turquoise light moving across it — then it is just marble again.
+SHOT 4 (11-15s) — CLOSE-UP INSERT: Clarissa's palm pressing flat against
+her chest over the pink nightdress, fingers trembling; her breath catching.
+AUDIO: gushing tap, the child's single word, bathroom echo, her sharp
+intake of breath. No music.
+Mood: an ordinary bright morning with something wrong inside it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — The hand in the basin
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean vivid natural colour, steady camera (tripod,
+gimbal, no handheld shake), fast editing, four angles with hard cuts.
+LOCATION: INTERIOR — the white marble guest bathroom of Bella's luxury
+apartment, Lekki Phase 1, Lagos, bright morning: white vessel basin, chrome
+tap, round backlit mirror, white towels on a chrome rail.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: Clarissa's light fair-honey hand twisting
+the chrome tap shut. The water stops. Silence.
+SHOT 2 (3-7s) — OVERHEAD INSERT looking straight down into the basin: the
+small pool of water left in the white bowl glows clear turquoise for a
+heartbeat, and a tiny child's hand, light-honey skin, reaches up from below
+the surface toward the camera.
+SHOT 3 (7-10s) — MEDIUM SHOT: CLARISSA ETIM, ~30 — soft curvy build, light
+fair-honey skin, round face, dimples, pale-pink cotton nightdress, braids
+tied up in a white silk scarf, pearl studs — stumbles backward into the
+chrome towel rail, towels falling, both hands over her mouth.
+SHOT 4 (10-15s) — OVERHEAD INSERT again: just a white basin and a little
+clear water. Nothing. A knock on the door; a woman's voice from outside
+the door (Bella, off-screen, not on camera): "Clarissa? Day five. Everybody
+is up." Clarissa's mouth stays closed during this line — she only stares
+at the basin.
+AUDIO: tap squeak, a soft splash, towels dropping, a firm knock, Bella's
+voice through the door.
+Mood: bright, clean, and quietly uncanny. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "They were calling me again."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (dolly and
+tripod, no handheld shake), fast editing, four angles with hard cuts.
+LOCATION: INTERIOR — the doorway of the white marble guest bathroom opening
+onto a bright white hallway in Bella's luxury apartment, Lekki Phase 1,
+Lagos, morning sun on white walls and abstract art.
+POSITIONS: CLARISSA on the LEFT (in the bathroom doorway), BELLA on the
+RIGHT (in the hallway).
+SHOT 1 (0-4s) — MEDIUM TWO-SHOT: the door swings open. CLARISSA (LEFT) —
+~30, light fair-honey skin, round face, dimples, gap in her front teeth,
+pale-pink nightdress, braids tied up in a white silk scarf — faces BELLA
+COLE (RIGHT) — 34, fuller hourglass build, very light fair skin, hazel-
+green eyes, long dark brown wavy hair in a high messy bun with a white
+scrunchie, no makeup, small gold studs, mint-green satin pyjama shirt and
+wide-leg trousers. SPEAKING, only Bella (RIGHT), not Clarissa: BELLA: "You
+didn't sleep."
+SHOT 2 (4-8s) — CLOSE-UP on Clarissa (LEFT), eyes red. SPEAKING, only
+Clarissa, not Bella: CLARISSA: "They were calling me again." Cut to Bella
+(RIGHT), SPEAKING, only Bella: "Who?" Back to Clarissa, barely a whisper,
+SPEAKING, only Clarissa: "The children."
+SHOT 3 (8-11s) — CLOSE-UP INSERT: Bella's very light fair hands taking both
+of Clarissa's light fair-honey hands and squeezing hard.
+SHOT 4 (11-15s) — CLOSE-UP on BELLA (RIGHT), jaw set. SPEAKING, only Bella:
+"Three more days. We are not stopping." Quick cut to Clarissa (LEFT), a
+nervous laugh, SPEAKING, only Clarissa: "What if it doesn't want us to
+finish?" Back to Bella (RIGHT), SPEAKING, only Bella, dry: "Then it should
+have picked a stubborn woman's house." A loud CRUNCH from off-screen — both
+heads turn toward the kitchen.
+AUDIO: soft hallway echo, dialogue, then a loud crunch of snacks.
+Mood: fear held up by stubborn friendship, cut by a comic sound.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — FASTING, LONDON STYLE (Clips 4-6 | 0:45-1:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "It's not food. It's snacks."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood comedy-drama, sharp 4K detail,
+bright high-key morning lighting, crisp clean vivid colour, steady camera
+(tripod and slider, no handheld shake), fast social-media editing, four
+angles with hard cuts.
+LOCATION: INTERIOR — the kitchen of Bella's luxury apartment, Lekki Phase
+1, Lagos, morning: a white quartz island, chrome fittings, glass-fronted
+cabinets, a tall glass jar of chin-chin open on the counter, bright sun on
+the Atlantic through a big window.
+POSITIONS: PRECIOUS on the LEFT (crouched behind the island), FIONA on the
+RIGHT (in the kitchen doorway).
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a caramel hand with long wine-red nails
+and a stack of gold bangles diving into the glass jar and pulling out a
+fistful of crunchy chin-chin.
+SHOT 2 (3-7s) — MEDIUM SHOT, low angle over the island: PRECIOUS BALOGUN
+(LEFT), 39, Nigerian woman — statuesque, full-figured, smooth caramel skin,
+full glam (bold wine-red lipstick, dramatic lashes, razor-sharp brows), a
+long jet-black bone-straight middle-part lace-front wig, a fuchsia-pink
+silk wide-leg jumpsuit with a gold chain belt, big gold hoops — crouched
+behind the island, cheeks stuffed, chewing fast.
+SHOT 3 (7-10s) — MEDIUM SHOT, doorway: FIONA BELLO (RIGHT), 36, Nigerian
+woman — tall, statuesque, very deep dark ebony skin, long neck, almond eyes;
+bright yellow satin pyjamas with red piping, three plastic bangles,
+barefoot; a cheap platinum-blonde bob wig with its lace edge showing;
+foundation four shades too light, ashy-grey against her dark neck, ears and
+hands; chalky white powder visible under her eyes; brows drawn too thick
+and square; bright sky-blue eyeshadow; pale lilac lipstick overlined in
+dark brown — stops dead, seeing Precious.
+SHOT 4 (10-15s) — CLOSE-UP on PRECIOUS (LEFT), frozen mid-chew, crumbs on
+her lip. SPEAKING, only Precious, not Fiona: PRECIOUS: "It's not food. It's
+snacks." Cut to Fiona (RIGHT), eyes dropping to the floor. SPEAKING, only
+Fiona, one word: FIONA: "Okay."
+AUDIO: loud crunching, a bangle clink, the kitchen's quiet hum.
+Mood: caught red-handed on a fast — pure comedy. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "In London, fasting has breakfast."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood comedy-drama, sharp 4K detail,
+bright high-key morning lighting, crisp clean vivid colour, steady camera
+(tripod and dolly, no handheld shake), fast editing, four angles with hard
+cuts.
+LOCATION: INTERIOR — the bright white kitchen of Bella's luxury apartment,
+Lekki Phase 1, Lagos: white quartz island, chrome, glass cabinets, an open
+glass jar of chin-chin, sun on the sea through the window.
+POSITIONS, LEFT to RIGHT across the island: PRECIOUS — FIONA — BELLA —
+CLARISSA.
+SHOT 1 (0-4s) — WIDE SHOT: BELLA COLE (third from left) — 34, very light
+fair skin, hazel-green eyes, dark wavy hair in a high messy bun with a white
+scrunchie, no makeup, mint-green satin pyjamas — and CLARISSA ETIM (far
+RIGHT) — ~30, light fair-honey skin, dimples, pale-pink nightdress, braids
+in a white silk scarf — walk in. Bella points at the jar. SPEAKING, only
+Bella: BELLA: "Precious. We are fasting until six p.m."
+SHOT 2 (4-8s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT) — caramel skin, full
+glam, long jet-black straight wig, fuchsia silk jumpsuit, gold chain belt,
+gold hoops — standing up, brushing crumbs off the silk, British accent
+switched on. SPEAKING, only Precious: PRECIOUS: "Darling, in London,
+fasting has breakfast. God knows I'm a London person."
+SHOT 3 (8-11s) — CLOSE-UP on BELLA (third from left), deadpan. SPEAKING,
+only Bella: BELLA: "God also knows you have been in Lagos for two years."
+SHOT 4 (11-15s) — QUICK REACTION CUTS: CLARISSA (far RIGHT) bursting into a
+gap-toothed laugh, hand over her mouth; FIONA (second from left) — very
+deep dark ebony skin, platinum bob wig, ashy too-light foundation, chalky
+under-eye powder, sky-blue eyeshadow, lilac lips lined in brown, yellow
+satin pyjamas — ducking her head to hide a smile behind her hand.
+AUDIO: laughter, crumbs, bangles.
+Mood: the first laugh of a hard day. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The glass of water shivers
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (tripod and
+slider, no handheld shake), fast editing, four angles with hard cuts.
+LOCATION: INTERIOR — the bright white kitchen of Bella's luxury apartment,
+Lekki Phase 1, Lagos: white quartz island, chrome filter tap, glass
+cabinets, morning sun.
+POSITIONS, LEFT to RIGHT across the island: PRECIOUS — FIONA — BELLA —
+CLARISSA.
+SHOT 1 (0-4s) — MEDIUM SHOT on BELLA (third from left) — very light fair
+skin, hazel-green eyes, high bun with white scrunchie, mint-green satin
+pyjamas — looking properly at Fiona's face. SPEAKING, only Bella: BELLA:
+"Fiona... you did full makeup at six in the morning. To pray." Cut to
+FIONA (second from left) — very deep dark ebony skin, cheap platinum-blonde
+bob wig with visible lace, foundation four shades too light and ashy-grey
+against her dark neck and ears, chalky white under-eye powder, square
+brows, sky-blue eyeshadow, lilac lips overlined brown, yellow satin
+pyjamas. SPEAKING, only Fiona, tiny: FIONA: "Just small."
+SHOT 2 (4-7s) — CLOSE-UP on PRECIOUS (far LEFT) — caramel skin, full glam,
+jet-black straight wig, fuchsia jumpsuit. SPEAKING, only Precious: PRECIOUS:
+"Small? That face has more layers than my duplex." Cut: Fiona's dark hand
+pulling the platinum wig hair over her cheek, eyes to the floor tiles.
+SHOT 3 (7-11s) — CLOSE-UP INSERT: CLARISSA (far RIGHT) filling a clear
+glass from the chrome filter tap; set on the white quartz, the water inside
+shivers by itself, rings rippling out from the centre, though her hand is
+off the glass. She slams it down; water sloshes over the rim.
+SHOT 4 (11-15s) — TWO QUICK CLOSE-UPS: PRECIOUS (far LEFT), SPEAKING, only
+Precious: "Why is your hand shaking like NEPA light?" Then CLARISSA (far
+RIGHT) — light fair-honey skin, pale-pink nightdress, braids in a white silk
+scarf — palm flat on her chest. SPEAKING, only Clarissa: "Nothing. It's
+nothing." Bella (third from left) watching her, worried.
+AUDIO: water pouring, a glass clack, a slosh.
+Mood: comedy with a crack of unease under it. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "HUNGER DEY DO AM" (Clips 7-8 | 1:30-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Funke calls
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key midday daylight, crisp clean vivid colour, steady camera (tripod
+and gimbal, no handheld shake), fast editing, four angles with hard cuts.
+LOCATION: EXTERIOR — the balcony of Bella's luxury high-rise apartment,
+Lekki Phase 1, Lagos, bright midday: a frameless glass balustrade, white
+lounge chairs, potted palms, a wide view over Lekki rooftops to the blue
+Atlantic.
+ONE PERSON ON SCREEN — PHONE CALL RULE: Funke is never seen. Her lines are
+(female V.O., audio-only). Bella's mouth stays closed and does not move
+during Funke's lines.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a phone screen in Bella's hand, incoming
+call: "FUNKE" — her thumb swipes to answer.
+SHOT 2 (3-8s) — MEDIUM CLOSE-UP: BELLA COLE, 34, Nigerian woman — fuller
+hourglass build, very light fair skin, hazel-green eyes, long dark wavy
+hair in a high messy bun with a white scrunchie, no makeup, small gold
+studs, mint-green satin pyjama shirt and wide-leg trousers, barefoot —
+phone to her ear at the glass balustrade, the ocean behind her, LISTENING,
+mouth closed. FUNKE (female V.O., audio-only): "Bella. Five days without
+food. By Day Seven you people will start seeing Jesus and Judas at the same
+time." Bella's mouth stays closed during this line.
+SHOT 3 (8-11s) — CLOSE-UP on Bella, now SPEAKING herself, intense: BELLA:
+"Funke, something is sitting on that girl. I've seen it."
+SHOT 4 (11-15s) — WIDE SHOT from the side: Bella small against the bright
+sky and sea, LISTENING, mouth closed. FUNKE (female V.O., audio-only): "Or
+hunger is sitting on all four of you. Buy Lucozade." Bella's mouth stays
+closed; she rolls her eyes.
+AUDIO: sea breeze, distant Lekki traffic, Funke's voice through the phone.
+Mood: the skeptic on the line, the believer in the sun. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "The tree does not shake unless there is wind."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (tripod and
+slider, no handheld shake), fast editing, four angles with hard cuts.
+LOCATION: EXTERIOR/INTERIOR — the balcony of Bella's luxury apartment,
+Lekki Phase 1, Lagos, bright midday (glass balustrade, white lounge chairs,
+potted palms, ocean view), looking in through floor-to-ceiling glass to the
+bright white living room.
+ONE PERSON SPEAKING — PHONE CALL RULE: Funke is (female V.O., audio-only);
+Bella's mouth stays closed during Funke's lines.
+SHOT 1 (0-4s) — CLOSE-UP: BELLA COLE — 34, very light fair skin, hazel-
+green eyes, high messy bun with white scrunchie, mint-green satin pyjamas —
+phone to her ear. SPEAKING, only Bella: BELLA: "The tree does not shake
+unless there is wind."
+SHOT 2 (4-9s) — MEDIUM SHOT, Bella LISTENING, mouth closed. FUNKE (female
+V.O., audio-only): "Or unless somebody is shaking it. If anything happens,
+you call me. Not a prophet. Me." Bella's mouth does not move.
+SHOT 3 (9-12s) — POV THROUGH THE GLASS, into the bright living room:
+CLARISSA ETIM — ~30, light fair-honey skin, round face, pale-pink
+nightdress, braids in a white silk scarf — standing alone at the far
+window, one palm flat on the glass, staring at the distant line of the
+ocean.
+SHOT 4 (12-15s) — CLOSE-UP on Bella lowering the phone, jaw set, eyes on
+Clarissa. SPEAKING, only Bella, quiet, to herself: BELLA: "Not today.
+You're not taking anybody today."
+AUDIO: breeze, the soft click of the call ending, distant surf.
+Mood: resolve. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "MY HEAD" (Clips 9-12 | 2:00-3:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Day 5, 3:00 p.m. The prayer
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon daylight, crisp clean vivid natural colour, steady
+camera (dolly and tripod, no handheld shake), fast editing, four angles
+with hard cuts, no slow push-ins.
+LOCATION: INTERIOR — the living room of Bella's luxury high-rise apartment,
+Lekki Phase 1, Lagos, 3:00 p.m.: floor-to-ceiling windows full of bright
+sky and sea, polished white marble floor, two cream sofas pushed back to
+the walls, a big cream rug in the centre, open Bibles, clear water bottles,
+a tall vase of white orchids, blue-and-white abstract art.
+POSITIONS: the four women sit ON THE FLOOR on the cream rug in a loose
+semicircle, LEFT to RIGHT: PRECIOUS — FIONA — BELLA — CLARISSA.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: an iPhone on the rug beside a Bible, the
+screen reading "DAY 5 — 3:00 PM".
+SHOT 2 (3-8s) — WIDE SHOT, front: all four on the rug. PRECIOUS (far
+LEFT) — caramel skin, full glam, wine-red lips, long jet-black bone-straight
+wig, fuchsia silk jumpsuit with gold chain belt, gold hoops and bangles.
+FIONA (second from left) — very deep dark ebony skin, a NEW look: a cheap
+ginger-orange curly wig with a visible lace edge, foundation four shades
+too light ending in a harsh line at her jaw, orange concealer patches under
+each eye, brows drawn thin and too high in surprised arches, glitter-green
+eyeshadow, two bright pink blusher circles, pale pink lipstick overlined in
+dark brown; a loud purple-and-lime-green Ankara peplum top, a clashing
+zebra-print pencil skirt, big red plastic hoops, too many gold chains, a
+leopard-print handbag beside her. BELLA (third from left) — very light fair
+skin, high messy bun, mint-green satin pyjamas. CLARISSA (far RIGHT) —
+light fair-honey skin, dimples, a sky-blue cotton kaftan with white
+embroidery at the neck, box braids in a low ponytail over her right
+shoulder, pearl studs.
+SHOT 3 (8-11s) — TWO-SHOT on PRECIOUS (far LEFT) leaning to FIONA (second
+from left), stage-whisper. SPEAKING, only Precious, not Fiona: PRECIOUS:
+"Every two hours you change face. Are you MTN? You keep changing plans."
+Fiona says nothing, eyes down.
+SHOT 4 (11-15s) — MEDIUM CLOSE-UP on BELLA (third from left), shooting
+Precious one look, then lifting her face and her open palms. SPEAKING,
+only Bella: BELLA: "Father, anything that has claimed any of us — let it
+go. Today."
+AUDIO: faint sea wind against the glass, the rustle of Bible pages, voices.
+Mood: focused, bright, and about to break. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "My head!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon daylight, crisp clean vivid colour, steady camera
+(tripod and slider, no handheld shake — the drama is in the performance and
+the cutting, not the camera), fast editing, four angles with hard cuts.
+LOCATION: INTERIOR — the bright living room of Bella's luxury apartment,
+Lekki Phase 1, Lagos: floor-to-ceiling windows, white marble floor, big
+cream rug, open Bibles, water bottles, white orchids.
+POSITIONS: ON THE FLOOR, LEFT to RIGHT: PRECIOUS — FIONA — BELLA —
+CLARISSA.
+SHOT 1 (0-3s) — CLOSE-UP on CLARISSA (far RIGHT) — light fair-honey skin,
+round face, dimples, sky-blue embroidered kaftan, box braids in a low
+ponytail, pearl studs — her lips stop moving mid-prayer; her eyes open
+wide.
+SHOT 2 (3-7s) — MEDIUM CLOSE-UP: Clarissa's hands rising to grip her
+temples, face twisting. SPEAKING, only Clarissa: CLARISSA: "My head. My
+HEAD!" She pitches sideways toward her left.
+SHOT 3 (7-11s) — MEDIUM SHOT: BELLA (third from left) — very light fair
+skin, high messy bun, mint-green satin pyjamas — lunging to catch
+Clarissa's shoulders before her head hits the marble; Clarissa's braids
+spill across the cream rug.
+SHOT 4 (11-15s) — LOW-ANGLE INSERT on the floor: Clarissa's bare foot
+kicks a clear water bottle; it tips, and a shallow sheet of water runs
+across the white marble toward her hand — she snatches her hand away from
+the water as if it were fire.
+AUDIO: Clarissa's cry, a thud, the bottle clattering, water splashing on
+marble; the other women gasp.
+Mood: sudden rupture in a bright, safe room. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Keep praying. Nobody stop."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (tripod and
+dolly, no handheld shake), fast editing, four angles with hard cuts.
+LOCATION: INTERIOR — the bright living room of Bella's luxury apartment,
+Lekki Phase 1, Lagos: white marble, big cream rug, floor-to-ceiling
+windows, open Bibles, spilled water glistening on the marble.
+POSITIONS: ON THE FLOOR, LEFT to RIGHT: PRECIOUS — FIONA — BELLA —
+CLARISSA (Clarissa half-collapsed across Bella's lap).
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT) — smooth caramel
+skin, full glam, wine-red lips, long jet-black bone-straight wig, fuchsia
+silk jumpsuit, gold chain belt, gold hoops — surprisingly the calmest
+person in the room. SPEAKING, only Precious: PRECIOUS: "Keep praying.
+Nobody stop. Nobody."
+SHOT 2 (4-7s) — CLOSE-UP INSERT: Precious's caramel hand with gold
+bangles grabbing FIONA's very deep dark ebony hand on one side and reaching
+across for BELLA's very light fair hand on the other — the chain of hands
+closing. The bangles go still.
+SHOT 3 (7-11s) — CLOSE-UP on FIONA (second from left) — very deep dark
+ebony skin, ginger-orange curly wig with visible lace, too-light foundation
+with a harsh jaw line, orange concealer patches, high thin brows, glitter-
+green eyeshadow, pink blusher circles, pale pink lips lined dark brown,
+purple-and-lime Ankara top — terrified, lips moving in prayer, eyes locked
+on Clarissa.
+SHOT 4 (11-15s) — MEDIUM SHOT on CLARISSA (far RIGHT) — light fair-honey
+skin, sky-blue kaftan, braids across the rug — writhing in Bella's lap,
+palm flat on her chest, breath ragged; BELLA (third from left), very light
+fair skin, mint-green pyjamas, holding her, praying aloud.
+AUDIO: overlapping loud prayer, Clarissa's ragged breathing.
+Mood: the room holds its nerve. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The first vision: the palace under the water
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium drama, sharp 4K detail, bright high-key
+lighting, crisp clean vivid colour, steady camera (tripod, gimbal and one
+fast smooth 1-second zoom — no handheld shake), four angles with hard cuts.
+The vision is BRIGHT and dreamlike, eerie but not horror.
+LOCATION: INTERIOR — the bright living room of Bella's luxury apartment,
+Lekki Phase 1, Lagos (white marble, cream rug, floor-to-ceiling windows) —
+cutting to a VISION: a palace of white coral and pearl under clear
+turquoise water, pale white light falling through the surface in ribbons.
+POSITIONS (living room): ON THE FLOOR, LEFT to RIGHT: PRECIOUS — FIONA —
+BELLA — CLARISSA.
+SHOT 1 (0-2s) — FAST, SMOOTH, STEADY 1-SECOND ZOOM into an extreme close-up
+of CLARISSA's eyes (far RIGHT) — light fair-honey skin, dimples, sky-blue
+kaftan, braids — her pupils wide.
+SHOT 2 (2-7s) — THE VISION, WIDE: bright clear turquoise water, a palace of
+white coral and pearl on a white sand floor, ribbons of pale white light
+drifting down from the surface, tiny bubbles rising.
+SHOT 3 (7-11s) — THE VISION, MEDIUM: on a throne of white stone sits THE MAN
+IN WHITE — a very tall, handsome Nigerian man, ageless, smooth dark-brown
+skin, shaved head, a thin circlet of white pearls across his brow, a
+flowing floor-length white robe — and he slowly turns his head to look
+straight into the camera, cold, unblinking.
+SHOT 4 (11-15s) — BACK IN THE LIVING ROOM, MEDIUM SHOT: Clarissa (far
+RIGHT) goes rigid in Bella's arms (third from left), eyes snapping wide
+open, and sits up by herself, far too smoothly, her face blank. Bella
+(very light fair skin, mint-green pyjamas) recoils an inch.
+AUDIO: a soft underwater hum and muffled bubbles in the vision; a sudden
+total hush in the living room.
+Mood: beautiful and wrong. Duration: 15 seconds.

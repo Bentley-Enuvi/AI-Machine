@@ -1,0 +1,898 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 11 "THE WOMAN NO ONE NAMED"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 11, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP11_The_Woman_No_One_Named.txt) is untouched and remains the source of
+  truth for story/dialogue/character. This pack does not change the story,
+  scene order, or dialogue meaning — it only adds camera, lighting, and sound
+  detail so Grok can render it.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 24. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 24 clips x 15 seconds = 6 minutes 0 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- CONTINUITY NOTE: Episode 11 opens mid-scene, continuous from Episode 10's
+  final cut to black (Fiona's dream, already begun, at the exact moment she
+  is about to speak its content). It is also a quieter, more contained
+  episode than Episode 1 — three scenes, one apartment, one phone call, no
+  large set-pieces — so it runs shorter and denser rather than padded with
+  invented incident. Depth here comes from held silences, reaction shots, and
+  breath, not from extra plot.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home she wears a soft, visibly expensive lilac oversized
+cardigan over a fitted white ribbed tank and matching soft shorts —
+loungewear, not budget wear. At the office or in more composed scenes she wears a
+fitted cream or beige knee-length dress with three-quarter sleeves and a
+thin belt at the waist, small diamond stud earrings, a delicate bracelet,
+nude pointed-toe heels. Her hands are expressive — she gestures when
+arguing, goes still when devastated. Signature physical tell: when she is
+about to cry, her jaw sets hard first, chin lifting slightly, before the
+tears actually come — she fights it visibly before she loses. VOICE: clear
+alto range, unmistakably Lagos-Nigerian English — rhythmic, quick
+consonants, rising pitch on rhetorical questions, can go from a rapid-fire,
+almost musical scold straight into a cracked, quiet whisper inside the same
+breath. When she laughs for real (not performed), it's a short, surprised,
+slightly husky bark, cut off fast, like she didn't mean to let it out.
+EPISODE 11 STATE (apply over the above throughout this episode — this is
+Day Three of the four women's prayer fast, continuous through pre-dawn):
+hair loosely tied back, no makeup, faint tiredness under her eyes, wearing
+a plain oversized cotton t-shirt/wrapper for the fasting week rather than
+her usual polished loungewear — the wealth still reads in the fabric
+quality, but the styling is stripped down and unglamorous on purpose.
+
+FIONA BELLO, 36 — A Nigerian woman of tall, slender-elegant build, roughly
+5'8", deep espresso-brown skin with sharp, sculpted cheekbones and long
+almond-shaped eyes that carry a watchful, faintly haunted wariness even at
+rest. Her hair is a sleek, chin-length bob, immaculately laid with a
+glass-like sheen, rarely a strand out of place even under stress — the
+visual opposite of Bella's tousled volume. She dresses with quiet,
+expensive minimalism — fitted monochrome blouses, tailored midi skirts or
+trousers, delicate gold hoop earrings, a single thin gold chain — a
+successful professional woman's wardrobe even in casual settings. Her
+hands, when composed, rest folded in her lap; when the subject of the men
+who've left her surfaces, they go still first, then tighten. Signature
+physical tell: her chin lifts and her eyes go distant and unfocused for a
+beat right before she says anything about her past — a flinch dressed up
+as composure. VOICE: a controlled, articulate alto, precise diction, the
+voice of someone used to being listened to in boardrooms — but it thins
+and catches, unmistakably, the instant the conversation turns to what
+follows her. EPISODE 11 STATE (apply over the above throughout this
+episode): hair wrapped simply in a plain dark silk scarf for sleep, no
+makeup, visible exhaustion and a fine tremor in her hands from the fright
+of her own dream, wearing a plain oversized cotton nightdress/wrapper, no
+jewelry, eyes red-rimmed and unusually wide, voice flatter and more stunned
+than her usual composed register — she delivers the curse's exact words
+like someone reciting something she is still afraid of.
+
+CLARISSA ETIM, around 30 — A Nigerian woman of soft, warm, rounded build,
+roughly 5'4", warm caramel-brown skin, a round, open, expressive face with
+large, slightly downturned eyes that read as perpetually a little
+uncertain, even mid-laugh. Her hair is worn in a low, neat natural afro or
+long braided updo, usually pinned back off her face. She dresses modestly
+but with real color and care — floral or brightly patterned blouses,
+simple gold stud earrings — never flashy, always slightly more covered-up
+than the room calls for. Her hands go instinctively to her own face or
+hair when nervous — smoothing, checking, patting. Signature physical/
+verbal tell: she narrates her own perceived flaws out loud to mirrors,
+using invented self-nicknames ("Foundation Queen," "Miss Correct
+Package"). VOICE: warm, a little higher-pitched, quick to soften into a
+nervous, apologetic laugh mid-sentence. EPISODE 11 STATE (apply over the
+above throughout this episode): hair wrapped in a plain headscarf for
+sleep, no makeup, wearing a simple oversized t-shirt or plain wrapper,
+visibly tired, eyes puffy; her usual mirror-tic is absent here — there's
+no mirror in the room and no energy left for jokes, itself a tell of how
+heavy this pre-dawn moment is.
+
+PRECIOUS BALOGUN, 39 — A Nigerian woman of tall, statuesque, angular
+build, roughly 5'9", deep-brown skin, sharp high cheekbones and precisely
+arched, heavily defined brows over eyes that assess a room fast and rarely
+apologize for the verdict. Her hair changes often — long box braids, or a
+bold, slightly-too-glamorous wig — usually just a touch more formal or
+more dramatic than whatever the occasion actually calls for, a visible
+marker of her chronic "out of place" tell. She favors bold, clashing
+prints and statement jewelry even in low-key settings. Her posture is very
+upright, arms often crossed or one hand on her hip, chin slightly raised —
+performed confidence as armor. Signature physical/verbal tell: she keeps
+an actual running tally, out loud or in her phone notes, of "reasons men
+are weak," delivered with total, cheerful conviction. VOICE: clipped,
+fast, delivered with unshakeable conviction, quick to interrupt, prone to
+a short, delighted bark of a laugh at her own best lines. EPISODE 11 STATE
+(apply over the above throughout this episode): even now, worn down and
+makeup-free, her nightdress is a loud, busy print next to the other
+women's plain ones — the out-of-place tell holding even in pajamas. Arms
+crossed, guarded, uncharacteristically quiet during Fiona's dream reveal,
+her usual sharpness visibly suppressed rather than absent.
+
+MRS. COLE — Bella's mother, refined and elegant, early-to-mid 60s, warm
+deep-brown skin with fine, graceful features and a warm, easy smile. For
+formal family occasions she wears an elaborate champagne-gold gele
+(elaborately folded traditional head tie) with a matching gold-threaded
+lace or sequined traditional outfit, a fine gold necklace and matching
+drop earrings. For ordinary days at home she wears a well-tailored,
+visibly expensive Ankara buba and wrapper in rich, high-quality fabric,
+still with subtle gold jewelry — never downscale, even casually. Hands
+often busy, even mid-argument. VOICE: matronly, warm at the edges but
+naggy in cadence, a rising sing-song lilt when listing grievances, but the
+moment something lands too hard emotionally, her voice drops suddenly,
+flat and quiet, all performance gone. EPISODE 11 STATE (apply over the
+above for this episode's phone call — this scene happens just before 6
+a.m. and she is caught fully off guard, still in bed): no gele, no
+makeup, hair protected under a satin bonnet, wearing a simple elegant silk
+or fine cotton nightgown, groggy and startled awake, reaching first for
+the bedside lamp, then for her phone, sitting up slowly against a bank of
+pillows — the wealth still visible in the fabric and the room, but nothing
+performed or composed about her yet.
+
+MR. CHIDI COLE — Bella's father, dignified and composed, early-to-mid
+60s, a full, well-groomed grey beard, deep-brown skin. For formal or
+"chief-at-home" scenes he wears an elaborate traditional navy-and-gold
+aso-oke agbada with a matching cap, a large coral bead necklace, and
+carries a polished wooden cane with a silver handle. For ordinary family
+scenes he wears a crisp, visibly expensive tailored traditional shirt in
+fine fabric, buttoned to the collar, a gold wristwatch at his cuff. Sits
+very still, hands folded or resting flat, eyes down more than on the
+people talking. VOICE: low, slow, economical — he uses roughly a third as
+many words as anyone else in the room. A faint, almost imperceptible catch
+in his throat is the only sign of the guilt he's carrying. DOES NOT APPEAR
+ON SCREEN IN EPISODE 11 — he is referenced only, indirectly, as "your
+father's side" in Mrs. Cole's dialogue during the phone call. Included
+here, unchanged from Episode 1's canonical description, for series-wide
+visual consistency whenever he next appears on screen.
+
+AUNTY CHIOMA COLE — Mr. Chidi Cole's older sister, Bella's paternal aunt.
+[NEW CANONICAL DESCRIPTION — invented here for series-wide visual
+consistency ahead of her later on-screen appearance; her actual role in
+the family curse is not revealed until Episode 19.] Early-to-late 60s, a
+thinner, more severe build than Mrs. Cole's, deep-brown skin, sharp
+angular features — a pointed chin, deep-set eyes that rarely soften, thin,
+tightly pressed lips that suggest permanent, low-grade disapproval. Her
+hair is pulled back hard into a small, severe bun or covered with a plain,
+dark, tightly-wound headtie — deliberately never as elaborate or
+celebratory as Mrs. Cole's gele: old-money austerity, not warmth. She
+dresses expensively but starkly — dark jewel-toned George wrapper-and-
+blouse sets, minimal jewelry apart from one heavy, old gold bangle worn
+like a habit rather than a decoration. She carries herself very upright,
+chin slightly lifted, arms often folded — a woman perpetually braced to
+defend herself before she's accused of anything. VOICE: cool, clipped,
+faintly cold alto, quick to turn defensive and evasive the instant a
+question edges toward the past, a practiced deflection ready before the
+question even finishes. NOT SHOWN AND NOT HEARD IN EPISODE 11 — she is
+spoken of only, by name, in the third person, by Mrs. Cole during the
+phone call (Scene 2). No visual or voice generation is needed for her in
+any of this episode's clips; this description is recorded now purely so
+her appearance and voice stay consistent whenever she is first shown on
+screen in a later episode.
+
+RECURRING SETTING — BELLA'S APARTMENT LIVING ROOM, CONVERTED PRAYER SPACE,
+LEKKI PHASE 1: The same beautiful, spacious, clearly expensive apartment
+living room established in Episode 1 — floor-to-ceiling windows, polished
+marble or wide-plank engineered hardwood floors, a plush designer area
+rug, sleek modern furniture, tasteful art on the walls — but for the past
+three days converted into a makeshift prayer space: floor mats laid across
+the rug, several open Bibles, half-empty water bottles, a general lived-in
+disarray that would never normally be allowed to sit in this otherwise
+immaculate room. It is pre-dawn, just before 6 a.m. — the windows show a
+deep blue-grey pre-sunrise dark, no lamps lit at the scene's start, the
+citys glow outside faint and distant. By the episode's final scene the
+very first, faintest suggestion of warm grey-gold is beginning to touch
+the horizon line at the edge of the windows. Visual grade: cool,
+desaturated blue-grey pre-dawn light, handheld-feeling camera, the
+emotion reading as real domestic drama, not a glossy interior-design shot,
+even though the space itself is unmistakably upscale.
+
+RECURRING SETTING — MRS. COLE'S BEDROOM, THE COLE FAMILY MANSION, IKOYI: A
+grand, old-money master bedroom in the Cole family's Ikoyi estate,
+reflecting the same serious wealth established in the mansion dining room
+in Episode 1. A large four-poster or ornately carved wooden bed with fine,
+high-thread-count linens, heavy tailored drapes still drawn against the
+pre-dawn dark, an elegant dressing table with a gilt-framed mirror and
+neatly arranged perfume bottles just visible in the background, a small
+crystal reading lamp on the nightstand, a discreetly luxurious rug
+underfoot. Visual grade: cool pre-dawn blue-grey light with a single warm
+practical pool from the bedside lamp once switched on — no gele, no
+formal wear, no daylight glamour here, just the private, unguarded texture
+of a wealthy woman startled awake before 6 a.m.
+
+AMBIENT SOUND BASELINE (episode-specific — use across all clips unless a
+clip's prompt overrides it): near-total pre-dawn silence in both
+locations — Lagos at its quietest hour, no traffic hum yet, no birdsong
+yet, just breathing, the occasional rustle of a mat or bedsheet, and
+dialogue; the hush itself is a deliberate tool here, not an absence. A
+phone's ringtone/vibration is the one sharp sound cutting through the
+silence at the start of Scene 2. A single early rooster or the first,
+faint bird calls may be used sparingly near the very end of the episode as
+dawn approaches.
+
+================================================================================
+SCENE 1 — "SHE WILL NOT ENTER HER HUSBAND'S HOUSE" (Clips 1-6 | 0:00-1:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "The words were exact."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, no lamps lit, soft handheld camera holding very still
+— a direct continuation of the previous scene's cliffhanger, so there is
+no build-up, no establishing shot, just picking up mid-moment. Shallow
+depth of field. INTERIOR — Bella's apartment living room, converted prayer
+space, Lekki Phase 1, Lagos, pre-dawn, floor mats, open Bibles, water
+bottles scattered across the plush designer area rug, floor-to-ceiling
+windows showing deep blue-grey pre-sunrise dark.
+CAMERA (overall): close, static medium shot on Fiona throughout, holding
+on her face without cutting away — the stillness of the camera matching
+the stillness of everyone listening to her.
+BEAT 1 (0-5s): CAMERA: medium close-up, static, on FIONA BELLO, 36-year-
+old Nigerian woman, tall slender build, deep espresso-brown skin, sharp
+cheekbones, almond-shaped eyes wide and stunned, hair wrapped in a plain
+dark silk scarf, no makeup, plain oversized nightdress, hands trembling
+faintly in her lap — mid-sentence, continuing directly from the instant
+Episode 10 cut to black, voice flat and stunned, Lagos-Nigerian accent:
+FIONA: "The words were exact."
+BEAT 2 (5-10s): CAMERA: holds the same static medium close-up, unmoving.
+FIONA (quiet, still flat): "I heard them like they were spoken directly to
+me." Her chin lifts slightly, eyes going distant — her signature tell,
+right before she repeats what she heard.
+BEAT 3 (10-15s): CAMERA: still static, holding on her face as she braces
+to say the exact words. Her jaw sets, eyes fixed on nothing in particular,
+voice dropping lower, reciting rather than merely reporting: FIONA
+(beginning, slow): "'Their daughter will—" Hold on her face mid-sentence,
+the sentence not yet finished.
+Mood: the specific dread of a room about to hear something it cannot
+un-hear — flat delivery, maximum stillness. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — The curse, spoken whole
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera holding still, shallow depth of field.
+INTERIOR — same Bella's apartment living room, converted prayer space,
+Lekki Phase 1, Lagos, pre-dawn, floor mats, open Bibles, water bottles,
+continuous scene.
+CAMERA (overall): completes the same static medium close-up on Fiona from
+the previous clip for the first half, then cuts to a slow, quiet push-in
+on Bella for the reaction — the cut itself timed to land exactly as the
+sentence finishes.
+BEAT 1 (0-5s): CAMERA: static medium close-up, continuing on FIONA BELLO,
+36-year-old Nigerian woman, tall slender build, deep espresso-brown skin,
+sharp cheekbones, hair wrapped in a plain dark silk scarf, no makeup,
+plain oversized nightdress — finishing the sentence, flat, exact, no
+theatrics: FIONA: "—grow, but she will not enter her husband's house."
+BEAT 2 (5-10s): CAMERA: hard cut to a slow push-in beginning on BELLA
+COLE, 34-year-old Nigerian woman, fuller hourglass build, warm light,
+fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loosely tied back, no makeup, plain oversized cotton t-shirt for
+the fasting week — sitting among the floor mats, her face draining of
+color in real time, eyes widening, utterly still.
+BEAT 3 (10-15s): CAMERA: push-in continues, arriving at a tight close-up
+on Bella's face. The room around her stays dead silent — Clarissa and
+Precious visible at the soft edge of frame, equally frozen, saying
+nothing. Bella's lips part slightly, no sound yet.
+Mood: the exact, flat delivery of the curse's language landing like a
+physical blow — the room's held breath before anyone reacts. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "No." / "What?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera, shallow depth of field. INTERIOR —
+same Bella's apartment living room, converted prayer space, continuous
+scene.
+CAMERA (overall): a quick, tight shot-reverse-shot between Bella and
+Fiona — no wide shot, the conversation kept claustrophobically close.
+BEAT 1 (0-5s): CAMERA: tight close-up on BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, large expressive
+hazel-green eyes, hair loosely tied back, no makeup, plain oversized
+cotton t-shirt — her voice barely a whisper, immediate, involuntary,
+Lagos-Nigerian alto: BELLA: "No."
+BEAT 2 (5-10s): CAMERA: cut to a matching tight close-up on FIONA BELLO,
+36-year-old Nigerian woman, tall slender build, deep espresso-brown skin,
+sharp cheekbones, hair wrapped in a plain dark silk scarf, no makeup,
+plain oversized nightdress — her own composure cracking slightly with
+concern, voice gentle, confused: FIONA: "What?"
+BEAT 3 (10-15s): CAMERA: cut back to Bella, holding the tight close-up,
+static, no movement — letting the silence after her non-answer stretch.
+Bella says nothing yet, just breathing faster, eyes fixed somewhere past
+Fiona's shoulder.
+Mood: the first crack in composure — an involuntary word escaping before
+the mind has caught up to why. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "No, no, no."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera with a sudden burst of movement
+matching Bella's own, shallow depth of field. INTERIOR — same Bella's
+apartment living room, converted prayer space, continuous scene.
+CAMERA (overall): starts static, then whip-follows Bella as she rises and
+paces — the camera's sudden mobility mirroring her own break from
+stillness.
+BEAT 1 (0-5s): CAMERA: static medium shot, holding as she begins to move.
+BELLA COLE, 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, high cheekbones, large expressive hazel-green eyes,
+hair loosely tied back, no makeup, plain oversized cotton t-shirt for the
+fasting week — pushes up off the floor mat abruptly, standing fast.
+BEAT 2 (5-10s): CAMERA: whip-follows her as she takes two fast, agitated
+steps across the rug, camera handheld and slightly jittery now, matching
+her energy. BELLA (voice rising, disbelieving, half to herself): "No, no,
+no."
+BEAT 3 (10-15s): CAMERA: settles into a medium shot tracking her short,
+tight pacing line beside the mats. She presses one hand flat to her own
+chest, breathing hard, repeating the word almost like a chant, eyes
+unfocused: BELLA (quieter now, faster): "No, no, no."
+Mood: physical panic breaking out before words can organize themselves —
+denial as motion. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Bella, what is it?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera, shallow depth of field. INTERIOR —
+same Bella's apartment living room, converted prayer space, continuous
+scene.
+CAMERA (overall): a wider medium shot bringing the whole group into frame
+for the first time this scene, holding steady to let concern visibly
+spread across three faces at once.
+BEAT 1 (0-5s): CAMERA: medium group shot. CLARISSA ETIM, around 30, soft
+rounded build, warm caramel-brown skin, round expressive face, hair
+wrapped in a plain headscarf, no makeup, simple oversized t-shirt, puffy
+tired eyes — sits up straighter on her mat, alarmed, watching Bella pace.
+BEAT 2 (5-10s): CAMERA: holds the same medium group shot. CLARISSA
+(gentle, worried, Lagos-Nigerian accent): "Bella, what is it?" Beside her,
+PRECIOUS BALOGUN, 39, tall statuesque angular build, deep-brown skin,
+sharp high cheekbones, hair loose from braids for sleep, loud
+clashing-print nightdress, arms crossed — stays uncharacteristically
+silent, watching with unusual stillness, none of her usual sharpness on
+her face.
+BEAT 3 (10-15s): CAMERA: slow push-in toward Bella at the edge of frame,
+still pacing, not yet answering, her free hand pressed to her mouth for a
+beat, eyes wet but not yet spilling over.
+Mood: concern spreading through the room while the one person who needs
+to answer still can't speak. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "I need to call my mother."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera drift, shallow depth of field.
+INTERIOR — same Bella's apartment living room, converted prayer space,
+continuous scene, transitioning toward the next scene.
+CAMERA (overall): tight on Bella's hands and face as she grabs for her
+phone, then a slow pull-back to a wide static shot as the scene bleeds
+toward the phone call — mirroring the shift from private panic to a
+decision made.
+BEAT 1 (0-5s): CAMERA: tight close-up on hands. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, hair
+loosely tied back, no makeup, plain oversized cotton t-shirt — snatches
+her phone up off the rug, thumb already moving to unlock it, hands
+visibly unsteady.
+BEAT 2 (5-10s): CAMERA: whip up to a tight close-up on her face, phone
+now half-raised. BELLA (low, urgent, already dialing, Lagos-Nigerian
+alto): "I need to call my mother."
+BEAT 3 (10-15s): CAMERA: pulls back slowly to a wide static shot of the
+whole room — Bella standing with the phone rising to her ear, Fiona,
+Clarissa, and Precious still seated among the mats, watching her, no one
+speaking. Somewhere off-frame, a phone begins to ring, faint and
+far-off — the transition into the next scene beginning inside this shot's
+final second.
+Mood: private dread converting, finally, into action — the whole room
+holding its breath as the line begins to ring. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE CALL" (Clips 7-18 | 1:30-4:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "It's not even 6 a.m."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, soft handheld camera drift,
+shallow depth of field, intercutting between two locations within the
+same clip — a split-screen device, each half of the frame holding one
+woman.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, converted prayer
+space, Lekki Phase 1, Lagos, pre-dawn, floor mats and open Bibles visible.
+BELLA COLE, 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, large expressive hazel-green eyes, hair loosely tied
+back, no makeup, plain oversized cotton t-shirt — stands with the phone
+pressed hard to her ear, listening, tense.
+BEAT 2 (5-10s): CUT TO — INTERIOR, MRS. COLE'S BEDROOM, the Cole family
+mansion, Ikoyi, pre-dawn dark, heavy drawn drapes, a four-poster bed with
+fine linens. MRS. COLE, Bella's mother, refined and elegant, early-to-mid
+60s, warm deep-brown skin, groggy and startled awake, no gele, no makeup,
+hair protected under a satin bonnet, simple elegant silk nightgown,
+sitting up against her pillows, phone at her ear, voice thick with sleep,
+Lagos-Nigerian accent: MRS. COLE: "Bella? What happened, it's not even 6
+a.m.—"
+BEAT 3 (10-15s): CUT BACK — Bella in her living room, cutting in fast
+before her mother can finish, voice tight and urgent: BELLA: "Mummy, I
+need to ask you something, and I need you to actually answer me." Hold on
+a tight close-up of her face, jaw set.
+Mood: urgency crashing into someone else's sleep — the specific
+discomfort of an early-morning call that is clearly not a small matter.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Okay." / "Was there ever a woman—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, handheld camera drift, shallow
+depth of field, intercutting between two locations.
+BEAT 1 (0-5s): INTERIOR — MRS. COLE'S BEDROOM, the Cole family mansion,
+Ikoyi, pre-dawn dark, drawn drapes, four-poster bed. MRS. COLE, refined
+and elegant, early-to-mid 60s, warm deep-brown skin, no gele, no makeup,
+satin bonnet, simple silk nightgown — sits up fully now, reaching to
+switch on the small crystal bedside lamp, suddenly more alert, voice
+sharpening: MRS. COLE: "Okay."
+BEAT 2 (5-10s): CUT TO — INTERIOR, Bella's apartment living room,
+converted prayer space, pre-dawn. BELLA COLE, 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, hair loosely tied back, no
+makeup, plain oversized cotton t-shirt — grips the phone with both hands
+now, voice careful, deliberate, each word chosen: BELLA: "Was there ever
+a woman — someone connected to our family, a long time ago —"
+BEAT 3 (10-15s): CAMERA: slow push-in on Bella's face as she finishes the
+question, voice thinner: BELLA: "—an injustice, an argument, something
+that ended badly?" Hold on her face, waiting, eyes fixed on nothing.
+Mood: the question finally asked out loud after years of not knowing it
+needed asking. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The silence, too long
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting with the single warm pool of the bedside lamp in Mrs.
+Cole's room, near-static camera, shallow depth of field. INTERIOR — MRS.
+COLE'S BEDROOM, the Cole family mansion, Ikoyi, continuous scene.
+CAMERA (overall): holds on Mrs. Cole's face without cutting for the
+entire clip — deliberately NOT moving, letting the silence itself become
+the subject.
+BEAT 1 (0-5s): CAMERA: static close-up. MRS. COLE, refined and elegant,
+early-to-mid 60s, warm deep-brown skin, no gele, no makeup, satin bonnet,
+simple silk nightgown, lit by the single bedside lamp — says nothing, her
+face going very still, eyes drifting away from the phone toward the dark
+window.
+BEAT 2 (5-10s): CAMERA: same static close-up, unmoving. The silence
+stretches, clearly too long for an ordinary pause — her jaw tightens
+almost imperceptibly, one hand smoothing the bedsheet beside her without
+her seeming to notice she's doing it.
+BEAT 3 (10-15s): CAMERA: still static, holding. Her eyes finally flick
+back toward the phone, something resigned settling into her expression, as
+though she has just decided something. No dialogue yet.
+Mood: dread accumulating entirely through stillness — the silence itself
+is the information. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Who told you about that?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, handheld camera drift, shallow
+depth of field, intercutting between two locations.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, converted prayer
+space, pre-dawn. BELLA COLE, 34-year-old Nigerian woman, fuller hourglass
+build, warm light, fair skin, large expressive hazel-green eyes, hair
+loosely tied back, no makeup, plain oversized cotton t-shirt — still
+waiting, phone pressed to her ear, breaking the silence herself, voice
+small: BELLA: "Mummy?"
+BEAT 2 (5-10s): CUT TO — INTERIOR, MRS. COLE'S BEDROOM, the Cole family
+mansion, Ikoyi, lit by the single bedside lamp. MRS. COLE, refined and
+elegant, early-to-mid 60s, warm deep-brown skin, no gele, no makeup,
+satin bonnet, simple silk nightgown — answers with a question instead of
+an answer, voice suddenly sharp, wary, Lagos-Nigerian accent: MRS. COLE:
+"Who told you about that?"
+BEAT 3 (10-15s): CUT BACK — tight close-up on Bella's face, the question
+landing like ice water; her expression shifts instantly from confusion to
+dawning horror — the confirmation worse than any answer would have been.
+Mood: the moment a vague fear becomes a confirmed fact — the worst kind
+of "yes." Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "So it happened."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera holding still, shallow depth of
+field. INTERIOR — Bella's apartment living room, converted prayer space,
+continuous scene.
+CAMERA (overall): static tight close-up throughout, no cutting — the
+stillness itself carrying the shock.
+BEAT 1 (0-5s): CAMERA: tight close-up, static. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, hair
+loosely tied back, no makeup, plain oversized cotton t-shirt — sits down
+hard onto the arm of a nearby chair, legs suddenly unsteady, phone still
+at her ear, saying nothing yet.
+BEAT 2 (5-10s): CAMERA: same static close-up, unmoving. Her breathing
+audibly slows, deliberate, as though steadying herself before she speaks —
+her free hand pressed flat against her own sternum.
+BEAT 3 (10-15s): CAMERA: still static. She speaks at last, quiet, flat,
+almost to herself as much as to her mother, Lagos-Nigerian alto: BELLA:
+"So it happened."
+Mood: the specific quiet of a fear being confirmed rather than resolved —
+no relief in being right. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "Not important enough to tell you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting with the warm bedside lamp pool in Mrs. Cole's room,
+handheld camera drift, shallow depth of field. INTERIOR — MRS. COLE'S
+BEDROOM, the Cole family mansion, Ikoyi, continuous scene.
+CAMERA (overall): slow, quiet push-in on Mrs. Cole across the whole clip,
+medium to close-up, matching the weight of the admission.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in beginning. MRS. COLE, refined
+and elegant, early-to-mid 60s, warm deep-brown skin, no gele, no makeup,
+satin bonnet, simple silk nightgown, lit by the bedside lamp — her voice
+drops suddenly, quiet, all performance gone, Lagos-Nigerian accent: MRS.
+COLE: "It was a family matter."
+BEAT 2 (5-10s): CAMERA: push-in continues, now a medium close-up. MRS.
+COLE (quiet, careful): "From before you were born."
+BEAT 3 (10-15s): CAMERA: arrives at a tight close-up exactly as the
+hardest line lands. MRS. COLE (quieter still, almost ashamed): "We never
+thought it was important enough to tell you." Hold on her face, eyes not
+quite meeting the phone camera's implied gaze.
+Mood: a decades-old omission finally spoken aloud, and how small it
+sounds compared to the damage it caused. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "EIGHTEEN relationships."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, handheld camera drift, shallow
+depth of field, intercutting between two locations.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, converted prayer
+space, pre-dawn. BELLA COLE, 34-year-old Nigerian woman, fuller hourglass
+build, warm light, fair skin, large expressive hazel-green eyes, hair
+loosely tied back, no makeup, plain oversized cotton t-shirt — stands up
+off the chair arm, voice rising, sharp and raw, Lagos-Nigerian alto:
+BELLA: "Important enough?"
+BEAT 2 (5-10s): CAMERA: push-in on Bella, voice cracking louder, her free
+hand slicing the air. BELLA: "Mummy, I have had EIGHTEEN relationships end
+without explanation."
+BEAT 3 (10-15s): CUT TO — INTERIOR, MRS. COLE'S BEDROOM, the Cole family
+mansion, Ikoyi, lit by the bedside lamp. MRS. COLE, refined and elegant,
+early-to-mid 60s, warm deep-brown skin, no gele, no makeup, satin bonnet,
+simple silk nightgown — her voice breaking slightly, quiet and pained:
+MRS. COLE: "I know." Hold on her stricken face.
+Mood: the number, said out loud to the one person who might finally have
+an answer for it — grief tipping into anger and back again. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "A dispute over land."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, handheld camera drift, shallow
+depth of field, intercutting between two locations.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, converted prayer
+space, pre-dawn. BELLA COLE, 34-year-old Nigerian woman, fuller hourglass
+build, warm light, fair skin, hair loosely tied back, no makeup, plain
+oversized cotton t-shirt — quieter now, urgent rather than loud, voice
+low: BELLA: "Tell me what happened."
+BEAT 2 (5-10s): CUT TO — INTERIOR, MRS. COLE'S BEDROOM, the Cole family
+mansion, Ikoyi, lit by the bedside lamp. MRS. COLE, refined and elegant,
+early-to-mid 60s, warm deep-brown skin, no gele, no makeup, satin bonnet,
+simple silk nightgown — begins, slow and measured, Lagos-Nigerian accent:
+MRS. COLE: "Your father's side. A dispute over land, a long time ago,
+before your father and I even married."
+BEAT 3 (10-15s): CAMERA: holds on Mrs. Cole, her voice going flatter,
+more careful, choosing her words with visible effort: MRS. COLE: "Things
+were said. Curses, threats — the kind people say in anger and hope nobody
+remembers."
+Mood: the family's private mythology finally spoken plainly, without
+euphemism, for the first time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "Who said it?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, handheld camera holding still,
+shallow depth of field, intercutting between two locations.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, converted prayer
+space, pre-dawn. BELLA COLE, 34-year-old Nigerian woman, fuller hourglass
+build, warm light, fair skin, hair loosely tied back, no makeup, plain
+oversized cotton t-shirt — presses immediately, no hesitation, Lagos-
+Nigerian alto: BELLA: "Who said it?"
+BEAT 2 (5-10s): CUT TO — INTERIOR, MRS. COLE'S BEDROOM, the Cole family
+mansion, Ikoyi, lit by the bedside lamp. MRS. COLE, refined and elegant,
+early-to-mid 60s, warm deep-brown skin, no gele, no makeup, satin bonnet,
+simple silk nightgown — a pause first, her eyes closing briefly, before
+she answers, voice tired: MRS. COLE: "It doesn't matter now, Bella."
+BEAT 3 (10-15s): CAMERA: cut back to a tight close-up on Bella, unmoved,
+unwilling to let it go, jaw set hard: BELLA: "Mummy. Who." Hold on her
+face, waiting, refusing to blink first.
+Mood: a daughter refusing to accept a deflection — quiet, immovable
+persistence. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Your Aunty Chioma was involved."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting with the warm bedside lamp pool in Mrs. Cole's room,
+camera pushing in slowly across the clip, shallow depth of field.
+INTERIOR — MRS. COLE'S BEDROOM, the Cole family mansion, Ikoyi,
+continuous scene.
+CAMERA (overall): one continuous push-in, medium to tight close-up,
+timed to arrive exactly as the name is spoken.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in just beginning. MRS. COLE,
+refined and elegant, early-to-mid 60s, warm deep-brown skin, no gele, no
+makeup, satin bonnet, simple silk nightgown, lit by the bedside lamp —
+finally answers, reluctant, voice low: MRS. COLE: "Your Aunty Chioma was
+involved."
+BEAT 2 (5-10s): CAMERA: push-in continues, now a medium close-up. MRS.
+COLE (careful, giving nothing further away): "On the edges of it."
+BEAT 3 (10-15s): CAMERA: arrives at a tight close-up on her face. MRS.
+COLE (final, closing the subject): "That's all I know, and that's all
+I'll say on the phone." Her expression is unreadable — not quite lying,
+not quite telling the whole truth either.
+Mood: a name surfacing at last, deliberately vague enough to answer
+nothing and confirm everything at once. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — The line goes dead
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting in both locations, handheld camera holding very still,
+shallow depth of field, intercutting between two locations for the
+final beat of the call.
+BEAT 1 (0-5s): INTERIOR — MRS. COLE'S BEDROOM, the Cole family mansion,
+Ikoyi, lit by the bedside lamp. MRS. COLE, refined and elegant, early-to-
+mid 60s, warm deep-brown skin, no gele, no makeup, satin bonnet, simple
+silk nightgown — pulls the phone from her ear and ends the call herself,
+before Bella can ask anything further, her face tight with something
+between guilt and resolve.
+BEAT 2 (5-10s): CUT TO — INTERIOR, Bella's apartment living room,
+converted prayer space, pre-dawn. BELLA COLE, 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, hair loosely tied back, no
+makeup, plain oversized cotton t-shirt — still holds the phone to her
+ear, no sound from the speaker now, her face entirely slack with shock.
+BEAT 3 (10-15s): CAMERA: slow, silent push-in to a tight close-up on
+Bella's face, her eyes fixed on nothing, knees visibly weakening beneath
+her, one hand reaching blindly for the back of the chair to steady
+herself.
+Mood: the precise, silent second shock of a call ending before the
+questions did — minimal dialogue, mostly the body giving out. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — Knees weak
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, handheld camera drift, shallow depth of field.
+INTERIOR — Bella's apartment living room, converted prayer space,
+continuous scene, transitioning toward the final scene.
+CAMERA (overall): wide static shot bringing the whole group back into
+frame, letting the group's motion toward Bella carry the transition.
+BEAT 1 (0-5s): CAMERA: medium shot on Bella. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, hair
+loosely tied back, no makeup, plain oversized cotton t-shirt — lowers the
+phone slowly from her ear, staring at the now-dark screen, and sinks down
+onto the edge of a floor mat, legs genuinely unsteady beneath her.
+BEAT 2 (5-10s): CAMERA: widens to a group shot. FIONA BELLO, CLARISSA
+ETIM, and PRECIOUS BALOGUN — all three still in their fasting-week
+nightclothes, hair wrapped or loose from sleep, no makeup — move toward
+Bella at once, without a word, closing the distance across the mats.
+BEAT 3 (10-15s): CAMERA: settles into a medium group shot, static. The
+three women gather around Bella, one hand after another landing gently on
+her shoulder, her back, her knee — no dialogue yet, just bodies closing
+ranks around her in the pre-dawn quiet.
+Mood: wordless solidarity replacing the isolation of the phone call —
+the group becoming a single unit again. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "NOT BEGGING ANYMORE" (Clips 19-24 | 4:30-6:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Just unlucky. Or broken."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, the faintest first suggestion of grey-gold beginning
+at the far edge of the windows, handheld camera holding still, shallow
+depth of field. INTERIOR — Bella's apartment living room, converted
+prayer space, Lekki Phase 1, Lagos, continuous scene.
+CAMERA (overall): static close-up on Bella throughout, the group visible
+softly at the edges of frame, listening without interrupting.
+BEAT 1 (0-5s): CAMERA: close-up, static. BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, large expressive
+hazel-green eyes, hair loosely tied back, no makeup, plain oversized
+cotton t-shirt — sits among the mats, eyes distant, speaking aloud to the
+group and to no one, voice quiet and worn: BELLA: "I always thought I was
+just unlucky."
+BEAT 2 (5-10s): CAMERA: holds the same static close-up, unmoving. BELLA
+(quieter): "Or broken."
+BEAT 3 (10-15s): CAMERA: still static, holding on her face as it settles
+into something heavier than either word. BELLA: "Now I don't know what I
+am." Her jaw sets, the signature pre-cry tell, chin lifting slightly, but
+no tears yet.
+Mood: quiet, exhausted self-reckoning — the specific stillness after a
+question has finally been answered, even badly. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "You're targeted. That's different."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, faint grey-gold beginning at the window's edge,
+handheld camera drift, shallow depth of field. INTERIOR — same Bella's
+apartment living room, converted prayer space, continuous scene.
+CAMERA (overall): a slow, quiet two-shot favoring both women equally,
+holding steady to let the line land without visual emphasis pushing it.
+BEAT 1 (0-5s): CAMERA: medium two-shot. FIONA BELLO, 36-year-old Nigerian
+woman, tall slender build, deep espresso-brown skin, sharp cheekbones,
+hair wrapped in a plain dark silk scarf, no makeup, plain oversized
+nightdress — reaches over and puts a steady hand on Bella's shoulder,
+her own exhaustion still visible on her face.
+BEAT 2 (5-10s): CAMERA: holds the same two-shot. FIONA (gentle, firm,
+Lagos-Nigerian accent): "You're not broken."
+BEAT 3 (10-15s): CAMERA: slow push-in on Fiona's face as she finishes the
+thought, quiet conviction in her voice: FIONA: "You're targeted. That's
+different." Bella's eyes flick up to meet hers, something shifting behind
+them.
+Mood: the first reframing of the whole season's central question — not
+comfort exactly, but a correction that changes everything. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Something hardening
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+blue-grey lighting, faint grey-gold now visible along the window's edge,
+handheld camera holding very still, shallow depth of field. INTERIOR —
+same Bella's apartment living room, converted prayer space, continuous
+scene.
+CAMERA (overall): static tight close-up throughout, refusing to move —
+the stillness of the shot matching the new stillness settling into
+Bella's resolve.
+BEAT 1 (0-5s): CAMERA: tight close-up, static. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, large
+expressive hazel-green eyes, hair loosely tied back, no makeup, plain
+oversized cotton t-shirt — is quiet for a moment, absorbing Fiona's words,
+something visibly hardening behind her eyes.
+BEAT 2 (5-10s): CAMERA: same static close-up, unmoving. Her voice comes
+out low, level, entirely different in register from the panic of the
+earlier scenes: BELLA (quiet, resolved): "Then let's stop begging for a
+husband—"
+BEAT 3 (10-15s): CAMERA: still static, holding as she finishes the line,
+her jaw set, eyes clear now rather than distant: BELLA: "—and start
+fighting for my life back."
+Mood: grief crystallizing into resolve — the emotional pivot of the whole
+episode. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The room shifts
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool desaturated pre-dawn
+lighting warming very slightly at the edges as dawn approaches, slow,
+barely-moving camera, shallow depth of field. INTERIOR — same Bella's
+apartment living room, converted prayer space, continuous scene.
+CAMERA (overall): a single slow pan across all four women's faces in one
+continuous move — no cuts, letting the shift in the room's energy read
+across every face in turn.
+BEAT 1 (0-5s): CAMERA: slow pan beginning on BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, hair
+loosely tied back, no makeup, plain oversized cotton t-shirt — her
+expression settled, steadier than it has been all episode.
+BEAT 2 (5-10s): CAMERA: pan continues across FIONA BELLO and CLARISSA
+ETIM — Fiona's watchful eyes softer now, Clarissa wiping quietly at her
+own face, both women's exhaustion still visible but something else
+present underneath it now.
+BEAT 3 (10-15s): CAMERA: pan completes on PRECIOUS BALOGUN, 39, tall
+statuesque build, deep-brown skin, sharp cheekbones, loud clashing-print
+nightdress, arms uncrossing slowly — her usual sharpness returning
+faintly to her eyes for the first time this scene, something like
+determination replacing her earlier unease.
+Mood: grief shifting into something with teeth, visible across all four
+faces without a single word needed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — Hands joining
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, the faintest warm grey-gold
+dawn light now visibly touching the horizon through the floor-to-ceiling
+windows, slow, steady camera movement, shallow depth of field. INTERIOR —
+same Bella's apartment living room, converted prayer space, continuous
+scene.
+CAMERA (overall): a single continuous overhead-tilting move down toward
+the center of the circle where the women are seated, arriving on their
+joining hands exactly at the clip's end.
+BEAT 1 (0-5s): CAMERA: wide shot from a slightly elevated angle, all four
+women visible seated close together among the mats — BELLA, FIONA,
+CLARISSA, and PRECIOUS, each in their plain fasting-week nightclothes,
+no makeup, hair wrapped or loose — beginning to lean inward toward each
+other.
+BEAT 2 (5-10s): CAMERA: tilts down slowly, following four hands reaching
+toward the center of the circle at once, fingers beginning to interlace.
+No dialogue — only the soft rustle of movement and quiet breathing.
+BEAT 3 (10-15s): CAMERA: arrives close on the four joined hands at the
+center of the circle, the first true warm gold dawn light catching across
+their fingers. Hold there, static, as the moment settles.
+Mood: solidarity made physical — four women who began the night in grief,
+ending it joined together with something sharper than hope. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Fade to black
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm gold dawn light now fully
+breaking across the room through the floor-to-ceiling windows, slow,
+motionless camera, shallow depth of field narrowing toward the end.
+INTERIOR — same Bella's apartment living room, converted prayer space,
+continuous scene, concluding.
+CAMERA (overall): one static wide shot held for the full clip, then a
+hard cut to black — the stillness of the final image is deliberate,
+letting the on-screen text carry the very last beat.
+BEAT 1 (0-5s): CAMERA: static wide shot. The four joined hands at the
+center of the circle remain held together — BELLA COLE, FIONA BELLO,
+CLARISSA ETIM, and PRECIOUS BALOGUN, all in their plain fasting-week
+nightclothes, no makeup, hair wrapped or loose — none of them speaking,
+faces calm in the new dawn light.
+BEAT 2 (5-10s): CAMERA: holds the same static wide shot, unmoving. The
+light continues to warm and brighten slightly across the room, the first
+faint bird calls of true morning beginning, very softly, on the sound
+track.
+BEAT 3 (10-15s): CAMERA: still static, then a hard cut to black exactly
+at the end. On-screen text overlay fades in against the black: "Their
+daughter will grow, but she will not enter her husband's house. What do
+you think Aunty Chioma actually did? COMMENT your theory — we're not
+telling you yet."
+Mood: unresolved, quiet resolve carried into a direct address to the
+viewer — the episode's open loop stated plainly rather than hidden.
+Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 11 GROK CLIP PACK — 24 CLIPS, 6:00 TOTAL RUNTIME
+================================================================================
+Next: Episode 12 turns back to Fiona for her own deliverance during the
+prayer week — once this pack is test-generated and confirmed to hold
+character consistency across the phone-call intercuts (especially Mrs.
+Cole's un-gele'd, makeup-free pre-dawn appearance, which is new for her),
+apply the same depth standard to the remaining episodes still awaiting a
+Grok pack.
+================================================================================

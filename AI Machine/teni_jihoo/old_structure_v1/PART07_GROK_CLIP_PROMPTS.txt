@@ -1,0 +1,949 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 07 "NOT HIS WORLD"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 07, built only for feeding Grok's video
+  generator. The screenplay file (PART07_Not_His_World.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 40. Total runtime: 40 clips x 15s = 10 minutes. This part
+  runs longer than the standard 7-9 minutes on purpose — the Trellis Room
+  humiliation (Clips 9-26) is the most important sequence in this batch and
+  is given the space to actually land as genuinely humiliating, not resolved
+  in a handful of quick clips.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor. Once photos
+  arrive, replace every physical description in this file (and re-anchor
+  future parts) the same way Episode 1's photos superseded pre-photo drafts
+  in the companion "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: Clips 9-26 (the Trellis
+  Room) involve four or more named people at once (Teniola, Hae-rin, Bukky,
+  So-young, plus unnamed wives), and Clips 33-40 (the reception) involve five
+  (Ji-hoon, Hae-rin, Bukky, So-young, Choi Dong-min, later Teniola).
+  Positions are fixed using clock-face directions around the scene's focal
+  character and restated every clip; every line is marked "SPEAKING,"
+  explicitly ruling out the other characters in frame.
+- CRITICAL RULE 2 — PHONE-CALL / OFF-SCREEN VOICE LABELING: this part
+  contains no live phone-call dialogue (Clip 29 references a text message
+  Ji-hoon recalls, not a voice call, so no V.O. labeling is required there).
+  Restated here as a standing production rule: whenever a future part has one
+  character hear another on a call without the caller being shown on screen,
+  that caller's lines must be marked "(male/female V.O., audio-only)" and the
+  visible character's mouth must be explicitly noted as staying closed/still
+  during those lines, so Grok does not lip-sync the unseen speaker's words
+  onto the one visible face.
+- WARDROBE NOTE: no repeated outfits for any wealthy character, and none
+  repeated from Parts 01, 05, or 06. Teniola continues to dress modestly and
+  plainly by CHOICE throughout this entire part — described each time, never
+  designer — except for her final reception outfit, still modest but chosen
+  this time with visible, deliberate defiance rather than to hide.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an elegant
+oval face, large dark expressive eyes, natural hair worn in a simple, neat
+low bun or knot — understated, minimal makeup throughout this part.
+[PLACEHOLDER — supersede on reference photo arrival.] In this part she wears,
+in order: a plain oatmeal cotton house dress (the invitation); a plain
+dusty-rose cotton shirtdress with low block heels and a small canvas tote
+(the Trellis Room lunch — later stained dark with red wine across the
+chest); a plain grey cotton robe (that evening, at home); a plain ink-blue
+cotton wrap dress with a thin brown leather belt (the reception, chosen this
+time with quiet defiance rather than to hide). Signature physical tell: when
+humiliated, heat visibly rises up her neck into her face, her breathing goes
+shallow, and her hands shake once she is no longer being watched — she holds
+the tremor off in public and pays for it in private. VOICE: warm, clear
+Nigerian English, careful and small in the Trellis Room, cracking once, at
+home, telling Ji-hoon what was said to her.
+
+KANG JI-HOON, 31 — Korean-Nigerian man, born and raised in Lagos, tall,
+immaculately groomed, sharp-jawed face, short straight dark hair combed
+neatly back, controlled upright posture, rarely smiles. [PLACEHOLDER.] In
+this part he wears, in order: a steel-blue tailored suit (the office lobby);
+a loosened shirt, no jacket (the invitation, at home); a plain grey button-
+down (comforting Teniola, that evening); a black suit with no tie (the
+reception). Signature physical tell: when angry or moved, a single muscle
+ticks once in his jaw and his hands go very still rather than expressive —
+though his voice, for the first time in this story, is allowed to carry real
+feeling when he defends her. VOICE: low, measured Lagos-accented English,
+precise diction, ice-cold and completely level even at his most furious.
+
+YOON HAE-RIN, 29 — Korean-Nigerian woman, born and raised in Lagos, poised
+posture, sharp cheekbones, straight dark hair in a severe, glossy blunt cut.
+[PLACEHOLDER.] In this part she wears, in order: a sharply tailored scarlet
+skirt suit (the office lobby); a cream-and-gold caftan-cut gown (the Trellis
+Room lunch, as host); a fitted midnight-blue sequined gown (the reception).
+VOICE: cool, precise Lagos-accented English, every word placed deliberately,
+softest exactly when she is at her cruelest — and, for the first time in
+this story, briefly silenced.
+
+BUKOLA "BUKKY" DANJUMA, late 20s — old Lagos oil-money socialite, warm
+russet-brown skin, an elaborate braided updo, a quick, performative smile
+built for an audience. [PLACEHOLDER.] In this part she wears an emerald silk
+halter dress and a stack of gold bangles (the Trellis Room lunch). VOICE:
+bright, fast Lagos English, capable of turning casually cruel without ever
+losing its cheerful pitch.
+
+JANG SO-YOUNG, late 20s — Korean-Nigerian socialite, born and raised in
+Lagos, sleek straight bob, sharp, tailored personal style. [PLACEHOLDER.] In
+this part she wears a severe black-and-white houndstooth suit (the Trellis
+Room lunch). VOICE: clipped, amused Lagos-accented English with a faint
+Korean cadence, delighted by other people's discomfort.
+
+CHOI DONG-MIN, early 30s — Hae-rin's husband, Korean-Nigerian business heir,
+tall, groomed, status-conscious posture. [PLACEHOLDER.] In this part he
+wears a dark tailored suit (the reception). VOICE: smooth, faintly bored
+corporate Lagos-accented English.
+
+ADAOBI — Ji-hoon's executive assistant, Nigerian woman, brisk, professional
+bearing. [PLACEHOLDER.] In this part she wears a crisp navy blazer, carries a
+tablet. VOICE: efficient, quick Lagos English.
+
+RECURRING SETTING — KANG GROUP TOWER, EXECUTIVE LOBBY: A vast marble-and-
+glass lobby, Victoria Island — a bank of elevators, a reception desk,
+besuited executives moving briskly. Visual grade: cool, bright corporate
+light.
+
+RECURRING SETTING — THE KANG RESIDENCE PRIVATE WING: The private living
+quarters of the Kang mansion, previously established — a long dining table,
+a quiet sitting room, a private bedroom wing. Visual grade: warm, lived-in
+lamp light.
+
+RECURRING SETTING — THE TRELLIS ROOM, LAGOS YACHT CLUB: A bright, glass-
+walled dining room at the Yacht Club, Ikoyi — real bougainvillea trailing
+along a trellis overhead, long white-linen tables, a curated multi-course
+tasting menu laid with elaborate cutlery. Visual grade: bright, glossy,
+almost too well-lit — nowhere to hide.
+
+RECURRING SETTING — THE JOINT RECEPTION VENUE: A glass-walled event space,
+Victoria Island, overlapping guest list with Part 01's gala — the same
+Lagos elite in a different room. Visual grade: warm gold event light, glossy
+and cinematic.
+
+AMBIENT SOUND BASELINE: at the Kang Group lobby, brisk footsteps on marble,
+muffled elevator chimes, distant phone rings; at the Kang residence,
+domestic quiet, a ticking clock; at the Trellis Room, gentle live acoustic
+guitar under bright chatter and clinking cutlery, the specific tinkle of
+glassware; in the ladies' room, sudden near-total silence but for running
+water and Teniola's own breathing; at the reception, ambient jazz, murmuring
+crowd, glasses clinking, a room that goes progressively quieter as Ji-hoon's
+confrontation unfolds.
+
+================================================================================
+SCENE 1 — "HAE-RIN RETURNS" (Clips 1-5 | 0:00-1:15)
+================================================================================
+BLOCKING NOTE (two/three-person scene, restate each clip): HAE-RIN walks
+camera-left to camera-right across the lobby. JI-HOON walks camera-right to
+camera-left, meeting her in the center of frame. ADAOBI appears in the
+background, camera-right, speaking to an unnamed colleague.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Married life agrees with you
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, bright corporate style, marble floors reflecting light,
+handheld camera, shallow depth of field. INTERIOR — KANG GROUP TOWER
+EXECUTIVE LOBBY, Victoria Island, Lagos, late morning.
+CAMERA (overall): a wide establishing shot of the lobby, then converging on
+both figures meeting in the center.
+BEAT 1 (0-5s): CAMERA: wide shot. YOON HAE-RIN, 29, Korean-Nigerian woman,
+poised posture, sharp cheekbones, severe glossy blunt-cut dark hair, wearing
+a sharply tailored scarlet skirt suit, sunglasses pushed into her hair, steps
+out of an executive elevator, camera-left.
+BEAT 2 (5-10s): CAMERA: KANG JI-HOON, 31, Korean-Nigerian man, tall,
+immaculately groomed, sharp-jawed face, short dark hair combed neatly back,
+wearing a steel-blue tailored suit, crosses the lobby from camera-right, not
+breaking stride.
+BEAT 3 (10-15s): HAE-RIN (falling into step beside him) — SPEAKING; only
+Hae-rin speaks this line, light, testing: HAE-RIN: "You look well. Married
+life agrees with you."
+Mood: a rival testing the water before deciding how hard to press. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Her name is Teniola."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool corporate style, handheld camera, shallow depth of field.
+INTERIOR — KANG GROUP TOWER EXECUTIVE LOBBY, continuous scene. BLOCKING
+(restate): Hae-rin camera-left, Ji-hoon camera-right, walking together
+center-frame.
+CAMERA (overall): a tracking two-shot as they walk and talk.
+BEAT 1 (0-5s): JI-HOON (camera-right) — SPEAKING; only Ji-hoon speaks, not
+stopping: JI-HOON: "I'm glad it entertains you."
+BEAT 2 (5-10s): HAE-RIN (camera-left) — SPEAKING; only Hae-rin speaks: HAE-
+RIN: "I heard you married someone. Rather quickly, for a man who spent three
+years planning our wedding down to the flower order."
+BEAT 3 (10-15s): JI-HOON (camera-right) — SPEAKING; only Ji-hoon speaks,
+level: JI-HOON: "Her name is Teniola. That's all you need."
+Mood: cool civility with real tension moving underneath it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Unless there's a reason."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool corporate style, handheld camera, shallow depth of field.
+INTERIOR — KANG GROUP TOWER EXECUTIVE LOBBY, continuous scene. BLOCKING
+(restate): Hae-rin camera-left, Ji-hoon camera-right.
+CAMERA (overall): a close two-shot, Hae-rin's curiosity sharpening.
+BEAT 1 (0-5s): HAE-RIN (camera-left) — SPEAKING; only Hae-rin speaks, a
+small, needling smile: HAE-RIN: "No family name? No introduction? That's
+unlike you, Ji-hoon. Unless there's a reason you're not saying it out loud."
+BEAT 2 (5-10s): CAMERA: close on Ji-hoon's face — he doesn't answer.
+BEAT 3 (10-15s): CAMERA: close on Hae-rin, watching him walk away, already
+turning the puzzle over with real, focused interest.
+Mood: silence read correctly as something worth pulling on. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — Adaobi, overheard
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool corporate style, handheld camera, shallow depth of field.
+INTERIOR — KANG GROUP TOWER EXECUTIVE LOBBY, continuous scene. BLOCKING
+(restate): Hae-rin remains camera-left, standing still. ADAOBI and an
+unnamed COLLEAGUE stand camera-right, in the background, mid-conversation.
+CAMERA (overall): a slow push from Hae-rin toward the overheard
+conversation.
+BEAT 1 (0-5s): CAMERA: medium shot, HAE-RIN standing alone near the
+elevators, camera-left, watching Ji-hoon's retreating back.
+BEAT 2 (5-10s): CAMERA: pan to ADAOBI, crisp navy blazer, tablet in hand,
+camera-right, speaking to an unnamed colleague, entirely unaware Hae-rin can
+hear her.
+BEAT 3 (10-15s): ADAOBI (camera-right) — SPEAKING; only Adaobi speaks this
+line, to her colleague, not noticing Hae-rin listening: ADAOBI: "Mrs. Kang —
+sorry, Mrs. Adenuga-Kang — will be at the Trellis Room lunch Thursday. I
+still need to confirm the seating."
+Mood: an innocent scheduling comment about to become a weapon. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The sharpening
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool corporate style, handheld camera holding still, shallow depth
+of field. INTERIOR — KANG GROUP TOWER EXECUTIVE LOBBY, continuous scene.
+CAMERA (overall): a slow, tight close-up on Hae-rin alone.
+BEAT 1 (0-5s): CAMERA: close-up, Hae-rin's expression sharpening into
+something pleasant and entirely dangerous.
+BEAT 2 (5-10s): CAMERA: holding, her eyes drifting toward nothing in
+particular as a plan visibly begins forming behind them.
+BEAT 3 (10-15s): CAMERA: she turns and walks toward the exit, unhurried,
+sunglasses coming down over her eyes.
+Mood: the quiet, decisive moment before real cruelty gets planned. Duration:
+15 seconds.
+
+================================================================================
+SCENE 2 — "THE INVITATION" (Clips 6-8 | 1:15-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The card
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, domestic-drama style, evening lamp light, handheld camera,
+shallow depth of field. INTERIOR — THE KANG RESIDENCE PRIVATE WING, evening,
+two days later.
+CAMERA (overall): a close insert on a handwritten card, then a two-shot.
+BEAT 1 (0-5s): CAMERA: close insert. TENIOLA, plain oatmeal cotton house
+dress, opens a cream handwritten card left on her tray.
+BEAT 2 (5-10s): CAMERA: insert on the card itself: "a small welcome lunch,
+women only, the Trellis Room, Lagos Yacht Club, Thursday — Hae-rin."
+BEAT 3 (10-15s): CAMERA: JI-HOON, loosened shirt, no jacket, reads over her
+shoulder, going very still.
+Mood: an invitation dressed as kindness, already recognized as a threat by
+one of them. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "You don't have to go."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, domestic-drama style, evening lamp light, handheld camera,
+shallow depth of field. INTERIOR — THE KANG RESIDENCE PRIVATE WING,
+continuous scene.
+CAMERA (overall): a close two-shot, tension held quietly between them.
+BEAT 1 (0-5s): JI-HOON — SPEAKING; only Ji-hoon speaks, carefully neutral,
+failing slightly: JI-HOON: "You don't have to go to that."
+BEAT 2 (5-10s): TENIOLA — SPEAKING; only Teniola speaks, studying the card,
+quiet resolve settling into her: TENIOLA: "I know."
+BEAT 3 (10-15s): JI-HOON — SPEAKING: "I mean it. I know her. This isn't
+kindness."
+Mood: a protectiveness he hasn't named yet, meeting a resolve she has.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "I'm tired of hiding."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, domestic-drama style, evening lamp light, handheld camera,
+shallow depth of field. INTERIOR — THE KANG RESIDENCE PRIVATE WING,
+continuous scene.
+CAMERA (overall): a close two-shot, Teniola's resolve landing fully.
+BEAT 1 (0-5s): TENIOLA — SPEAKING; only Teniola speaks, looking up at him,
+steady: TENIOLA: "I've spent six years disappearing so nobody would ever
+have a reason to look at me too closely. I'm tired of it. If I hide from her
+too, I'll be hiding for the rest of my life."
+BEAT 2 (5-10s): CAMERA: close on Ji-hoon — he doesn't like it, doesn't stop
+her either.
+BEAT 3 (10-15s): CAMERA: an uneasy protectiveness moves behind his eyes,
+unnamed, unspoken.
+Mood: respect for her agency sitting uneasily beside real fear for her.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE TRELLIS ROOM" (Clips 9-26 | 2:00-6:30)
+================================================================================
+This is the emotional center of Part 07. Do not compress or skip clips —
+the Story Bible's Humanization Directive requires this humiliation to be
+allowed to actually hurt on screen, at length, before any relief arrives.
+BLOCKING NOTE (restate every clip in this scene): TENIOLA sits at 6 o'clock
+at the long table, facing the head of the table. HAE-RIN sits at 12 o'clock,
+at the head. BUKKY sits at 9 o'clock, to Teniola's left. SO-YOUNG sits at 3
+o'clock, to Teniola's right. Four or five UNNAMED WEALTHY WIVES fill the
+remaining seats around the table's edges.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The wrong lunch
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy, almost overexposed style, real bougainvillea
+trailing overhead, handheld camera, shallow depth of field. INTERIOR — THE
+TRELLIS ROOM, LAGOS YACHT CLUB, Ikoyi, midday, Thursday.
+CAMERA (overall): a wide establishing shot of the table, then a push toward
+the door as Teniola enters.
+BEAT 1 (0-5s): CAMERA: wide shot. HAE-RIN, cream-and-gold caftan-cut gown, at
+12 o'clock, BUKKY, emerald silk halter dress, gold bangles, at 9 o'clock,
+SO-YOUNG, black-and-white houndstooth suit, at 3 o'clock, and several
+unnamed wealthy wives seated around a long white-linen table set with
+elaborate cutlery.
+BEAT 2 (5-10s): CAMERA: TENIOLA, plain dusty-rose cotton shirtdress, low
+block heels, a small canvas tote, appears at the door, 6 o'clock position,
+quiet and unremarkable in this particular room.
+BEAT 3 (10-15s): CAMERA: a beat of total silence greets her before anyone
+speaks — long enough to register as its own insult.
+Mood: an entrance into a room already decided against her. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Is this the right lunch?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a quick reaction cut to an unnamed wife, then Teniola
+sitting.
+BEAT 1 (0-5s): CAMERA: close on an UNNAMED WIFE near the far end of the
+table, murmuring to her neighbor, not quite quietly enough.
+BEAT 2 (5-10s): UNNAMED WIFE (SPEAKING; only this unnamed wife speaks this
+line) — murmured: UNNAMED WIFE: "Is this the right lunch?"
+BEAT 3 (10-15s): CAMERA: TENIOLA (6 o'clock) hears it clearly, sits anyway,
+back straight, says nothing.
+Mood: a small, deniable cruelty registered fully by its target. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "We've heard so little about you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a warm-lit close-up on Hae-rin that curdles the moment she
+speaks.
+BEAT 1 (0-5s): CAMERA: close-up, HAE-RIN (12 o'clock), radiant, welcoming,
+poison entirely hidden under honey.
+BEAT 2 (5-10s): HAE-RIN (12 o'clock) — SPEAKING; only Hae-rin speaks this
+line: HAE-RIN: "Teniola! We've heard so little about you, we thought it was
+well past time. Please — sit, eat, tell us everything."
+BEAT 3 (10-15s): CAMERA: cut to TENIOLA (6 o'clock) — SPEAKING; only Teniola
+speaks, careful, giving as little as possible: TENIOLA: "There isn't much to
+tell."
+Mood: hospitality performed as a trap. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "What do the Adenugas do?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a close two-shot, Bukky leaning in from 9 o'clock.
+BEAT 1 (0-5s): BUKKY (9 o'clock) — SPEAKING; only Bukky speaks this line,
+leaning in, bright and merciless: BUKKY: "Oh, come now. Everyone has
+something. What do the Adenugas do?"
+BEAT 2 (5-10s): CAMERA: close on Teniola (6 o'clock) — a beat too long
+before she answers, the whole table watching her hesitate.
+BEAT 3 (10-15s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks:
+TENIOLA: "My family's in business."
+Mood: an interrogation dressed as small talk. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The ripple of laughter
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a wide reaction shot around the table, then tight on
+Teniola.
+BEAT 1 (0-5s): CAMERA: wide shot, soft, knowing laughter rippling around the
+table at Teniola's vague answer.
+BEAT 2 (5-10s): CAMERA: close on SO-YOUNG (3 o'clock) — SPEAKING; only
+So-young speaks this line, delighted: SO-YOUNG: "'In business.' How
+refreshingly humble."
+BEAT 3 (10-15s): CAMERA: close on Teniola's face (6 o'clock) — the first
+heat beginning to climb visibly up her neck.
+Mood: a vague answer read instantly, and correctly, as confirmation of
+nothing. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — The fork lesson
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a close insert on cutlery, then Hae-rin's performed
+kindness.
+BEAT 1 (0-5s): CAMERA: close insert, an elaborate multi-course first course
+arriving, more cutlery than one plate requires.
+BEAT 2 (5-10s): CAMERA: HAE-RIN (12 o'clock) picks up a fork with theatrical
+care, holding it up for the whole table to see.
+BEAT 3 (10-15s): HAE-RIN (12 o'clock) — SPEAKING; only Hae-rin speaks this
+line, sweetly, pitched to carry: HAE-RIN: "This one's for the fish course,
+darling — not the meat course. It's a common mix-up, if you're not used to a
+table set this way."
+Mood: condescension delivered as a favor. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — Erased from her own lunch
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a slow pan around the table's conversation, pointedly
+excluding Teniola.
+BEAT 1 (0-5s): CAMERA: wide shot, Teniola picking up the correct fork with
+hands that are, for now, still steady, saying nothing.
+BEAT 2 (5-10s): CAMERA: the table's conversation moving on around her —
+unnamed wives discussing places and names she doesn't recognize, a private
+language of belonging.
+BEAT 3 (10-15s): CAMERA: close on Teniola's face, the specific sensation of
+having already stopped being present at her own lunch.
+Mood: exclusion performed in plain sight, requiring no cruelty spoken
+directly to her at all. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — The reach
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a slow-motion-feeling insert on the wine glass tipping.
+BEAT 1 (0-5s): CAMERA: medium shot. BUKKY (9 o'clock) reaches across the
+table for a water pitcher.
+BEAT 2 (5-10s): CAMERA: close insert — Bukky's hand knocks a full glass of
+red wine, which tips and splashes dark across the front of Teniola's
+dusty-rose dress. Her hand freezes for exactly half a second too long before
+the reaction arrives.
+BEAT 3 (10-15s): CAMERA: close on Teniola's face, frozen, the wine already
+soaking into pale cotton.
+Mood: an accident that reads, in that half-second freeze, as anything but.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — The performed apology
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a close two-shot, Bukky's overplayed horror drawing every
+eye.
+BEAT 1 (0-5s): BUKKY (9 o'clock) — SPEAKING; only Bukky speaks this line, a
+hand flying to her mouth, performed horror: BUKKY: "Oh no — I am SO sorry —
+here, let me —"
+BEAT 2 (5-10s): CAMERA: Bukky dabbing at the stain with a napkin in a way
+that only spreads it further, narrating her own helpfulness to the table
+while doing it.
+BEAT 3 (10-15s): CAMERA: every eye at the table drawn to the dark stain
+spreading across Teniola's chest; someone laughs behind a raised napkin, not
+quite managing to disguise it as a cough.
+Mood: humiliation delivered under the cover of concern. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Excuse me."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): a slow, dignified tracking shot as Teniola rises and walks
+away.
+BEAT 1 (0-5s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks, very
+quiet, already rising: TENIOLA: "Excuse me."
+BEAT 2 (5-10s): CAMERA: wide shot, Teniola walking toward the exit with her
+spine perfectly straight, not hurrying, not looking back.
+BEAT 3 (10-15s): CAMERA: close on her face in profile as she walks — it is
+costing her everything she has left to walk instead of run.
+Mood: composure held together by sheer will in front of an audience.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The sink
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, private, unglamorous style, harsh bathroom lighting, handheld
+camera holding very still, shallow depth of field. INTERIOR — LADIES' ROOM,
+LAGOS YACHT CLUB, continuous scene.
+CAMERA (overall): a static close-up on Teniola alone at the mirror, no
+cutting away.
+BEAT 1 (0-5s): CAMERA: the door shuts behind her. TENIOLA grips the edge of
+the marble sink with both hands.
+BEAT 2 (5-10s): CAMERA: close on her hands — visibly, badly shaking now that
+no one can see them, the tremor she held off at the table finally breaking
+loose.
+BEAT 3 (10-15s): CAMERA: close on her face in the mirror — heat fully risen
+up her neck into her cheeks, breath coming shallow and fast.
+Mood: the private cost of a public performance of composure. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The stain in the mirror
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, private style, harsh bathroom lighting, handheld camera
+holding still, shallow depth of field. INTERIOR — LADIES' ROOM, continuous
+scene.
+CAMERA (overall): a slow, unbroken close-up on Teniola's reflection.
+BEAT 1 (0-5s): CAMERA: close on the mirror — the dark wine stain spreading
+across her chest like something accusing her.
+BEAT 2 (5-10s): CAMERA: her eyes rising to meet her own reflection, tears
+rising, threatening to fall.
+BEAT 3 (10-15s): CAMERA: she blinks hard, twice, refusing to let them fall —
+falling here, alone, achieves nothing except proving them right in a room
+they're not even in.
+Mood: grief and rage held back by sheer refusal, entirely unwitnessed.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Composing herself
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, private style, harsh bathroom lighting, handheld camera
+holding still, shallow depth of field. INTERIOR — LADIES' ROOM, continuous
+scene.
+CAMERA (overall): a slow, deliberate sequence of small physical actions,
+each one a small act of self-rebuilding.
+BEAT 1 (0-5s): CAMERA: close insert, Teniola running cold water over her
+wrists.
+BEAT 2 (5-10s): CAMERA: close on her face, breathing deliberately, counting
+silently.
+BEAT 3 (10-15s): CAMERA: she straightens her spine one vertebra at a time
+until something like composure returns to her face, even if it hasn't
+returned anywhere else.
+Mood: the specific, unglamorous discipline of putting yourself back together
+alone. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — Back through the door
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola returning to 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock,
+So-young at 3 o'clock.
+CAMERA (overall): a wide shot as Teniola re-enters, the room's chatter
+dying.
+BEAT 1 (0-5s): CAMERA: wide shot, TENIOLA walking back into the room, the
+stain still visibly drying dark on her dress.
+BEAT 2 (5-10s): CAMERA: the table's conversation dies the instant she
+reappears — the specific, silencing horror of knowing exactly what they were
+saying about her because the room goes quiet the moment she walks in.
+BEAT 3 (10-15s): CAMERA: she sits back down at 6 o'clock, doesn't touch her
+food.
+Mood: returning to a room that was just talking about you, and knowing it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "I don't think you understand."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera holding still, shallow depth
+of field. INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed,
+restate): Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock,
+So-young at 3 o'clock.
+CAMERA (overall): a slow push toward Hae-rin as she delivers the cruelest
+line of the scene, soft and unhurried.
+BEAT 1 (0-5s): CAMERA: close-up, HAE-RIN (12 o'clock) watching Teniola for a
+long moment, almost gently, which makes what's coming worse.
+BEAT 2 (5-10s): HAE-RIN (12 o'clock) — SPEAKING; only Hae-rin speaks this
+line, soft, unhurried, the whole table listening: HAE-RIN: "I want to be
+kind about this, Teniola, because I don't think you understand what you've
+married into."
+BEAT 3 (10-15s): HAE-RIN (12 o'clock) — SPEAKING, continuing: HAE-RIN:
+"Ji-hoon's world runs on names people already know how to say without having
+to ask twice. Yours isn't one of them. It may never be."
+Mood: pure class cruelty delivered as gentle, reasonable concern. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The silence that can't speak
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, lighting dimming very slightly at the frame's
+edges for emotional weight, handheld camera holding very still, shallow
+depth of field. INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING
+(fixed, restate): Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9
+o'clock, So-young at 3 o'clock.
+CAMERA (overall): a single sustained close-up on Teniola, no cuts — total
+silence is the performance.
+BEAT 1 (0-5s): CAMERA: tight close-up on Teniola. She opens her mouth
+slightly as if to answer. Nothing comes.
+BEAT 2 (5-10s): CAMERA: holding, her hands trembling visibly in her lap now,
+her face fully flushed, the entire table's silence pressing down on her with
+nowhere to put it.
+BEAT 3 (10-15s): CAMERA: a KIND-FACED OLDER GUEST near the far end of the
+table glances away rather than speak — a witness choosing silence over her,
+its own small cruelty.
+Mood: the specific, suffocating humiliation of an entire room deciding you
+don't matter enough to be defended. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — The silence, held longer
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera holding completely still,
+shallow depth of field. INTERIOR — THE TRELLIS ROOM, continuous scene.
+BLOCKING (fixed, restate): Teniola at 6 o'clock, Hae-rin at 12 o'clock,
+Bukky at 9 o'clock, So-young at 3 o'clock.
+CAMERA (overall): the held shot continues without a single cut — deliberately
+uncomfortable in length.
+BEAT 1 (0-5s): CAMERA: still on Teniola's face — five full seconds of
+silence already elapsed, no one moving to soften it.
+BEAT 2 (5-10s): CAMERA: still holding — ten full seconds now, Teniola's
+breathing visibly shallow, her hands still shaking in her lap.
+BEAT 3 (10-15s): CAMERA: still holding — Teniola's eyes finally lift from the
+table and meet Hae-rin's directly for the first time since the line landed.
+Mood: humiliation given the full length of real time instead of being cut
+away from too soon. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "You don't know anything."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, glossy style, handheld camera, shallow depth of field.
+INTERIOR — THE TRELLIS ROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola at 6 o'clock, Hae-rin at 12 o'clock, Bukky at 9 o'clock, So-young at
+3 o'clock.
+CAMERA (overall): Teniola rising, slow and unhurried, camera tilting up with
+her, then a wide shot of her exit.
+BEAT 1 (0-5s): CAMERA: medium shot, TENIOLA standing, not fast, not
+dramatic.
+BEAT 2 (5-10s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks this
+line, quiet, unshowy, almost sad rather than sharp — no triumphant comeback:
+TENIOLA: "You don't know anything about where I come from."
+BEAT 3 (10-15s): CAMERA: wide shot, she walks out with the stain still
+drying dark on her dress, spine straight, hands still trembling at her sides
+where no one at the table can quite see them anymore.
+Mood: quiet, true, and costly — a dignified exit, not a victory. Duration:
+15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT HAPPENED" (Clips 27-32 | 6:30-8:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — Alone in her room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-light nighttime style, a single lamp glow, handheld
+camera holding still, shallow depth of field. INTERIOR — THE KANG RESIDENCE
+PRIVATE WING, Teniola's room, that evening.
+CAMERA (overall): a static close shot, no movement.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA, changed into a plain grey cotton
+robe, sits alone, arms wrapped around her own knees.
+BEAT 2 (5-10s): CAMERA: close on her face — staring at nothing, the day's
+composure fully spent.
+BEAT 3 (10-15s): CAMERA: holding, the ruined dusty-rose dress visible, folded
+on a chair nearby, the stain still dark across it.
+Mood: the quiet aftermath a public humiliation leaves behind, alone.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "You've barely said a word."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-light nighttime style, handheld camera, shallow depth of
+field. INTERIOR — THE KANG RESIDENCE PRIVATE WING, continuous scene.
+CAMERA (overall): a close two-shot, Ji-hoon sitting near her.
+BEAT 1 (0-5s): CAMERA: JI-HOON, plain grey button-down, comes home later than
+usual, sits near Teniola, not touching her.
+BEAT 2 (5-10s): JI-HOON — SPEAKING; only Ji-hoon speaks, gently: JI-HOON:
+"You've barely said a word."
+BEAT 3 (10-15s): TENIOLA — SPEAKING; only Teniola speaks, too controlled, a
+warning sign in itself: TENIOLA: "I'm tired."
+Mood: an attentiveness sharp enough to notice what isn't being said.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "Did something happen at the lunch."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-light nighttime style, handheld camera, shallow depth of
+field. INTERIOR — THE KANG RESIDENCE PRIVATE WING, continuous scene.
+CAMERA (overall): a close-up on Ji-hoon's face as memory surfaces.
+BEAT 1 (0-5s): CAMERA: close on Ji-hoon, a flicker crossing his face as he
+recalls an earlier text from Adaobi about a stained dress sent for dry
+cleaning — no phone or call shown, this is an internal memory beat, not a
+live call, so no V.O. audio labeling applies here.
+BEAT 2 (5-10s): JI-HOON — SPEAKING; only Ji-hoon speaks, quiet, careful:
+JI-HOON: "Did something happen at the lunch."
+BEAT 3 (10-15s): CAMERA: close on Teniola — she doesn't answer right away.
+Mood: the moment protective instinct finally catches up to quiet suspicion.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — The voice that breaks
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-light nighttime style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE KANG RESIDENCE PRIVATE WING,
+continuous scene.
+CAMERA (overall): a slow push into a tight close-up on Teniola as her
+composure finally cracks.
+BEAT 1 (0-5s): CAMERA: close on Teniola, throat working, forcing the words
+out.
+BEAT 2 (5-10s): TENIOLA — SPEAKING; only Teniola speaks, low, unsteady, her
+voice cracking partway through: TENIOLA: "She told me your world runs on
+names people already know how to say. That mine — "
+BEAT 3 (10-15s): TENIOLA — SPEAKING, continuing, voice catching: TENIOLA:
+" — that mine might never be one of them."
+Mood: the first real break in her composure since the bathroom mirror.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — The muscle in his jaw
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-light nighttime style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE KANG RESIDENCE PRIVATE WING,
+continuous scene.
+CAMERA (overall): a close two-shot, his hands reaching for hers.
+BEAT 1 (0-5s): CAMERA: close on Ji-hoon's jaw — a muscle ticking once, twice,
+the specific, controlled fury of a man who has never needed to raise his
+voice.
+BEAT 2 (5-10s): CAMERA: his hands reaching for hers, gentle, deliberate.
+BEAT 3 (10-15s): CAMERA: close insert on their joined hands — hers still
+faintly trembling, his perfectly steady around them.
+Mood: real fury held completely still so it can be gentle where it's needed.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — "I intend to return every one of them."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-light nighttime style, handheld camera, shallow depth of
+field. INTERIOR — THE KANG RESIDENCE PRIVATE WING, continuous scene.
+CAMERA (overall): a close two-shot, the most feeling he's shown all story.
+BEAT 1 (0-5s): JI-HOON — SPEAKING; only Ji-hoon speaks, very quiet, more
+feeling in his voice than he's allowed since they met: JI-HOON: "Say her
+exact words to me again. All of them."
+BEAT 2 (5-10s): TENIOLA — SPEAKING; only Teniola speaks, small: TENIOLA:
+"Why."
+BEAT 3 (10-15s): JI-HOON — SPEAKING: JI-HOON: "Because I intend to return
+every one of them to her myself."
+Mood: the exact moment protection turns into a promise. Duration: 15
+seconds.
+
+================================================================================
+SCENE 5 — "WHAT ISN'T HIS WORLD ANYMORE" (Clips 33-40 | 8:00-10:00)
+================================================================================
+BLOCKING NOTE (restate every clip in this scene): HAE-RIN stands at 12
+o'clock near the bar. BUKKY stands at 10 o'clock, beside her. SO-YOUNG
+stands at 2 o'clock, beside her. JI-HOON crosses the room from 6 o'clock
+directly toward 12 o'clock. CHOI DONG-MIN arrives at 11 o'clock partway
+through. TENIOLA arrives later from a separate direction, entering near 9
+o'clock.
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — Crossing the room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, glass-walled venue, live jazz
+audible, handheld camera, shallow depth of field. INTERIOR — THE JOINT
+RECEPTION VENUE, Victoria Island, Lagos, the following evening.
+CAMERA (overall): a wide shot establishing the group at the bar, then a
+tracking shot of Ji-hoon crossing toward them.
+BEAT 1 (0-5s): CAMERA: wide shot. HAE-RIN, fitted midnight-blue sequined
+gown, at 12 o'clock near the bar, BUKKY, emerald silk dress, at 10 o'clock,
+SO-YOUNG, black-and-white suit, at 2 o'clock, mid-laugh together.
+BEAT 2 (5-10s): CAMERA: JI-HOON, black suit, no tie, enters from 6 o'clock,
+crossing the room directly toward them with visible purpose the whole room
+notices.
+BEAT 3 (10-15s): CAMERA: close on Hae-rin's face as she registers him
+coming, her smile faltering slightly.
+Mood: a room sensing a reckoning before it arrives. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 34 | 8:15-8:30 — "I heard about Thursday."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera, shallow depth of
+field. INTERIOR — THE JOINT RECEPTION VENUE, continuous scene. BLOCKING
+(fixed, restate): Hae-rin at 12 o'clock, Bukky at 10 o'clock, So-young at 2
+o'clock, Ji-hoon now arrived at 12 o'clock facing Hae-rin.
+CAMERA (overall): a close two-shot, quiet and precise.
+BEAT 1 (0-5s): JI-HOON (12 o'clock) — SPEAKING; only Ji-hoon speaks, quiet,
+precise, pitched exactly loud enough for the small circle to hear: JI-HOON:
+"I heard about Thursday."
+BEAT 2 (5-10s): HAE-RIN (12 o'clock) — SPEAKING; only Hae-rin speaks, light,
+testing, recovering fast: HAE-RIN: "I only wanted to welcome her properly."
+BEAT 3 (10-15s): CAMERA: close on Bukky (10 o'clock) and So-young (2
+o'clock), both going very still.
+Mood: the opening line of a confrontation that will not need to be loud.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 35 | 8:30-8:45 — "Couldn't fight back."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera, shallow depth of
+field. INTERIOR — THE JOINT RECEPTION VENUE, continuous scene. BLOCKING
+(fixed, restate): Hae-rin at 12 o'clock, Bukky at 10 o'clock, So-young at 2
+o'clock, Ji-hoon at 12 o'clock facing Hae-rin.
+CAMERA (overall): a close two-shot, Ji-hoon's voice never rising.
+BEAT 1 (0-5s): JI-HOON (12 o'clock) — SPEAKING; only Ji-hoon speaks: JI-HOON:
+"You wanted an audience for something you couldn't say to me directly."
+BEAT 2 (5-10s): JI-HOON (12 o'clock) — SPEAKING, continuing: JI-HOON: "So
+you found the one person in my life you assumed couldn't fight back."
+BEAT 3 (10-15s): CAMERA: close on Bukky's (10 o'clock) smile faltering
+completely; So-young (2 o'clock) looking for somewhere else to be.
+Mood: the accusation landing exactly where it's aimed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 36 | 8:45-9:00 — "This is hardly the place."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera, shallow depth of
+field. INTERIOR — THE JOINT RECEPTION VENUE, continuous scene. BLOCKING
+(fixed, restate): Hae-rin at 12 o'clock, Bukky at 10 o'clock, So-young at 2
+o'clock, Ji-hoon at 12 o'clock facing Hae-rin.
+CAMERA (overall): a close-up on Hae-rin's cracking composure.
+BEAT 1 (0-5s): HAE-RIN (12 o'clock) — SPEAKING; only Hae-rin speaks, a
+flicker of real unease now, covered with effort: HAE-RIN: "Ji-hoon, this is
+hardly the place — "
+BEAT 2 (5-10s): CAMERA: JI-HOON (12 o'clock) cutting across her, still
+quiet, which is worse than shouting.
+BEAT 3 (10-15s): CAMERA: wide shot, the small crowd around them going
+completely still, listening openly now.
+Mood: a public room turning its full attention to a private reckoning.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 37 | 9:00-9:15 — "A name is not a person."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE JOINT RECEPTION VENUE, continuous
+scene. BLOCKING (fixed, restate): Hae-rin at 12 o'clock, Bukky at 10
+o'clock, So-young at 2 o'clock, Ji-hoon at 12 o'clock facing Hae-rin.
+CAMERA (overall): a tight, unmoving close-up on Ji-hoon delivering the
+scene's central line.
+BEAT 1 (0-5s): JI-HOON (12 o'clock) — SPEAKING; only Ji-hoon speaks, level,
+unhurried: JI-HOON: "You've spent your entire life being told that a name is
+the same thing as a person."
+BEAT 2 (5-10s): JI-HOON (12 o'clock) — SPEAKING, continuing: JI-HOON: "It
+isn't."
+BEAT 3 (10-15s): CAMERA: close on Hae-rin's face, absorbing it, nowhere to
+look.
+Mood: the story's own thesis stated plainly, directly at the person who
+needed to hear it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 38 | 9:15-9:30 — "More dignity than you've ever managed."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE JOINT RECEPTION VENUE, continuous
+scene. BLOCKING (fixed, restate): Hae-rin at 12 o'clock, Bukky at 10
+o'clock, So-young at 2 o'clock, Ji-hoon at 12 o'clock, CHOI DONG-MIN now
+arriving at 11 o'clock.
+CAMERA (overall): a close two-shot, then a wide reveal of the silenced room.
+BEAT 1 (0-5s): JI-HOON (12 o'clock) — SPEAKING; only Ji-hoon speaks: JI-HOON:
+"My wife carried more dignity through one humiliated silence than you have
+managed in twenty-nine years of never once being tested."
+BEAT 2 (5-10s): CAMERA: CHOI DONG-MIN, dark tailored suit, arriving at 11
+o'clock beside his wife mid-sentence, visibly stiffening with embarrassment.
+BEAT 3 (10-15s): CAMERA: close on Hae-rin — her mouth opens, and, for
+perhaps the first time in her life, nothing comes out.
+Mood: a public humiliation returned in kind, precisely and without raising a
+voice. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 39 | 9:30-9:45 — Across the room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera, shallow depth of
+field. INTERIOR — THE JOINT RECEPTION VENUE, continuous scene. BLOCKING
+(fixed, restate): Hae-rin remains at 12 o'clock, silenced. TENIOLA enters
+from 9 o'clock, a separate part of the room.
+CAMERA (overall): a wide shot revealing Teniola's arrival, then Ji-hoon
+crossing to her.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA, plain ink-blue cotton wrap dress,
+thin brown leather belt, enters near 9 o'clock, having come tonight rather
+than stay home.
+BEAT 2 (5-10s): CAMERA: JI-HOON sees her, crosses the room without
+hesitation, leaving Hae-rin's silence behind him.
+BEAT 3 (10-15s): CAMERA: close insert, he takes Teniola's hand in front of
+every person watching — not for a photograph, not because a contract
+requires it.
+Mood: a public claiming that is, for the first time, entirely his own
+choice. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 40 | 9:45-10:00 — "Yes. I did."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold event-drama style, handheld camera, shallow depth of
+field. INTERIOR — THE JOINT RECEPTION VENUE, continuous scene. BLOCKING
+(fixed, restate): Ji-hoon and Teniola now together near 9 o'clock, Hae-rin
+still visible at 12 o'clock in the background, watching.
+CAMERA (overall): a close two-shot, then a wide closing shot including
+Hae-rin's reaction.
+BEAT 1 (0-5s): TENIOLA — SPEAKING; only Teniola speaks, soft, surprised:
+TENIOLA: "You didn't have to do that in front of everyone."
+BEAT 2 (5-10s): JI-HOON — SPEAKING; only Ji-hoon speaks, looking at her, not
+at the room anymore: JI-HOON: "Yes. I did."
+BEAT 3 (10-15s): CAMERA: wide shot, HAE-RIN (12 o'clock, background)
+watching them from across the room, the ring box she once handed back to him
+feeling, suddenly, like the smallest miscalculation of her life. Slow fade
+to black.
+Mood: love chosen openly for the first time, and a rival realizing exactly
+what she gave up. Duration: 15 seconds.
+
+================================================================================
+END OF PART 07 GROK CLIP PACK — 40 CLIPS, 10:00 TOTAL RUNTIME
+================================================================================

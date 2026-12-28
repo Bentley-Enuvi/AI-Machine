@@ -1,0 +1,475 @@
+================================================================================
+EPISODE 09 — "Family Expectations Rise Back Home While Kyra Faces New Reality In America"
+Runtime: 08:47 (527.30s) | Series: The Hidden Passport
+================================================================================
+
+## STORY PURPOSE
+This episode delivers the "arrival payoff" the title promises: Kyra (also
+rendered Kara/Cara by the transcript/ASR — see continuity flag below) is now
+physically in America, and the episode spends its entire runtime demolishing
+her expectations. Structurally it is a two-thread parallel-cut episode: Thread
+A (majority of runtime) is Kyra's disillusionment inside the American host
+household — no job, forced domestic labor, a confiscated passport, and a
+guardian ("Sammy") who stonewalls every question. Thread B (final third) cuts
+to Nigeria, where her brother is not worried about her at all — he's
+using her "success abroad" as an ATM for his own upcoming wedding, and the
+family is casually escalating its ask from ₦20M to ₦30M. The episode's job in
+the larger arc is to establish the core irony that will presumably drive the
+America-side story going forward: the family sent her away believing she'd
+be sending money home, and instead she has landed in exploitation while they
+plan a lavish wedding on the assumption of her (nonexistent) income.
+
+## OPENING HOOK
+The episode opens cold, mid-conflict, with no establishing shot or context:
+"Kyra, what is the meaning of this?" followed immediately by Kyra herself
+calling the other woman "Angela" and getting torn apart for it ("A maid like
+you calling me by my name? Have you gone mad?"). The viewer's first images
+(per the contact sheet) are two women on a couch at what is clearly very
+early morning — one in a bathrobe with a hair-towel wrap, the other in a
+thin white slip/nightgown, looking startled. The viewer is dropped into an
+argument already in progress: who is "Angela," why is calling her by name a
+transgression, and why is Kyra suddenly being treated as domestic staff. It's
+unusual because episode 8 (per the title's framing) is assumed to have ended
+with Kyra just landing/departing — so the audience expects a fresh-start,
+hopeful arrival scene, and instead gets an immediate power inversion and
+humiliation. What's withheld: who Angela is to Kyra, what job Kyra thought
+she had, and how she ended up living in this house at all. A viewer would
+hesitate to scroll because the emotional temperature is already at a boil in
+the first two seconds, with a status-reveal ("maid") that recontextualizes
+everything they thought the premise was.
+HOOK TYPE: cold-open mid-argument / status-reversal shock (starts on the
+sting of the reveal — "you're the maid here" — rather than building to it)
+
+---
+# SCENE 01 — The 5 A.M. Ambush
+TIME: 0:00–0:52 | LOCATION: living room of an American house (couch, warm
+lamp lighting) | CHARACTERS: Kyra, "Angela" (the woman of the house)
+VISUAL ACTION: Angela sits close to Kyra on the couch in a robe with her hair
+wrapped in a towel — visibly just out of bed/shower, in full command posture.
+Kyra is in a thin white slip/nightgown, clearly having been asleep moments
+before, body language shrinking and defensive.
+DIALOGUE (key lines): Angela: "A maid like you calling me by my name? Have
+you gone mad? ... You were brought all the way from Nigeria to come here and
+work in this house. You are not on vacation. ... It is five o'clock in the
+morning already and you are still sleeping." Kyra: "Five a.m. Is that not
+still early? What will I be waking up by five a.m. to do?" Angela: "You must
+wake up by three thirty a.m. Do you pay rent here? Do you feed yourself? ...
+Go to the backyard and start clearing the grass." She adds a threat about the
+flower beds: "If you leave those flowers looking like rubbish, I will
+personally deal with you." Kyra complies with a hollow "Okay, Ma, I will be
+going. Thank you," which Angela rejects outright: "Don't thank me. Do your
+work properly. I don't need your appreciation."
+INFORMATION REVEALED: Kyra is living in this household as unpaid/underpaid
+domestic labor; she was "brought all the way from Nigeria"; there is a strict
+household hierarchy she is expected to already know (3:30 a.m. start time)
+but apparently didn't.
+INFORMATION WITHHELD: Who Angela is (wife of the household patriarch, as
+becomes clear later), what relationship Kyra has to this family, what
+"the job" she actually expected was, how long she's been there (later
+dialogue clarifies: this is literally day two).
+EMOTIONAL BEAT: humiliation and disorientation — Kyra is caught completely
+off guard, reduced instantly from "guest/relative" status to "servant."
+REALISM BEAT: the petty specificity of the scolding (exact wake times, the
+"do you pay rent" logic, the flower-bed threat) mirrors real domestic-worker
+exploitation dynamics and diaspora horror stories that circulate in Nigerian
+communities — it reads as drawn from real complaints, not invented drama.
+DISCUSSION TRIGGER: viewers likely to comment on the "maid" reveal and debate
+whether Kyra was deceived about the terms of her trip.
+RETENTION PURPOSE: front-loads maximum conflict with zero setup, forcing the
+viewer to keep watching just to understand the premise they walked into.
+TRANSITION: hard cut to Kyra alone, processing.
+
+---
+# SCENE 02 — Kyra's Interior Monologue in the Backyard
+TIME: 0:52–1:45 | LOCATION: backyard at dawn/dusk lighting (dim, blue-toned
+per contact sheet — Kyra in the same white slip, now outdoors) | CHARACTERS:
+Kyra (solo, voiceover/monologue)
+VISUAL ACTION: Kyra standing outside in the dark/early light, in nightwear,
+reacting to what just happened — this is a direct-address style internal
+monologue rather than an active scene.
+DIALOGUE (key lines): "Is this the kind of work I came here to do? Sami told
+me he had secured a job for me in a company. Why is this woman calling me a
+maid? ... I'm a university graduate. I had a decent job in Nigeria before I
+came here. ... What if something bites me here? Wait, is this why Sami
+brought me to America? My family is back in Nigeria, hoping that I will
+start working and sending money home. ... I didn't come to America to count
+bridges [likely ASR error for "count bricks/grasses"]. I came here to make
+money and make my family proud. But for now, let me just obey her until I
+understand exactly what is going on."
+INFORMATION REVEALED: The man who brought her to America and who supposedly
+"secured a job" for her is named Sami/Sammy. Kyra has real qualifications
+(university graduate, had a job in Nigeria). Her family's expectation is that
+she'll be sending remittances home.
+INFORMATION WITHHELD: Sammy's exact relationship to Kyra (host relative?
+sponsor? husband-to-be? never explicitly stated in this episode) and why he
+lied/failed to deliver the promised job.
+EMOTIONAL BEAT: shock curdling into strategic resignation — she decides to
+"obey until I understand," a survival posture rather than genuine
+acceptance.
+REALISM BEAT: the "let me just obey until I understand" logic is a very
+grounded, low-agency survival calculation typical of someone in a new
+country with no independent resources, no license, no support network.
+DISCUSSION TRIGGER: "she should never have agreed to go without confirming
+the job first" type comments.
+RETENTION PURPOSE: plants the explicit open loop of "what is actually going
+on" that the episode will spend its middle act investigating via the Sammy
+confrontation.
+TRANSITION: hard cut away from Kyra entirely to an unrelated location — the
+first structural break in the episode.
+
+---
+# SCENE 03 — The Officer/Therapist Scene (Unintegrated Insert)
+TIME: 1:46–2:57 | LOCATION: an official government-style room — red drapery,
+a Nigerian flag visible, men in white agbada seated at a desk (per contact
+sheet at 2.6 min) | CHARACTERS: an unnamed "Mama"/mother figure, a police/
+squad officer; a "son" who is discussed but not shown speaking
+VISUAL ACTION: A mother thanks a uniformed officer for his squad's help
+rescuing her son from an unspecified ordeal; the officer recommends therapy.
+DIALOGUE (key lines): Officer: "Mama, your son needs therapy. I would
+recommend that you take him to a qualified therapist. He has been through a
+lot and we cannot continue to keep him here... there is only so much we can
+do for him at the station." Mother: "I am truly grateful that your squad was
+able to help me rescue my son that day... Please, you can take him to the
+therapist now." Officer: "You're welcome, madam. Take good care of him."
+INFORMATION REVEALED: nothing that connects to Kyra, Sammy, Angela, or the
+Nigeria-side family introduced later in this same episode — no names are
+shared with any other scene in Ep09.
+INFORMATION WITHHELD: everything — who this mother and son are, what
+rescue/incident is being referenced, why this scene is here at all.
+EMOTIONAL BEAT: gratitude/relief, tonally disconnected from the surrounding
+material.
+REALISM BEAT: this reads as either a stock/generic scene, a bleed-over from
+a different Marvellous.Tv production, or a very poorly seeded subplot thread
+that this episode alone cannot resolve.
+DISCUSSION TRIGGER: none identifiable — this scene generates confusion more
+than engagement.
+RETENTION PURPOSE: unclear; if anything it is a retention risk (a viewer
+could reasonably wonder if they're watching the wrong episode).
+TRANSITION: hard cut back to Kyra, now dressed for "work."
+
+>>> CONTINUITY FLAG: This scene has no discernible connection to any
+character, plot, or name established elsewhere in Ep09, nor to the Ep01-03
+bible (no David, Kaira/Kyra, Mother, Father, or Steven match). It is either
+(a) a genuinely unrelated inserted/stock scene, (b) content bled in from
+another show in the same batch, or (c) a subplot thread this project has not
+yet been given the connecting episode for. Flagging rather than resolving.
+
+---
+# SCENE 04 — The Sammy Confrontation ("Where Is The Job?")
+TIME: 2:57–6:14 | LOCATION: the same American living room, now daytime |
+CHARACTERS: Kyra, Sammy
+VISUAL ACTION: Kyra has changed into business-formal clothing — a white
+blouse and black blazer/skirt, ready for an office — and is heading for the
+door. Sammy is seated on the couch in a maroon/red shirt, relaxed, while
+Kyra stands over him, escalating in body language across the scene (per
+contact sheet: 3.3, 4.0, 4.8, 5.5 min frames all show this same
+blazer-vs-red-shirt staging, with Kyra moving from seated to standing to
+confrontational).
+DIALOGUE (key lines): Kyra: "I am ready for work, Sammy. You can drop me
+off... I don't want to be late on my first day at the office." Sammy: "Office?
+What office? ... Resumed how? I was still at home. How can I resume you work
+while I'm still at home?" — revealing he never actually started the job
+process. Kyra: "About that job, I couldn't meet up... unfortunately someone
+else was employed two days ago." Sammy pivots to gaslighting/delay: "Getting
+a job in America is not that easy... Some people come to America and spend
+three years without finding a job... You arrived yesterday and today you're
+already demanding work." Kyra pleads: "My mother had to take a loan to
+afford my flight ticket... I need to start working immediately so I can
+begin paying the money back." Sammy, coldly: "If your mother took a loan to
+pay for your flight, then find a way to pay it back. She can even take
+another loan from another lender and use it to pay the first one." Kyra
+pivots to the passport: "Yesterday when I arrived, you collected my
+passport. Can I at least have my passport back?" Sammy deflects: "Kyra,
+you're running faster than your shadow. Some people arrive in America and
+their passports remain with immigration for months. I only collected yours
+yesterday. Why are you already asking for it today?" He then weaponizes the
+unfinished yard work against her and threatens her with the immigration
+system directly: "If you end up outside without your passport, you could
+find yourself in serious trouble with immigration. You could even face
+detention and deportation. So be very [careful]." The confrontation ends
+with Sammy simply walking out: "We're done."
+INFORMATION REVEALED: The promised job never existed / fell through — a
+rival candidate was hired two days prior. Sammy is holding Kyra's passport
+and is explicitly using her undocumented/dependent status (no passport, no
+independent housing, no income) as leverage to keep her compliant and
+laboring. Sammy's wife (Angela) will "throw you out" if she doesn't finish
+the yard work.
+INFORMATION WITHHELD: Sammy's real relationship to Kyra (uncle? distant
+relative? the transcript never clarifies — he is neither named as family nor
+denied as family); whether the passport confiscation is deliberate
+trafficking-adjacent control or genuine (if convenient) bureaucratic excuse;
+what "job" Sammy actually claimed to secure and whether it ever existed.
+EMOTIONAL BEAT: escalating desperation and betrayal on Kyra's side against
+calm, practiced deflection on Sammy's — a power imbalance that is
+deliberately uncomfortable to watch.
+REALISM BEAT: the "she took the loan, let her roll it into another loan"
+line, and the passport-as-leverage / immigration-status threats, mirror
+real reported patterns of exploitation of newly arrived migrants — this is
+the episode's most grounded, specific writing.
+DISCUSSION TRIGGER: strong — viewers likely to argue about whether Sammy is
+a predator/trafficker figure or just a selfish opportunist, and to draw
+direct parallels to real stories of "japa" (Nigerian emigration) exploitation.
+RETENTION PURPOSE: this is the episode's central open loop — passport
+confiscation plus immigration threats raise the stakes far beyond "bad
+houseguest experience" into implied captivity, which all but guarantees a
+next-episode payoff.
+TRANSITION: Sammy exits; hard cut to Kyra alone.
+
+---
+# SCENE 05 — Kyra's Prayer
+TIME: 6:16–6:35 | LOCATION: same house, alone | CHARACTERS: Kyra (solo)
+VISUAL ACTION: Kyra, still in her office clothes, alone, visibly praying.
+DIALOGUE (key lines): "What is going on? Something is certainly not adding
+up... Oh God, please answer my prayer. Open the doors of heaven for me...
+I have always worshipped you. Please save me. I don't know what else to do."
+INFORMATION REVEALED: Kyra has no one else to turn to — she is isolated
+enough that prayer is her only recourse.
+INFORMATION WITHHELD: whether she will attempt to act (contact anyone
+outside the house, seek help, etc.) — left open.
+EMOTIONAL BEAT: despair, isolation, faith as last resort.
+REALISM BEAT: the direct-to-camera prayer is a recognizable genre convention
+of Nigerian faith-inflected drama, grounding the melodrama in a culturally
+specific coping mechanism.
+DISCUSSION TRIGGER: minor — mostly sympathy-generating rather than
+debate-generating.
+RETENTION PURPOSE: a beat of quiet before the tonal pivot to Nigeria, letting
+the dread settle before the dramatic irony of the next scene lands harder.
+TRANSITION: her phone rings — cut to the call itself.
+
+---
+# SCENE 06 — The Phone Call: Stephen and Choma's Wedding Ask
+TIME: 6:36–7:59 | LOCATION: split — Kyra in the American house on her phone;
+Nigeria side shows Stephen with his fiancée Choma and (implicitly) their
+mother in a warm living room, the two Nigeria-side family members in yellow
+and purple traditional attire on a couch (per contact sheet 7.7/8.4 min
+frames) | CHARACTERS: Kyra, Stephen (brother), Choma (Stephen's fiancée,
+named but not given dialogue), Mother (present, weighs in later)
+VISUAL ACTION: Kyra answers, guarded and clearly not wanting to reveal her
+situation. The Nigeria side is warm, celebratory, unaware anything is wrong.
+DIALOGUE (key lines): Stephen: "Cara, we are very, very fine. We thank God
+that you arrived safely. I hope you have resumed work already, right? Are
+you in the office now?" Kyra deflects rather than confessing: "I'm not in
+the office... I'm just taking a break." Stephen, not picking up on anything
+wrong, pivots immediately to his own news: "I want you to know that I'm here
+with my fiancée, Choma, the woman I intend to marry." Kyra pushes back mildly
+("Stephen, why are you rushing into marriage? It hasn't even been away for
+up to a week"), but Stephen brushes past it: "I'm the only son. I need to
+settle down and start my own family." He then lays out the ask: "After the
+traditional marriage, we want the white wedding to take place in either
+Lagos or Abuja. That way your friends from America can attend... We are
+budgeting about 20 million naira." Kyra tries to defer: "Let me start
+working and save some money first... I will let you know what I can
+contribute" — but is cut off with "Cara, you know there is money in America.
+There's no need to delay this thing."
+INFORMATION REVEALED: Stephen is Kyra's brother (matches the "Steven" from
+the Ep01-03 bible by name only — see continuity flag below); he is engaged
+to a woman named Choma and planning an elaborate, expensive Lagos/Abuja
+wedding funded in part by Kyra's assumed American income; the family
+believes Kyra is already gainfully employed ("in the office").
+INFORMATION WITHHELD: Kyra never tells Stephen the truth about her
+situation — this is a deliberate withholding within the story, not just from
+the audience, setting up a likely future confrontation when the truth comes
+out.
+EMOTIONAL BEAT: dramatic irony at its most acute — the audience knows Kyra
+is being exploited as an unpaid maid with a confiscated passport while her
+family casually assumes she's flush with "American money" and can bankroll
+a lavish wedding.
+REALISM BEAT: the specific, itemized wedding-budget logic (traditional +
+white wedding, city choice for guest convenience, named currency amount)
+is a very true-to-life depiction of Nigerian wedding-planning conversations
+and family financial pressure on relatives abroad.
+DISCUSSION TRIGGER: high — likely to generate viewer anger at Stephen's
+obliviousness/selfishness and comparisons to real "japa tax" family dynamics
+where relatives abroad are treated as automatic income sources.
+RETENTION PURPOSE: escalates the central irony of the episode and seeds a
+ticking-clock financial demand that will collide with Kyra's actual
+(worsening) situation.
+TRANSITION: the call ends ("Okay, Stephen... Bye for now" / "We'll talk
+later"); scene continues on the Nigeria side without Kyra.
+
+---
+# SCENE 07 — Stephen and Mother Raise the Ask
+TIME: 8:01–8:38 | LOCATION: Nigeria, same living room | CHARACTERS: Stephen,
+Mother (Choma present but silent/unheard)
+VISUAL ACTION: After hanging up, Stephen and his mother discuss the wedding
+budget between themselves, now free to inflate the number without Kyra
+present to push back.
+DIALOGUE (key lines): Stephen: "Stephen, are you sure 20 million naira will
+be enough? ... We have to consider the hotel, the whole decoration,
+catering, photography, transportation..." [dialogue appears to have a
+speaker-label mix-up in the transcript around this point — see note below]
+Someone: "Honestly, I think we should plan for about 50 million naira."
+Mother: "I think we should settle for 30 million naira. 20 million may not
+be enough, but 30 million should give us something reasonable to work with.
+Call Cara again later, perhaps this evening. Tell her after looking at the
+expenses properly, we need 30 million naira." Stephen: "All right, Mother.
+We'll call her again this evening."
+INFORMATION REVEALED: The family is actively and deliberately going to call
+Kyra back later that same evening to raise the ask from ₦20M to ₦30M —
+this is an explicit, dated future event, not vague foreshadowing.
+INFORMATION WITHHELD: whether Kyra will pick up, whether she'll finally tell
+them the truth, and whether the family's demand will collide visibly with
+her reality in a future episode.
+EMOTIONAL BEAT: casual, transactional — the coldest possible contrast to
+Kyra's prayer scene minutes earlier.
+REALISM BEAT: the negotiation itself (50M pitched, settled down to 30M) is a
+believable, specific family-budgeting exchange.
+DISCUSSION TRIGGER: "they have no idea what she's going through" —
+frustration-bait aimed squarely at generating comment-section reactions.
+RETENTION PURPOSE: plants an explicit, concrete open loop with a stated
+timeframe ("call her again this evening") that all but requires the next
+episode to show that call and its fallout.
+TRANSITION: hard cut back to Kyra, alone, closing the episode.
+
+>>> TRANSCRIPT NOTE: In this scene the ASR/transcript appears to mislabel at
+least one line of dialogue (Stephen's own question "are you sure 20 million
+will be enough" is rendered starting with his own name, "Stephen, are you
+sure..." which no one would say to themselves) — likely a speaker-diarization
+error. The overall content and final ₦30M decision by the mother are clear
+regardless.
+
+---
+# SCENE 08 — Closing Monologue: "How Do I Tell My Family?"
+TIME: 8:38–8:47 (episode end) | LOCATION: American house, Kyra alone |
+CHARACTERS: Kyra (solo)
+VISUAL ACTION: Kyra, still processing the call, delivers a final direct
+monologue with no resolution offered.
+DIALOGUE (key lines): "How do I tell my family that I am now being treated
+like a maid in America? What am I going to tell them? What am I going to
+do?"
+INFORMATION REVEALED: Kyra has made no decision — she is still frozen
+between telling the truth and maintaining the lie.
+INFORMATION WITHHELD: everything about resolution — no answer to her own
+question is given; the episode ends on the question itself.
+EMOTIONAL BEAT: paralysis and dread, directly mirroring the audience's own
+unanswered question.
+REALISM BEAT: ends without catharsis, which is unusual for a "resolution"
+beat and instead functions as a pure cliffhanger.
+DISCUSSION TRIGGER: "what would you do in her position" — direct
+audience-address framing invites exactly this comment.
+RETENTION PURPOSE: closing hook — the episode ends on an explicit
+unanswered question stated aloud by the protagonist, the cleanest possible
+open-loop close.
+TRANSITION: episode ends / cut to outro.
+
+================================================================================
+RETENTION MAP — EPISODE 09
+================================================================================
+0:00–0:52   Cold-open status-reversal shock (Kyra called a maid) — hooks in
+            first 2 seconds, no setup given.
+0:52–1:45   Interior monologue reveals the "promised job" premise — converts
+            confusion into a specific mystery (what happened to the job?).
+1:46–2:57   Unrelated officer/son scene — a retention RISK (tonal/character
+            disconnect); likely functions as pacing filler or stock footage
+            rather than a deliberate hook.
+2:57–6:14   Central confrontation scene — longest, highest-stakes block;
+            escalates from "no job" to "passport confiscated" to explicit
+            "detention and deportation" threat. This is the episode's spine.
+6:16–6:35   Prayer beat — a breath before the tonal pivot, raising stakes via
+            isolation rather than new information.
+6:36–7:59   Dramatic-irony phone call — family oblivious to her situation,
+            demanding money; strongest "argue in the comments" material.
+8:01–8:38   Family raises the ask behind her back (20M→30M) with an explicit,
+            dated next event ("call her again this evening").
+8:38–8:47   Closing unanswered question — direct cliffhanger close.
+
+Overall shape: a single long rising-tension block (the Sammy confrontation)
+bookended by two short monologue/prayer beats, then a second contrasting
+thread (family back home) that raises a second, parallel open loop just as
+the first one (passport/job) is left hanging. The unrelated officer scene at
+1:46–2:57 is the one clear structural anomaly/weak point in an otherwise
+tightly-escalating episode.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 09
+================================================================================
+1. THE JOB — never existed / fell through days before Kyra's arrival. Not
+   resolved this episode; unclear if Sammy will find her another job or
+   continue the maid arrangement indefinitely.
+2. THE PASSPORT — confiscated by Sammy on arrival, withheld under the excuse
+   that "some people's passports stay with immigration for months." Combined
+   with Sammy's own threat of "detention and deportation" if she leaves
+   without it, this reads as deliberate control/leverage. Not returned or
+   further explained this episode.
+3. WILL KYRA TELL THE TRUTH TO HER FAMILY — she conceals her real situation
+   on the phone call and ends the episode still undecided ("What am I going
+   to tell them?"). Fully open.
+4. THE ₦30M WEDDING ASK — Stephen and Mother explicitly plan to call Kyra
+   again "this evening" to demand ₦30 million naira for the wedding. This is
+   a concrete, time-stamped future event the episode sets up but does not
+   show.
+5. WHO ANGELA AND SAMMY ACTUALLY ARE TO KYRA — never explicitly stated
+   (relatives? sponsors? no family term is used in either direction this
+   episode). Open by omission.
+6. THE OFFICER/SON SUBPLOT (1:46–2:57) — entirely unresolved and unconnected
+   to any named character in this episode; flagged as a probable structural
+   anomaly rather than a genuine open loop (see Continuity Flags below).
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 09
+================================================================================
+- The instant "maid" reveal and whether Kyra was deliberately deceived about
+  the terms of her trip before ever leaving Nigeria.
+- Sammy's passport confiscation and explicit immigration-status threats —
+  viewers likely to debate whether this constitutes exploitation/trafficking-
+  adjacent behavior versus "tough love" gatekeeping.
+- Stephen's obliviousness and the ₦20M→₦30M wedding escalation, read against
+  Kyra's real conditions — a direct dramatic-irony bait for comment-section
+  outrage ("they have no idea").
+- "What would you do in her position" — the closing unanswered question is
+  written almost as a direct prompt for audience response.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+Two concrete, explicit hooks are left for a following episode to resolve:
+(1) the family's stated plan to call Kyra "this evening" to formally demand
+₦30 million naira — a scene the audience has been told will happen but has
+not seen; and (2) Kyra's unresolved internal question of whether/how to tell
+her family the truth about being treated as an unpaid maid with a
+confiscated passport. Neither the "missing job" nor the "confiscated
+passport" thread is resolved, so both remain live going into the next
+episode as well.
+
+================================================================================
+CONTINUITY FLAGS vs. EPISODES 01–03 BIBLE (not resolved — reported as found)
+================================================================================
+- NO DAVID, NO ENGAGEMENT, NO KIDNEY/PASSPORT-THEFT PLOT appear anywhere in
+  this episode. The entire Ep01-03 core conflict (David secretly hiding
+  Kaira's passport in Nigeria in retaliation for her planned secret
+  departure) is absent. In THIS episode, the passport is confiscated in
+  AMERICA by a different character ("Sammy") for different apparent reasons
+  (control/leverage over a new arrival, dressed up as bureaucratic delay).
+  These are two structurally similar but substantively different
+  "hidden passport" mechanisms, and the episode gives no indication David
+  or the engagement ever existed.
+- NAME: the protagonist is transcribed as "Kyra" in on-screen dialogue lines
+  but as "Cara"/"Kara" whenever addressed by Stephen or Sammy directly
+  (ASR inconsistency, consistent with the instructions' note that this name
+  renders inconsistently — treated here as the same character).
+  Bible's spelling variants (Kaira/Kyra/Kara) are all attested in this single
+  episode's transcript alone.
+- BROTHER NAME MATCHES ("Stephen"/"Steven") but his characterization does
+  not: the Ep01-03 bible's Steven is a scheming co-conspirator planning to
+  hide under David's bed to eavesdrop; this episode's Stephen is in Nigeria,
+  newly engaged to "Choma," and focused entirely on extracting wedding money
+  from Kyra — no reference to David, engagements, bedrooms, or eavesdropping
+  plans.
+- MOTHER's complicity trait is consistent (she fronted/took the loan for
+  Kyra's flight in both storylines), which is the single clearest structural
+  echo of the Ep01-03 bible in this episode.
+- FATHER/PAPA does not appear or get mentioned in this episode at all.
+- NEW, UNBIBLED CHARACTERS: "Sammy" (US host/guardian, withholds passport
+  and job), "Angela" (Sammy's wife, treats Kyra as a maid), "Choma"
+  (Stephen's fiancée, present but non-speaking in the transcript).
+- STRUCTURAL ANOMALY: the officer/"son needs therapy" scene (1:46–2:57) does
+  not connect to any character named in this episode and may belong to an
+  entirely different storyline, be recycled/stock content, or be evidence of
+  non-linear/disconnected episode assembly on this channel.
+
+Given the scale of these discrepancies, Episode 09 reads as either (a) a
+genuinely separate storyline about Kyra's life after arrival in America that
+simply does not involve David or the stolen-passport plot from Ep01-03, or
+(b) evidence that this channel does not maintain strict single-continuity
+across its numbered episodes. This should be reconciled once the companion
+agents' findings on Ep04-08/Mission-Under-The-Bed are available.

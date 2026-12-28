@@ -1,0 +1,559 @@
+================================================================================
+EPISODE 05 — "David Wants To Revenge"
+Runtime: 07:34 | Series: The Hidden Passport
+================================================================================
+
+## STORY PURPOSE
+This episode pushes the standoff from Episodes 01-03 (David secretly hiding
+Kaira's passport and visa) into active escalation on BOTH sides at once.
+David moves from concealment toward actual destruction: he is stopped once,
+mid-episode, by his mother physically wrestling the document away from him,
+but by the closing beat he has crept into her room at night while she
+sleeps, reclaimed the passport, and vows to destroy it "in peace" with no
+one left to stop him. Meanwhile Kaira — who does not know David is the
+thief but has correctly identified him as "the number one suspect" — does
+not simply wait or confront him; she arms herself with a handgun and
+recruits an associate to help her kill him that same night, an "assignment"
+that is only paused (not cancelled) when her recruit insists they first
+consult a prophet. A tonally separate America-set subplot (a couple
+arguing about importing the man's sister from Nigeria to work, unpaid, as
+a live-in maid/nanny/gardener) is inserted for roughly two of the
+episode's seven-and-a-half minutes, functioning as ironic counter-texture
+to Kaira's stated dream of reaching America "to fix this family
+situation" — though its direct connection to the main cast is NOT
+confirmed on-screen and should be treated as ambiguous.
+
+## OPENING HOOK
+The episode opens with zero title card, zero scene-setting narration —
+straight into David's hand holding Kaira's green passport inches above an
+open gas-burner flame on a stone patio table, his mother beside him
+already reacting in alarm. The viewer's first psychological question is
+blunt and visceral: "Is he actually about to burn it?" This works because
+(1) the passport has been the season's central object across four prior
+episodes, so any visible threat to its physical survival is instant,
+context-free stakes — you don't need to know the backstory to understand
+"document + open flame = something irreversible is about to happen"; (2) a
+portable single-burner gas stove set up on an ornate outdoor coffee table
+is a deliberately odd, almost theatrical prop pairing that signals
+"staged confrontation" rather than everyday life, creating dissonance that
+holds attention; (3) it withholds the outcome — the passport is not yet
+burned, so the hook is a literal ticking clock; (4) it compounds within
+its own first ten seconds: David doesn't just threaten, he STATES intent
+aloud ("I must burn the passports"), raising the bar immediately rather
+than letting the visual do all the work.
+
+FIRST 3 SECONDS: David's hand, passport held over the lit burner; mother,
+already alarmed, says "Don't burn the passports." No context, no
+establishing shot — pure object-jeopardy.
+FIRST 5 SECONDS: David answers "I must burn the passports," turning a
+possibility into a stated intention — the hook escalates rather than sits.
+FIRST 10 SECONDS: Mother invokes the relationship ("David, you're my
+son") and physically seizes the document; a rhythmic call-and-response
+begins — "Mother, just give it to me" / "I will never give it to you" —
+repeated twice almost verbatim, functioning as a verbal tug-of-war that
+mirrors the physical one.
+FIRST 15-30 SECONDS: David's final demand ("Mother, for the last time,
+give me the passport... I want to burn it, I must burn it") is met with
+the episode's thesis line — "Two wrongs can never make it right" — which
+in a single breath re-exposes the entire backstory (kidney donation,
+secret travel plan, betrayal) for new viewers while rewarding returning
+ones with confirmation the stakes have not cooled off.
+HOOK TYPE: In-medias-res object-jeopardy cold open (a "will it burn?"
+ticking-clock hook), reinforced by ritualized call-and-response dialogue
+that behaves like a second, verbal version of the physical tug-of-war
+over the same object.
+
+---
+# SCENE 01 — The Passport Over the Flame
+TIME: 00:00–01:37
+LOCATION: Outdoor covered patio/veranda, wicker furniture, a potted palm
+and dark wooden double doors behind — same or very similar setting to
+prior episodes' "family porch" scenes. A portable single-burner gas stove
+sits lit on a round stone coffee table between the two chairs.
+CHARACTERS: David; David's Mother (an older woman in a maroon/red
+patterned traditional dress and matching red head-wrap — NOTE: this is a
+character not previously catalogued in the Ep01-03 story bible, which
+only describes "Mother" as Kaira's mother; this is David's own mother,
+introduced here for the first time as far as this analysis can confirm).
+VISUAL ACTION: Opens with David holding the passport just above the open
+flame; his mother snatches it from him and clutches it to her chest for
+the remainder of the scene — visually confirmed in every subsequent frame
+(00:15, 00:35, 00:55, 01:20), she never lets go of it. David leans forward
+with hands clasped, agitated but seated, never physically forcing it back
+from her.
+DIALOGUE (key lines, transcribed):
+- David: "I must burn the passports."
+- Mother: "David, you're my son."
+- David/Mother (repeated twice): "Mother, just give it to me." / "I will
+  never give it to you."
+- David: "Mother, for the last time, give me the passport... I want to
+  burn it, I must burn it."
+- Mother: "Two wrongs can never make it right. The fact that she did this
+  to you does not mean you should [destroy] her passport. You gave her
+  your kidney to save her life because you wanted to marry her. Now she
+  is travelling to America without telling you." [One line here — "[a]
+  ring on her passport to me has no meaning" — is garbled in the ASR
+  transcript and its exact wording/speaker is uncertain.]
+- David: "Mother, each day I keep this passport... I lose myself, I hate
+  myself, I feel cheated, I feel deceived, I want to move on with my
+  life." [ASR renders part of this as "my seeds I lose myself," almost
+  certainly a mis-transcription.]
+- Mother: "I understand you. I am not supporting her for lying to you,
+  but there is nothing you will gain by [burning] these passports. It is
+  not going to solve this situation... If you don't want this passport
+  reminding you of what she did to you, you have one way out."
+- David: "What's the way out?"
+- Mother: "Give back the passport and the ticket."
+- David: "Over my dead body, I will never do such a thing." [followed by
+  a garbled passage about being "cheated again" if he gives it back —
+  sense is approximate]
+- Mother: "You are my son, I will not mislead you, I am a woman of
+  wisdom. No matter how smart she thinks she has played you... Karma will
+  fight back for you. [If] God decides she will go there and become a big
+  person, fine, but I know God does not sleep. One day... she will
+  understand."
+- David: "Mother, please, I can't do this now. Even if I will, I just
+  have to think about it."
+- Mother: "David, my son, you have never disobeyed me... why are you
+  disobeying me now?"
+- David: "Mother, I will think about it. For now I can't take any
+  decision."
+INFORMATION REVEALED: Explicit on-screen restatement of the core
+backstory (kidney donation, secret America trip, betrayal) — functions as
+a built-in recap for anyone dropping in mid-series. Mother is
+unambiguously on the side of restraint/return, not revenge. David is
+visibly one push away from actually destroying the documents, held back
+only by his mother's physical possession of them.
+INFORMATION WITHHELD: Whether David will ultimately obey his mother; what
+David actually plans to do once he leaves the porch.
+EMOTIONAL BEAT: David's raw, repeated admissions of self-hatred and
+feeling cheated versus his mother's composed, proverb-driven counsel —
+a generational contrast between impulsive wounded pride and patient
+moral authority.
+REALISM BEAT: The staged, almost too-deliberate prop of a portable gas
+burner set up specifically for this confrontation (rather than, say, a
+lighter) reads as theatrical/symbolic rather than naturalistic — it exists
+to make the threat visually legible for a phone screen, not because
+someone would plausibly cook on a coffee table.
+DISCUSSION TRIGGER: "Should David burn it or give it back?" / "Is the
+mother right that revenge solves nothing?"
+RETENTION PURPOSE: Delivers exposition disguised as an already-in-progress
+fight so it never reads as a recap; ends on David's unresolved "I can't
+take any decision," an open loop carried through the rest of the episode.
+TRANSITION: Hard cut — no visual bridge — to a different character, a
+different room, four minutes' worth of story later in-universe (implied
+by dialogue content, not shown).
+
+---
+# SCENE 02 — Kaira's Bedroom Monologue (The Gun)
+TIME: 01:41–02:05
+LOCATION: A bedroom — floral-print bedspread, curtained window, a small
+black handbag sitting on the bed beside her, suggesting she is dressed to
+go out.
+CHARACTERS: Kaira, alone, speaking directly to camera (recurring device
+per the story bible).
+VISUAL ACTION: Kaira sits on the edge of the bed in a red lace cami top
+and green tailored trousers, hair in long braids. She is holding a black
+handgun in both hands, at one point turning it over/inspecting it while
+speaking — this is the first time in the analyzed episodes that a firearm
+appears on-screen.
+DIALOGUE (key lines): "David, since you don't want to give me my
+passport... [I will] never be alive knowing that you stopped me from
+travelling to America to change my life and the life of my family... you
+completely from the face of this earth and that will satisfy me. David,
+you are biting more than you can chew. Tonight, here I come. Tonight I
+will send you to join your great grandfathers, wherever they are. You
+cannot stop me. If you fail to give me this passport tonight, the rest
+will be history."
+INFORMATION REVEALED: Kaira has escalated from wanting her passport back
+to an explicit, stated intention to have David killed that same night if
+he doesn't return it — a direct-to-camera death threat, delivered while
+visibly holding a weapon. This is the episode's biggest content
+escalation and arguably the actual "revenge" the title alludes to, even
+though the title names David.
+INFORMATION WITHHELD: Whether Kaira intends to pull the trigger herself,
+who the gun is for, and whether she knows for certain David is the thief
+(the next scene clarifies she suspects but has not confirmed it).
+EMOTIONAL BEAT: Cold, controlled menace rather than hysteria — the
+monologue is delivered evenly, which reads as more unsettling than a
+shouting-match would.
+REALISM BEAT: None claimed — this is heightened melodrama by design (a
+prop firearm and a to-camera murder-threat monologue), consistent with
+the series' established use of direct address for internal-state
+exposition.
+DISCUSSION TRIGGER: "Is Kaira really going to kill David?" / "Does she
+know it was him?"
+RETENTION PURPOSE: A sudden tonal and stakes jump immediately after a
+comparatively slow moralizing scene — classic escalation-after-a-lull
+pacing to prevent mid-episode drop-off.
+TRANSITION: Hard cut to an exterior gate.
+
+---
+# SCENE 03 — Recruiting the Biker
+TIME: 02:05–02:29
+LOCATION: Outside a compound gate, a black sport motorcycle parked beside
+a stone gatepost.
+CHARACTERS: Kaira; an unnamed female associate in full motorcycle racing
+gear (black/white/red suit, gloves, boots, and a full-face helmet she
+never removes for the remainder of the episode).
+VISUAL ACTION: Kaira approaches the helmeted rider directly.
+DIALOGUE (key lines): Kaira: "Please, I need your service tonight."
+Associate: "Which of my service do you need? Do you need your bike?"
+Kaira: "I want you to carry me on a mission. There is a mission I want to
+execute tonight." Associate: "What kind of mission is that? Before I
+carry you, I have to know what the mission is." Kaira: "You know what?
+Let's go inside so we can sit down and discuss it."
+INFORMATION REVEALED: Kaira has a specific person in mind to execute the
+"mission" with her — someone she trusts enough to ask outright, but who
+still requires persuading. The associate is never named on-screen in this
+episode.
+INFORMATION WITHHELD: What the mission actually is (withheld from the
+associate and, by extension, the viewer, for one more scene-break as a
+deliberate delay tactic).
+REALISM BEAT: The associate keeps her helmet on throughout even once
+indoors and seated on a couch (confirmed across multiple frames,
+03:05–05:00) — an implausible but visually consistent choice that keeps
+this character anonymous/faceless for the entire episode, which may be
+intentional mystery-building for a later reveal or simply a low-budget
+staging choice.
+DISCUSSION TRIGGER: "Who is this masked rider?"
+RETENTION PURPOSE: A classic "wait, what's the plan?" withholding beat —
+sets up the reveal in the very next scene.
+TRANSITION: Hard cut to the interior living room.
+
+---
+# SCENE 04 — "I Want to Delete My Fiancé David Tonight"
+TIME: 02:29–03:16
+LOCATION: A living room — beige sectional sofa, a framed photo on the
+wall, potted plant, dark wood door.
+CHARACTERS: Kaira; the helmeted associate (still masked).
+VISUAL ACTION: Both seated on the sofa; Kaira's black handbag sits open on
+the coffee table between them (implying cash/payment is being discussed
+or shown). Partway through, Kaira produces the handgun again, at one
+point gesturing with it toward the associate while explaining the plan.
+DIALOGUE (key lines): Associate: "It is about my fiancé, David? Are you
+guys having an issue? What is going on?" — followed by an aside about
+having once told Kaira to "stop your tomboy behavior... stop riding bikes
+and start behaving like a proper baby girl," which Kaira cuts off: "Can
+you just go straight to the point? What is this all about?" Kaira: "I
+want to delete my fiancé David tonight." Associate: "What? What did you
+just say?" Kaira: "You heard me clearly. So the mission is simple. You
+carry me on your bike. When I get to his place, before I go inside, I put
+on the face mask. After I put on the face mask I walk in, execute the
+job, come back immediately, climb the bike and we zoom off. Simple. I
+want to do it myself to avoid taking the risk of involving other people
+and getting them caught."
+INFORMATION REVEALED: "Delete" is confirmed as a euphemism for murder;
+the plan is a masked, in-and-out assassination with a getaway by
+motorcycle, to be carried out by Kaira personally (not delegated) with the
+associate only as driver/lookout. A throwaway line reveals the associate
+has a "tomboy" backstory of riding bikes against Kaira's past
+disapproval — mild characterization/backstory for a character who is
+otherwise unnamed and unseen (face never shown).
+INFORMATION WITHHELD: Why Kaira insists on doing the killing herself
+rather than paying a proxy — read as characterization (control,
+personal betrayal) rather than plot gap.
+EMOTIONAL BEAT: The associate's shock ("What? What did you just say?")
+gives the audience a surrogate reaction — validating that this escalation
+is meant to land as shocking, not as something the audience should have
+already expected.
+DISCUSSION TRIGGER: "Would you really kill your fiancé over a stolen
+passport?" — an intentionally extreme provocation designed for comment
+engagement.
+RETENTION PURPOSE: Delivers the episode's headline reveal roughly 40%
+into runtime, positioned to reward viewers who kept watching past the
+slower opening moral debate.
+TRANSITION: Same location, continuous scene, shifts from planning
+mechanics to moral interrogation — treated as new scene beat below given
+the clear tonal turn.
+
+---
+# SCENE 05 — The Friend's Moral Challenge & the Prophet Plan
+TIME: 03:16–04:58
+LOCATION: Same living room, continuous.
+CHARACTERS: Kaira; the helmeted associate.
+VISUAL ACTION: Static two-shot on the sofa for the entire scene; Kaira
+holds the gun in her lap or gestures with it throughout much of the
+exchange.
+DIALOGUE (key lines): Associate: "Wait — if I'm not mistaken, this is the
+same David who gave you one of his kidneys when you were sick? I
+remember, I visited you in the hospital — he was there with you every
+day, from the beginning until the end, until you finally left the
+hospital... [How can things be] falling apart this badly?" Kaira: "It is
+a long story but I will summarize it. Currently my Nigerian passport,
+which contains my already-approved USA visa stamp, is missing. After I
+went to his house I put it in my bag, but when I got home it was no
+longer there. He is the number one suspect." Associate: "Have you asked
+him directly?" Kaira: "No, I cannot ask him directly — because he gave me
+his kidney and I didn't want him to know I was travelling, but now the
+passport containing my visa is missing... I know what I went through
+before that visa was finally approved... I can't bear it." Associate:
+"Wait, so why did you choose to travel to America after he had already
+engaged you and given you his kidney? Why did you decide to pay him back
+evil for good?" Kaira: "Please, I didn't come here to be judged. I know
+you have done things like this in the past... I know you very well, and
+it is because I know you will execute this perfectly that I came here.
+So just name your price — if it is something I can afford, then we
+proceed." Associate: "Wait, have you searched properly? Because if you
+have not searched properly, you should not be thinking about doing this.
+I have an option." Kaira: "What is your option?" Associate: "I know a man
+of God. I don't know whether he is a true man of God, but all I know is
+that he sees visions — he is a prophet, and he prophesies. Let's go to
+his place tomorrow. He will tell you exactly what happened to this
+passport, where it is, and why it is missing." Kaira: "I don't want it to
+look like I am desperate or that I am being stupid. I will follow you
+there tomorrow. What if that pastor says something I don't like? I swear
+to God, this is my final option." Associate: "Tomorrow I will go with
+you, but after that there will be no more options."
+INFORMATION REVEALED: The associate has "done things like this in the
+past" (implying a history as a hired enforcer/hitwoman), yet is the one
+urging restraint and due diligence here — a moral inversion from the
+expected "hired gun eggs her on" dynamic. Kaira has NOT confronted David
+directly and has only circumstantial suspicion he took the passport. A
+concrete next step is set: a prophet visit "tomorrow," explicitly framed
+as a last off-ramp before the murder plan proceeds.
+INFORMATION WITHHELD: What the prophet will actually say; whether the
+associate is stalling to protect David (given her visible respect for his
+kidney-donation loyalty) or genuinely just being pragmatic.
+EMOTIONAL BEAT: Kaira's guilt and self-justification ("I didn't come here
+to be judged") layered over unresolved love/indebtedness toward David —
+she is not written as purely villainous, but as desperate and cornered.
+DISCUSSION TRIGGER: "Is the associate really trying to save David's
+life?" / "Will the prophet expose that David is the actual thief?"
+RETENTION PURPOSE: Converts an immediate 24-hour ticking clock ("tonight")
+into a next-day deadline ("tomorrow, no more options"), which both lowers
+tension enough to let the episode pivot to another subplot and plants an
+explicit appointment for a future episode to pay off.
+TRANSITION: Hard cut — total change of cast, wardrobe, accent, and
+location — to an outdoor garden in what is visually coded as the United
+States.
+Note: with the exception of the opening scenes, none of the previously
+established side characters (Steven, Father/Papa) appear anywhere in this
+episode, and the Ep03 plan to have Steven hide under David's bed
+overnight is not referenced at all — a continuity gap against the story
+bible worth flagging rather than assuming resolved off-screen.
+
+---
+# SCENE 06 — America: The Garden Argument
+TIME: ~05:00–07:17
+LOCATION: An outdoor community garden/rooftop planting bed with a
+backdrop of red-brick multi-story apartment buildings and a metal fire
+escape — clear "New York City" visual coding.
+CHARACTERS: A previously unseen man (muscular, navy polo shirt, dark
+trousers) and a woman referred to as "Angela" (light brown wavy hair,
+taupe tank top, beige trousers) — neither is identified as a character
+from the established Ep01-03 cast; their connection to the main plot is
+NOT confirmed on-screen.
+VISUAL ACTION: The pair walk and stand amid overgrown grass and flowers;
+body language is tense but not shouting — a domestic disagreement register,
+distinctly different in tone, pacing, and accent from the Nigeria-set
+scenes.
+DIALOGUE (key lines): Angela: "Babe, these grasses are becoming too
+much... I told you a few days ago and you said you would call someone to
+come and cut them... up to now they are still like this." Man: "Baby,
+please don't worry yourself over these things, just overlook the grasses
+and flowers for now, there are more important things to think about —
+very soon everything will be taken care of." Angela: "I actually brought
+someone here to do this work, but you wouldn't let him, you sent him
+away... I want to understand why you stopped him." Man: "I already told
+you I am bringing a maid from Nigeria. Taking care of this garden is part
+of the work she will be doing when she arrives — she will trim the
+grasses, cut and arrange the flowers, clear the overgrown parts and keep
+the whole area neat... there is no need to pay someone else to do a job
+she will soon handle herself." Angela: "Are you saying we're just gonna
+leave everything looking like this until she arrives? ... this woman
+won't just be taking care of the garden, she'll also be looking after the
+children, cooking, cleaning, sweeping, and keeping the entire house in
+order — don't you think that's too much for one person?" Man: "Angela,
+please don't interfere in this matter. When she arrives I will explain
+her responsibilities to her and she will do what is required. She is
+coming here to work... she is my sister, my own blood sister, I know what
+she is capable of doing. The opportunity I'm giving her by bringing her to
+America is a very significant one... when she arrives she will do what I
+ask her to do, and she will do it properly — and if I have friends who
+need someone to work for them, I can even arrange additional jobs for
+her; if they pay me, I will send her there to work as well." Angela:
+"Well, I honestly don't think that's right, but I don't know how you
+people do things like this in Nigeria, so I don't want to argue with you
+about it. For me the most important thing is that whoever comes here
+treats the children well and keeps the house in order... Please, let's
+leave this place, and as for these grasses just ignore them."
+INFORMATION REVEALED: An entirely new domestic arrangement — a man
+importing his own sister from Nigeria under a family "opportunity"
+framing that is functionally unpaid, all-purpose domestic labor, which he
+additionally intends to sub-let to friends for extra income. Angela
+voices discomfort but defers rather than intervening.
+INFORMATION WITHHELD: Any explicit link between this couple and the main
+David/Kaira story. It is possible this is meant as thematic foreshadowing
+(what awaits a woman brought to America under a relative's control — a
+potential ironic mirror of Kaira's own stated dream), but this is
+speculation, not something the episode confirms.
+EMOTIONAL BEAT: Angela's uneasy, half-swallowed objection versus the
+man's confident, transactional framing of his own sister's labor.
+REALISM BEAT: This is the episode's most grounded, least melodramatic
+scene — no weapons, no direct address, just a plausible, quietly
+uncomfortable conversation about immigrant family labor arrangements,
+functioning as a tonal palate-cleanser and a possible social-commentary
+insert.
+DISCUSSION TRIGGER: "Is this normal/is this exploitation?" — the kind of
+real-world-adjacent debate likely to generate comment-section arguments
+distinct from the main plot's melodrama.
+RETENTION PURPOSE: A long (~2 minute, roughly 30% of runtime) tonal
+detour that resets pacing before the final beat; also functions as a
+stand-alone hook for viewers who may primarily be watching for this
+"diaspora domestic worker" thread rather than the main Hidden Passport
+plot, if this channel does run recurring side-vignettes.
+TRANSITION: Hard cut back to Nigeria, night-time, David's mother's
+bedroom.
+
+---
+# SCENE 07 — Midnight at Mother's Bedside (Final Beat)
+TIME: 07:17–07:34
+LOCATION: A bedroom at night — dark wood headboard, a lit bedside lamp,
+a rug on the floor.
+CHARACTERS: David; his sleeping mother.
+VISUAL ACTION: Mother is asleep in bed. David, now in a white tank top
+and dark shorts (night clothes, distinct from his earlier formal shirt),
+crouches beside her bed holding the green passport in one hand, directly
+over a round plastic basin whose contents are not clearly visible in the
+frame. He delivers the line with a slight smile/smirk directly to camera.
+DIALOGUE (key lines): "Your passport is gone. You will never have it
+again. I can destroy it now, in peace, without my mother interfering."
+INFORMATION REVEALED: David has physically reclaimed the passport from
+his mother (who was gripping it throughout Scene 01) at some point
+between then and now, off-screen — an unshown but implied action.
+He is now alone with it, at night, with his mother asleep and unable to
+intervene, framing this as the moment he can finally act without the
+restraint she provided in Scene 01.
+INFORMATION WITHHELD: Whether he actually destroys it (the episode ends
+before any destruction is shown); what method he intends to use (the
+basin's contents — possibly water, possibly nothing — are ambiguous in
+the still frame, a different implied method than the gas flame from the
+cold open).
+EMOTIONAL BEAT: A chilling, confident calm — the opposite of his
+agitated, pleading demeanor in Scene 01 — signaling he has crossed from
+asking permission to simply acting.
+DISCUSSION TRIGGER: "Is he really going to destroy it this time?" / "Will
+his mother wake up in time?"
+RETENTION PURPOSE: Classic freeze-on-the-brink cliffhanger ending —
+mirrors the cold open's "will it burn?" hook almost exactly, giving the
+episode a bookended structure, but this time with no one present to stop
+him, raising the stakes for the next episode.
+TRANSITION: Cut to black / episode end.
+
+================================================================================
+RETENTION MAP — EPISODE 05
+================================================================================
+00:00 — Cold open object-jeopardy (passport over flame): instant, context-
+free stakes.
+00:11-01:37 — Escalating verbal tug-of-war + full backstory recap folded
+into an active argument (never feels like exposition-dump).
+01:41 — Hard tonal jump to a to-camera death-threat monologue with a
+visible firearm: biggest single escalation in the episode, placed early
+to prevent a mid-episode lull.
+02:05 — Deliberate withholding beat ("what's the mission?") to bridge into
+the reveal scene.
+02:53 — Headline reveal ("I want to delete my fiancé David tonight"),
+positioned at roughly the 40% runtime mark, rewarding sustained viewing.
+03:16-04:58 — Slower, dialogue-driven moral interrogation scene; tension
+sustained through Kaira's guilt and the associate's unexpected restraint,
+converting a same-night ticking clock into a next-day deadline (release
+valve that also plants a future payoff).
+05:00-07:17 — Full tonal reset via an unrelated, grounded domestic-labor
+argument in America; functions as a long "breather" that also seeds
+ironic thematic resonance.
+07:23 — Final freeze-on-the-brink cliffhanger, bookending the cold open
+and directly escalating stakes (no one is present to stop David this
+time) into the next episode.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 05
+================================================================================
+OPENED, UNRESOLVED BY END OF EPISODE:
+- Will David destroy the passport now that his mother is asleep and
+  unaware he has reclaimed it? (Opened Scene 01, escalated Scene 07 —
+  episode ends mid-threat.)
+- Will Kaira and the associate actually visit the "man of God" tomorrow,
+  and what will he reveal about the passport's location/culprit? (Opened
+  Scene 05.)
+- Will Kaira go through with the assassination plan if the prophet visit
+  doesn't satisfy her? (Opened Scenes 02-05; associate's "no more options"
+  line makes this an explicit next-episode deadline.)
+- Does Kaira ever confront David directly, given she has not yet asked
+  him outright? (Opened Scene 05.)
+- Who is the helmeted associate (never named, face never shown), and
+  what is the nature of the "things like this" she has done in the past?
+  (Opened Scenes 03-05, left fully unresolved.)
+- What (if any) is the connection between the America garden-argument
+  couple and the main cast? Is the imported "sister" thematically or
+  literally tied to Kaira's own arc? (Opened Scene 06, unresolved and
+  possibly unconnected.)
+CLOSED/PARTIALLY ADDRESSED THIS EPISODE:
+- The Ep01-03 loop of "will the family search David's room again /
+  will Steven hide under the bed" is NOT referenced or advanced at all in
+  this episode — effectively left dangling rather than closed. Flagged as
+  a continuity gap against the story bible, not assumed resolved
+  off-screen.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 05
+================================================================================
+- Should David have burned the passport, or was his mother right that
+  "two wrongs can never make it right"?
+- Is Kaira's escalation to a planned killing proportionate to what David
+  did (hiding, not destroying, her documents)?
+- Is the associate secretly trying to protect David given her visible
+  respect for his kidney donation, or is she genuinely just being
+  cautious/pragmatic?
+- Is the America "bringing my sister to work as a maid" arrangement a
+  normal diaspora family practice or exploitative labor, and is the
+  boyfriend's plan to "rent her out" to friends acceptable?
+- Will the prophet reveal the truth (that David is the thief), and if so,
+  what happens to the murder plan?
+
+================================================================================
+CONTINUITY NOTES / CONTRADICTIONS VS. STORY BIBLE
+================================================================================
+- "Mother" in this episode is explicitly DAVID's mother (moral counsel,
+  urging restraint, invoking karma) — a distinct character from the
+  Ep01-03 bible's "Mother," who is described as Kaira's mother
+  ("financially complicit, fronted loan money for the ticket"). Both
+  women appear to exist in the story; this episode does not clarify
+  whether they've been distinguished before, so treat "David's Mother" as
+  a newly surfaced/named-by-role character for the bible going forward.
+- Father ("Papa") and Steven (Kaira's brother) do not appear in this
+  episode at all, and the Ep03 plan (Steven hiding under David's bed
+  overnight to eavesdrop) is never mentioned or advanced — a dropped
+  thread rather than a resolved one.
+- A firearm appears on-screen for the first time in the analyzed
+  episodes (Kaira, Scenes 02, 04-05) — a notable tonal/stakes escalation
+  from the prior "hidden documents" conflict register.
+- The title "David Wants To Revenge" points at David, but the episode's
+  single largest revenge escalation is actually Kaira's — a planned
+  assassination of David. David's own arc this episode is more a
+  continuation/intensification of his existing passport-hiding revenge
+  (moving from concealment to attempted destruction) than a new plan.
+  Worth flagging as a title/content mismatch or intentional misdirection.
+- Runtime (7:34) is markedly longer than a typical short-drama reel and
+  contains a ~2-minute (~30% of runtime) scene with an entirely separate
+  cast, setting, and accent (the America garden argument) with no
+  explicit narrative tie to the main cast — possibly a compilation of
+  otherwise-separate content, or deliberate anthology-style intercutting;
+  flagged rather than resolved.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on two live fuses instead of one: David alone with the
+reclaimed passport at his sleeping mother's bedside, vowing to destroy it
+"now, in peace" — and Kaira, gun in hand, with a firm next-day plan (visit
+the prophet, then no more options) before potentially carrying out an
+assassination attempt on David. A companion episode is expected to either
+show the passport's actual fate, the prophet's revelation, or both
+threads colliding — e.g., Kaira and her associate arriving at David's
+home just as/after he destroys the document, which would hand Kaira
+either confirmation of his guilt or, via the prophet, an alternate
+explanation. The unresolved America subplot and the entirely dropped
+Steven/Father thread from Episode 03 remain open questions for whether
+future episodes tie them back into the main plot or continue to treat
+them as separate strands.

@@ -1,0 +1,67 @@
+WHO DID I MARRY? - CONSISTENCY NOTES & OPEN DECISIONS
+(Claude flags, producer decides. Mark each RESOLVED with the decision.)
+
+=== REVIEW OF SKETCH WORK - 2026-12-07 ===
+
+1. TWO VERSIONS IN THE SKETCH. Lines 1-1546 = V1 (Zarelle/Dareon, "The Marriage We Never Discussed",
+   15 eps, man mostly at fault). Lines 1547+ = V2 (Nadine/Adrian, "Who Did I Marry?", 18 eps, balanced).
+   V2 treated as canon; V1 archived. -> OPEN: confirm.
+
+2. NAMES vs YOUR BRIEF. You asked for "nice but not everyday" names and banned Daniel/Amara type names.
+   "Adrian" is quite an everyday name. "Desmond COLE" is not a Nigerian surname at all.
+   -> OPEN: keep, or ask ChatGPT for replacements for Adrian and Desmond Cole.
+
+3. "NOT CHRISTIAN-BASED" vs a PASTOR as counsellor. The sketch keeps his advice non-religious, but the
+   title still says Pastor. -> OPEN: keep Pastor Gideon, or make him a marriage counsellor/therapist
+   (Dr. Gideon Akinola) so non-Christian viewers feel included.
+
+4. TIMELINE. EP14 says "~3.5 years after marriage", the age table says separation at 31-32 (3-4 yrs),
+   the opening hook says "THREE YEARS EARLIER". Math: Bernice months 4-7, pregnancy ~month 8,
+   birth ~month 17, Micah's 2nd birthday ~month 41 = ~3.4 years. -> Suggest hook text "THREE YEARS EARLIER"
+   stays (round number) or change to "FOUR YEARS EARLIER". OPEN.
+
+5. "GO BACK TO YOUR FATHER'S HOUSE" - Nadine's father is never introduced; only her mother Bernice
+   exists. Either add a line/mention of her father, or change to "your mother's house". OPEN.
+
+6. EP15 LOCKOUT - WHO HAS MICAH? Sketch says Micah "must never be used as leverage" but doesn't say
+   where he is for 3 days. If he's inside with Adrian, Nadine not seeing her son for 3 days IS leverage
+   in the audience's eyes. Need a clear answer (e.g. he's with Adrian + Desmond's wife helps, and Nadine
+   sees him at Simone's on day 2?). OPEN.
+
+7. EP15 "There is no gateman present" - a Lekki estate duplex would normally have a gateman and estate
+   security. Suggest one line: Adrian gave the gateman the day off. OPEN.
+
+8. EP05 is thin - only 3 short scenes, no dialogue in Scene 1, no ending hook, no discussion question.
+   Needs ChatGPT expansion before scripting. Also EP11 has no discussion question.
+
+9. REBUILDING ARC has no episode numbers. The best scene in the whole sketch (reverse glass of water:
+   "Honey, do you want water?") currently sits outside the 18 episodes. -> OPEN: EP19-20, or Season 2.
+
+10. CARRY-OVER FROM THE EIGHTEENTH GOODBYE (your past corrections - confirm they apply here too):
+    a) You previously banned shaky handheld camera -> EP00 opening uses "35mm cinematic handheld".
+    b) You previously banned the word "warm" for skin -> Adrian's prompt has "warm-brown eyes", Micah's
+       note has "warm-brown skin" (I changed Micah to "brown skin" in the character locks).
+    c) You previously wanted everything BRIGHT, multi-angle (3-4 shots per clip), detail inserts,
+       reaction cuts. V2's global lock doesn't say "bright" or "steady camera". OPEN: add?
+
+11. MIXED ETHNICITY (good, but use it): Adeyemi = Yoruba, Okafor = Igbo. Ogbono soup in EP01 is an
+    Igbo dish Adrian loves from Nadine. Could be a nice cultural texture point - or a future conflict
+    (whose traditions for the naming ceremony in EP08?). Just noting.
+
+13. TITLE - 2026-12-07 producer referred to the series as "THE MARRIAGE WE NEVER DISCUSSED" (the V1 title)
+    while working on the trailer. Folder is still named WHO DID I MARRY. -> OPEN: which title is final?
+
+14. TRAILER_IMG01 Nadine character sheet v1 (2026-12-07) DOES NOT MATCH CH-01 LOCK:
+    - skin: medium/caramel brown  -> lock says EXCEPTIONALLY DEEP EBONY-BLACK (the darkest in the cast)
+    - hair: long loose brown-tinted curls -> lock says natural black 4C, low textured bun
+    - eyes: light hazel/green -> lock says dark-brown
+    - body: exaggerated hourglass -> lock says moderately curvaceous, realistic
+    - no left-cheek dimple visible
+    -> RESOLVED 2026-12-07: producer kept this image. CH-01 lock + Grok lock rewritten to match it.
+       Description panel added -> TRAILER_IMG01_Nadine_CharacterSheet_v2_described.png
+    -> NEW SIDE EFFECT: the "very dark wife / light husband" contrast from the sketch is gone. Adrian
+       (light golden-beige) and Nadine (caramel) are now close in tone. Consider making Adrian a bit
+       different (or keep as is) when his sheet is generated.
+
+12. EP13 "FORGOTTEN ANNIVERSARY" comes after Micah's 2nd birthday = their 3rd anniversary. Fine,
+    just keep wardrobe/season consistent with EP12-14 being close together.

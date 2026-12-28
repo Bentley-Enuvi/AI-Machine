@@ -1,0 +1,813 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 09 "THE GALA"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 09, built only for feeding Grok's video
+  generator. The screenplay file (PART09_The_Gala.txt) is the source of truth
+  for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 28. Total runtime: 28 clips x 15s = 7 minutes 00 seconds.
+  This is the film's centerpiece part and runs longer than most others.
+- CONTINUITY NOTE: Scene 3 of this file ("The Room That Wasn't Hers, Again")
+  is the SAME ballroom moment shown as the cold open of Part 01, Scene 1,
+  now shown in full with everything that led up to and past it. Every
+  wardrobe and blocking detail for Teniola, Min-jun, Seo-yeon, Hae-rin, and
+  Chief Adenuga in that scene is deliberately identical to Part 01's clip
+  pack — this is not a wardrobe-repeat violation, it is the same five
+  minutes of screen time being extended, not a new occasion.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor. Once photos
+  arrive, replace every physical description in this file (and re-anchor
+  future parts) the same way Episode 1's photos superseded pre-photo drafts
+  in the companion "EIGHTEENTH GOODBYE" project. Mr. Han appears here for
+  the first time in any clip pack — his description below is the new
+  anchor point for every future part until photos arrive.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: Scene 3's ballroom
+  clips involve four or more named people at once. Positions are fixed
+  using clock-face directions around Teniola and restated every clip; every
+  line is marked "SPEAKING," explicitly ruling out the other characters in
+  frame.
+- CRITICAL RULE 2 — WARDROBE: no repeated outfits for any wealthy character
+  EXCEPT within the deliberate Part 01 overlap noted above. Teniola dresses
+  modestly and plainly by CHOICE for the entirety of this part — she has not
+  yet revealed her identity until the final scene — described each time,
+  never designer, never flashy. Every other wealthy character gets a fully
+  new, fully described outfit for every scene/occasion in this part.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an
+elegant oval face, large dark expressive eyes, natural hair worn in a
+simple, neat low bun. [PLACEHOLDER — supersede on reference photo arrival.]
+For the entirety of this part she wears a plain, unbranded pale-blue cotton
+wrap dress — quiet and deliberately unremarkable next to the glittering
+room, identical to her Part 01 cold-open wardrobe, since this is the same
+night. No jewelry beyond a thin gold chain tucked under the collar.
+Signature physical tell: when humiliated, heat visibly rises up her neck
+into her face, her breathing goes shallow, and her hand tightens around
+whatever she's holding before she can compose herself. VOICE: warm, clear
+Nigerian English, quick and confident in private, noticeably smaller and
+more careful in rooms where she feels unwelcome — until the final scene,
+where it steadies into something new: calm, clear, and entirely her own.
+
+PARK MIN-JUN, 30 — Korean-Nigerian man, born and raised in Lagos, warm
+light-tan skin, straight dark hair kept short and neat, an open, boyish
+face. [PLACEHOLDER.] In his office scene he wears a sharply tailored
+charcoal suit, crisp white shirt, sleeves down, a heavier gold wristwatch
+than in earlier parts. At the gala itself he wears a sharply fitted
+navy-blue suit, no tie — identical to his Part 01 cold-open wardrobe, since
+this is the same night. VOICE: soft Lagos-accented English with a faint
+Korean cadence underneath, warm at first, increasingly clipped and evasive
+as his shame grows.
+
+HAN SEO-YEON, 27 — Korean-Nigerian woman, born and raised in Lagos, warm
+fair skin, sleek straight dark hair worn long and glossy, a bright,
+confident face. [PLACEHOLDER.] At home, preparing, she wears a deep-topaz
+silk gown, sleek and confident. At the gala itself she wears a beaded
+champagne-gold column gown with a slit to the knee, a diamond tennis
+bracelet — identical to her Part 01 cold-open wardrobe, since this is the
+same night. VOICE: bright, quick, warm-sounding Lagos-accented English,
+capable of turning casually cruel without changing its pleasant tone at
+all.
+
+YOON HAE-RIN, 29 — Korean-Nigerian woman, born and raised in Lagos, poised
+posture, sharp cheekbones, straight dark hair in a severe, glossy blunt
+cut. [PLACEHOLDER.] While preparing at home, she wears a floor-length
+pewter-grey liquid-satin gown with a single bare shoulder, sapphire drop
+earrings. At the gala itself she wears a fitted black strapless gown with a
+single statement diamond choker — identical to her Part 01 cold-open
+wardrobe, since this is the same night. VOICE: cool, precise Lagos-accented
+English, every word placed deliberately, never raising in volume even at
+her cruelest.
+
+MR. HAN, late 50s — Korean-Nigerian man, Seo-yeon's father, owner of Han
+Logistics Nigeria, average height, softening build, thinning grey-streaked
+hair combed neatly back, a genial public face that can crack instantly
+under real pressure. [PLACEHOLDER — new character, first appearance in any
+clip pack.] At the gala he wears a black tuxedo with a traditional Korean
+enamel brooch pin at the lapel — a small nod to heritage worn at his most
+important business events. Signature physical tell: his fingers return
+again and again to the same cufflink, straightening it obsessively long
+after it's already straight, whenever he's anxious. VOICE: warm, formal
+Lagos-accented English with a faint Korean inflection on certain vowels,
+hollowing out into flat shock under real pressure.
+
+CHIEF GBADE ADENUGA — Teniola's father, a tall, broad-shouldered Nigerian
+man in his early sixties, close-cropped grey-flecked hair, a neatly trimmed
+grey beard, a commanding presence that quiets rooms before he speaks.
+[PLACEHOLDER.] At the gala he wears a formal black agbada with subtle gold
+embroidery at the collar and cuffs, a matching cap — identical to his Part
+01 cold-open wardrobe, since this is the same night. VOICE: deep,
+resonant, unhurried Nigerian baritone — he does not need to raise it to be
+heard.
+
+MRS. RONKE ADENUGA, late 50s — Teniola's mother, elegant, warm-faced,
+softly greying hair styled in a neat updo. [PLACEHOLDER.] At home, seeing
+Teniola off, she wears a relaxed cream silk dressing robe over a nightgown.
+At the gala itself she wears a deep-gold embroidered lace gown, an
+elaborate matching gele (head wrap) — a new occasion outfit, never worn
+before in any prior part. VOICE: warm, teasing, with real steel underneath
+when she's worried.
+
+RECURRING SETTING — MIN-JUN'S OFFICE, VICTORIA ISLAND: A glass-walled
+corporate office, city skyline visible through the window at golden-hour
+dusk, a clean modern desk, framed certificates on the wall. Visual grade:
+cool blue-toned corporate polish, warming slightly at the window.
+
+RECURRING SETTING — THE HAN FAMILY MANSION FOYER, IKOYI: A marble-floored
+foyer inside a genuinely opulent Ikoyi mansion, a curved staircase, a
+full-length gilt mirror, a household staff member visible folding linens
+in the background. Visual grade: warm interior light, marble reflecting it
+softly.
+
+RECURRING SETTING — A YOON FAMILY TOWNHOUSE VANITY ROOM, IKOYI: An elegant
+private dressing room, a lit vanity mirror ringed with warm bulbs, a
+make-up artist's kit open on the table. Visual grade: warm, intimate
+vanity-light glow against cool evening dark beyond the window.
+
+RECURRING SETTING — TENIOLA'S PRIVATE WING, THE ADENUGA MANSION, IKOYI: A
+quiet, elegant bedroom within the Adenuga mansion, softer and less ornate
+than the rest of the house by Teniola's own choice, a simple full-length
+mirror, muted tones. Visual grade: soft, warm, intimate lamp light.
+
+RECURRING SETTING — THE ADENUGA GALA BALLROOM: The same private grand
+ballroom on Victoria Island established in Part 01 — crystal chandeliers
+overhead, marble floors, round tables dressed in white and gold, a live
+string quartet on a small raised platform, waitstaff in white gloves
+circulating with trays, floor-to-ceiling windows showing the glittering
+Lagos skyline at night. Visual grade: warm gold ballroom light, glossy and
+cinematic — identical grade to Part 01's ballroom scenes, since it is the
+same room on the same night.
+
+AMBIENT SOUND BASELINE: at Min-jun's office, muted city traffic through
+glass, the soft hum of air conditioning; at the Han mansion foyer, distant
+household movement, a grandfather clock ticking; at the Yoon vanity room,
+the soft clink of make-up brushes, muffled evening quiet; in Teniola's
+private wing, quiet, a single lamp's faint electrical hum; at the gala
+ballroom, a live string quartet under low crowd murmur and polite laughter,
+glasses clinking — escalating, at the humiliation's peak, into a
+collective gasp and then total, ringing silence.
+
+================================================================================
+SCENE 1 — "EVERY REASON TO BE THERE" (Clips 1-4 | 0:00-1:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "I won't need five minutes."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool corporate-drama style, golden dusk light through
+floor-to-ceiling glass, handheld camera, shallow depth of field. INTERIOR —
+MIN-JUN'S OFFICE, Victoria Island, late afternoon.
+CAMERA (overall): a wide establishing shot tightening into a two-shot as
+the invitation is dropped on the desk.
+BEAT 1 (0-5s): CAMERA: wide shot. MIN-JUN, Korean-Nigerian man, warm
+light-tan skin, short neat dark hair, wearing a sharply tailored charcoal
+suit, crisp white shirt, sleeves down, a heavy gold wristwatch, sits at his
+desk. His SENIOR DIRECTOR (unnamed), an older Nigerian man in an
+impeccable navy suit, drops a gold-foil-embossed invitation on the desk.
+BEAT 2 (5-10s): SENIOR DIRECTOR (SPEAKING; only the Senior Director speaks
+this line): "Adenuga Global is opening their Lagos expansion tender to
+three firms. If you get five real minutes with anyone from that family
+tonight, this whole division remembers your name for the next decade."
+BEAT 3 (10-15s): CAMERA: close on Min-jun straightening his tie, a flicker
+of real hunger in his face. MIN-JUN (SPEAKING; only Min-jun speaks this
+line): "I won't need five minutes."
+Mood: quiet, confident ambition, dramatically ironic given what he doesn't
+yet know. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "It has never mattered this much before."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm interior style, marble foyer reflecting soft golden light,
+handheld camera, shallow depth of field. INTERIOR — THE HAN FAMILY MANSION
+FOYER, Ikoyi, early evening.
+CAMERA (overall): a two-shot with Mr. Han in the foreground at a mirror,
+Seo-yeon descending stairs behind him.
+BEAT 1 (0-5s): CAMERA: medium shot. MR. HAN, Korean-Nigerian man, late 50s,
+softening build, thinning grey-streaked hair, wearing a black tuxedo with a
+small enamel brooch pin at the lapel, stands before a full-length mirror,
+fingers returning again and again to the same cufflink, straightening it
+obsessively.
+BEAT 2 (5-10s): MR. HAN (SPEAKING; only Mr. Han speaks this line, not
+turning from the mirror): "If Chief Adenuga's people so much as glance
+sideways at our contract renewal tonight, we lose the Apapa route by
+Christmas. You understand what that means for this family."
+BEAT 3 (10-15s): CAMERA: SEO-YEON, descending the staircase behind him,
+Korean-Nigerian woman, warm fair skin, sleek glossy dark hair, wearing a
+deep-topaz silk gown, breezy and unconcerned. SEO-YEON (SPEAKING; only
+Seo-yeon speaks this line): "Daddy, you say this before every Adenuga
+event. It's always fine." MR. HAN (quietly, still adjusting the cufflink,
+more to himself): "It has never mattered this much before."
+Mood: a father's real, physical anxiety dismissed by a daughter who has no
+idea how right he is to be afraid. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "I need this city to remember."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, intimate vanity-light style, evening dark beyond the
+window, handheld camera, shallow depth of field. INTERIOR — A YOON FAMILY
+TOWNHOUSE VANITY ROOM, Ikoyi, evening.
+CAMERA (overall): a slow push-in on Hae-rin's reflection in the mirror.
+BEAT 1 (0-5s): CAMERA: medium shot. HAE-RIN, Korean-Nigerian woman, sharp
+cheekbones, blunt dark hair, seated at a lit vanity mirror, a make-up
+artist (unnamed) finishing her look. A phone lies face-up beside her, a
+gossip-blog headline glowing on the screen: "KANG HEIR PUBLICLY HUMILIATES
+EX-FIANCÉE AT OWN FAMILY GALA."
+BEAT 2 (5-10s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, low,
+controlled, to her own reflection): "Everyone who matters in this city
+will be in that ballroom tonight. I don't need Ji-hoon to want me back. I
+need this city to remember exactly who I still am."
+BEAT 3 (10-15s): CAMERA: Hae-rin stands, smoothing the front of a
+floor-length pewter-grey liquid-satin gown with a single bare shoulder,
+clasping on sapphire drop earrings, studying her own reflection with
+brittle, rebuilding confidence.
+Mood: a woman reconstructing her power one careful piece at a time.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — Three cars, one destination
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime montage style, warm headlight streaks against
+dark Lagos streets, handheld camera, shallow depth of field.
+CAMERA (overall): a kinetic montage of three cars converging toward the
+same point of light on the skyline.
+BEAT 1 (0-5s): EXTERIOR, a black car pulling away from a Victoria Island
+office tower at dusk, Min-jun visible through the rear window, still in his
+charcoal suit.
+BEAT 2 (5-10s): EXTERIOR, a second car pulling away from the Han mansion
+gates, Mr. Han and Seo-yeon visible in the back seat, Mr. Han still
+adjusting his cufflink.
+BEAT 3 (10-15s): EXTERIOR, a third car pulling away from the Yoon
+townhouse, Hae-rin alone in the back seat, her face composed and cold.
+CAMERA: all three converge in a final wide aerial-style shot on the
+glittering Victoria Island skyline, the Adenuga gala ballroom's windows
+blazing gold in the distance.
+Mood: three separate ambitions converging on one room, none of them aware
+of what's actually waiting there. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "ALONE" (Clips 5-8 | 1:00-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "One more night, Mummy."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, intimate style, warm lamp light, handheld camera, shallow
+depth of field. INTERIOR — TENIOLA'S PRIVATE WING, THE ADENUGA MANSION,
+Ikoyi, evening.
+CAMERA (overall): a quiet two-shot at a mirror, mother and daughter.
+BEAT 1 (0-5s): CAMERA: medium shot. TENIOLA, Nigerian woman, natural hair
+in a simple low bun, stands before a mirror tying the sash of a plain,
+unbranded pale-blue cotton wrap dress. MRS. RONKE ADENUGA appears in the
+doorway behind her, wearing a deep-gold embroidered lace gown, already
+glittering, a household staff member finishing pins in her gele just out of
+frame.
+BEAT 2 (5-10s): RONKE (SPEAKING; only Ronke speaks this line, gently,
+taking in her daughter's plain dress with a small, sad smile): "You could
+wear one of your own gowns tonight, Teniola. It's your father's company.
+Nobody would blink."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks this line, a small,
+tired smile): "One more night, Mummy. That's all I'm asking for."
+Mood: a quiet, private request for one last night of anonymity. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "Where is your husband tonight?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, intimate style, warm lamp light, handheld camera, shallow
+depth of field. INTERIOR — TENIOLA'S PRIVATE WING, continuous scene.
+CAMERA (overall): a close two-shot, then an insert on a phone screen.
+BEAT 1 (0-5s): RONKE (SPEAKING; only Ronke speaks this line, a beat,
+quieter, real worry underneath): "Where is your husband tonight?"
+BEAT 2 (5-10s): CAMERA: close insert on Teniola's phone screen — a text
+message from "JI-HOON": "Board crisis in Abuja, delayed until at least 10.
+I'm sorry. I'll get there." No voice is heard; this is a silent text
+message only, read on-screen.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks this line, checking
+the phone, then looking up): "Delayed. He'll come when he can."
+Mood: quiet disappointment absorbed and set aside without complaint.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "I've been going alone my whole life."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, intimate style, warm lamp light, handheld camera, shallow
+depth of field. INTERIOR — TENIOLA'S PRIVATE WING, continuous scene.
+CAMERA (overall): a slow push-in on Teniola's face as she steadies herself.
+BEAT 1 (0-5s): RONKE (SPEAKING; only Ronke speaks this line, studying her
+daughter's face): "And you're going alone."
+BEAT 2 (5-10s): CAMERA: close on Teniola, a breath, visibly steadying
+herself. TENIOLA (SPEAKING; only Teniola speaks this line): "I've been
+going alone my whole life, Mummy. Tonight's not so different."
+BEAT 3 (10-15s): CAMERA: she kisses her mother's cheek and walks out of
+frame toward the door, Ronke watching her go, her own face conflicted
+between pride and worry.
+Mood: quiet resolve masking real loneliness. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — Arrival, unnoticed
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime style, a grand portico blazing with flashbulbs,
+warm gold ballroom light beyond the doors, handheld camera, shallow depth
+of field. EXTERIOR then INTERIOR — THE ADENUGA GALA, Victoria Island,
+night.
+CAMERA (overall): a wide establishing shot of the grand red-carpet
+entrance, then a smaller, quieter shot of a side entrance.
+BEAT 1 (0-5s): CAMERA: wide shot, a red carpet beneath a grand portico,
+flashbulbs popping for arriving ministers, industrialists, and Nollywood
+guests in couture.
+BEAT 2 (5-10s): CAMERA: cut to a side entrance used by staff and lesser
+guests. TENIOLA, plain pale-blue cotton wrap dress, natural hair in a low
+bun, steps out of an ordinary hired car — not a family vehicle — and slips
+inside, unnoticed and unannounced.
+BEAT 3 (10-15s): CAMERA: wide interior shot, the ballroom already in full
+glittering swing, crystal chandeliers, a live string quartet, hundreds of
+guests. Teniola moves through the edges of the crowd alone, a plain blue
+dress among a sea of couture, invisible to a room that already, secretly,
+belongs to her.
+Mood: quiet dramatic irony — the most powerful woman in the room, entirely
+unseen. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE ROOM THAT WASN'T HERS, AGAIN" (Clips 9-20 | 2:00-5:00)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): Teniola stands at the
+center of a loose, growing circle, facing camera. Using clock positions
+around her, IDENTICAL to Part 01's blocking since this is the same moment:
+MIN-JUN stands at her 9 o'clock, slightly behind her shoulder. SEO-YEON
+stands at her 11 o'clock, front-left. HAE-RIN stands at her 1 o'clock,
+front-right. MR. HAN stands further back at her 7 o'clock, at the crowd's
+edge. This fixed arrangement must be restated every clip so the correct
+face is never assigned the wrong line.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "What are you doing here?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, a live
+string quartet visible in the background, handheld camera, shallow depth
+of field. INTERIOR — THE ADENUGA GALA BALLROOM, Victoria Island, night.
+CAMERA (overall): Seo-yeon crossing the room quickly, pulling Min-jun along
+by the sleeve, arriving at Teniola's side.
+BEAT 1 (0-5s): CAMERA: wide shot. SEO-YEON, at 11 o'clock, beaded
+champagne-gold column gown, spots TENIOLA, center, plain pale-blue cotton
+wrap dress, at the crowd's edge, and crosses quickly, grabbing MIN-JUN's
+sleeve; he follows, uneasy, taking his position at her 9 o'clock, navy-blue
+suit, no tie.
+BEAT 2 (5-10s): SEO-YEON (11 o'clock) — SPEAKING; only Seo-yeon speaks this
+line, low and urgent, glancing around to see who's watching: "Teni. What
+are you doing here? This is an invitation-only Adenuga Global event — my
+father's entire year depends on the people in this room. How did you even
+get in?"
+BEAT 3 (10-15s): TENIOLA (center) — SPEAKING; only Teniola speaks this
+line, carefully: "I was invited." CAMERA: reaction shot, Seo-yeon's face
+flickering with disbelief.
+Mood: a friend's private anxiety about to curdle, in front of a growing
+audience, into public cruelty. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Half the room is watching us."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Hae-rin not yet arrived, Teniola center, Mr. Han at 7
+o'clock at the crowd's edge.
+CAMERA (overall): a widening shot as a small crowd begins to gather.
+BEAT 1 (0-5s): SEO-YEON (11 o'clock) — SPEAKING; only Seo-yeon speaks this
+line, a short, disbelieving laugh, already performing for the small circle
+forming around them: "Invited. By whom? Teni, sweetheart, this isn't one
+of our boutique afternoons. Half the room is watching us right now."
+BEAT 2 (5-10s): CAMERA: wide shot, a small crowd gathering — three or four
+wealthy women, business associates, colleagues — drawn by Seo-yeon's raised
+voice.
+BEAT 3 (10-15s): CAMERA: MIN-JUN, at 9 o'clock, glances anxiously across
+the room toward his Senior Director (unnamed, background), visibly
+calculating the cost of being seen next to Teniola.
+Mood: a crowd assembling itself around someone else's discomfort, the way
+crowds always do. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Don't make this worse."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): tight cuts between Min-jun and Teniola, holding on her
+hand for the final beat.
+BEAT 1 (0-5s): MIN-JUN (9 o'clock) — SPEAKING; only Min-jun speaks this
+line, not looking directly at Teniola, voice low and urgent: "Teni. Please.
+Don't make this worse."
+BEAT 2 (5-10s): TENIOLA (center) — SPEAKING; only Teniola speaks, her voice
+quiet and costing her visible effort to keep steady: "Worse for whom?"
+BEAT 3 (10-15s): CAMERA: tight insert shot on Teniola's hand at her side,
+fingers tightening slowly around the stem of a champagne glass.
+Mood: the same private crack from the cold open, now with a larger crowd
+already watching it happen. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — Hae-rin arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera with a slow predatory drift toward Hae-rin, shallow depth of field.
+INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING (fixed,
+restate): Min-jun at 9 o'clock, Seo-yeon at 11 o'clock, Hae-rin arriving to
+take her position at 1 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): a slow, unhurried push-in on Hae-rin crossing the room
+toward the circle.
+BEAT 1 (0-5s): CAMERA: wide shot. HAE-RIN, fitted black strapless gown,
+statement diamond choker, crosses the ballroom floor from across the room,
+drawn by the shape of the gathering crowd like a woman recognizing an
+opportunity, arriving to take her position at Teniola's 1 o'clock.
+BEAT 2 (5-10s): CAMERA: medium shot, Hae-rin looking Teniola up and down
+slowly enough that it's its own insult.
+BEAT 3 (10-15s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line, unhurried: "You seriously expect us to believe you belong here?"
+Mood: a predator arriving late to a scene she didn't start but intends to
+finish. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "I didn't realize she'd been invited."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): a ripple of laughter across the crowd, then a cut to
+Seo-yeon distancing herself.
+BEAT 1 (0-5s): CAMERA: reaction cut — a ripple of laughter from two or
+three unnamed wealthy women visible at the edge of frame; one lifts a
+phone, angling it as if checking a message.
+BEAT 2 (5-10s): SEO-YEON (11 o'clock) — SPEAKING; only Seo-yeon speaks this
+line, to the small crowd, an apologetic, performative laugh: "I'm so sorry,
+everyone — she's a friend of mine, from — well, from before, I suppose. I
+didn't realize she'd been invited."
+BEAT 3 (10-15s): CAMERA: close on Seo-yeon taking half a step back from
+Teniola, physically distancing herself from the spectacle she helped
+start.
+Mood: cowardice dressed up as an apology. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "Never built for you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): a push-in on Hae-rin delivering the scene's sharpest line
+so far, then a reaction cut to the crowd.
+BEAT 1 (0-5s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line, cool and precise, every word deliberate: "You have a habit of walking
+into rooms that were never built for you."
+BEAT 2 (5-10s): CAMERA: reaction cut — open laughter now, louder, less
+discreet, from the surrounding unnamed guests; a woman's phone visibly
+raised, filming.
+BEAT 3 (10-15s): CAMERA: holds on Teniola's face: heat fully risen into her
+cheeks, eyes beginning to burn, breathing visibly shallow.
+Mood: cruelty that has stopped pretending to be subtle. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "Probably here for the canapés."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): a new voice from deeper in the crowd, then a return to
+Teniola's held silence.
+BEAT 1 (0-5s): CAMERA: medium shot, a YOUNG ASSOCIATE (unnamed, positioned
+at 3 o'clock, deeper in the crowd) leans toward another guest, smirking.
+YOUNG ASSOCIATE (SPEAKING; only the Young Associate speaks this line),
+murmuring, just loud enough to carry: "Someone should tell security. She's
+probably here for the canapés."
+BEAT 2 (5-10s): CAMERA: more laughter spreading through the crowd. Close on
+Teniola, her whole body rigid with the effort of not shaking apart in
+front of the room.
+BEAT 3 (10-15s): CAMERA: her mouth opens slightly, as if to answer — and
+nothing comes.
+Mood: cruelty spreading outward from its original source until the whole
+room is complicit. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "It's not an insult, sweetheart."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light dimming
+slightly at the edges of frame for emotional weight, handheld camera
+holding very still, shallow depth of field. INTERIOR — THE ADENUGA GALA
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Min-jun at 9
+o'clock, Seo-yeon at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr.
+Han at 7 o'clock.
+CAMERA (overall): a single sustained close-up on Teniola's face, no cuts.
+BEAT 1 (0-5s): CAMERA: tight close-up on Teniola. Her eyes dart once toward
+Min-jun, who looks away immediately.
+BEAT 2 (5-10s): CAMERA: holding. Her hand shakes, barely, around the glass.
+A single tear threatens at her lower lash line but does not fall.
+BEAT 3 (10-15s): HAE-RIN (1 o'clock, off-camera during this beat, voice
+only over the held shot of Teniola) — SPEAKING; only Hae-rin speaks this
+line: "It's not an insult, sweetheart. It's just a fact."
+Mood: the same suffocating, wordless humiliation from the film's opening
+image, now with the crowd twice as large. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Mr. Han watches, unaware
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr. Han at 7 o'clock,
+at the crowd's outer edge.
+CAMERA (overall): a slow push from the ballroom's edge toward the circle,
+finding Mr. Han among the onlookers.
+BEAT 1 (0-5s): CAMERA: medium shot, MR. HAN, black tuxedo, enamel brooch
+pin, drawn by his daughter's raised voice, arriving at the crowd's outer
+edge, still absently adjusting the same cufflink.
+BEAT 2 (5-10s): CAMERA: he watches the circle, uncomprehending, mildly
+embarrassed on his daughter's behalf, with no idea of the danger the room
+is about to reveal to his own family's fortunes.
+BEAT 3 (10-15s): CAMERA: reaction cut back to the circle — the laughter
+crests, loud now, several phones raised and filming openly.
+Mood: dramatic irony — a man worried about the wrong catastrophe, standing
+five feet from the real one. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — The silence before
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera holding still, shallow depth of field. INTERIOR — THE ADENUGA GALA
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Min-jun at 9
+o'clock, Seo-yeon at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr.
+Han at 7 o'clock.
+CAMERA (overall): a wide shot holding the full tableau in complete
+stillness for one beat before the line that changes everything.
+BEAT 1 (0-5s): CAMERA: wide shot, the entire circle frozen around Teniola,
+laughter dying down into an expectant hush.
+BEAT 2 (5-10s): CAMERA: close on Teniola's face, still fighting to compose
+herself, eyes glassy.
+BEAT 3 (10-15s): CAMERA: holds, silent except for the faint string quartet
+still playing underneath.
+Mood: the exact held breath before a room's cruelty collapses. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Who exactly is telling my daughter—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon
+at 11 o'clock, Hae-rin at 1 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): holds on Teniola through the silence, then a sudden sharp
+reframe toward off-screen space as a booming voice cuts through the room.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Teniola, still fighting to
+compose her face.
+BEAT 2 (5-10s): CHIEF ADENUGA (male V.O., audio-only — not yet visible on
+screen), a deep, resonant, unhurried Nigerian baritone, loud enough to cut
+through the entire ballroom: CHIEF ADENUGA: "Who exactly is telling my
+daughter where she belongs?" IMPORTANT: Teniola's mouth stays completely
+closed and does not move at all while this V.O. line plays — only her eyes
+widen slightly in recognition.
+BEAT 3 (10-15s): CAMERA: whip-pan across the circle — the live string
+quartet visibly stops mid-phrase, instruments lowering; Hae-rin's composed
+smile visibly freezes; Seo-yeon's champagne glass tilts, forgotten, in her
+hand; Min-jun's face drains of color entirely.
+Mood: the exact moment a room's cruelty collapses into silence. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The room turns
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera doing a slow, sweeping drift across the frozen ballroom, shallow
+depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene.
+BLOCKING (fixed, restate): Min-jun at 9 o'clock, Seo-yeon at 11 o'clock,
+Hae-rin at 1 o'clock, Teniola center, Mr. Han at 7 o'clock.
+CAMERA (overall): a slow, wide, sweeping shot across dozens of frozen
+faces, all turned in the same direction.
+BEAT 1 (0-5s): CAMERA: wide shot, every head in the ballroom turned toward
+the same off-screen point, utterly still, the string quartet's instruments
+lowered mid-note.
+BEAT 2 (5-10s): CAMERA: slow push toward Mr. Han's face at 7 o'clock, his
+earlier mild embarrassment replaced by dawning, frozen alarm as he begins
+to understand what he's about to hear.
+BEAT 3 (10-15s): CAMERA: the crowd at 12 o'clock begins to part, a tall
+figure in black and gold approaching, still off-screen at the frame's
+edge.
+Mood: a single sentence reversing an entire room's power in real time.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE NAME SHE NEVER SAID" (Clips 21-28 | 5:00-7:00)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA stands center.
+CHIEF ADENUGA arrives at her 12 o'clock, then settles beside her,
+protective hand at her shoulder. MRS. ADENUGA arrives a step behind him,
+taking Teniola's other side. HAE-RIN remains at 1 o'clock, SEO-YEON at 11
+o'clock, MIN-JUN at 9 o'clock, MR. HAN at 7 o'clock — all unmoved from
+their earlier positions, now frozen in place.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — The crowd parts
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera tracking a slow, powerful walk across the ballroom floor, shallow
+depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene.
+CAMERA (overall): a tracking shot following Chief Adenuga's approach,
+ending on him reaching Teniola.
+BEAT 1 (0-5s): CAMERA: wide shot. CHIEF GBADE ADENUGA, tall, broad-
+shouldered, close-cropped grey-flecked hair, neatly trimmed grey beard,
+wearing a formal black agbada with subtle gold embroidery at the collar and
+cuffs and a matching cap, crosses the ballroom floor as the crowd parts
+like water ahead of him.
+BEAT 2 (5-10s): CAMERA: MRS. RONKE ADENUGA follows a step behind, deep-gold
+embroidered lace gown, elaborate matching gele, her face tight with fury on
+her daughter's behalf.
+BEAT 3 (10-15s): CAMERA: Chief Adenuga arrives directly beside Teniola,
+center, one broad hand settling protectively at her shoulder. Close on both
+their faces side by side — the set of the jaw, the steadiness of the eyes,
+suddenly, unmistakably alike.
+Mood: an entrance that reorders the entire room's understanding before a
+single further word is spoken. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "I expect an answer."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Teniola center, Chief Adenuga
+at 12 o'clock beside her, Ronke at her other side, Hae-rin at 1 o'clock,
+Seo-yeon at 11 o'clock, Min-jun at 9 o'clock, Mr. Han at 7 o'clock.
+CAMERA (overall): a slow scan across the frozen circle of guilty faces.
+BEAT 1 (0-5s): CHIEF ADENUGA (12 o'clock) — SPEAKING; only Chief Adenuga
+speaks this line, his voice dropping but no less commanding for it,
+scanning the circle: "I asked a question. I expect an answer."
+BEAT 2 (5-10s): CAMERA: nobody speaks. Close on HAE-RIN (1 o'clock), her
+composure fully collapsed into open alarm.
+BEAT 3 (10-15s): CAMERA: close on SEO-YEON (11 o'clock), her mouth opening
+and closing without sound.
+Mood: total, paralyzed silence in the face of real power finally revealed.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "My name is Teniola Adenuga."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, a slow, steady push-in on Teniola as she turns to face the room,
+shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous
+scene. BLOCKING (fixed, restate): Teniola center, Chief Adenuga at 12
+o'clock, Ronke beside her, Hae-rin at 1 o'clock, Seo-yeon at 11 o'clock,
+Min-jun at 9 o'clock, Mr. Han at 7 o'clock.
+CAMERA (overall): a single unbroken push-in on Teniola's face and posture
+as she claims the room.
+BEAT 1 (0-5s): CAMERA: Teniola turns to face the room fully, her voice
+shaking at first.
+BEAT 2 (5-10s): TENIOLA (center) — SPEAKING; only Teniola speaks this line,
+steadying with every word: "My name is Teniola Adenuga. Chief Gbade Adenuga
+is my father."
+BEAT 3 (10-15s): TENIOLA (center) — SPEAKING; only Teniola continues:
+"Adenuga Global Holdings — the company whose Lagos expansion half of you
+flew here tonight hoping to be part of — is my family's company."
+Mood: six years of silence ending in one steady, unhurried sentence.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The glass shatters
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Teniola center, Chief Adenuga
+at 12 o'clock, Ronke beside her, Hae-rin at 1 o'clock, Seo-yeon at 11
+o'clock, Min-jun at 9 o'clock, Mr. Han at 7 o'clock.
+CAMERA (overall): a wide shot capturing the crowd's collective physical
+reaction.
+BEAT 1 (0-5s): CAMERA: wide shot. Somewhere in the crowd, a single
+champagne glass slips from an unnamed guest's hand and shatters on the
+marble floor; nobody moves to clean it up.
+BEAT 2 (5-10s): CAMERA: HAE-RIN (1 o'clock) takes an actual step backward,
+as if the ground has tilted under her.
+BEAT 3 (10-15s): CAMERA: SEO-YEON (11 o'clock), face drained entirely of
+color, eyes darting frantically toward MR. HAN (7 o'clock), who looks like
+a man watching his own company's obituary being read aloud.
+Mood: a silence louder than any of the laughter that preceded it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — Min-jun's collapse
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, a slow, unbroken push-in on Min-jun's face, shallow depth of field.
+INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING (fixed,
+restate): Teniola center, Min-jun at 9 o'clock.
+CAMERA (overall): a sustained close-up on Min-jun's unraveling composure.
+BEAT 1 (0-5s): CAMERA: close-up. MIN-JUN, at 9 o'clock, navy-blue suit, no
+tie, stands frozen, his mouth slightly open, years of certainty visibly
+collapsing behind his eyes in real time.
+BEAT 2 (5-10s): CAMERA: holds, unmoving, as his eyes fill and his jaw
+trembles, fighting not to break down in front of the room.
+BEAT 3 (10-15s): CAMERA: continues holding as Teniola's voice reaches him
+from off-screen (center, not yet cut to), one final line still to come.
+Mood: the specific horror of understanding, all at once, the size of what
+you've thrown away. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "I'd like to tell you myself."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, a slow, steady close-up on Teniola, shallow depth of field.
+INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING (fixed,
+restate): Teniola center, Min-jun at 9 o'clock, Chief Adenuga at 12
+o'clock, Ronke beside her.
+CAMERA (overall): a single sustained close-up on Teniola delivering the
+scene's emotional center.
+BEAT 1 (0-5s): TENIOLA (center) — SPEAKING; only Teniola speaks this line,
+quieter now, her voice finally breaking on the last words: "I have spent
+six years watching people decide, all on their own, exactly how much I was
+worth."
+BEAT 2 (5-10s): TENIOLA (center) — SPEAKING; only Teniola continues,
+steadying again: "Tonight, for the first time, I'd like to tell you
+myself."
+BEAT 3 (10-15s): CAMERA: she turns and looks, for one long beat, directly
+toward Min-jun (9 o'clock) — not with cruelty, but with visible grief for
+who she used to believe he was. He cannot hold her gaze and looks away
+first.
+Mood: quiet devastation delivered without raising her voice once.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "The rest of your own party."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): Teniola center, Chief Adenuga
+at 12 o'clock, Ronke beside her.
+CAMERA (overall): a warm, protective two-shot as her family closes ranks
+around her.
+BEAT 1 (0-5s): CAMERA: Chief Adenuga's arm tightens around his daughter's
+shoulders.
+BEAT 2 (5-10s): CAMERA: Ronke reaches Teniola's other side, taking her
+hand. RONKE (SPEAKING; only Ronke speaks this line, soft, only for
+Teniola, though the whole silent room can hear it): "Come. Let's get you
+ready for the rest of your own party."
+BEAT 3 (10-15s): CAMERA: the three of them turn together, walking Teniola
+gently from the center of the room, the crowd still frozen and silent
+around them.
+Mood: quiet family protection closing around a wound the room just
+inflicted. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — The last time
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light softening
+into a slow fade, handheld camera pulling back into a wide, receding shot,
+shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous
+scene, moving toward a side corridor.
+CAMERA (overall): a slow pull-back following the three of them out of the
+ballroom, ending on a hard cut to black.
+BEAT 1 (0-5s): CAMERA: wide shot, Teniola, still in her plain pale-blue
+cotton wrap dress, walking between her parents toward a side door, the
+frozen ballroom crowd receding behind her.
+BEAT 2 (5-10s): CAMERA: a last, lingering shot on the wrap dress itself as
+the door begins to close — the final time this specific plain dress will
+ever be seen on her in this story.
+BEAT 3 (10-15s): CAMERA: hard cut to total black — no fade, an abrupt cut.
+Mood: the quiet close of one identity and the threshold of another.
+Duration: 15 seconds.
+
+================================================================================
+END OF PART 09 GROK CLIP PACK — 28 CLIPS, 7:00 TOTAL RUNTIME
+================================================================================

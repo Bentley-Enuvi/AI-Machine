@@ -1,0 +1,159 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — THUMBNAIL DESIGN
+AI IMAGE-GENERATION PROMPTS (for Grok Imagine or any AI image tool)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+Two full thumbnail concepts are written below, each as a single, self-contained,
+copy-paste-ready prompt. Both are built around the same proven social-media-
+thumbnail formula: one dominant emotional face, a short punchy text callout,
+high contrast, and a visible "curiosity gap" — the viewer sees enough to want
+the answer, not enough to have it. Both also introduce, in supporting
+positions, the three other women (Fiona, Clarissa, Precious) who become the
+focus of their own episodes later in the season — so the thumbnail sells the
+whole ensemble, not just Bella's story, without giving any of their stories
+away.
+
+Generate Concept A first — it's the stronger, more universally "clickable"
+option (single dominant face + a shocking number, the single most-proven
+thumbnail formula on this kind of content). Use Concept B as an A/B test
+alternate, or for a later episode/compilation thumbnail once all four
+women's stories are live.
+
+Both prompts reuse the exact character canon already locked in across the
+Grok clip packs — same skin tones, builds, wardrobe, and wealth-aesthetic
+setting — so the thumbnail matches the actual video content instead of
+looking like a mismatched stock photo.
+
+================================================================================
+CONCEPT A — "THE NUMBER" (recommended primary thumbnail)
+================================================================================
+COMPOSITION: A vertical/square-friendly social thumbnail (works for both
+9:16 and 1:1 crops). Bella Cole's face and upper body dominate the right
+two-thirds of the frame, shot close and slightly low-angle so she looms
+large. A massive, bold, cracked-glass-style "18" numeral sits on the left
+third of the frame behind/beside her, treated as its own graphic element,
+not just text. Three small circular photo insets are stacked vertically
+down the far-left edge, each showing one of the other three women's faces
+mid-emotion, each with a thin bright gold ring border (like "up next"
+avatars) — these tease Fiona, Clarissa, and Precious without revealing
+their stories.
+
+PROMPT:
+Bright, high-key, ultra-crisp punchy social-media thumbnail image,
+Netflix-poster quality, bold saturated color with clean whites and one
+sharp accent color (electric yellow), clean bright key light with a crisp
+rim light, sharp focus, shallow depth of field with the background softly
+blurred — never warm, amber, dim or grainy. FOREGROUND, dominating the
+right two-thirds of frame: BELLA COLE, a 34-year-old Nigerian woman, fuller
+hourglass build, very light fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose and slightly wind-blown, wearing a fitted cream blouse — her
+expression is raw, wide-eyed shock verging on tears, mouth slightly open,
+one hand pressed to her own chest, her face brightly and evenly lit. She
+is shot close, cropped just below the shoulders, looking almost directly at
+camera. BACKGROUND LEFT THIRD: a huge, bold, distressed/cracked-texture
+numeral "18" rendered in glowing white with an electric-yellow edge,
+partially overlapping the edge of Bella's shoulder,
+treated like its own dramatic graphic object, not flat text. FAR LEFT
+EDGE, stacked vertically: three small circular photo insets, each with a
+thin bright gold ring border, each showing one woman's face in a distinct
+strong emotion, cropped tight to just the face —
+INSET 1 (top): FIONA BELLO, a Nigerian woman, tall statuesque build, very
+deep dark ebony skin (the only dark-skinned woman of the four), sculpted
+cheekbones, weird try-hard makeup — foundation four shades too light and
+visibly ashy-grey against her dark neck, chalky white powder under her
+eyes, brows drawn too thick and high, glitter-blue eyeshadow, pale pink
+lipstick overlined in dark brown — a cheap long straight honey-blonde wig
+with a visible lace edge — expression: ashamed, eyes wet, turning her face
+away from the camera while pulling the wig's hair over her cheek.
+INSET 2 (middle): CLARISSA ETIM, a Nigerian woman, soft curvy build, light
+fair-honey skin, deep dimples, box braids — expression: quiet, unsettled
+dread, palm pressed flat against her chest, eyes slightly unfocused as if
+hearing something no one else can.
+INSET 3 (bottom): PRECIOUS BALOGUN, a 39-year-old Nigerian woman,
+statuesque full-figured build, smooth caramel skin, long wavy burgundy lace
+wig, full glam makeup, gold bangles — expression: a sharp,
+unbothered smirk, one eyebrow raised, radiating "try me" energy —
+deliberately the odd one out in tone against the other two insets.
+BOLD ON-SCREEN TEXT, large sans-serif condensed font, white with a thin
+black outline and a subtle drop shadow, positioned across the lower third
+without covering any face: "18 RELATIONSHIPS. ZERO ANSWERS." A second,
+smaller line beneath it in bright yellow: "SHE'S NOT THE ONLY ONE."
+Mood: urgent, emotionally raw, unmistakably a real-people human drama
+rather than a glossy ad — designed to stop a thumb mid-scroll.
+
+================================================================================
+CONCEPT B — "FOUR WOMEN, ONE NIGHT" (ensemble alternate / A-B test)
+================================================================================
+COMPOSITION: A wide, cinematic ensemble shot of the four women sitting on
+the floor (the teak decking) of the brightly lit Victoria Island rooftop (the actual pivotal scene where all
+four women meet), night, crisp white floodlight, skyline behind.
+All four women in one frame, Bella closest to camera and largest in the
+frame (rule-of-thirds, slightly left of center), the other three arranged
+behind/beside her at slightly smaller scale, each lit so their individual
+expression is still clearly readable even at thumbnail size.
+
+PROMPT:
+Cinematic night photography style, BRIGHT and crisp — the rooftop flooded
+with white LED floodlight, a frameless glass railing lit from below, the
+glittering Lagos skyline and the lit Lekki-Ikoyi Link Bridge behind, social-
+thumbnail color grading (punched contrast and vivid saturation, clean
+whites, not warm, not cartoonish).
+FOUR WOMEN sitting close together on the floor of the rooftop — on the
+teak decking, backs against low planters, shoes kicked off — at night:
+BELLA COLE (closest to camera, largest in frame, slightly left of center)
+— 34-year-old Nigerian woman, fuller hourglass build, very light fair skin
+(the lightest of the four), hazel-green eyes, long dark wavy wind-blown
+hair, oversized cream knit cardigan over a white camisole, dark jeans —
+expression: exhausted, hollow-eyed, staring just past camera, the specific
+look of someone who has stopped fighting for one night. FIONA BELLO
+(behind Bella's left shoulder) — tall statuesque build, very deep dark
+ebony skin (the only dark-skinned woman), weird try-hard makeup:
+foundation four shades too light and ashy-grey against her dark neck,
+chalky powder under her eyes, glitter-blue eyeshadow, overlined pale pink
+lips; cheap long straight honey-blonde wig; tight mustard-yellow midi dress
+with a clashing red belt — expression: turning her face away from the
+light, pulling her hair over her cheek. CLARISSA ETIM (behind Bella's
+right shoulder) — soft curvy build, light fair-honey skin, deep dimples,
+box braids over one shoulder, lilac satin blouse — expression: crying
+quietly, palm pressed to her chest. PRECIOUS BALOGUN (slightly apart from
+the other three, at the edge of frame) — 39-year-old Nigerian woman,
+statuesque full-figured build, smooth caramel skin, long wavy burgundy
+wig, full glam makeup, visibly overdressed (emerald sequined gown, gold
+stilettos kicked off beside her, sunglasses on her head at night)
+— expression: a defensive, arms-crossed half-smile that doesn't reach her
+eyes. BOLD ON-SCREEN TEXT, large
+condensed sans-serif, white with black outline, positioned across the top
+third clear of all faces: "FOUR WOMEN. ONE IMPOSSIBLE NIGHT." Smaller
+text beneath, bright yellow, positioned in the lower third clear of all
+faces: "ONE OF THEM ISN'T TELLING THE TRUTH — EVEN TO HERSELF."
+Mood: intimate, ominous, an unlikely-alliance ensemble reveal — designed
+to make a scrolling viewer wonder which woman the second line is about.
+
+================================================================================
+DESIGN NOTES (why these choices)
+================================================================================
+- Concept A leads with ONE face and ONE number because single-face,
+  single-number thumbnails consistently outperform ensemble shots for
+  cold-audience click-through — the eye has one place to land, one
+  question to answer ("why 18?").
+- The three insets in Concept A each show a DIFFERENT register of emotion
+  (dread / grief / defiance) on purpose — three identical "sad face"
+  crops read as repetitive and don't each earn their own curiosity; three
+  distinct emotional registers imply three distinct stories.
+- Precious's smirk deliberately doesn't match the other two women's tone —
+  this mirrors her established "chronically out of place" character trait
+  and previews, even at thumbnail scale, that she's the one who reads
+  differently from the group.
+- Concept B is the better choice once you want to promote the ensemble
+  as a whole (e.g., a "season trailer" post) rather than drive traffic to
+  Episode 1 specifically — it sells the group dynamic over the single
+  mystery.
+- Text is capped at two short lines per concept and kept out of the top-
+  left/bottom-right corners, since those get cropped first across
+  different platforms' thumbnail/preview aspect ratios.
+================================================================================
+[END OF THUMBNAIL PROMPT FILE]
+================================================================================

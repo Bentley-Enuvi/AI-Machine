@@ -1,0 +1,708 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 05 "FORTY-NINE MINUTES"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 05, built only for feeding Grok's video
+  generator. The screenplay file (PART05_Forty_Nine_Minutes.txt) is the source
+  of truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 30. Total runtime: 30 clips x 15s = 7 minutes 30 seconds.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor. Once photos
+  arrive, replace every physical description in this file (and re-anchor
+  future parts) the same way Episode 1's photos superseded pre-photo drafts
+  in the companion "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: Clips 1-7 (the registry
+  antechamber) involve four named people at once (Ji-hoon, Hae-rin, Chairman
+  Kang, Mrs. Kang). Positions are fixed using clock-face directions and
+  restated every clip; every line is marked "SPEAKING," explicitly ruling out
+  the other characters in frame.
+- CRITICAL RULE 2 — PHONE-CALL / OFF-SCREEN VOICE LABELING: this part
+  contains no phone-call dialogue, so the rule does not need to be applied to
+  any clip below — restated here as a standing production rule: whenever a
+  future part has one character hear another on a call without the caller
+  being shown on screen, that caller's lines must be marked "(male/female
+  V.O., audio-only)" and the visible character's mouth must be explicitly
+  noted as staying closed/still during those lines, so Grok does not
+  lip-sync the unseen speaker's words onto the one visible face.
+- WARDROBE NOTE: no repeated outfits for any wealthy character. Teniola
+  dresses modestly and plainly by CHOICE throughout this entire part (she has
+  not yet revealed her identity, and does not yet know Ji-hoon knows her
+  surname) — described each time, never designer. Ji-hoon's grey wedding suit
+  carries continuity across Clips 1-19 (same in-story morning) before a
+  costume change is implied only by the story moving forward in time.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an elegant
+oval face, large dark expressive eyes, natural hair worn in a simple, neat low
+bun or knot — understated, minimal makeup throughout this part. [PLACEHOLDER —
+supersede on reference photo arrival.] In this part she wears a soft,
+oversized charcoal-grey cotton cardigan over a plain black jersey dress, flat
+black sandals — deliberately plain, unbranded, quiet in color, chosen to
+blend in rather than stand out. Signature physical tell: when overwhelmed, a
+sudden stillness in her hands rather than a tremor — she has, for now, run
+out of tears. VOICE: warm, clear Nigerian English, flattened and numb for
+most of this part, only warming slightly by the final scene.
+
+KANG JI-HOON, 31 — Korean-Nigerian man, born and raised in Lagos, tall,
+immaculately groomed, sharp-jawed face, short straight dark hair combed
+neatly back, controlled upright posture, rarely smiles. [PLACEHOLDER.] In
+this part he wears a steel-grey three-piece wedding suit, pale dove-grey silk
+tie (removed after Clip 7), a single white rose pinned at the lapel (removed
+after Clip 7). Signature physical tell: when moved or angry, a single muscle
+ticks once in his jaw and his hands go very still rather than expressive.
+VOICE: low, measured Lagos-accented English, precise diction, rarely rising
+in volume even under real strain.
+
+YOON HAE-RIN, 29 — Korean-Nigerian woman, born and raised in Lagos, poised
+posture, sharp cheekbones, straight dark hair in a severe, glossy blunt cut.
+[PLACEHOLDER.] In this part she wears a sharply tailored cream silk pantsuit,
+sunglasses pushed up into her hair, a small dark-green velvet ring box carried
+loosely in one hand. VOICE: cool, precise Lagos-accented English, every word
+placed deliberately, never raising in volume even at her most cutting.
+
+CHAIRMAN KANG, early 60s — Ji-hoon's father, Korean-Nigerian patriarch,
+silver-grey hair swept neatly back, heavyset but upright bearing, the posture
+of a man who has run boardrooms for thirty years. [PLACEHOLDER.] In this part
+he wears a formal charcoal three-piece suit, a burgundy silk pocket square.
+VOICE: clipped, authoritative Lagos-accented English with a faint underlying
+Korean cadence, quick to pivot from raw emotion to cold calculation.
+
+MRS. KANG, late 50s — Ji-hoon's mother, Korean-Nigerian, elegant, soft-
+featured, warm eyes, dark hair in a neat chin-length bob. [PLACEHOLDER.] In
+this part she wears a formal emerald-green silk dress with a single strand of
+pearls. VOICE: warm, gentle Lagos-accented English — the one voice in the
+Kang family capable of unguarded tenderness.
+
+RECURRING SETTING — IKOYI MARRIAGE REGISTRY, ANTECHAMBER: A whitewashed
+colonial-era building on Alexander Avenue, Ikoyi. A sunlit anteroom, roughly
+twenty white folding chairs, tall vases of white orchids, a registrar's clerk
+checking names at the door. Visual grade: bright, warm, overexposed morning
+light that turns cold the instant the scene curdles.
+
+RECURRING SETTING — IKOYI MARRIAGE REGISTRY, CEREMONIAL HALL: A smaller,
+plainer room inside the same building — a single desk, a Nigerian flag on a
+stand, a rubber stamp, government-issue furniture. Visual grade: flat,
+neutral, unglamorous — deliberately the least romantic possible setting for a
+wedding.
+
+RECURRING SETTING — THE IKOYI REGISTRY GARDEN: A public garden adjoining the
+registry, well known locally for wedding photography — a wrought-iron bench
+beneath a flowering flame tree, gravel paths, other couples posing for
+photos in the middle distance. Visual grade: warm, soft, natural daylight.
+
+RECURRING SETTING — PARKVIEW WOMEN'S WELLNESS CLINIC: A private clinic
+recovery suite and exit corridor, Ikoyi — clean, quiet, deliberately calm
+decor, pale walls, a muted television in the waiting area, a bulletin board
+near the exit. Visual grade: cool, clinical, faintly sterile light.
+
+AMBIENT SOUND BASELINE: at the registry antechamber, hushed pre-ceremony
+murmuring, a distant Lagos traffic hum through tall windows, orchid stems
+occasionally shifting in vases; in the ceremonial hall, an air conditioner's
+low hum, a rubber stamp's dull thud, pages turning; in the garden, birdsong,
+distant camera shutter clicks from other couples, faint traffic; in the
+clinic, hushed hallway quiet, a muted television murmur, a soft printer
+whirring in the background; in the moving car later, tyre hum and distant
+Lagos street noise through closed windows.
+
+================================================================================
+SCENE 1 — "THE ROOM SHE NEVER WALKED INTO" (Clips 1-7 | 0:00-1:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): JI-HOON stands at 12
+o'clock, front and center of the room, facing the door. CHAIRMAN KANG sits
+(then rises) at 8 o'clock, front row. MRS. KANG sits at 9 o'clock, beside
+him. HAE-RIN enters through the doors at 6 o'clock (back of room) and walks
+up the center aisle toward Ji-hoon at 12 o'clock. This fixed arrangement must
+be restated every clip so the correct face is never assigned the wrong line.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The room before it breaks
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, warm morning-drama style, sunlit anteroom, handheld camera
+with a slow establishing drift, shallow depth of field. INTERIOR — IKOYI
+MARRIAGE REGISTRY ANTECHAMBER, Alexander Avenue, Ikoyi, Lagos, morning.
+CAMERA (overall): wide establishing shot of the seated guests, then tightens
+toward Ji-hoon at the front.
+BEAT 1 (0-5s): CAMERA: wide shot. Roughly twenty guests on white folding
+chairs, tall vases of white orchids, sunlight pouring through tall windows.
+BEAT 2 (5-10s): CAMERA: push toward 12 o'clock. KANG JI-HOON, 31, Korean-
+Nigerian man, tall, immaculately groomed, sharp-jawed face, short dark hair
+combed neatly back, wearing a steel-grey three-piece wedding suit, pale dove-
+grey silk tie, a single white rose pinned at the lapel, stands composed near
+the registrar's desk.
+BEAT 3 (10-15s): CAMERA: pans to 8 and 9 o'clock. CHAIRMAN KANG, early 60s,
+Korean-Nigerian, silver-grey hair swept back, charcoal three-piece suit,
+burgundy pocket square, and MRS. KANG, late 50s, emerald-green silk dress,
+single pearl strand, sit in the front row, both radiating unguarded pride.
+Mood: the last ordinary minute before everything changes. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "I'm not doing this today."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright morning-drama style, handheld camera, shallow depth of
+field. INTERIOR — IKOYI MARRIAGE REGISTRY ANTECHAMBER, continuous scene.
+BLOCKING (fixed, restate): JI-HOON at 12 o'clock, CHAIRMAN KANG at 8 o'clock,
+MRS. KANG at 9 o'clock, HAE-RIN entering at 6 o'clock.
+CAMERA (overall): the doors open at the back of frame; camera tracks Hae-rin
+walking up the center aisle.
+BEAT 1 (0-5s): CAMERA: wide shot, doors opening at 6 o'clock. YOON HAE-RIN,
+29, Korean-Nigerian woman, poised posture, sharp cheekbones, severe glossy
+blunt-cut dark hair, wearing a sharply tailored cream silk pantsuit,
+sunglasses pushed into her hair, a small dark-green velvet ring box in one
+hand, stands at the threshold, unhurried.
+BEAT 2 (5-10s): HAE-RIN (6 o'clock, walking toward 12) — SPEAKING; only
+Hae-rin speaks this line, clear and carrying, no performed distress: HAE-RIN:
+"I'm not doing this today, Ji-hoon. Or any day, actually."
+BEAT 3 (10-15s): CAMERA: reaction cut — confused murmurs ripple through the
+seated guests; MRS. KANG (9 o'clock) half-rises, hand halfway to her mouth.
+Mood: a public sentence landing before anyone understands its shape yet.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "You'd have done the same math."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright morning-drama style, handheld camera, shallow depth of
+field. INTERIOR — IKOYI MARRIAGE REGISTRY ANTECHAMBER, continuous scene.
+BLOCKING (fixed, restate): JI-HOON at 12 o'clock, HAE-RIN now arriving at 12
+o'clock beside him, CHAIRMAN KANG at 8 o'clock, MRS. KANG at 9 o'clock.
+CAMERA (overall): a close two-shot on Ji-hoon and Hae-rin as she reaches him.
+BEAT 1 (0-5s): JI-HOON (12 o'clock) — SPEAKING; only Ji-hoon speaks this
+line, quiet, still controlled: JI-HOON: "Say that again."
+BEAT 2 (5-10s): HAE-RIN (12 o'clock, beside him) — SPEAKING; only Hae-rin
+speaks this line: HAE-RIN: "Dong-min asked me last night. Choi Group is
+three times the size of whatever alliance your father structured for us. I
+said yes before he finished the sentence."
+BEAT 3 (10-15s): HAE-RIN (12 o'clock) — SPEAKING, continuing, not unkind in
+tone, which makes it worse: HAE-RIN: "You'll understand eventually. You'd
+have done the same math, in my position."
+Mood: cruelty delivered as simple, reasonable arithmetic. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The ring box handback
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright morning-drama style, handheld camera, shallow depth of
+field. INTERIOR — IKOYI MARRIAGE REGISTRY ANTECHAMBER, continuous scene.
+BLOCKING (fixed, restate): JI-HOON and HAE-RIN at 12 o'clock, CHAIRMAN KANG
+at 8 o'clock (rising), MRS. KANG at 9 o'clock (hand at her mouth).
+CAMERA (overall): a tight insert on the ring box changing hands, then a cut
+to the parents' reactions.
+BEAT 1 (0-5s): CAMERA: close insert. HAE-RIN sets the small dark-green
+velvet ring box into Ji-hoon's open hand, unhurried, the gesture of returning
+a borrowed umbrella rather than ending an engagement.
+BEAT 2 (5-10s): CAMERA: cut to CHAIRMAN KANG (8 o'clock) rising fully to his
+feet, jaw tight, dignity the only thing holding him upright.
+BEAT 3 (10-15s): CAMERA: cut to MRS. KANG (9 o'clock), hand pressed fully
+over her mouth now, eyes wide with real grief for her son.
+Mood: an entire family's pride collapsing in complete silence. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The stillness that speaks
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright morning-drama style, handheld camera holding very still,
+shallow depth of field. INTERIOR — IKOYI MARRIAGE REGISTRY ANTECHAMBER,
+continuous scene. BLOCKING (fixed, restate): JI-HOON at 12 o'clock, HAE-RIN
+beside him at 12 o'clock, CHAIRMAN KANG at 8 o'clock, MRS. KANG at 9 o'clock.
+CAMERA (overall): a single sustained close-up on Ji-hoon, no cuts — the
+stillness is the performance.
+BEAT 1 (0-5s): CAMERA: tight close-up on Ji-hoon's face. A single muscle
+ticks once in his jaw. Nothing else on his face moves.
+BEAT 2 (5-10s): CAMERA: holding. His hand closes slowly around the ring box
+— the only part of him that moves at all.
+BEAT 3 (10-15s): CAMERA: Hae-rin turns and walks back down the aisle toward
+6 o'clock, not waiting to see any of it land.
+Mood: the specific, public humiliation of being recalculated in real time in
+front of a room of loyal witnesses. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The room decides to leave first
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright morning-drama style, handheld camera with a slow, uneasy
+drift across the seated guests, shallow depth of field. INTERIOR — IKOYI
+MARRIAGE REGISTRY ANTECHAMBER, continuous scene.
+CAMERA (overall): a slow pan across the guests quietly gathering their
+belongings, ending on Ji-hoon alone at the front.
+BEAT 1 (0-5s): CAMERA: wide shot, guests beginning, without being asked, to
+quietly gather coats and bags, murmuring low to each other, not looking
+toward the front of the room.
+BEAT 2 (5-10s): CAMERA: medium shot, JI-HOON (12 o'clock) still standing
+where he was left, alone in the space where a ceremony was supposed to
+happen.
+BEAT 3 (10-15s): JI-HOON (12 o'clock) — SPEAKING; only Ji-hoon speaks this
+line, voice level, almost gentle, the composure costing him everything he
+has left: JI-HOON: "Please — everyone. Thank you for coming."
+Mood: dignity performed at the exact moment it is hardest to perform.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Out the side door
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright morning-drama style, handheld camera following from behind,
+shallow depth of field. INTERIOR — IKOYI MARRIAGE REGISTRY ANTECHAMBER,
+continuous scene, ending in a corridor.
+CAMERA (overall): a following shot from behind Ji-hoon as he walks out ahead
+of his own parents.
+BEAT 1 (0-5s): CAMERA: medium shot from behind. JI-HOON, steel-grey wedding
+suit, tie still knotted, white rose still pinned, walks toward a side door,
+not toward his parents.
+BEAT 2 (5-10s): CAMERA: cut to CHAIRMAN KANG and MRS. KANG (8 and 9 o'clock)
+starting to rise to follow him, both visibly wanting to reach him and not
+quite fast enough.
+BEAT 3 (10-15s): CAMERA: the side door closes on Ji-hoon alone in a plain
+corridor, back against the wall for one full breath, needing air before he
+can face either parent.
+Mood: the private version of grief a controlled man allows himself only when
+no one is watching. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "FORTY-NINE MINUTES, PART TWO" (Clips 8-10 | 1:45-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Everything's resolved."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, clinical style, pale walls, soft even light, handheld camera,
+shallow depth of field. INTERIOR — PARKVIEW WOMEN'S WELLNESS CLINIC, RECOVERY
+SUITE, Ikoyi, late morning, parallel timeline to Scene 1.
+CAMERA (overall): a static medium shot on Teniola and the nurse, no movement.
+BEAT 1 (0-5s): CAMERA: medium shot. TENIOLA ADENUGA, 27, Nigerian woman, warm
+deep-brown skin, natural hair in a low loose knot, no makeup, wearing a soft
+oversized charcoal-grey cotton cardigan over a plain black jersey dress, flat
+black sandals, sits on the edge of an exam bed. A NURSE, generic scrubs,
+types notes without looking up.
+BEAT 2 (5-10s): NURSE (SPEAKING; only the nurse speaks this line, gentle,
+clinical): NURSE: "Everything's resolved well, physically. No further
+intervention needed. You can resume normal activity whenever you feel
+ready."
+BEAT 3 (10-15s): CAMERA: close-up on Teniola's face — no reaction at all,
+past the point of tears, a specific, flat stillness where hands used to
+shake.
+Mood: a closing clinical sentence that lands like a second closed door.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "I'll walk."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, clinical style, handheld camera, shallow depth of field.
+INTERIOR — PARKVIEW WOMEN'S WELLNESS CLINIC, continuous scene.
+CAMERA (overall): follows Teniola standing and moving toward the corridor.
+BEAT 1 (0-5s): NURSE (SPEAKING; only the nurse speaks): NURSE: "Should I
+call you a car?"
+BEAT 2 (5-10s): TENIOLA, charcoal cardigan, black jersey dress, already
+standing, quiet: TENIOLA: "I'll walk."
+BEAT 3 (10-15s): CAMERA: wide shot, Teniola moving alone down a pale, quiet
+exit corridor, a muted television murmuring somewhere out of frame.
+Mood: a small, flat refusal that is really about not wanting to go home yet.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The flyer
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool-to-warm transitional style, handheld camera, shallow depth of
+field. INTERIOR/EXTERIOR — PARKVIEW CLINIC EXIT CORRIDOR into bright morning
+street, continuous scene.
+CAMERA (overall): a slow push past a bulletin board, then a hard cut into
+daylight.
+BEAT 1 (0-5s): CAMERA: close insert, a faded flyer on a bulletin board reads
+"WEDDING PHOTOGRAPHY PACKAGES, IKOYI REGISTRY GARDENS."
+BEAT 2 (5-10s): CAMERA: pulls back to TENIOLA passing it, not stopping, her
+face unreadable.
+BEAT 3 (10-15s): CAMERA: hard cut to bright exterior morning glare as she
+steps outside, no destination in mind, only the need to keep moving.
+Mood: an aimless walk toward a place she doesn't yet know will matter.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE GARDEN BENCH" (Clips 11-19 | 2:30-4:45)
+================================================================================
+BLOCKING NOTE (two-person scene, restate simply each clip): JI-HOON sits at
+the left end of a wrought-iron garden bench. TENIOLA sits at the right end
+of the same bench, a clear gap between them at first that narrows only in
+body language, never in actual distance, until they rise together at the end
+of the scene.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — The bench, alone
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight through a flowering
+flame tree, handheld camera, shallow depth of field. EXTERIOR — THE IKOYI
+REGISTRY GARDEN, late morning.
+CAMERA (overall): a slow establishing drift toward Ji-hoon alone on the
+bench.
+BEAT 1 (0-5s): CAMERA: wide shot, a wrought-iron bench beneath a flowering
+flame tree, other couples posing for wedding photos in the middle distance.
+BEAT 2 (5-10s): CAMERA: push toward JI-HOON, steel-grey wedding suit, tie
+loosened, jacket off beside him on the bench, seated at the left end, staring
+at nothing.
+BEAT 3 (10-15s): CAMERA: TENIOLA enters frame from the path, charcoal
+cardigan, black jersey dress, sees a man alone in a half-undone wedding suit,
+hesitates as if to turn back, then decides against caring today and sits at
+the right end of the same bench.
+Mood: two exhausted strangers deciding, separately, not to be polite.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "Neither, as of eleven minutes ago, am I."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon at the left end of the bench, Teniola at
+the right end.
+CAMERA (overall): a slow two-shot, camera drifting between them as the
+banter starts.
+BEAT 1 (0-5s): JI-HOON (left end), not looking at her, dry: JI-HOON: "This
+bench is popular for wedding photographs. You're currently standing in the
+background of several strangers' happiest memory."
+BEAT 2 (5-10s): TENIOLA (right end), flat, not really joking: TENIOLA: "I'll
+try to look thrilled for them." He almost laughs — the first real reaction
+of his morning.
+BEAT 3 (10-15s): CAMERA: he turns, looks at her properly for the first time
+— tired face, clearly not dressed for anything.
+Mood: dry, exhausted humor as the first crack in two strangers' composure.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "She found a bigger merger."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon at the left end, Teniola at the right end.
+CAMERA (overall): a close two-shot, holding on each face as they trade lines.
+BEAT 1 (0-5s): TENIOLA (right end): "What happened to yours?"
+BEAT 2 (5-10s): JI-HOON (left end), flat: "She found a bigger merger."
+BEAT 3 (10-15s): TENIOLA (right end), a short, surprised exhale, almost a
+laugh: "That's efficient of her."
+Mood: gallows humor between two people who recognize each other's morning.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "Nothing left for anyone to take"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon left end, Teniola right end.
+CAMERA (overall): a slow push toward Teniola's face as she answers a
+question that costs her something.
+BEAT 1 (0-5s): JI-HOON (left end): "What happened to yours?"
+BEAT 2 (5-10s): CAMERA: a long pause held on Teniola's face before she
+answers.
+BEAT 3 (10-15s): TENIOLA (right end), quiet: "I just found out there's
+nothing left in my life for anyone to take from me anymore. It's its own
+kind of freedom, if you don't look at it too closely." Ji-hoon studies her —
+not performing sympathy, simply present.
+Mood: the first true thing either of them has said all morning. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The nonrefundable slot
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon left end, Teniola right end.
+CAMERA (overall): a light, quick two-shot as the tone starts to turn playful
+under the grief.
+BEAT 1 (0-5s): JI-HOON (left end), dry: "I have a registration slot paid for
+at eleven o'clock. Nonrefundable, apparently. Lagos state bureaucracy doesn't
+do refunds for heartbreak."
+BEAT 2 (5-10s): TENIOLA (right end), dry back: "Tragic. All that paperwork,
+wasted."
+BEAT 3 (10-15s): CAMERA: a beat held between them — it stops being a joke,
+though his voice stays light.
+Mood: the exact hinge point where dark humor tips into something reckless.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Nothing I can't reschedule."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon left end, Teniola right end.
+CAMERA (overall): a slow push-in on both faces as the dare lands.
+BEAT 1 (0-5s): JI-HOON (left end): "I don't suppose you have anything on
+your calendar for eleven."
+BEAT 2 (5-10s): TENIOLA (right end), matching him, daring him back:
+"Nothing I can't reschedule."
+BEAT 3 (10-15s): CAMERA: holds on the long silence between them — two
+reckless ideas recognizing each other.
+Mood: the specific, dangerous quiet before an impulsive decision. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Not for love."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon left end, Teniola right end.
+CAMERA (overall): a close two-shot, both faces steady and serious now.
+BEAT 1 (0-5s): JI-HOON (left end), entirely clear: "I'm not asking you to
+marry me for love. I want to be entirely clear about that before either of
+us says anything else out loud."
+BEAT 2 (5-10s): TENIOLA (right end), something flint-hard entering her
+voice: "Good. I don't have any left today to give to anyone."
+BEAT 3 (10-15s): JI-HOON (left end): "Then we understand each other."
+Mood: two people agreeing to a bargain neither will admit is also a rescue.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Not even a little."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, dappled sunlight, handheld camera,
+shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN, continuous
+scene. BLOCKING (restate): Ji-hoon left end, Teniola right end.
+CAMERA (overall): Teniola rising first, camera tilting up with her.
+BEAT 1 (0-5s): TENIOLA (right end): "We don't even know each other's names."
+He almost smiles — the absurdity finally landing.
+BEAT 2 (5-10s): JI-HOON (left end): "Does it matter?"
+BEAT 3 (10-15s): TENIOLA, standing now, smoothing her cardigan, new steel in
+her spine: "Not even a little."
+Mood: the decision made, spoken lightly, meant completely. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — Toward the doors
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, handheld camera following from a slight
+distance, shallow depth of field. EXTERIOR — THE IKOYI REGISTRY GARDEN into
+the registry building entrance, continuous scene.
+CAMERA (overall): a following wide shot of two figures walking side by side,
+not touching.
+BEAT 1 (0-5s): CAMERA: wide shot, JI-HOON and TENIOLA rising from the bench
+together, gathering his jacket.
+BEAT 2 (5-10s): CAMERA: tracking shot from behind, both walking toward the
+registry doors, a visible gap between their shoulders, neither reaching for
+the other.
+BEAT 3 (10-15s): CAMERA: the doors close behind them. Hard cut to interior.
+Mood: two people choosing something for themselves for the first time in a
+long while. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE CERTIFICATE" (Clips 20-25 | 4:45-6:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The empty hall
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic flat, neutral, unglamorous style, government-office fluorescent
+light, handheld camera, shallow depth of field. INTERIOR — IKOYI MARRIAGE
+REGISTRY, CEREMONIAL HALL, late morning, an hour after Clip 1.
+CAMERA (overall): a wide establishing shot of the plain hall, then a push
+toward the desk.
+BEAT 1 (0-5s): CAMERA: wide shot, a plain government desk, a Nigerian flag on
+a stand, a rubber stamp, no flowers, no crowd.
+BEAT 2 (5-10s): CAMERA: JI-HOON, steel-grey suit, tie removed now, and
+TENIOLA, charcoal cardigan, black jersey dress, stand before the desk. A
+REGISTRAR, generic formal attire, sits behind it.
+BEAT 3 (10-15s): CAMERA: two conscripted witnesses — a CLERK on her tea break
+and an ELDERLY STRANGER waiting on his own paperwork — stand off to the
+side, mildly curious, standing in for family.
+Mood: the least romantic possible setting for the most impulsive possible
+decision. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — The standard lines
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic flat, neutral style, handheld camera, shallow depth of field.
+INTERIOR — IKOYI MARRIAGE REGISTRY, CEREMONIAL HALL, continuous scene.
+CAMERA (overall): a static medium shot on the registrar reading in a bored,
+practiced cadence.
+BEAT 1 (0-5s): REGISTRAR (SPEAKING; only the registrar speaks this line, a
+bored, practiced cadence), reading from a certificate.
+BEAT 2 (5-10s): CAMERA: cut to Ji-hoon and Teniola standing side by side,
+both facing forward, neither looking at the other.
+BEAT 3 (10-15s): CAMERA: close on the certificate itself in the registrar's
+hands, blank name fields still visible.
+Mood: bureaucracy about to accidentally become the biggest decision of two
+lives. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Kang. Ji-hoon."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic flat, neutral style, handheld camera holding still, shallow depth
+of field. INTERIOR — IKOYI MARRIAGE REGISTRY, CEREMONIAL HALL, continuous
+scene.
+CAMERA (overall): a close-up on the registrar reading the groom's name, then
+a cut to Teniola's face.
+BEAT 1 (0-5s): REGISTRAR (SPEAKING; only the registrar speaks): REGISTRAR:
+"Full name of the groom — Kang. Ji-hoon."
+BEAT 2 (5-10s): CAMERA: cut to Teniola's face — a flicker of something
+unreadable, filed away rather than shown.
+BEAT 3 (10-15s): CAMERA: cut to Ji-hoon, still composed, unaware yet of what
+is about to be said about her.
+Mood: the calm before the surname that changes everything. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Teniola. Adenuga."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic flat, neutral style, handheld camera holding very still, shallow
+depth of field. INTERIOR — IKOYI MARRIAGE REGISTRY, CEREMONIAL HALL,
+continuous scene.
+CAMERA (overall): a slow push into a close two-shot as the second name lands.
+BEAT 1 (0-5s): REGISTRAR (SPEAKING; only the registrar speaks): REGISTRAR:
+"And the bride — Teniola. Adenuga."
+BEAT 2 (5-10s): CAMERA: close on Ji-hoon — his eyes flick to her, a fast,
+private recalculation crossing his face, gone almost as quickly as it
+arrives.
+BEAT 3 (10-15s): CAMERA: close on Teniola — a half-second flash of the old,
+practiced fear of being seen, smoothed instantly as she meets his eyes
+evenly, silently asking him not to make it into anything. He looks back down
+at the form without a word.
+Mood: a private recognition passed between two people and no one else in the
+room. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The steady hand
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic flat, neutral style, handheld camera, shallow depth of field.
+INTERIOR — IKOYI MARRIAGE REGISTRY, CEREMONIAL HALL, continuous scene.
+CAMERA (overall): a tight insert on the signatures, then a wider two-shot.
+BEAT 1 (0-5s): CAMERA: close insert. Teniola signs the certificate — her
+hand perfectly steady, no tremor at all, a small, chilling detail.
+BEAT 2 (5-10s): CAMERA: close insert. Ji-hoon signs beneath her, unhurried.
+BEAT 3 (10-15s): CAMERA: wide shot, the registrar taking the signed
+certificate back, oblivious to anything unusual having happened.
+Mood: a legal act performed with far more calm than the moment deserves.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — The stamp
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic flat, neutral style, handheld camera holding still, shallow depth
+of field. INTERIOR — IKOYI MARRIAGE REGISTRY, CEREMONIAL HALL, continuous
+scene.
+CAMERA (overall): a close-up on the rubber stamp coming down, then a pull
+back to the two of them standing married.
+BEAT 1 (0-5s): CAMERA: extreme close-up, a rubber stamp coming down hard on
+paper.
+BEAT 2 (5-10s): CAMERA: pull back to a wide shot — no music, no confetti, no
+phones raised, just two conscripted witnesses clapping politely out of
+obligation.
+BEAT 3 (10-15s): CAMERA: Ji-hoon and Teniola standing side by side, legally
+married, both looking slightly stunned by how quiet it was.
+Mood: the smallest possible ceremony for the largest possible decision.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "OUTSIDE, AFTER" (Clips 26-30 | 6:15-7:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "I don't know what we do now."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, bright exterior style, handheld camera, shallow depth of
+field. EXTERIOR — ALEXANDER AVENUE, outside the registry, late morning.
+CAMERA (overall): a wide shot of both blinking in the sunlight, then a close
+two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, JI-HOON and TENIOLA stepping out into
+sunlight, both blinking like they've walked out of a cinema into the wrong
+day.
+BEAT 2 (5-10s): JI-HOON, looking at the certificate copy in his hand like it
+might change: "I don't actually know what we do now."
+BEAT 3 (10-15s): TENIOLA, equally lost: "I don't think there's a manual for
+this part."
+Mood: the vertigo after an impulsive decision fully lands. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "Legally, if nothing else."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, bright exterior style, handheld camera, shallow depth of
+field. EXTERIOR — ALEXANDER AVENUE, continuous scene.
+CAMERA (overall): a close two-shot as phones come out.
+BEAT 1 (0-5s): CAMERA: Ji-hoon taking out his phone. JI-HOON: "I should have
+your number. Legally, if nothing else."
+BEAT 2 (5-10s): TENIOLA, a real, small, surprised laugh escaping her — the
+first one all morning: "'Legally, if nothing else.' Very romantic."
+BEAT 3 (10-15s): JI-HOON, something almost like warmth cracking through the
+control, just for a second: "I did warn you there wasn't going to be any
+love in this."
+Mood: the first genuine, unguarded lightness between them. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "Same."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, bright exterior style, handheld camera, shallow depth of
+field. EXTERIOR — ALEXANDER AVENUE, continuous scene.
+CAMERA (overall): a close two-shot, quieter now, as he hesitates by his car.
+BEAT 1 (0-5s): CAMERA: medium shot, Ji-hoon hesitating before stepping toward
+a waiting car.
+BEAT 2 (5-10s): JI-HOON, quiet: "For what it's worth — thank you. For an
+hour ago not being the worst hour of my week anymore."
+BEAT 3 (10-15s): TENIOLA, quiet, meaning it more than she expects to:
+"Same."
+Mood: an unexpected, mutual moment of real gratitude between strangers.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — The car pulling away
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, bright exterior style, handheld camera, shallow depth of
+field. EXTERIOR — ALEXANDER AVENUE, continuous scene.
+CAMERA (overall): a static wide shot holding on Teniola as the car leaves.
+BEAT 1 (0-5s): CAMERA: wide shot, a black car pulling away from the curb.
+BEAT 2 (5-10s): CAMERA: close on Teniola watching it go, her expression
+unreadable.
+BEAT 3 (10-15s): CAMERA: she looks down at her own copy of the certificate in
+her hand.
+Mood: the quiet immediately after an irreversible decision. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — The certificate
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, bright exterior style, handheld camera holding very still,
+shallow depth of field. EXTERIOR — ALEXANDER AVENUE, continuous scene.
+CAMERA (overall): an extreme close-up on the printed names, then a slow fade.
+BEAT 1 (0-5s): CAMERA: extreme close-up on the certificate: "KANG JI-HOON /
+TENIOLA ADENUGA."
+BEAT 2 (5-10s): CAMERA: pull back to Teniola's face — not happiness, not
+regret, just the enormous, vertiginous weight of the fact of it.
+BEAT 3 (10-15s): CAMERA: slow fade to black.
+Mood: a decision too large to have a clean feeling attached to it yet.
+Duration: 15 seconds.
+
+================================================================================
+END OF PART 05 GROK CLIP PACK — 30 CLIPS, 7:30 TOTAL RUNTIME
+================================================================================

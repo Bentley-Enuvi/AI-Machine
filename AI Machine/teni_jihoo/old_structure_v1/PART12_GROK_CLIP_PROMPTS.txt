@@ -1,0 +1,858 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 12 "ELEVEN DAYS"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 12, built only for feeding Grok's video
+  generator. The screenplay file (PART12_Eleven_Days.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 33. Total runtime: 33 clips x 15s = 8 minutes 15 seconds.
+  NOTE: Scene 3 (the confession) is deliberately given more clips than any
+  other scene in this production — it is the single most important romantic
+  beat in the entire film. Do not compress it, and do not generate it out of
+  order.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor, carried forward
+  unchanged from Part 01's Master Character Sheet. Once photos arrive, replace
+  every physical description in this file (and re-anchor every other part)
+  the same way Episode 1's photos superseded pre-photo drafts in the companion
+  "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: any clip with more than
+  one named person on screen fixes each person's position using clock-face
+  directions (or explicit left/right blocking) around the scene's anchor
+  character, and that fixed arrangement is restated in full every single
+  clip it applies to — never assumed to carry over from the prior clip.
+  Every line of dialogue is marked "SPEAKING," explicitly ruling out who else
+  is in frame but not speaking.
+- CRITICAL RULE 2 — PHONE-CALL LIP-SYNC: any clip built around a phone call
+  where only one side of the conversation is physically on screen must mark
+  the unseen speaker's every line "(male/female V.O., audio-only)" and must
+  explicitly state, every time, that the on-screen character's mouth stays
+  closed and does not move during the unseen speaker's lines — otherwise
+  Grok will lip-sync the visible face to both sides of the call. This part's
+  unanswered-call beats (Clips 8-9) are the opposite case and are flagged
+  individually below: the ringing/voicemail audio has NO visible speaking
+  character to lip-sync at all, so Ji-hoon's mouth moves only on his own
+  spoken voicemail lines, never during the ringing tone itself.
+- CRITICAL RULE 3 — WARDROBE: no repeated outfits for any wealthy character
+  across this part or any other already-built part. Every outfit below is
+  described in full (color and garment/fabric) every time it appears.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an
+elegant oval face, large dark expressive eyes, natural hair. [PLACEHOLDER —
+supersede on reference photo arrival.] In Scene 1: a deep burgundy silk
+pajama set (opening beat, alone at home), changing on camera to a black
+cashmere turtleneck, tailored charcoal wool trousers, and a camel-colored
+belted trench coat, hair pulled back into a low, plain ponytail, no
+jewelry visible — the plainest she has dressed since her reveal, a
+deliberate visual retreat under real distress. In Scene 3: the same black
+turtleneck, charcoal trousers, and camel trench coat, now buttoned against
+the pre-dawn cold (continuous costume from Scene 1, unbroken by a scene
+change, per continuity). In Scene 5: a soft blush-pink raw silk shirtdress,
+gold hoop earrings, hair loose in soft waves — lighter, restored. Signature
+tell: when devastated, her breathing goes shallow and her hands shake
+before she composes herself; in Scene 3, for the first time in the whole
+production, she is allowed to fully cry without composing herself at all —
+do not have her visibly "fix" her face during this scene.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, tall, immaculately
+groomed, controlled voice, rarely smiles. [PLACEHOLDER.] In Scene 2: a
+white dress shirt, untucked, sleeves rolled to the forearm, top buttons
+open, no jacket — the least composed his wardrobe has ever looked. In Scene
+3: the same white shirt, now with a black wool overcoat thrown over it
+hastily, one shoe visibly not fully laced — he left the house without
+stopping to dress. Signature tell, new to this part: for the first time in
+the story his hands are visibly unsteady, his voice audibly wavers and
+breaks mid-sentence in Scene 3, and he cannot stand still while pacing in
+Scene 2 — direct every beat involving him in these scenes to show this
+loss of composure physically, not just imply it in dialogue.
+
+MRS. KANG, 50s — Ji-hoon's mother, warm-faced, calm authority. [PLACEHOLDER
+— new to this part's on-screen cast.] In Scene 2: a jade-green silk
+cheongsam-style house dress, pearl stud earrings, hair in a neat low bun.
+VOICE: warm, measured Nigerian-accented English with a faint formal
+Korean cadence, gentle but completely unshakeable once she has decided to
+say something out loud.
+
+YOON HAE-RIN, 29 — Korean-Nigerian woman, poised posture, sharp cheekbones,
+straight dark hair in a severe blunt cut. [PLACEHOLDER.] In Scene 4: a
+plain charcoal wool sheath dress, flat shoes, hair down and unstyled, no
+visible jewelry at all — a visibly diminished, stripped-back look, in
+deliberate contrast to her Part 01 diamond-choker glamour and this part's
+earlier crimson-silk composure. Not poverty — still clearly expensive
+fabric — simply drained of all performance.
+
+CHAIRMAN KANG, 60s — tall, silver-haired, stern, unhurried. [PLACEHOLDER.]
+In Scene 4: a formal navy three-piece suit, silver tie, the same commanding
+stillness as his boardroom appearance in Part 11, dressed instead for a
+public morning encounter rather than an internal meeting.
+
+HAN SEO-YEON, 27 — Korean-Nigerian woman, warm fair skin, sleek dark hair.
+[PLACEHOLDER.] In Scene 5: a dove-grey linen wrap dress, hair down, no
+visible jewelry, minimal makeup — deliberately plain and humbled, a sharp
+visual contrast to her stark white power-suit composure in Part 11.
+
+RECURRING SETTING — THE KANG RESIDENCE PENTHOUSE, KANG TOWER RESIDENCES:
+A vast, minimalist penthouse apartment — floor-to-ceiling glass over the
+lit Victoria Island skyline, warm low lamps, pale wood floors, a large
+neatly made bed, a dresser holding one framed photograph. Visual grade:
+warm interior lamplight against a cool dark skyline beyond the glass.
+
+RECURRING SETTING — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS: Weathered
+pale stone steps beneath an old, wide-canopied flame tree, an iron gate
+before a modest colonial-era registry building, a single caretaker's lamp
+burning above the locked front door at this hour. Visual grade: deep
+pre-dawn blue shifting slowly to the first grey-gold light of sunrise
+across the clip sequence.
+
+RECURRING SETTING — KANG GROUP TOWER LOBBY: A wide marble corporate
+lobby, tall glass frontage, morning light pouring across polished stone
+floors. Visual grade: clean, bright, almost sterile morning light.
+
+RECURRING SETTING — IKOYI CAFÉ TERRACE: An open-air café terrace shaded
+by a canopy of frangipani trees, small round wrought-iron tables, dappled
+afternoon sunlight through the leaves. Visual grade: warm, soft, golden
+afternoon light.
+
+AMBIENT SOUND BASELINE: at the Kang penthouse, the building's faint climate
+hum and distant, muffled Victoria Island traffic far below; at the registry
+steps, pre-dawn birdsong just beginning, a single distant okada horn, wind
+moving through the flame tree's branches; at the Kang Group lobby, hard
+echoing footsteps on marble and the distant chime of an elevator; at the
+café terrace, birdsong, soft ambient chatter from other tables, the clink
+of cups and cutlery.
+
+================================================================================
+SCENE 1 — "WHAT SHE DOES WITH ELEVEN DAYS" (Clips 1-5 | 0:00-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The headline
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light against
+a lit skyline through floor-to-ceiling glass, handheld camera, shallow
+depth of field. INTERIOR — THE KANG RESIDENCE PENTHOUSE, Victoria Island,
+night. Single-person scene, no blocking chart needed.
+BEAT 1 (0-5s): CAMERA: medium shot. TENIOLA ADENUGA, Nigerian woman, warm
+deep-brown skin, natural hair loose, wearing a deep burgundy silk pajama
+set, sits alone on the edge of the bed, knees drawn up, phone in both
+hands, the room otherwise dark except the phone's glow on her face.
+BEAT 2 (5-10s): CAMERA: close insert on the phone screen — a stark red
+breaking-news banner reads: "SOURCES CONFIRM: KANG-ADENUGA MARRIAGE BEGAN
+AS ONE-YEAR CONTRACT — SET TO EXPIRE IN 11 DAYS."
+BEAT 3 (10-15s): CAMERA: close on Teniola's face, reading it a second time,
+slower. Her hand holding the phone begins to shake — not with anger,
+something quieter. She sets the phone face-down on the bed.
+Mood: a quiet devastation, no dialogue yet, just the weight landing.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Eleven days"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera holding still, shallow depth of field. INTERIOR — THE KANG
+RESIDENCE PENTHOUSE, continuous scene.
+BEAT 1 (0-5s): CAMERA: static close-up on Teniola, still in the deep
+burgundy silk pajama set, staring at nothing. TENIOLA (SPEAKING; only
+Teniola speaks, barely audible): "Eleven days."
+BEAT 2 (5-10s): CAMERA: holding. TENIOLA (SPEAKING; only Teniola speaks,
+quiet, flat, rehearsing it to herself): "He married a stranger to save his
+family's name. He gave her a year. The year is nearly over."
+BEAT 3 (10-15s): TENIOLA (continuing, SPEAKING; only Teniola speaks) — a
+breath: "So let it end the way everyone already believes it did. Quietly.
+Before he has to choose, in front of the whole city, one more time."
+Mood: calculation instead of tears — more frightening than crying. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — Packing
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light,
+handheld camera, shallow depth of field. INTERIOR — THE KANG RESIDENCE
+PENTHOUSE, continuous scene.
+BEAT 1 (0-5s): CAMERA: medium shot. Teniola rises from the bed, moves to
+the closet with calm, practiced efficiency.
+BEAT 2 (5-10s): CAMERA: she changes on camera — now wearing a black
+cashmere turtleneck, tailored charcoal wool trousers, and is shrugging into
+a camel-colored belted trench coat, hair pulled back into a low, plain
+ponytail, no jewelry visible.
+BEAT 3 (10-15s): CAMERA: close insert, she folds three days of clothes
+into a single bag with quiet, efficient hands, her face carefully blank.
+Mood: the muscle memory of a woman who has packed a bag before and hated
+it every time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The note and the ring
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light,
+handheld camera, shallow depth of field. INTERIOR — THE KANG RESIDENCE
+PENTHOUSE, continuous scene.
+BEAT 1 (0-5s): CAMERA: close on Teniola's hand, in the black cashmere
+turtleneck and camel trench coat, writing on a single sheet of cream
+stationery, her handwriting growing less steady line by line. ON SCREEN,
+the note in her handwriting: "Ji-hoon — you don't owe anyone eleven more
+days of pretending, least of all me. Thank you for a year I didn't deserve
+to have. — T."
+BEAT 2 (5-10s): CAMERA: close insert on her hand working her wedding ring
+off her finger — it takes a moment, it has never come off before.
+BEAT 3 (10-15s): CAMERA: she sets the ring gently on top of the folded note
+in the exact center of the pillow, then looks at her own bare hand for a
+second, flexing it once.
+Mood: the quietest, most devastating image in the entire film. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The door closes
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light,
+handheld camera, shallow depth of field, ending on a wide exterior shot.
+INTERIOR/EXTERIOR — THE KANG RESIDENCE PENTHOUSE, continuous scene.
+BEAT 1 (0-5s): CAMERA: Teniola, black turtleneck and camel trench, pauses
+at the dresser, looking a long moment at a framed photograph of herself and
+Ji-hoon laughing at a past charity dinner.
+BEAT 2 (5-10s): CAMERA: she picks up her bag, takes one last look around
+the penthouse, and lets herself out; the door closes softly behind her.
+BEAT 3 (10-15s): CAMERA: cut to a wide exterior shot, a single car pulling
+quietly out into Victoria Island's night traffic far below.
+Mood: a quiet exit from a life she never believed she was allowed to keep.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE MAN WHO KNEELS FOR NO ONE" (Clips 6-11 | 1:15-2:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene featuring both Ji-hoon and
+Mrs. Kang): JI-HOON occupies the center of the bedroom, often mid-pace.
+MRS. KANG stands or moves near the doorway, roughly camera-left (9 o'clock
+relative to Ji-hoon). This fixed arrangement must be restated every clip it
+applies to.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Wrong-quiet
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera with urgent, slightly unsteady movement, shallow depth of field.
+INTERIOR — THE KANG RESIDENCE PENTHOUSE, continuous night, roughly forty
+minutes later. Single-person scene at this beat, no blocking chart needed
+yet.
+BEAT 1 (0-5s): CAMERA: Ji-hoon, tall, immaculately groomed, wearing a
+charcoal suit jacket half off one shoulder (arriving), phone in hand,
+comes through the front door mid-scroll on the same headline. JI-HOON
+(SPEAKING; only Ji-hoon speaks): "Teni — did you see this garbage, I
+already have three people on it—"
+BEAT 2 (5-10s): CAMERA: he stops, the apartment dark and wrong-quiet. He
+moves fast through it — kitchen, study — both empty, lights off.
+BEAT 3 (10-15s): CAMERA: he reaches the bedroom doorway and sees the made
+bed, the ring and note sitting in its exact center, and freezes.
+Mood: the exact moment composure begins to fail. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The note in his hand
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera, shallow depth of field. INTERIOR — THE KANG RESIDENCE PENTHOUSE,
+continuous scene. Single-person beat.
+BEAT 1 (0-5s): CAMERA: close on Ji-hoon's hand picking up the note, reading
+it once — his hand visibly, uncharacteristically unsteady.
+BEAT 2 (5-10s): CAMERA: he picks up the ring next, turns it once between
+his fingers as if checking it's real; his breathing changes, goes ragged,
+audible.
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks, low, almost
+disbelieving, to no one): "No. No, no — Teni—"
+Mood: the man who kneels for no one, visibly undone for the first time in
+the story. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — Ringing out
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera with restless, unsteady movement, shallow depth of field. INTERIOR
+— THE KANG RESIDENCE PENTHOUSE, continuous scene. Single-person beat. NOTE
+ON AUDIO: the ringing tone itself has no speaking character to lip-sync —
+it is a phone-system sound only. Ji-hoon's mouth does not move during the
+ringing; it only moves when he is shown speaking a line himself.
+BEAT 1 (0-5s): CAMERA: close on the phone screen, showing "RINGING," his
+thumb pressing it to his ear. Ji-hoon's face tight, waiting, mouth closed
+and still while it rings.
+BEAT 2 (5-10s): CAMERA: it rings out. He calls again immediately, pacing
+three fast steps toward the window and back, phone still at his ear.
+BEAT 3 (10-15s): CAMERA: it rings out a second time. He tries a third time,
+already moving toward the closet, knocking a framed photo slightly askew
+without noticing.
+Mood: the specific, physical restlessness of panic in a man who has never
+once needed to show it before. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The voicemail
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera, shallow depth of field. INTERIOR — THE KANG RESIDENCE PENTHOUSE,
+continuous scene. Single-person beat.
+BEAT 1 (0-5s): CAMERA: close on Ji-hoon's face, phone at his ear, the exact
+second the call clicks over to voicemail (an audio tone only, no other
+speaking character present — his mouth stays still during the tone itself).
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks, and his voice
+actually breaks on the second sentence): "Teni. Pick up. Please. Whatever
+you read — whatever it said — it isn't—"
+BEAT 3 (10-15s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks, voice
+cracking fully, the first time his composure fully goes in the whole film):
+"I can't do the thing where I don't know where you are. I can't. Please
+just tell me where you are."
+Mood: the film's first full crack in his composure. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — Mrs. Kang arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera, shallow depth of field. INTERIOR — THE KANG RESIDENCE PENTHOUSE,
+continuous scene. BLOCKING (fixed, restate): JI-HOON center of the bedroom,
+mid-pace; MRS. KANG entering near the doorway, camera-left (9 o'clock
+relative to Ji-hoon).
+BEAT 1 (0-5s): CAMERA: wide shot. Ji-hoon, center, pacing a tight, useless
+circuit between the bed and window, hanging up, running a hand through his
+hair. At the doorway, camera-left, MRS. KANG, warm-faced, wearing a jade-
+green silk cheongsam-style house dress, pearl stud earrings, hair in a
+neat low bun, lets herself in and stops cold, taking in the scene.
+BEAT 2 (5-10s): MRS. KANG (camera-left, doorway) — SPEAKING; only Mrs. Kang
+speaks this line, quiet, already understanding more than he's said: MRS.
+KANG: "Ji-hoon. What happened."
+BEAT 3 (10-15s): JI-HOON (center, still pacing, barely able to get the
+sentence out whole) — SPEAKING; only Ji-hoon speaks: JI-HOON: "She's gone.
+She left the ring. She left a note like she's apologizing to me for a year
+of her own life she thinks I regret."
+Mood: a mother arriving into the exact center of her son's unraveling.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "You have been in love with that girl"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-dark, intimate bedroom-drama style, low lamp light, handheld
+camera holding steady on a close two-shot, shallow depth of field.
+INTERIOR — THE KANG RESIDENCE PENTHOUSE, continuous scene. BLOCKING (fixed,
+restate): MRS. KANG now standing directly in front of JI-HOON, both close
+together center-frame, her hands taking his face.
+BEAT 1 (0-5s): CAMERA: close two-shot. MRS. KANG, jade-green silk house
+dress, takes her son's face in both hands, forcing him still. MRS. KANG
+(SPEAKING; only Mrs. Kang speaks): "Look at me. Look at me, not the
+phone."
+BEAT 2 (5-10s): CAMERA: he does; his eyes are visibly wet, and he doesn't
+hide it. MRS. KANG (continuing, SPEAKING; only Mrs. Kang speaks, gentle
+and certain): "You have been in love with that girl since the second week
+she moved into this house. You bought tea you don't even drink because
+it's her favorite."
+BEAT 3 (10-15s): MRS. KANG (continuing, SPEAKING; only Mrs. Kang speaks):
+"So stop asking yourself whether you love her. Go find her, and ask her
+instead whether she'll let you say it out loud." She presses the car keys
+into his hand. JI-HOON (SPEAKING; only Ji-hoon speaks, already moving,
+voice cracking): "The registry. It's the only place that was ever just
+us."
+Mood: a mother naming, out loud, what her son has never once admitted to
+himself. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "WHAT MY NAME NEVER MEANT TO YOU" (Clips 12-23 | 2:45-5:45)
+================================================================================
+THE FILM'S EMOTIONAL CLIMAX — generate every clip in this scene in order,
+without skipping or compressing. Give the confession full, unhurried space.
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA sits center-frame
+on the registry's stone steps, facing slightly camera-left toward where
+Ji-hoon arrives. JI-HOON stands or kneels at her 10 o'clock once he arrives,
+below her on the lower step or at her eye level once kneeling. This fixed
+arrangement must be restated every clip.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The steps at dawn
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep pre-dawn blue style, a single old flame tree overhead, a
+caretaker's lamp burning above a locked iron gate, handheld camera, shallow
+depth of field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS, just
+before dawn. Single-person establishing beat.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA, wearing the black cashmere
+turtleneck, charcoal wool trousers, and camel-colored belted trench coat
+now buttoned against the cold, sits alone on the weathered stone steps,
+knees together, a packed bag beside her, watching the sky start to grey at
+its edges.
+BEAT 2 (5-10s): CAMERA: close on her face, calm, resigned, not going
+anywhere despite everything she told herself about leaving.
+BEAT 3 (10-15s): CAMERA: a car door sounds off-screen; her head turns
+slightly toward the sound.
+Mood: a woman who came here to be found, even while telling herself she
+was only leaving. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — He arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep pre-dawn blue style, flame tree overhead, handheld camera
+with urgent movement settling into stillness, shallow depth of field.
+EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS, continuous scene.
+BLOCKING (fixed, restate): TENIOLA seated center-frame on the steps; JI-
+HOON entering from her 10 o'clock, stopping a few feet away.
+BEAT 1 (0-5s): CAMERA: wide shot. JI-HOON, wearing a black wool overcoat
+thrown hastily over an untucked white dress shirt, one shoe barely laced,
+comes around the corner at her 10 o'clock, breathing hard, and stops a few
+feet from her.
+BEAT 2 (5-10s): TENIOLA (center, not turning, voice carefully even) —
+SPEAKING; only Teniola speaks this line: TENIOLA: "You didn't have to
+come."
+BEAT 3 (10-15s): JI-HOON (10 o'clock, quiet, closer now) — SPEAKING; only
+Ji-hoon speaks: JI-HOON: "Yes. I did."
+Mood: the exact reversal of every scene where he was composed and she
+wasn't. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "The arithmetic"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep pre-dawn blue style, handheld camera, shallow depth of
+field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS, continuous
+scene. BLOCKING (fixed, restate): TENIOLA seated center-frame; JI-HOON
+standing at her 10 o'clock.
+BEAT 1 (0-5s): TENIOLA (center, still not looking at him, voice costing
+her visibly) — SPEAKING; only Teniola speaks: TENIOLA: "I read the number,
+Ji-hoon. Eleven days. I did the arithmetic before anyone else could do it
+for me and enjoy it more."
+BEAT 2 (5-10s): TENIOLA (center, continuing) — SPEAKING; only Teniola
+speaks: TENIOLA: "You don't have to pretend there's a version of this
+where you weren't always going to be free again on schedule."
+BEAT 3 (10-15s): JI-HOON (10 o'clock, quiet) — SPEAKING; only Ji-hoon
+speaks: JI-HOON: "Can I sit down." She doesn't answer, which he takes as
+permission.
+Mood: the last defensive wall she has left, still standing. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "I have never once"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep pre-dawn blue style, handheld camera, shallow depth of
+field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS, continuous
+scene. BLOCKING (fixed, restate): TENIOLA seated center-frame; JI-HOON now
+lowering himself onto the step beside her, still at roughly her 10
+o'clock, slower and less certain in his own body than usual.
+BEAT 1 (0-5s): CAMERA: medium two-shot. Ji-hoon sits beside her, looking at
+his own hands a moment before speaking.
+BEAT 2 (5-10s): JI-HOON (10 o'clock, seated) — SPEAKING; only Ji-hoon
+speaks, and his voice is audibly not steady: JI-HOON: "I've never done
+this. I have never once in my life gotten down on my knees for another
+person. Not for my father, not for a client, not for anyone."
+BEAT 3 (10-15s): CAMERA: Ji-hoon lowers himself from the step down onto one
+knee on the stone in front of her, fully kneeling now.
+Mood: "the man who kneels for no one," kneeling, and the weight of that
+choice landing visually. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "One spoon of honey"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep pre-dawn blue-to-gold transitional light, handheld camera
+holding close, shallow depth of field. EXTERIOR — THE LAGOS ISLAND
+MARRIAGE REGISTRY STEPS, continuous scene. BLOCKING (fixed, restate): JI-
+HOON kneeling at her 10 o'clock, at her eye level now; TENIOLA seated
+center-frame, looking down at him.
+BEAT 1 (0-5s): CAMERA: close on Ji-hoon's face, kneeling, voice audibly
+wavering. JI-HOON (SPEAKING; only Ji-hoon speaks): "You keep telling
+yourself this was a contract. Fine. Let's do the accounting properly,
+since you like your arithmetic."
+BEAT 2 (5-10s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks): "In
+eleven months I have learned that you take your tea with one spoon of
+honey, never sugar, and you'll drink it lukewarm rather than ask twice for
+it to be reheated."
+BEAT 3 (10-15s): CAMERA: cut to Teniola's face, listening, something in her
+composure beginning to visibly move.
+Mood: specific, tender, memorized details landing exactly where the
+generic ones never could. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Your feet get cold at 2am"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic pre-dawn gold light beginning to rise, handheld camera holding
+close, shallow depth of field. EXTERIOR — THE LAGOS ISLAND MARRIAGE
+REGISTRY STEPS, continuous scene. BLOCKING (fixed, restate): JI-HOON
+kneeling at her 10 o'clock; TENIOLA seated center-frame.
+BEAT 1 (0-5s): JI-HOON (10 o'clock, kneeling) — SPEAKING; only Ji-hoon
+speaks: JI-HOON: "I know your feet get cold at exactly 2am, every night,
+regardless of season, and that you tuck them under my leg instead of
+asking for another blanket."
+BEAT 2 (5-10s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks) —
+because some stubborn part of you still won't ask me for things directly:
+JI-HOON: "I rearranged four board meetings — not two, four — around your
+hospital follow-up after we lost the pregnancy."
+BEAT 3 (10-15s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks, his
+voice cracking fully here, and he lets it): "Because I decided, without
+telling you, that you would never again sit in a waiting room by yourself
+while someone who was supposed to be there wasn't."
+Mood: real interior vulnerability, the film's most tender line delivered
+kneeling. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "The real smile"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic pre-dawn gold light rising, handheld camera holding close,
+shallow depth of field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY
+STEPS, continuous scene. BLOCKING (fixed, restate): JI-HOON kneeling at
+her 10 o'clock; TENIOLA seated center-frame, now visibly crying, tears
+falling freely, shoulders beginning to shake.
+BEAT 1 (0-5s): JI-HOON (10 o'clock, kneeling) — SPEAKING; only Ji-hoon
+speaks: JI-HOON: "I know the difference between your real smile and the
+one you give a room full of people who've hurt you. The real one reaches
+your eyes half a second before your mouth moves."
+BEAT 2 (5-10s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks): "The
+other one doesn't reach them at all. You've been giving me the second one
+all night, in a note, and I came here to ask you to please, please stop."
+BEAT 3 (10-15s): CAMERA: close on Teniola, center-frame, crying fully now
+— unguarded, shoulders shaking, a hand pressed to her mouth. Do not have
+her compose her face; let this be fully felt on screen.
+Mood: full, unhurried, uncompressed emotional release — the humanization
+directive at its most literal. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Why didn't you say this before"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic pre-dawn gold light, handheld camera holding close, shallow
+depth of field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS,
+continuous scene. BLOCKING (fixed, restate): JI-HOON kneeling at her 10
+o'clock; TENIOLA seated center-frame, crying.
+BEAT 1 (0-5s): TENIOLA (center, through tears, barely able to get words
+out) — SPEAKING; only Teniola speaks: TENIOLA: "Why didn't you ever say
+any of this before tonight."
+BEAT 2 (5-10s): JI-HOON (10 o'clock, also close to breaking, but pushing
+through it) — SPEAKING; only Ji-hoon speaks: JI-HOON: "Because I told
+myself the contract meant I didn't have to. Because it was easier to just
+show you than risk you thinking I only meant it because the deadline was
+coming."
+BEAT 3 (10-15s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks): "I
+was wrong. I should have said it the day you moved four boxes of your
+whole life in, and kept one box with nothing but photographs of your
+parents — and one of you and Min-jun at his graduation you never threw
+away."
+Mood: real vulnerability meeting real grief, both allowed full space.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The ring on his palm
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic pre-dawn gold light, handheld camera holding close, shallow
+depth of field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS,
+continuous scene. BLOCKING (fixed, restate): JI-HOON kneeling at her 10
+o'clock, one hand now extended toward her with an open palm; TENIOLA
+seated center-frame.
+BEAT 1 (0-5s): CAMERA: close insert, Ji-hoon taking the wedding ring from
+his coat pocket, holding it out on his open palm, not yet reaching for her
+hand.
+BEAT 2 (5-10s): JI-HOON (10 o'clock, kneeling) — SPEAKING; only Ji-hoon
+speaks: JI-HOON: "This isn't a renewal. I'm not asking you to sign eleven
+more days. I'm asking you to marry me for real, on our own terms, with no
+contract and no deadline."
+BEAT 3 (10-15s): JI-HOON (continuing, SPEAKING; only Ji-hoon speaks, his
+voice finally breaking all the way, and he doesn't fight it): "I love you,
+Teniola Adenuga. Not the heiress. You — the woman who tucks her cold feet
+under my leg at 2am and thinks I don't notice."
+Mood: the full confession's final, unguarded line. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "I looked at you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic pre-dawn gold light, handheld camera holding close, shallow
+depth of field. EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS,
+continuous scene. BLOCKING (fixed, restate): JI-HOON kneeling at her 10
+o'clock; TENIOLA seated center-frame, looking at the ring in his palm, then
+at his face.
+BEAT 1 (0-5s): CAMERA: long, unhurried silence held on both faces —
+Teniola looking at the ring, then at him, visibly moved past composure.
+BEAT 2 (5-10s): TENIOLA (center, voice shaking, a small broken laugh under
+the tears) — SPEAKING; only Teniola speaks: TENIOLA: "Eleven months ago
+you signed a contract on these exact steps like you were closing a
+business deal. You didn't even look at me during the signature."
+BEAT 3 (10-15s): JI-HOON (10 o'clock, a wet, genuine almost-laugh of his
+own) — SPEAKING; only Ji-hoon speaks: JI-HOON: "I looked at you. I just
+didn't let myself do it for longer than a second, because I already knew
+it was going to be a problem."
+Mood: grief cracking open into the first real laugh of the scene. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Put it back where it belongs"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic first true gold sunrise light breaking through the flame tree's
+branches, handheld camera, shallow depth of field. EXTERIOR — THE LAGOS
+ISLAND MARRIAGE REGISTRY STEPS, continuous scene. BLOCKING (fixed,
+restate): JI-HOON kneeling at her 10 o'clock; TENIOLA seated center-frame,
+laughing through tears, extending her hand toward him.
+BEAT 1 (0-5s): TENIOLA (center, laughing through tears) — SPEAKING; only
+Teniola speaks: TENIOLA: "Put it back where it belongs, then. Properly,
+this time. Not on a pillow."
+BEAT 2 (5-10s): CAMERA: close insert, Ji-hoon sliding the ring back onto
+her finger, his hands finally steady for the first time since he found the
+empty bedroom.
+BEAT 3 (10-15s): CAMERA: she pulls him the rest of the way toward her into
+an embrace.
+Mood: the physical restoration of everything the note and the empty
+pillow undid. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — Dawn on the steps
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic golden sunrise light, flame tree blossoms catching the earliest
+light, handheld camera pulling slowly back, shallow depth of field.
+EXTERIOR — THE LAGOS ISLAND MARRIAGE REGISTRY STEPS, continuous scene.
+BEAT 1 (0-5s): CAMERA: close two-shot, the embrace holding, neither letting
+go.
+BEAT 2 (5-10s): CAMERA: slow pull-back, revealing the flame tree's first
+blossoms catching the earliest grey-gold light of dawn above them, the
+registry's iron gate still locked behind them.
+BEAT 3 (10-15s): CAMERA: wide, still shot held a long moment — the exact
+same steps where none of this was ever supposed to be real. Fade slowly to
+the next scene's location.
+Mood: the emotional climax settling into quiet, earned stillness. Duration:
+15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT'S LEFT OF HAE-RIN" (Clips 24-27 | 5:45-6:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): CHAIRMAN KANG and MRS.
+KANG stand together, camera-left (roughly 9-10 o'clock), crossing the
+lobby side by side. HAE-RIN stands alone facing them, camera-right
+(roughly 2-3 o'clock). This fixed left/right arrangement must be restated
+every clip.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "I had no part in—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, clean, high-ceilinged corporate-morning style, tall
+glass frontage, handheld camera, shallow depth of field. INTERIOR — KANG
+GROUP TOWER LOBBY, morning. BLOCKING (fixed, restate): CHAIRMAN KANG and
+MRS. KANG together, camera-left; HAE-RIN alone, camera-right.
+BEAT 1 (0-5s): CAMERA: wide shot. HAE-RIN, camera-right, wearing a plain
+charcoal wool sheath dress, flat shoes, hair down and unstyled, no visible
+jewelry, crosses the marble lobby toward CHAIRMAN KANG, tall, silver-
+haired, formal navy three-piece suit, silver tie, and MRS. KANG, jade-green
+silk cheongsam-style house dress, pearl studs, both entering camera-left.
+BEAT 2 (5-10s): HAE-RIN (camera-right) — SPEAKING; only Hae-rin speaks this
+line, a thinner version of her old composure: HAE-RIN: "Chairman Kang. Mrs.
+Kang. I only wanted to say — whatever was printed, I had no part in—"
+BEAT 3 (10-15s): MRS. KANG (camera-left, calm, cutting her off without
+raising her voice) — SPEAKING; only Mrs. Kang speaks: MRS. KANG: "Hae-rin.
+Please don't spend the last of your credibility on a lie we can trace to a
+phone call from your own apartment at 9:14 last night."
+Mood: composure meeting a truth it cannot survive. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Not welcome"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, clean corporate-morning style, handheld camera, shallow
+depth of field. INTERIOR — KANG GROUP TOWER LOBBY, continuous scene.
+BLOCKING (fixed, restate): CHAIRMAN KANG and MRS. KANG together, camera-
+left; HAE-RIN alone, camera-right, composure visibly cracking.
+BEAT 1 (0-5s): CAMERA: close on Hae-rin, camera-right, the mask she's worn
+since the very first scene of the film finally having nowhere left to go.
+BEAT 2 (5-10s): CHAIRMAN KANG (camera-left) — SPEAKING; only Chairman Kang
+speaks, not unkind, which lands harder: CHAIRMAN KANG: "You were engaged
+to my son once. I respected you, for a time. I no longer recognize the
+woman standing in front of me as that person."
+BEAT 3 (10-15s): CHAIRMAN KANG (camera-left, continuing) — SPEAKING; only
+Chairman Kang speaks: CHAIRMAN KANG: "You are not welcome in this building,
+or in my son's life, or at any table my family sits at, from this morning
+forward."
+Mood: a final, formal closing of every door she has left. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "Shaped like revenge"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, clean corporate-morning style, handheld camera, shallow
+depth of field. INTERIOR — KANG GROUP TOWER LOBBY, continuous scene.
+BLOCKING (fixed, restate): CHAIRMAN KANG and MRS. KANG together, camera-
+left; HAE-RIN alone, camera-right, voice finally breaking.
+BEAT 1 (0-5s): HAE-RIN (camera-right, voice finally breaking, all the ice
+gone from it at once) — SPEAKING; only Hae-rin speaks: HAE-RIN: "I just
+wanted someone to lose something the way I lost him."
+BEAT 2 (5-10s): MRS. KANG (camera-left, quiet, almost gentle) — SPEAKING;
+only Mrs. Kang speaks: MRS. KANG: "Then I hope, someday, you learn to want
+something that isn't shaped like revenge."
+BEAT 3 (10-15s): MRS. KANG (camera-left, continuing) — SPEAKING; only Mrs.
+Kang speaks: MRS. KANG: "Until then — good morning, Hae-rin."
+Mood: mercy delivered without ever softening the verdict. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — Small in the room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, clean corporate-morning style, handheld camera pulling
+slowly back, shallow depth of field. INTERIOR — KANG GROUP TOWER LOBBY,
+continuous scene.
+BEAT 1 (0-5s): CAMERA: the Kangs, camera-left, walk on together, unhurried,
+without looking back.
+BEAT 2 (5-10s): CAMERA: wide shot, Hae-rin alone in the vast marble lobby,
+visibly small in it for the first time in the entire story.
+BEAT 3 (10-15s): CAMERA: security personnel begin moving toward her,
+unnoticed by her, from the far side of the frame; hold, then hard cut.
+Mood: a final image of a woman's power fully and quietly spent. Duration:
+15 seconds.
+
+================================================================================
+SCENE 5 — "WHAT SHE OWES HER" (Clips 28-33 | 6:45-8:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA sits at a corner
+café table, facing camera, center-frame. SEO-YEON sits across from her,
+camera-left (roughly 9-10 o'clock relative to Teniola). This fixed
+arrangement must be restated every clip.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "I wasn't sure you would"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, soft afternoon-light style, dappled sun through a
+frangipani canopy, handheld camera, shallow depth of field. EXTERIOR —
+IKOYI CAFÉ TERRACE, afternoon. BLOCKING (fixed, restate): TENIOLA seated at
+a corner table, center-frame; SEO-YEON approaching and sitting across from
+her, camera-left.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA, wearing a soft blush-pink raw
+silk shirtdress, gold hoop earrings, hair loose in soft waves, sits calm
+and present at a corner table. SEO-YEON, camera-left, wearing a dove-grey
+linen wrap dress, hair down, no visible jewelry, minimal makeup, approaches
+and stands a moment before sitting, unsure if she's welcome.
+BEAT 2 (5-10s): SEO-YEON (camera-left, sitting, hands folded tightly) —
+SPEAKING; only Seo-yeon speaks: SEO-YEON: "Thank you for agreeing to see
+me. I wasn't sure you would."
+BEAT 3 (10-15s): TENIOLA (center, evenly, not unkindly) — SPEAKING; only
+Teniola speaks: TENIOLA: "I almost didn't."
+Mood: a fragile, honest reopening between two women. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "I never asked why"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, soft afternoon-light style, dappled sun through a
+frangipani canopy, handheld camera, shallow depth of field. EXTERIOR —
+IKOYI CAFÉ TERRACE, continuous scene. BLOCKING (fixed, restate): TENIOLA
+center-frame; SEO-YEON across from her, camera-left.
+BEAT 1 (0-5s): SEO-YEON (camera-left) — SPEAKING; only Seo-yeon speaks:
+SEO-YEON: "I've spent six years calling you my best friend and not one
+single day actually treating you like one."
+BEAT 2 (5-10s): SEO-YEON (camera-left, continuing) — SPEAKING; only Seo-
+yeon speaks: SEO-YEON: "I told you dating a wealthy man was a full-time
+job, and you sat there and let me say it, and I never once asked why you
+never told me about your own family."
+BEAT 3 (10-15s): TENIOLA (center, quiet) — SPEAKING; only Teniola speaks:
+TENIOLA: "I didn't tell you because I was testing whether you'd love me
+without it. You didn't pass, Seo-yeon. Not for a long time."
+Mood: an honest reckoning with no comfortable exit for either woman.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "Uglier than anything I said"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, soft afternoon-light style, handheld camera, shallow depth
+of field. EXTERIOR — IKOYI CAFÉ TERRACE, continuous scene. BLOCKING
+(fixed, restate): TENIOLA center-frame; SEO-YEON across from her, camera-
+left.
+BEAT 1 (0-5s): SEO-YEON (camera-left, not defending herself, which is new)
+— SPEAKING; only Seo-yeon speaks: SEO-YEON: "I'm not here to ask you to
+forget the gala, or the boutique, or any of the small ordinary cruelties I
+never noticed I was committing."
+BEAT 2 (5-10s): SEO-YEON (camera-left, continuing) — SPEAKING; only Seo-
+yeon speaks: SEO-YEON: "I finally understood, watching my own father
+panic over three tenders this week: I was never afraid of losing you
+because you were poor. I was afraid of losing status by association with
+someone I'd decided didn't have any."
+BEAT 3 (10-15s): SEO-YEON (camera-left, continuing) — SPEAKING; only Seo-
+yeon speaks: SEO-YEON: "That's uglier than anything I ever said to your
+face, and I don't expect you to forgive it quickly."
+Mood: genuine self-indictment, no performance left in it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — "Further than anyone else has managed"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, soft afternoon-light style, handheld camera, shallow depth
+of field. EXTERIOR — IKOYI CAFÉ TERRACE, continuous scene. BLOCKING
+(fixed, restate): TENIOLA center-frame, studying Seo-yeon; SEO-YEON across
+from her, camera-left.
+BEAT 1 (0-5s): CAMERA: close on Teniola, studying Seo-yeon a long moment,
+the way you look at someone you're deciding whether to let back into your
+life at all.
+BEAT 2 (5-10s): TENIOLA (center, carefully) — SPEAKING; only Teniola
+speaks: TENIOLA: "I'm not going to pretend the last six years didn't
+happen. I'm not going to be your best friend again by Friday."
+BEAT 3 (10-15s): TENIOLA (center, continuing, a small, real, tired smile)
+— SPEAKING; only Teniola speaks: TENIOLA: "But you said all of that out
+loud, instead of just being sorry I found out. That's further than anyone
+else in that circle has managed. Order something."
+Mood: mercy offered without erasing what came before it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — "Thank me in a year"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, soft afternoon-light style, handheld camera, shallow depth
+of field. EXTERIOR — IKOYI CAFÉ TERRACE, continuous scene. BLOCKING
+(fixed, restate): TENIOLA center-frame; SEO-YEON across from her, camera-
+left, eyes filling.
+BEAT 1 (0-5s): CAMERA: close on Seo-yeon, camera-left, eyes filling — for
+the first time in the entire story, genuine, uncalculated relief rather
+than performance.
+BEAT 2 (5-10s): SEO-YEON (camera-left, voice thick) — SPEAKING; only Seo-
+yeon speaks: SEO-YEON: "Thank you."
+BEAT 3 (10-15s): TENIOLA (center, softer) — SPEAKING; only Teniola speaks:
+TENIOLA: "Don't thank me yet. Thank me in a year, if we're still having
+lunch."
+Mood: friendship being rebuilt honestly, on solid ground instead of assumed
+ground. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — Under the frangipani
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, soft afternoon-light style, handheld camera pulling
+slowly back, shallow depth of field. EXTERIOR — IKOYI CAFÉ TERRACE,
+continuous scene, closing the part.
+BEAT 1 (0-5s): CAMERA: medium two-shot, both women settling, a waiter
+approaching with menus.
+BEAT 2 (5-10s): CAMERA: the two of them, center and camera-left, share a
+small, tentative, genuine laugh over something on the menu — the first
+unguarded laugh between them in the entire film.
+BEAT 3 (10-15s): CAMERA: slow pull-back, wide shot under the frangipani
+canopy, dappled light moving gently over the table, fading slowly to black.
+Mood: quiet repair, closing every remaining open wound before the wedding.
+Duration: 15 seconds.
+
+================================================================================
+END OF PART 12 GROK CLIP PACK — 33 CLIPS, 8:15 TOTAL RUNTIME
+================================================================================

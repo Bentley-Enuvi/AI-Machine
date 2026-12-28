@@ -1,0 +1,636 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR
+PART 11 — "THE REAL WEDDING"  (SERIES FINALE)
+Target runtime: ~9:00 (36 clips x 15s — see PART11_GROK_CLIP_PROMPTS.txt)
+Built to 00_STORY_BIBLE.txt v3 (PACING, CAMERA, ROMANCE doctrines; P11 color
+lane: wedding white/gold + a red Yoruba reception look).
+================================================================================
+
+STORY PURPOSE: The payoff of the whole series. No villain can touch them now,
+so the momentum comes from JOY — a comic beat or happy surprise every 60-90
+seconds — and from the romance finally being said out loud in front of
+everyone. Two families who once met in panic (P05) now run one wedding
+together, and the two most dangerous women in it, Madam Kang and Mrs. Ronke
+Adenuga, have been conspiring since dawn: they have rigged the two fathers
+into a spraying war and bet on the exact minute Ji-hoon will smile. The day
+blends Yoruba and Korean tradition as one family, doubled: white-and-gold
+vows in the Adenuga garden, the Korean paebaek bow, Ji-hoon's full idobale
+prostration, the fathers' words, a blizzard of naira, a toast, a first dance.
+Min-jun is glimpsed once outside the gates — not on the list, holding the
+watch she left on a restaurant floor — and walks away unseen. The contract
+clock that framed their marriage is closed by name ("There are technically
+eleven days remaining." / "So?" / "Request denied."), the wedding kiss lands,
+and Teniola's final voiceover (from the producer's outline, verbatim) plays
+over one last extreme-wide image.
+
+TIME FRAME: The wedding falls exactly ELEVEN DAYS before the one-year
+contract signed in P05 would have expired.
+
+WARDROBE PLAN (no repeats from any earlier part; P11 lane only)
+  TENIOLA (5 looks, all white/gold except the red reception look):
+    A. Morning: an ivory silk robe with wide gold-embroidered lace cuffs,
+       braids loose, face glowing, diamond studs, gold heart pendant.
+    B. Vows: an ivory silk-mikado couture gown — sculpted off-shoulder
+       sweetheart bodice hand-embroidered in fine gold thread, cinched waist,
+       full sweeping skirt with a chapel train, a sheer cathedral veil edged
+       in gold lace over her loose honey-blonde braids.
+    C. Paebaek: an ivory-and-gold bridal hanbok — ivory silk jeogori with
+       gold-leaf cranes and peonies, a full gold silk chima, a small gold
+       jokduri crown with pearl ornaments, braids gathered low at her nape.
+    D. Yoruba reception: a scarlet-red aso-oke iro and buba woven with gold
+       metallic thread, a towering red-and-gold gele, layered coral beads at
+       her throat and wrists, a gold ipele shawl over one shoulder.
+    E. First dance / night: an ivory silk slip gown veined with fine gold-
+       thread embroidery down the bodice, thin gold straps, an open back, a
+       thigh-high slit, braids loose past her waist, a single gold cuff.
+  KANG JI-HOON (breaks from black for the finale):
+    A. Morning: a crisp white shirt open at the collar, ivory suit trousers.
+    B. Vows: a tailored ivory three-piece suit, white shirt, champagne-gold
+       silk tie, a single white rose boutonnière.
+    C. Paebaek: a sapphire-blue silk durumagi embroidered in gold at the hem
+       over an ivory hanbok jacket and trousers, a gold sash, a black winged
+       samo hat.
+    D. Yoruba reception: a wine-red-and-gold aso-oke agbada, heavily gold-
+       embroidered at the neck, a matching red fila cap worn slightly tilted.
+    E. First dance / night: an ivory silk dinner jacket over a black shirt
+       open at the collar, black trousers — a nod to his signature black.
+  MADAM KANG: morning — a black silk day robe with small gold cranes, with
+    Mrs. Ronke's spare gold gele tied (crookedly) over her silver updo;
+    ceremony onward — a formal black-and-gold embroidered hanbok-style robe
+    with gold phoenixes and a jade collar pin; at the reception she adds a
+    red-and-gold aso-oke gele and a red aso-oke sash over one shoulder.
+  MRS. RONKE ADENUGA: morning — a champagne silk kaftan, wavy dark-blonde-
+    highlighted hair loose, no gele (Madam Kang is wearing it); ceremony —
+    a gold-and-ivory beaded lace iro and buba with a towering gold gele;
+    reception onward — red-and-gold aso-oke iro and buba, a red gele.
+  CHIEF GBADE ADENUGA: morning — a white senator kaftan; ceremony — an
+    ivory-and-gold embroidered agbada with a gold fila (NOT the Ball's cream/
+    red-pocket-square look); reception onward — a red-and-gold aso-oke
+    agbada with matching fila.
+  CHAIRMAN KANG: morning — a charcoal cardigan over a white shirt; ceremony
+    onward — a deep charcoal silk durumagi over a pale grey silk hanbok; at
+    the reception he adds a red-and-gold aso-oke sash (Ronke's doing).
+  MRS. KANG: morning — cream blouse and skirt; ceremony onward — a soft
+    jade-green silk hanbok with gold-embroidered sleeves, hair in a low knot
+    with a gold binyeo pin.
+  UNCLE DELE: charcoal suit, earpiece, a red aso-oke pocket square today.
+  PARK MIN-JUN (one scene): a plain charcoal suit, no tie, collar open, a
+    faint shadow of stubble; tired, not ruined.
+
+--------------------------------------------------------------------------------
+SCENE 01 — TWO HOUSES, ONE MORNING   (0:00-1:45)
+--------------------------------------------------------------------------------
+LOCATION: INTERIOR — The Adenuga mansion kitchen, Ikoyi (white marble island,
+gold fixtures, trays of chin-chin and puff-puff, buckets of white roses),
+INTERCUT with the Kang residence dressing room and study, Ikoyi. Morning.
+
+SUPER: ELEVEN DAYS BEFORE THE CONTRACT EXPIRES.
+
+WARDROBE: Morning looks (A) for everyone — see plan.
+
+VISUAL: HOOK — mid-conspiracy. At 7 a.m., MADAM KANG sits at the Adenuga
+kitchen island wearing Ronke's spare gold gele, crooked, over her silver updo.
+MRS. RONKE ADENUGA leans beside her, both women bent over Madam Kang's phone
+like two generals over a map. Caterers weave around them.
+
+RONKE: (low, urgent) Tell him Gbade has brought fifteen million in new notes.
+
+MADAM KANG: (typing with one finger, delighted) Is it true?
+
+RONKE: It will be by noon.
+
+INTERCUT — KANG RESIDENCE STUDY. CHAIRMAN KANG, tea halfway to his lips,
+reads the text. He sets the cup down very precisely.
+
+CHAIRMAN KANG: (to his aide, without looking up) Adenuga has fifteen. Bring
+twenty.
+
+MRS. KANG, passing with a garment bag, stops, eyebrow rising.
+
+INTERCUT — ADENUGA STUDY. CHIEF ADENUGA, in a white senator kaftan, receives
+the news from a sheepish UNCLE DELE holding Ronke's phone.
+
+UNCLE DELE: Madam says Chairman Kang has twenty, sir.
+
+CHIEF ADENUGA: (not missing a beat) Then bring thirty.
+
+Uncle Dele closes his eyes for one long second — then goes.
+
+BACK IN THE KITCHEN: Madam Kang and Ronke clink their coffee cups.
+
+MADAM KANG: Second wager. He smiles before the vows.
+
+RONKE: Before the aisle. The moment he sees her.
+
+MADAM KANG: My grandson has smiled four times in thirty-one years.
+
+RONKE: Then today makes five.
+
+Madam Kang peels a single naira note from her pouch and slaps it on the
+marble. Ronke slaps one on top. They shake on it.
+
+--
+
+INTERCUT — ADENUGA MANSION, TENIOLA'S DRESSING ROOM. TENIOLA sits at a vanity
+ringed with light in her ivory silk robe, glowing, braids loose, a glam team
+at work. Ronke enters, sees her, and stops dead.
+
+RONKE: (softer) Come here. Let me look at you before the whole world does.
+
+TENIOLA: Mummy, if you cry now, we will both be ruined before the gele is on.
+
+RONKE: (blinking hard, laughing at herself) I am not crying. This is just my
+face today.
+
+Teniola picks up her phone and types, biting back a grin.
+
+INSERT — PHONE SCREEN: "If you wear black today, I'm marrying your
+grandmother instead."
+
+--
+
+INTERCUT — KANG RESIDENCE DRESSING ROOM. JI-HOON, buttoning a crisp white
+shirt over that statue-carved chest, reads it. Two rails behind him: a black
+suit on one, an ivory suit on the other. He glances between them.
+
+INSERT — HIS REPLY: "She'd accept. Ivory it is."
+
+MRS. KANG, in the doorway, catches the corner of his mouth moving.
+
+MRS. KANG: Was that a smile?
+
+JI-HOON: (instantly deadpan) No.
+
+MRS. KANG: (picking a folded card off his dresser) Your vows. You crossed out
+"efficient."
+
+JI-HOON: Seven times.
+
+CHAIRMAN KANG appears at the door, deeply serious.
+
+CHAIRMAN KANG: Your father-in-law has thirty million in new notes.
+
+A beat. Ji-hoon closes his eyes.
+
+JI-HOON: ...Halmeoni.
+
+--
+
+BACK AT THE ADENUGA MANSION. Teniola, halfway down the staircase in her robe,
+stops at the kitchen doorway. Madam Kang and Ronke spring apart. Both phones
+vanish behind their backs.
+
+TENIOLA: Why is Halmeoni in our kitchen at seven in the morning wearing
+Mummy's gele?
+
+MADAM KANG: (serene) Cultural exchange.
+
+TENIOLA: You two are up to something.
+
+MADAM KANG and RONKE: (together) No.
+
+Teniola narrows her eyes. The two women smile identical angelic smiles.
+
+--------------------------------------------------------------------------------
+SCENE 02 — THE AISLE   (1:45-2:30)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR — The Adenuga estate ceremony lawn, Ikoyi, the lagoon
+glittering beyond. Late morning.
+
+WARDROBE: Vows looks (B). Ronke, Chief: ceremony looks. Kangs: ceremony looks.
+
+VISUAL: A white-and-gold world: a tall floral arch of white roses, orchids
+and gold-leafed branches; rows of white chairs with gold sashes; an aisle
+scattered with white petals. Four hundred guests — aunties in gold gele,
+Kang Group executives, cousins with phones up. A string quartet and a pair of
+dundun talking drummers sit side by side and, astonishingly, play the same
+melody. JI-HOON stands at the arch in ivory, hands clasped, very still. In the
+front row, Madam Kang and Ronke sit shoulder to shoulder, whispering.
+
+The music changes. Everyone rises.
+
+TENIOLA appears at the end of the aisle on CHIEF ADENUGA's arm — ivory and
+gold, the veil catching the light, braids spilling beneath it.
+
+ON JI-HOON: the stillness breaks. And then — slowly, completely,
+unmistakably — Kang Ji-hoon SMILES. Not the small devastating one. The full
+one. Teeth. Eyes crinkling. The whole face.
+
+The guests who work for him audibly gasp. A Kang Group director drops his
+programme.
+
+Madam Kang, without looking away from her grandson, holds out her palm.
+Ronke, crying and laughing, slaps a naira note into it.
+
+MRS. KANG presses a handkerchief to her mouth. CHAIRMAN KANG swallows hard.
+
+At the arch, Chief Adenuga places Teniola's hand in Ji-hoon's.
+
+CHIEF ADENUGA: (deep, for the two of them) Forty-nine minutes, you took her
+the first time. Today, take her properly.
+
+JI-HOON: Yes, sir.
+
+Ji-hoon looks at Teniola. His voice goes very low.
+
+JI-HOON: You look—
+
+TENIOLA: Careful.
+
+JI-HOON: —unfair.
+
+She laughs; heat rises in her cheeks for the right reason.
+
+--------------------------------------------------------------------------------
+SCENE 03 — THE VOWS   (2:30-3:45)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR — The floral arch, continuous.
+
+VISUAL: The OFFICIANT, a silver-haired Nigerian man in ivory robes, nods to
+Ji-hoon. Ji-hoon takes out the vow card, looks at the crossed-out lines —
+and puts it back in his pocket unread.
+
+JI-HOON: (low, unhurried, to her only) Forty-nine minutes. That's how long it
+took me to marry you. It took me a great deal longer to admit why.
+
+(a breath)
+
+I'm not good with words, so I'll use the ones I trust. I promise to notice.
+When you're cold. When you're pretending to smile. When you're right — which
+is often, and irritating. I promise that no room you walk into will ever
+again get to decide whether you belong in it. And I promise that every day,
+for the rest of my life, I will choose you. On purpose.
+
+REACTIONS: Ronke openly weeping into her gele's tail. Madam Kang dabbing one
+eye with a lace handkerchief and pretending it is the sun. Chief Adenuga's
+jaw working. An auntie in the third row fanning herself with the programme.
+
+TENIOLA: (RP, voice unsteady, then steadier) I spent six years trying to be
+enough for someone. You never asked me to be anything. You just... turned
+the heating up.
+
+Laughter ripples through the guests.
+
+TENIOLA: You gave me a handkerchief before you knew my name, and your jacket
+before you knew my surname. So I promise to tease you until you smile. To
+stand beside you in every room — especially the ones that don't want us.
+And to love you loudly, in front of everyone, because you, Kang Ji-hoon,
+deserve to be loved out loud.
+
+ON JI-HOON: his ears redden. His eyes glisten. He looks down first — then
+back up, and doesn't look away again.
+
+INSERT — the rings: two gold bands, his large hand steadying hers as he
+slides hers on; her fingers sliding his over the knuckle.
+
+OFFICIANT: By the power vested in me, I now pronounce you husband and wife.
+You may now kiss the—
+
+CHIEF ADENUGA: (booming, from the front row) NOT YET!
+
+MADAM KANG: (simultaneously, standing) Traditions first!
+
+The two of them look at each other, delighted to be allies. Four hundred
+guests roar with laughter.
+
+JI-HOON: (deadpan, eyes on Teniola's lips) Noted.
+
+Teniola bites back a smile so hard the tiny beauty mark below her left eye
+lifts with her cheek.
+
+--------------------------------------------------------------------------------
+SCENE 04 — THE BOWING   (3:45-4:30)
+--------------------------------------------------------------------------------
+LOCATION: INTERIOR — A white silk paebaek pavilion raised on the Adenuga
+lawn. Midday.
+
+WARDROBE: Teniola and Ji-hoon in their paebaek looks (C). Both sets of
+parents and Madam Kang in ceremony looks.
+
+VISUAL: A folding screen painted with golden cranes. A low lacquered table
+laid with dried jujubes and roasted chestnuts in red lacquer bowls. For the
+first time in either family's history, BOTH sets of parents sit behind it
+side by side — Chairman and Mrs. Kang, Chief and Mrs. Adenuga — Madam Kang
+in the seat of highest honour at the centre. A Korean FAMILY ATTENDANT in a
+dark hanbok guides the ritual.
+
+FAMILY ATTENDANT: Keunjeol. The deep bow. Twice.
+
+Teniola and Ji-hoon bow together — slow, perfect, foreheads nearly to the
+floor, rising, bowing again. Chief Adenuga, watching Chairman Kang's posture
+from the corner of his eye, quietly straightens his own back to match it.
+Chairman Kang notices, and — very slightly — straightens further. Ronke
+elbows her husband.
+
+Madam Kang scoops jujubes and chestnuts from the bowls.
+
+FAMILY ATTENDANT: The bride catches them in her skirt. As many as she
+catches, so many blessings for this house.
+
+Madam Kang throws. And throws. And reaches for the second bowl. Teniola,
+laughing, spreads her gold chima wide; Ji-hoon steps in and catches the
+overflow one-handed, then steals the bowl from his grandmother.
+
+TENIOLA: Halmeoni, that's the whole bowl!
+
+MADAM KANG: (dry) I am seventy. I want ALL the blessings.
+
+CHAIRMAN KANG rises. The room quiets. The fathers' words begin.
+
+CHAIRMAN KANG: (measured, then warmer) A year ago I told my son that
+impulsive decisions ruin men. He married a stranger on a bench in forty-nine
+minutes. (a beat) It is the only decision of his I would make again myself.
+(to Teniola) You were never a stranger to this family, Teniola. We were just
+late meeting you.
+
+Teniola's chin trembles. Mrs. Kang reaches over and squeezes Ronke's hand.
+
+--------------------------------------------------------------------------------
+SCENE 05 — THE YORUBA RECEPTION: THE FATHERS' WORDS   (4:30-5:15)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR/INTERIOR — A vast red-and-gold draped reception marquee on
+the Adenuga lawn — gold chandeliers, a gleaming dance floor, talking drummers
+and a full highlife band. Afternoon.
+
+WARDROBE: Teniola and Ji-hoon in their Yoruba reception looks (D). Ronke and
+Chief in red-and-gold aso-ebi; Madam Kang adds her red gele and sash; Chairman
+Kang adds a red-and-gold aso-oke sash. Guests in red-and-gold aso-ebi.
+
+VISUAL: The ALAGA, a formidable MC in deep purple aso-oke with a ceremonial
+fan, sings the couple in. Teniola and Ji-hoon dance through the entrance in
+scarlet and wine-red — and Kang Ji-hoon, the cold CEO, DANCES. Shoulders.
+Footwork. On the beat. Four hundred guests scream.
+
+TENIOLA: (astonished, over the drums) Who taught you that?
+
+JI-HOON: Your mother. Tuesdays.
+
+Across the floor, Ronke winks at Madam Kang. Madam Kang winks back.
+
+At the dais, Teniola kneels gracefully before her parents. Then Ji-hoon —
+six-foot-two of Greek-statue muscle in a wine-red agbada — lowers himself
+flat to the ground in a full idobale prostration before Chief and Mrs.
+Adenuga.
+
+The aunties SHRIEK with joy. One throws her gele in the air. Chairman Kang's
+eyebrows climb to his hairline.
+
+RONKE: (laughing through tears) Get up, get up, you'll ruin the agbada — but
+thank you. Thank you.
+
+CHIEF ADENUGA raises both hands over them. The drums fall silent.
+
+CHIEF ADENUGA: (deep, carrying) My daughter walked out of my house to find
+out who would love her for nothing. I was angry. I was afraid. (a beat, his
+voice thickening) She came back with a man who loves her for everything.
+E ku aiku — long life to you both. May you never again be told, in any room,
+that you do not belong in it. Aṣẹ.
+
+THE CROWD: (a joyful roar) AṢẸ!
+
+The talking drums explode back in.
+
+--------------------------------------------------------------------------------
+SCENE 06 — THE SPRAYING   (5:15-6:15)
+--------------------------------------------------------------------------------
+LOCATION: The marquee dance floor, continuous.
+
+VISUAL: Teniola and Ji-hoon dance at the centre. Guests surge forward with
+fistfuls of crisp naira, pressing notes to the couple's foreheads and
+letting them rain down. Money-sweepers in red aso-ebi glide behind them with
+wide cloths.
+
+Chief Adenuga steps up first — a thick brick of new notes, sprayed with a
+flourish over his daughter's gele.
+
+Chairman Kang steps up beside him with a THICKER brick. Sprays it in one
+long, dignified cascade.
+
+Chief Adenuga clocks this. Snaps his fingers. Uncle Dele appears with a
+briefcase. Chairman Kang snaps his fingers. His aide appears with a larger
+briefcase.
+
+Both fathers spray at once. The notes become a blizzard — pink and green
+naira whirling through the chandelier light so thick the couple vanish
+inside it. The band plays faster. The crowd chants.
+
+TENIOLA: (through the storm of notes, laughing) Mummy! Did you do this?
+
+RONKE: (beside Madam Kang, both spraying) Economic stimulus!
+
+Madam Kang dances in, red gele high, spraying from her embroidered pouch.
+
+MADAM KANG: (shouting to Ronke) Nobody told me Nigerian weddings were this
+much better than board meetings!
+
+Ji-hoon, soaked in falling money, throws his head back and LAUGHS — a real,
+open laugh — and lifts Teniola off her feet and spins her.
+
+Madam Kang holds out her palm to Ronke again. Ronke pays again.
+
+Finally both briefcases are empty. The fathers stand, breathing hard, arm in
+arm.
+
+CHAIRMAN KANG: Your wife told me you'd brought thirty.
+
+CHIEF ADENUGA: Your mother told me you'd brought forty.
+
+A pause. Both men turn, very slowly, toward Ronke and Madam Kang — who are
+suddenly, intensely interested in the wedding cake.
+
+--------------------------------------------------------------------------------
+SCENE 07 — OUTSIDE THE GATES   (6:15-6:45)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR — The Adenuga estate's tall black-and-gold wrought-iron
+gates, Ikoyi. Dusk.
+
+VISUAL: A silver sedan idles at the kerb. PARK MIN-JUN stands at the gates in
+a plain charcoal suit, collar open, tired. Through the bars, far off: the
+glowing red-and-gold marquee, the drums, the laughter. UNCLE DELE steps out of
+the gatehouse, calm.
+
+UNCLE DELE: Name, sir?
+
+MIN-JUN: (a beat) I'm not— I'm not on the list.
+
+UNCLE DELE: (not unkindly) No, sir. You're not.
+
+Min-jun takes something from his pocket.
+
+INSERT — the engraved gold watch: "FOUR YEARS. STILL YOU." The one she left
+face-up on a restaurant floor.
+
+POV THROUGH THE GATES: far away, under the chandeliers, Teniola throws her
+head back laughing at something Ji-hoon has whispered. She never looks
+toward the gate. Nobody inside knows he is there.
+
+Min-jun's eyes glisten. He swallows. A small, rueful breath.
+
+MIN-JUN: (barely audible) Be happy, Teni.
+
+He closes his hand around the watch, turns, and walks back to the car. The
+gates stay shut. Inside, the band swells. The gate is empty.
+
+--------------------------------------------------------------------------------
+SCENE 08 — THE TOAST   (6:45-7:15)
+--------------------------------------------------------------------------------
+LOCATION: INTERIOR — The marquee, long head table in red and gold, candles
+and string lights. Early night.
+
+VISUAL: Both families seated together, no dividing line. Madam Kang rises and
+taps her glass with a chopstick. The whole marquee hushes.
+
+MADAM KANG: I was the first person in this family to like her. I would like
+that recorded.
+
+Laughter.
+
+MADAM KANG: She answered me honestly the day we met, and she has never once
+flattered me since. (to Ji-hoon) And you — you were the slowest member of
+this family to say the true thing out loud. (a beat, softer) But you said it
+on your knees. Twice. So I forgive you. Gunbae — and Aṣẹ.
+
+THE ROOM: GUNBAE! AṢẸ!
+
+Ji-hoon stands, glass raised, the room quieting again.
+
+JI-HOON: To my wife. Who decided, on a bench, in forty-nine minutes, that we
+should disappoint everybody efficiently. (a beat, looking around at four
+hundred beaming faces) She failed.
+
+The marquee erupts. Teniola laughs so hard she has to hold his arm.
+
+--------------------------------------------------------------------------------
+SCENE 09 — THE FIRST DANCE   (7:15-7:45)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR — The garden dance floor at night, string lights and paper
+lanterns, the lagoon reflecting it all.
+
+WARDROBE: Teniola and Ji-hoon in their night looks (E).
+
+VISUAL: The band slows to a single saxophone over soft talking drum and
+strings. Teniola and Ji-hoon dance alone at the centre. Slow orbit. His
+large hand spread across her open back; her hand on his chest. Foreheads
+nearly touching. The world blurs out behind them.
+
+TENIOLA: (quiet) You smiled today.
+
+JI-HOON: Once.
+
+TENIOLA: Four times. Your grandmother kept count. She won money.
+
+JI-HOON: (a long-suffering breath) Of course she did.
+
+At the edge of the floor, both mothers and Madam Kang cry openly — Mrs. Kang
+and Ronke clutching each other, Madam Kang pretending her eyes are watering
+from the candles.
+
+--------------------------------------------------------------------------------
+SCENE 10 — ELEVEN DAYS   (7:45-8:15)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR — Beneath a frangipani tree at the edge of the garden,
+lanterns in the branches, the party a warm blur beyond. Night.
+
+VISUAL: They have slipped away. Frangipani petals drift down. Teniola leans
+back against him, looking up.
+
+TENIOLA: Do you remember when we agreed to divorce after one year?
+
+Ji-hoon lifts his wrist and looks at his watch.
+
+INSERT — the watch face under lantern light.
+
+JI-HOON: (dead serious) There are technically eleven days remaining.
+
+She laughs.
+
+TENIOLA: So?
+
+He pulls her closer, one hand at her waist, the other cradling her jaw.
+
+JI-HOON: Request denied.
+
+She laughs again — and then he kisses her. The wedding kiss, at last: slow,
+certain, the camera orbiting as lanterns and petals turn around them.
+
+Behind a hedge, three heads pop up — Madam Kang, Ronke, Mrs. Kang — and
+duck down again. Madam Kang holds out her palm. Ronke pays.
+
+--------------------------------------------------------------------------------
+SCENE 11 — FINAL VOICEOVER   (8:15-9:00)
+--------------------------------------------------------------------------------
+LOCATION: EXTERIOR — A lantern-lined path along the lagoon, then the whole
+Adenuga estate from the sky. Night.
+
+VISUAL: Teniola and Ji-hoon walk away together down the lantern path, hand in
+hand, her gold-veined gown and loose braids catching the light, his ivory
+jacket slung over her shoulders now.
+
+TENIOLA (V.O.): People treated me differently when they believed I had
+nothing.
+Then my surname changed everything.
+But my surname never changed me.
+It only revealed them.
+
+INTERCUT (brief, silent, 2-3s each): Madam Kang and Ronke splitting their
+winnings at the cake table; the two fathers asleep in their chairs, arm in
+arm, red sash and fila askew; money-sweepers folding a mountain of naira.
+
+TENIOLA (V.O.): Character is how you treat the person who cannot open a door
+for you...
+buy your loyalty...
+improve your status...
+or make you important.
+
+TENIOLA (V.O.): Never mistake someone's quietness for insignificance.
+And never measure human dignity by wealth, race, nationality or social class.
+
+FINAL IMAGE: Drone rising — extreme wide. The whole estate glowing on the
+black mirror of the lagoon: the red-and-gold marquee, the white silk
+pavilion, the string lights. At the centre of the lantern path, small
+against all of it, Ji-hoon bends and whispers something into Teniola's ear.
+She laughs. He pulls her closer. They keep walking.
+
+FADE TO BLACK.
+
+TITLE CARD: THE WOMAN THEY THOUGHT WAS POOR
+
+================================================================================
+RETENTION MAP:
+  0:00 hook — two grandmothers-in-law mid-conspiracy, rigging the fathers
+  0:30 the fathers escalate (15 → 20 → 30 million) — comic
+  0:45 the smile bet on one naira note
+  1:05 "If you wear black today, I'm marrying your grandmother instead."
+  1:30 Chairman: "Your father-in-law has thirty million." "...Halmeoni."
+  1:45 "Cultural exchange." / "No." (together)
+  2:00 THE RARE FULL SMILE at the aisle — the bet paid
+  2:20 "You look—" "Careful." "—unfair."
+  2:30-3:30 the vows (his, then hers) — "you just turned the heating up"
+  3:30 "You may now kiss the—" "NOT YET!" "Traditions first!"
+  4:00 fathers competing even at the bow; Madam Kang throws the whole bowl
+  4:15 Chairman Kang's words — "We were just late meeting you."
+  4:30 Ji-hoon DANCES ("Your mother. Tuesdays.")
+  4:45 the full idobale — the aunties shriek
+  5:00 Chief Adenuga's words — "a man who loves her for everything" — Aṣẹ
+  5:15-6:15 the spraying war; the naira blizzard; Ji-hoon's open laugh;
+       "Economic stimulus!"; "Your wife told me thirty." "Your mother
+       told me forty."
+  6:15 Min-jun at the gate, not on the list, the watch — gone unnoticed
+  6:45 Madam Kang's toast; Ji-hoon: "She failed."
+  7:15 first dance, slow orbit — "She won money."
+  7:45 "There are technically eleven days remaining." "So?" "Request denied."
+       THE KISS — and three heads behind a hedge
+  8:15 final voiceover; drone extreme wide; fade to black
+PAYBACK (final, small, human): Min-jun — not on the list, holding the watch
+  she left behind, watching through the bars a joy he could have been part of,
+  unseen by the woman he once couldn't name as his girlfriend.
+ROMANCE SET-PIECE: the vows → the first dance → "Request denied." → the kiss.
+OPEN-LOOP MAP: CLOSED. The contract clock is ended by name; both families are
+  one; Min-jun's arc ends at a locked gate; nothing is left open.
+DISCUSSION TRIGGER: Min-jun at the gate — did he deserve that one moment of
+  grace ("Be happy, Teni"), or should he never have been allowed to see her
+  happy at all? And: whose bet was riskier — Madam Kang's or Ronke's?
+CONNECTION TO NEXT PART: none — series finale.
+================================================================================
+[END OF FILM]
+================================================================================

@@ -1,0 +1,204 @@
+================================================================================
+FUTURE IDEA GENERATOR
+Instructions for generating and evaluating completely new story premises using
+09_MASTER_STORY_ENGINE.txt and 10_REUSABLE_SCRIPT_TEMPLATE.txt.
+================================================================================
+
+HOW TO USE THIS DOCUMENT
+--------------------------------------------------------------------------------
+When asked to "generate N new story ideas using the Master Story Engine," follow
+the generation procedure in Part A, then run every candidate through the
+17-question stress test in Part B before presenting it. Reject or revise any
+idea that fails more than two or three questions rather than presenting it
+anyway — the whole value of this system is that it was built from evidence of
+what actually sustains 44 episodes of audience attention, not from generic
+screenwriting instinct.
+
+
+================================================================================
+PART A — THE GENERATION PROCEDURE
+================================================================================
+
+STEP 1 — PICK A REAL, NON-SWAPPABLE INSTITUTION FIRST, NOT A PLOT.
+Per Master Story Engine Component 10, start from a specific cultural or
+economic mechanism, not a genre or a twist. Ask: what is a real institution,
+custom, or economic pressure (a marriage tradition, an inheritance dispute, a
+professional licensing system, a remittance obligation, a religious pledge
+economy, a rental/gig economy, an immigration process, a workplace hierarchy)
+that creates real leverage between people who are supposed to love or trust
+each other? Write down the specific real numbers involved (a wage, a fee, a
+debt, a fine) before inventing any character.
+
+STEP 2 — WRITE THE "WHAT IF" SENTENCE.
+Using Component 1's shape: "What if [a person embedded in that world] [made
+one specific, sustained, willful decision — a concealment, a performance, a
+retaliation] — and the people around them reacted the way real people
+actually do?" Do not let the interruption be an accident; it must be
+something a character CHOOSES, because that choice is what a later discussion
+trigger (Component 9) will need to argue about.
+
+STEP 3 — DESIGN THE MIRROR MAP BEFORE WRITING EPISODE 1.
+Per Component 2, do not treat the mirror as a later addition. Identify, at
+minimum:
+  - Who else in this world could have the identical thing happen to them?
+  - Who could be running the identical scheme back at your protagonist, for
+    a colder or more calculated reason?
+  - Who inside the protagonist's own trusted circle could be quietly running
+    a smaller version of the same "control disguised as care" logic?
+If you cannot answer at least two of these three, the premise is too thin to
+sustain a multi-episode run — go back to Step 1 and pick a richer
+institution (one with more than one kind of leverage inside it).
+
+STEP 4 — FILL THE NINE CAST SLOTS (Component 7).
+Do not invent characters ad hoc — populate the nine functional roles first
+(schemer, status-anxious counterpart, moral-dissenter elder, pragmatic
+enabler, opportunistic intimate, duplicate-template rival, fraudulent
+authority figure, skeptical witness, victim-who-becomes-predator), then give
+each one a specific name, wage, and want. A premise that can't populate at
+least six of the nine slots without straining is likely too small for a
+multi-episode format.
+
+STEP 5 — CHOOSE THE ESCALATION SHAPE (Component 6).
+Decide up front whether this is a Shape A season (one continuous ratchet,
+plateau, finale surge) or a Shape B season (escalate, fully resolve, restart
+with a new antagonist). This decision changes how you plan episode 7 onward,
+so make it before writing episode 1, not partway through.
+
+STEP 6 — WRITE THE FIRST EPISODE'S OPENING HOOK LAST, NOT FIRST.
+Once the premise, mirror map, cast, and escalation shape exist, go back and
+design the pilot's cold open per Component 3: begin after the rupture,
+withhold one specific closed-ended fact, and build both a cold-viewer
+question and a warm-viewer payoff (even though there is no prior episode yet
+for a pilot — at minimum, plant the payoff for episode 2).
+
+
+================================================================================
+PART B — THE 17-QUESTION STRESS TEST
+================================================================================
+Run every candidate idea through all seventeen. Note a pass/fail/revise for
+each rather than an overall gut impression — a premise that fails on
+specifics is fixable; a premise that fails on vibes is not diagnosable.
+
+ 1. IS THE OPENING VISUALLY INTERESTING?
+    Can you describe what's on screen in the first 3 seconds in one
+    sentence, and does it contain a visible contradiction, a stacked stake,
+    or a status/danger signal — not just two people standing and talking?
+
+ 2. WOULD THE FIRST 5 SECONDS CREATE CURIOSITY?
+    Confirm you are opening AFTER the rupture (Component 3), not before it.
+    If your draft includes any "ordinary morning" material before the hook
+    lands, cut it.
+
+ 3. IS THE SITUATION EASY TO UNDERSTAND?
+    A cold viewer should grasp the STAKES (even if not every detail) within
+    10 seconds. If it takes a full scene of exposition to understand what's
+    happening, the hook is over-engineered.
+
+ 4. IS THERE SOMETHING UNUSUAL?
+    Not "dramatic" — UNUSUAL. Compare against the 44-hook catalog in
+    03_HOOK_LIBRARY.txt: does your hook resemble a category already
+    identified there, or does it just feel intense? Intensity without
+    unusualness reads as generic melodrama.
+
+ 5. IS THE HUMAN REACTION BELIEVABLE?
+    Check the protagonist's founding decision against Component 8: are they
+    reacting before understanding, lying specifically-but-unfalsifiably,
+    rehearsing before a crisis arrives? A protagonist who responds with
+    calm, correct, well-reasoned behavior will not sustain this format.
+
+ 6. DOES THE PROTAGONIST WANT SOMETHING?
+    State it in one sentence with a real, specific cost attached (not
+    "wants to be happy" — "wants X, and is willing to pay/risk/lie about Y
+    to get it").
+
+ 7. CAN THE SITUATION ESCALATE?
+    Name the Shape A or Shape B escalation path (Component 6) for at least
+    3-4 stages past the pilot. If you can only imagine one escalation before
+    running out of ideas, the premise's underlying institution (Step 1) is
+    too thin.
+
+ 8. ARE THERE NATURAL OPPORTUNITIES FOR HUMOUR?
+    Specifically: does the premise allow for a character lying badly (two
+    contradictory excuses in one scene), or a specific-but-absurd escalating
+    claim? Humor in this format comes from human overreach, not from jokes —
+    if you can't identify where a character would overreach, add one.
+
+ 9. ARE THERE NATURAL EMOTIONAL MOMENTS?
+    Identify at least one planned private monologue (Component 4) per major
+    character across the season where they say something true to no one but
+    the camera.
+
+10. WILL VIEWERS TAKE SIDES?
+    Run the premise's central conflict through Component 9's five
+    conditions. If you cannot articulate a legitimate value for BOTH sides,
+    this is an outrage generator, not a discussion generator — still
+    usable, but know which one you're building.
+
+11. IS THERE INFORMATION WE CAN DELIBERATELY WITHHOLD?
+    Name the specific fact (not a mood) that the pilot's hook withholds, and
+    at least one fact each major arc will withhold from its own cast (a
+    mirror the protagonist doesn't know about, a hidden motive, a private
+    plan).
+
+12. CAN EVERY ANSWER PRODUCE ANOTHER QUESTION?
+    Take your Step 3 mirror map and Step 7 escalation path and confirm: when
+    Loop A resolves, does it hand you Loop B for free, the way "is Vincent
+    rich?" resolving immediately handed the Engine's source material "then
+    how IS Vero affording her own lifestyle?" If resolving your central loop
+    doesn't generate a new one automatically, plan one manually now.
+
+13. CAN THIS PREMISE SUSTAIN MULTIPLE EPISODES?
+    Confirm the Step 1 institution is rich enough to support at least two of
+    the three mirror types (Step 3) plus an escalation path of 3-4 stages
+    (question 7) without repeating the same beat. If not, this may be a
+    strong single episode, not a series — that's a legitimate output too,
+    just label it correctly.
+
+14. DOES EACH EPISODE HAVE ITS OWN MINI-STORY?
+    Per 10_REUSABLE_SCRIPT_TEMPLATE.txt Part B, can you state a one-sentence
+    STORY PURPOSE for episode 2, 3, and 4 that is distinct from the pilot's
+    purpose — not just "more of the same conflict continues"?
+
+15. IS THERE A STRONG REASON TO WATCH THE NEXT EPISODE?
+    Confirm the planned cliffhanger is a SPECIFIC unresolved question
+    (Component 5), and decide now whether it will resolve on-screen, resolve
+    off-screen with an unmistakable confirming line, or stay open — don't
+    leave this undecided.
+
+16. DOES IT FEEL LIKE HUMAN DRAMA RATHER THAN GENERIC AI STORYTELLING?
+    Run the Component 10 test: name the one real, non-swappable cultural/
+    economic detail this premise depends on. If you can swap it for a
+    generic equivalent with no loss of meaning, the premise is currently
+    generic — go back to Step 1.
+
+17. HAVE WE AVOIDED MERELY COPYING AN EXISTING EPISODE?
+    Neither source series' specific plot, character names, or exact
+    situations should appear. Check the premise against the ARCHETYPE SLOTS
+    (Component 7) and the ABSTRACT mechanics (Components 1-11), not against
+    the two shows' actual content — the goal is structural fluency, not
+    disguised plagiarism. If a reader familiar with "Osita and His
+    Girlfriend" or "The Hidden Passport" would recognize a specific scene,
+    character name, or plot beat, revise it.
+
+
+================================================================================
+PART C — SCORING AND ITERATION
+================================================================================
+A candidate idea that passes 14+ of 17 is ready to move into the Reusable
+Script Template's Part A (Series Bible). A candidate scoring 10-13 usually
+has a fixable weak point — most often question 1 (Step 1's institution is
+too generic), question 7/13 (not enough escalation runway), or question 10
+(no legitimate value on one side of the central conflict) — revise that
+specific weakness rather than discarding the whole idea. A candidate scoring
+below 10 usually means Step 1 was skipped or rushed (a plot was picked before
+an institution); restart from Step 1 rather than patching a thin premise.
+
+When asked for "10 new story ideas," generate a wider net at Step 1 (ten
+different real institutions/economic pressures) before writing full "what
+if" sentences for each — variety at Step 1 is what prevents all ten ideas
+from converging on the same underlying shape.
+
+
+================================================================================
+[END OF DOCUMENT — END OF THE STORY_ANALYSIS PROJECT'S 11 REQUIRED OUTPUT FILES]
+================================================================================

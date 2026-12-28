@@ -1,0 +1,641 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 03 "THE ACCIDENT"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 03, built only for feeding Grok's video
+  generator. The screenplay file (PART03_The_Accident.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 26. Total runtime: 26 clips x 15s = 6 minutes 30 seconds.
+  This part carries the single heaviest emotional sequence in the film (THE
+  LOSS, Clips 9-18) and is deliberately NOT compressed to a standard pace —
+  extra clips are spent letting the devastation sit rather than rushing past
+  it.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor. Once photos
+  arrive, replace every physical description in this file (and re-anchor
+  future parts) the same way Episode 1's photos superseded pre-photo drafts
+  in the companion "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: clips involving Teniola
+  with the nurse and Dr. Okafor together, and the Ikoyi apartment clips with
+  Min-jun and Seo-yeon together, use fixed clock positions restated every
+  clip so the correct face is never assigned the wrong line.
+- CRITICAL RULE 2 — PHONE-CALL LIP-SYNC: Clips 20-22 are a phone call split
+  across two locations (the hospital corridor and Seo-yeon's Ikoyi
+  apartment). Whenever a speaker is heard but NOT physically on screen in
+  that beat, their line is marked "(male V.O., audio-only)" or "(female
+  V.O., audio-only)" and the visible listening character's mouth is
+  explicitly noted to stay closed and still — otherwise Grok will
+  incorrectly lip-sync the unseen speaker's words onto the visible
+  listener's face.
+- CRITICAL RULE 3 — WARDROBE: no repeated outfits for any wealthy character
+  beyond what continuity within one continuous night requires. Teniola's
+  sage-green wrap dress and Min-jun's black suit carry over from Part 02's
+  restaurant scene because this is the same unbroken night — this is
+  continuity, not repetition, and is noted explicitly in each relevant clip.
+  Seo-yeon appears in a new, distinct loungewear look not used in any prior
+  part.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an
+elegant oval face, large dark expressive eyes, natural hair worn loose in
+soft waves, now damp and disheveled from rain and the accident.
+[PLACEHOLDER — supersede on reference photo arrival.] For the drive and
+crash (Clips 1-4) and the earliest hospital beats, she wears the same
+sage-green wrap dress from Part 02's restaurant scene, now soaked through
+with rain, a thin silver chain at her throat — this is continuity from the
+same unbroken night, not a repeated outfit. From the hospital wake-up
+onward, she wears a plain pale-blue hospital gown, an IV line taped to the
+back of one hand, a butterfly bandage above one eyebrow, her lip split and
+slightly swollen on one side. Signature physical tell: her hand moves
+instinctively to press flat against her own stomach whenever fear or grief
+spikes; under full emotional collapse, her crying is loud, total, and
+physically consuming — curling forward, rocking, gasping for breath between
+sobs, not composed or restrained in any way. VOICE: warm, clear Nigerian
+English, reduced by shock and grief to a dry rasp, breaking completely
+during the loss, flattening into a hollow, drained quiet afterward.
+
+PARK MIN-JUN, 30 — Korean-Nigerian man, born and raised in Lagos, warm
+light-tan skin, straight dark hair kept short and neat. [PLACEHOLDER.] In
+this part he wears the same fitted black suit from Part 02's restaurant
+scene, jacket now discarded, white shirt untucked and top buttons open —
+continuity from the same unbroken night, not a repeated outfit. VOICE: soft
+Lagos-accented English with a faint Korean cadence, unsteady with genuine
+shock in the first moments of the phone call, hardening quickly into the
+flat, guarded voice of someone protecting himself rather than anyone else.
+
+HAN SEO-YEON, 27 — Korean-Nigerian woman, born and raised in Lagos, warm
+fair skin, sleek straight dark hair, a bright face currently unreadable
+with tension. [PLACEHOLDER.] In this part, at her own Ikoyi apartment late
+at night, she wears a plain, pale silk robe loosely tied over sleepwear,
+her hair down and slightly undone — a distinct loungewear look not used in
+any prior part. VOICE: quiet, watchful, none of her usual bright warmth
+present.
+
+THE NURSE, mid-thirties — Nigerian woman, warm brown skin, hair pulled back
+in a neat low bun under a plain hospital cap, kind, tired eyes, wearing
+plain teal medical scrubs and a stethoscope looped around her neck.
+[PLACEHOLDER.] VOICE: gentle, unhurried, professionally calm even when
+visibly moved.
+
+DR. AMAKA OKAFOR, late 40s — Nigerian woman, composed, warm-eyed, greying
+hair pulled back neatly, wearing a white coat over pale-blue scrubs, a
+stethoscope around her neck, an ID badge clipped to her coat. [PLACEHOLDER.]
+VOICE: quiet, unhurried, giving every sentence room, the voice of someone
+who has delivered this exact news before and refuses to rush it.
+
+RECURRING SETTING — RAIN-SLICKED EXPRESSWAY, VICTORIA ISLAND TO LEKKI: A
+wet night expressway, streetlights smearing across a rain-battered
+windscreen, headlights of oncoming traffic, wipers struggling against a
+heavy downpour. Visual grade: cold, desaturated blues and sodium-orange
+streetlight blur.
+
+RECURRING SETTING — ST. AUGUSTINE'S SPECIALIST HOSPITAL, VICTORIA ISLAND: A
+hospital corridor and private room — off-white walls, harsh fluorescent
+overhead lighting in the corridor softening to a dimmer, warmer bedside
+lamp in the room, a heart monitor's soft rhythmic beep, a hospital bed, an
+IV stand, a bedside tray with a cracked phone. Visual grade: clinical,
+slightly cool light in the corridor, a softer and more intimate warmth in
+the room itself.
+
+RECURRING SETTING — SEO-YEON'S APARTMENT, IKOYI: A sleek, minimalist
+apartment living room, low lamplight, a large window showing the dark
+Lagos skyline at night, a couch, a low glass table with an untouched drink
+on it. Visual grade: cool, moneyed, hushed.
+
+AMBIENT SOUND BASELINE: on the expressway, heavy rain on the windscreen,
+wipers, tires on wet asphalt, distant traffic; in the hospital corridor,
+fluorescent hum, distant gurney wheels, muffled announcements, footsteps on
+linoleum; in the hospital room, a heart monitor's steady beep, muffled
+corridor noise beyond the door; at Seo-yeon's apartment, near total hush,
+the faint tick of a clock, the city's distant hum through the glass.
+
+================================================================================
+SCENE 1 — "THE DRIVE" (Clips 1-4 | 0:00-1:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Driving blind
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, rain-drenched style, streetlights smearing across a wet
+windscreen, handheld camera inside a moving car, shallow depth of field.
+INTERIOR/EXTERIOR — RAIN-SLICKED EXPRESSWAY, night.
+CAMERA (overall): tight on Teniola's face at the wheel, cutting briefly to
+the flooded road ahead.
+BEAT 1 (0-5s): CAMERA: close-up. TENIOLA, Nigerian woman, warm deep-brown
+skin, hair loose and rain-soaked, wearing a sage-green wrap dress soaked
+through with rain (continuity from the restaurant scene the same night),
+mascara run down both cheeks in dark tracks, grips the steering wheel too
+tightly, driving.
+BEAT 2 (5-10s): CAMERA: quick flash-cut insert — a half-second visual echo
+of Min-jun's mouth shaping "you don't come from anything" from Part 02,
+overlaid faintly on the rain-streaked windscreen.
+BEAT 3 (10-15s): CAMERA: back to Teniola's face, a fresh sob wrenched out of
+her, her throat visibly tightening as she fights to keep driving through
+it.
+Mood: grief so total it's dangerous to be behind a wheel. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — The glance
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, rain-drenched style, handheld camera, shallow depth of
+field. INTERIOR/EXTERIOR — RAIN-SLICKED EXPRESSWAY, continuous scene.
+CAMERA (overall): a close insert on the phone, then a whip back to the
+windscreen.
+BEAT 1 (0-5s): CAMERA: close insert, TENIOLA's phone buzzing in the
+cupholder, screen reading "UNKNOWN NUMBER."
+BEAT 2 (5-10s): CAMERA: cut to Teniola's face, glancing down at it for less
+than a second, her eyes still wet and unfocused.
+BEAT 3 (10-15s): CAMERA: whip back to the windscreen — a stalled danfo bus,
+hazard lights blinking weakly through the downpour, suddenly far too close
+ahead.
+Mood: the split second where exhaustion and grief become danger. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The swerve
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, rain-drenched style, fast handheld camera, motion blur,
+shallow depth of field. INTERIOR/EXTERIOR — RAIN-SLICKED EXPRESSWAY,
+continuous scene.
+CAMERA (overall): a violent, disorienting whip of motion.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), a single
+strangled sound, half word, half scream: TENIOLA: "No—"
+BEAT 2 (5-10s): CAMERA: she wrenches the wheel; tires shriek against wet
+asphalt; the car begins to spin, headlights swinging wildly across the
+car's ceiling and the wet road.
+BEAT 3 (10-15s): CAMERA: rapid, fragmented cuts — metal, glass, the white
+detonation of an airbag filling the frame. Cut to black on impact.
+Mood: violence arriving too fast to process. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — After
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic style, pure black opening into a static, silent wreck interior,
+handheld camera holding very still, shallow depth of field. INTERIOR — the
+wrecked car, RAIN-SLICKED EXPRESSWAY, continuous scene.
+CAMERA (overall): a still, held shot letting silence do the work.
+BEAT 1 (0-5s): CAMERA: black screen, only sound — rain, and a jammed car
+horn sounding faintly, continuously, into the night.
+BEAT 2 (5-10s): CAMERA: fades in on the car's dim interior — the deployed
+airbag, TENIOLA's face slack and still against it, a thin line of blood at
+her temple, eyes closed.
+BEAT 3 (10-15s): CAMERA: holds, unmoving, on the stillness — only the
+ticking of a dying engine and the distant, jammed horn.
+Mood: the terrible quiet after violence stops. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "WHAT'S LEFT" (Clips 5-8 | 1:00-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Fragments
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic disorienting style, harsh fluorescent light, quick fragmented
+handheld camera, shallow depth of field. INTERIOR — ST. AUGUSTINE'S
+SPECIALIST HOSPITAL, corridor and gurney, night.
+CAMERA (overall): fractured, out-of-order fragments mimicking returning
+consciousness.
+BEAT 1 (0-5s): CAMERA: harsh fluorescent light, a blurred ceiling passing
+overhead, the squeak of a gurney's wheels.
+BEAT 2 (5-10s): CAMERA: fragmented glimpse of unnamed medical staff calling
+numbers to each other, a blood pressure cuff tightening on TENIOLA's arm,
+her sage-green dress visible, torn and rain-soaked at one shoulder.
+BEAT 3 (10-15s): CAMERA: everything blurs and fades to soft white.
+Mood: consciousness returning in broken, unreliable pieces. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Waking
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim bedside lamp light, a heart monitor's
+soft beep, handheld camera holding still, shallow depth of field. INTERIOR
+— ST. AUGUSTINE'S SPECIALIST HOSPITAL, private room, night.
+CAMERA (overall): a slow, still push-in on Teniola waking.
+BEAT 1 (0-5s): CAMERA: close-up. TENIOLA, now in a plain pale-blue hospital
+gown, an IV line taped to the back of one hand, a butterfly bandage above
+one eyebrow, her lip split and swollen on one side, stirs, eyes fluttering
+open.
+BEAT 2 (5-10s): CAMERA: holds. Before she is even fully conscious, her free
+hand moves instinctively, urgently, to press flat against her own stomach.
+BEAT 3 (10-15s): CAMERA: her face, dawning fear as she registers where she
+is and what she's afraid to ask.
+Mood: the body knowing to be afraid before the mind catches up. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "You're safe now"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim bedside lamp light, handheld camera,
+shallow depth of field. INTERIOR — the hospital room, continuous scene.
+CAMERA (overall): a warm two-shot as the nurse arrives at the bedside.
+BEAT 1 (0-5s): CAMERA: medium shot. THE NURSE, Nigerian woman, warm brown
+skin, hair in a neat low bun, plain teal scrubs, a stethoscope around her
+neck, notices Teniola stirring and comes to the bedside.
+BEAT 2 (5-10s): NURSE (SPEAKING; only the nurse speaks this line), gently:
+NURSE: "You're at St. Augustine's. There was an accident. You're safe now,
+you hear me? You're safe."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face, absorbing this, her free
+hand still pressed to her stomach, her breathing shallow.
+Mood: the first, fragile reassurance before the harder truth. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Is my baby—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim bedside lamp light, handheld camera,
+shallow depth of field. INTERIOR — the hospital room, continuous scene.
+CAMERA (overall): a close two-shot holding the dread building between them.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), voice a
+dry rasp, barely there, forcing the word out: TENIOLA: "My — the baby. Is
+my baby—"
+BEAT 2 (5-10s): CAMERA: close on the nurse's face, doing something small
+and careful — practiced gentleness bracing for what's coming.
+BEAT 3 (10-15s): NURSE (SPEAKING; only the nurse speaks this line), softly,
+a warm hand resting over Teniola's on the blanket: NURSE: "The doctor is
+going to come and speak with you. Let me get her. I'm so sorry, sweetheart.
+Just — let her explain." TENIOLA's whole body goes rigid at the word
+"sorry," eyes filling instantly.
+Mood: the word "sorry" arriving before the sentence that will confirm it.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE LOSS" (Clips 9-18 | 2:00-4:30)
+================================================================================
+This is the film's heaviest emotional sequence. Do not compress; each clip
+is deliberately given room to let the devastation register fully before
+moving to the next beat.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The doctor sits
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding very still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a slow, deliberate approach mirroring the doctor's own
+unhurried care.
+BEAT 1 (0-5s): CAMERA: DR. AMAKA OKAFOR, composed, warm-eyed, greying hair
+pulled back, white coat over pale-blue scrubs, enters quietly.
+BEAT 2 (5-10s): CAMERA: instead of standing over the bed, she pulls a chair
+to the bedside and sits, a small, deliberate kindness.
+BEAT 3 (10-15s): CAMERA: close on her hands taking TENIOLA's free hand in
+both of hers before saying anything at all.
+Mood: the specific, deliberate gentleness of someone about to deliver the
+worst news of another person's life. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "I'm so, so sorry"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a sustained close two-shot, no cuts.
+BEAT 1 (0-5s): DR. OKAFOR (SPEAKING; only Dr. Okafor speaks this line),
+quiet, unhurried, giving every word room: DR. OKAFOR: "Teniola. I need you
+to hear me, and I need you to know I am so, so sorry."
+BEAT 2 (5-10s): CAMERA: holds. A long beat of silence; the heart monitor
+beeps on, indifferent, in the quiet.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face — already beginning to
+collapse before the next sentence is even spoken, the way a body knows
+before the mind will let itself.
+Mood: dread arriving in the silence itself. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "You lost the pregnancy"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a single unbroken close shot on Dr. Okafor delivering the
+line, then a cut to Teniola.
+BEAT 1 (0-5s): DR. OKAFOR (SPEAKING; only Dr. Okafor speaks this line),
+gently: DR. OKAFOR: "The impact, and the internal bleeding it caused — we
+did everything we could tonight, but you lost the pregnancy. I'm so sorry."
+BEAT 2 (5-10s): DR. OKAFOR (SPEAKING; only Dr. Okafor speaks, continuing,
+still gentle): DR. OKAFOR: "There was nothing that could have been done
+differently. This isn't something you caused."
+BEAT 3 (10-15s): CAMERA: cut to TENIOLA's face — mouth opening, no sound
+coming out at all.
+Mood: the sentence that changes everything, delivered as gently as such a
+sentence can be. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The silence before the break
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding completely still, shallow depth of field. INTERIOR — the hospital
+room, continuous scene.
+CAMERA (overall): an unbroken, unmoving close-up — stillness as the entire
+content of the shot.
+BEAT 1 (0-5s): CAMERA: close-up on TENIOLA. Three full seconds of no sound
+and no movement from her at all — a blank, fixed stare at nothing.
+BEAT 2 (5-10s): CAMERA: holds. Her hand, still pressed to her stomach, goes
+rigid, then begins a fine, uncontrollable tremor spreading up her arm.
+BEAT 3 (10-15s): CAMERA: extreme close-up on her eyes — wide, fixed, the
+specific blank look of a mind that has not yet let the sentence all the way
+in.
+Mood: the held breath before total collapse. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The break
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera,
+shallow depth of field. INTERIOR — the hospital room, continuous scene.
+CAMERA (overall): a sudden, violent tonal shift from stillness to full
+collapse.
+BEAT 1 (0-5s): CAMERA: TENIOLA — a sound tears out of her with no warning,
+barely human, somewhere between a scream and a sob, raw and involuntary.
+BEAT 2 (5-10s): CAMERA: she curls forward as far as the IV line and her
+injuries allow, both arms wrapping around her own middle, rocking.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks these words, torn
+out between sobs, barely intelligible): TENIOLA: "No — no, no, no, please —
+please, no —"
+Mood: total, physical, involuntary grief. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Held
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a wide, still three-shot, letting the moment breathe
+without a single cut.
+BEAT 1 (0-5s): CAMERA: THE NURSE moves to the other side of the bed and
+simply holds TENIOLA, one arm around her shoulders, letting her sob into
+it, saying nothing.
+BEAT 2 (5-10s): CAMERA: DR. OKAFOR keeps holding Teniola's hand, steady,
+unmoving, absorbing the full force of the crying without flinching or
+looking away.
+BEAT 3 (10-15s): CAMERA: holds on all three, the crying continuing, raw and
+unrestrained, gasping between sobs, unable to draw breath properly.
+Mood: being fully witnessed in the worst moment of your life. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — Exhausting itself
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a slow, patient hold as the crying's intensity changes
+rather than stops.
+BEAT 1 (0-5s): CAMERA: TENIOLA's crying slowly, gradually, beginning to
+exhaust itself into smaller aftershocks — hiccuping breaths.
+BEAT 2 (5-10s): CAMERA: close on her face, swollen and wet, her whole body
+going limp with the particular emptiness that follows a scream that big.
+BEAT 3 (10-15s): CAMERA: she stares at the ceiling, both hands now flat and
+still on her own stomach, checking, one more time, as if the doctor might
+have been wrong.
+Mood: the hollow quiet after grief burns through its first, biggest wave.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "I already bought the socks"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): an intimate close two-shot for the quietest, most
+devastating line in the sequence.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), a
+whisper, wrecked, almost too quiet to hear: TENIOLA: "I already bought the
+socks."
+BEAT 2 (5-10s): CAMERA: close on THE NURSE's face — her composure cracking
+for just a second, her own eyes visibly welling.
+BEAT 3 (10-15s): CAMERA: the nurse blinks it back and squeezes Teniola's
+shoulder tighter, saying nothing.
+Mood: a small, specific detail that carries the whole loss inside it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Is there someone I can call?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera,
+shallow depth of field. INTERIOR — the hospital room, continuous scene.
+CAMERA (overall): a quiet two-shot, then a private insert on Teniola's
+hesitation.
+BEAT 1 (0-5s): DR. OKAFOR (SPEAKING; only Dr. Okafor speaks this line),
+softly, after a long moment: DR. OKAFOR: "Is there someone I can call for
+you? Family. Anyone."
+BEAT 2 (5-10s): CAMERA: close insert, TENIOLA's eyes drifting, unfocused,
+toward her phone on the bedside tray, its screen cracked and dark.
+BEAT 3 (10-15s): CAMERA: close on her face — a long, private beat of
+hesitation, thinking of her mother's voice and everything saying it all out
+loud would make real. She isn't ready.
+Mood: the private cost of a secret she still isn't ready to give up.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Call Min-jun"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a small, quiet close-up ending the scene.
+BEAT 1 (0-5s): CAMERA: close-up, TENIOLA's face, hollow and small.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks this line), small,
+hollow: TENIOLA: "Min-jun. Call Min-jun."
+BEAT 3 (10-15s): CAMERA: the nurse nods and picks up the cracked phone from
+the tray, stepping toward the door. Slow fade.
+Mood: hope reaching, one more time, for the one person who keeps failing
+it. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE REFUSAL" (Clips 19-26 | 4:30-6:30)
+================================================================================
+BLOCKING NOTE (Ikoyi apartment clips): using clock positions, MIN-JUN sits
+at the 12 o'clock position on the couch's edge. SEO-YEON stands at the 3
+o'clock position near the window. Restate every clip in that location.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The call begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic style intercutting a cool fluorescent hospital corridor with a
+hushed, cool-lit Ikoyi apartment, handheld camera, shallow depth of field.
+INTERIOR — hospital corridor, ST. AUGUSTINE'S SPECIALIST HOSPITAL; INTERIOR
+— SEO-YEON'S APARTMENT, IKOYI, deep night.
+CAMERA (overall): intercuts between two locations establishing both sides
+of the coming call.
+BEAT 1 (0-5s): CAMERA: THE NURSE steps into the hospital corridor, plain
+teal scrubs, Teniola's cracked phone in hand, scrolling to a single saved
+contact under an ordinary first name, and dials.
+BEAT 2 (5-10s): CAMERA: cut to INTERIOR, SEO-YEON'S APARTMENT, IKOYI.
+BLOCKING (fixed, restate): MIN-JUN at 12 o'clock on the couch's edge,
+still in his black suit from the restaurant, jacket discarded, shirt
+untucked, top buttons open (continuity, same unbroken night); SEO-YEON at
+3 o'clock near the window, wearing a plain pale silk robe loosely tied over
+sleepwear, hair down and undone.
+BEAT 3 (10-15s): CAMERA: close insert, MIN-JUN's phone lighting up on the
+low glass table: "UNKNOWN NUMBER." He stares at it a long moment before
+reaching for it.
+Mood: the dread of an answer neither side is ready for. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Hello?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool hushed style, handheld camera, shallow depth of field.
+INTERIOR — SEO-YEON'S APARTMENT, IKOYI, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 12 o'clock, SEO-YEON at 3 o'clock.
+CAMERA (overall): a close shot on Min-jun through the entire call, his
+mouth moving only for his own lines.
+BEAT 1 (0-5s): MIN-JUN (12 o'clock) — SPEAKING; only Min-jun speaks this
+line, guarded: MIN-JUN: "Hello?"
+BEAT 2 (5-10s): NURSE (female V.O., audio-only — the nurse is not shown in
+this beat, only heard through the phone): NURSE (V.O.): "Good evening, is
+this Min-jun? I'm calling from St. Augustine's Specialist Hospital. Teniola
+has been in a car accident. She's stable, but she's asking for you."
+IMPORTANT: Min-jun's mouth stays completely closed and still while this
+V.O. line plays — only his face reacts, shock visibly spreading across it.
+BEAT 3 (10-15s): CAMERA: close on MIN-JUN's face — several things crossing
+it very fast: shock, then the start of real fear.
+Mood: the exact moment the night's second crisis reaches him. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Is the baby—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool hushed style, handheld camera, shallow depth of field.
+INTERIOR — SEO-YEON'S APARTMENT, IKOYI, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 12 o'clock, SEO-YEON at 3 o'clock.
+CAMERA (overall): a close two-shot, Min-jun speaking, Seo-yeon watching
+from across the room.
+BEAT 1 (0-5s): MIN-JUN (12 o'clock) — SPEAKING; only Min-jun speaks this
+line, voice unsteady: MIN-JUN: "Is — is she okay? Is the baby—"
+BEAT 2 (5-10s): NURSE (female V.O., audio-only — not shown in this beat):
+NURSE (V.O.): "I think it's best if you come and speak with her directly,
+sir." IMPORTANT: Min-jun's mouth stays completely closed and still while
+this V.O. line plays.
+BEAT 3 (10-15s): CAMERA: cut to SEO-YEON (3 o'clock), arms crossed, gone
+very still, watching him, waiting to see which version of him answers.
+Mood: a question being asked out of reflex before self-interest takes back
+over. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "I can't come tonight"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool hushed style, handheld camera, shallow depth of field.
+INTERIOR — SEO-YEON'S APARTMENT, IKOYI, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 12 o'clock, SEO-YEON at 3 o'clock.
+CAMERA (overall): a slow push-in on Min-jun's face as cowardice wins.
+BEAT 1 (0-5s): CAMERA: close on MIN-JUN's hand tightening around his phone,
+a long silence before he speaks.
+BEAT 2 (5-10s): MIN-JUN (12 o'clock) — SPEAKING; only Min-jun speaks this
+line, quieter, the coward's voice: MIN-JUN: "I— I can't come tonight. Tell
+her — tell her I'll call her tomorrow. Tell her I'm sorry."
+BEAT 3 (10-15s): CAMERA: cut to SEO-YEON (3 o'clock) — her face flickering,
+recognizing, for the first time, exactly what kind of man she's been
+sleeping with.
+Mood: cowardice choosing itself, witnessed by the one person who enabled
+it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The nurse's face
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool fluorescent style, handheld camera, shallow depth of field.
+INTERIOR — hospital corridor, ST. AUGUSTINE'S SPECIALIST HOSPITAL,
+continuous scene.
+CAMERA (overall): a close, still shot on the nurse alone in the corridor.
+BEAT 1 (0-5s): CAMERA: close on THE NURSE, plain teal scrubs, phone to her
+ear, listening. MIN-JUN (male V.O., audio-only — not shown in this beat):
+MIN-JUN (V.O.): "I— I can't come tonight. Tell her — tell her I'll call her
+tomorrow. Tell her I'm sorry." IMPORTANT: the nurse's mouth stays
+completely closed and still while this V.O. line plays — only her face
+reacts.
+BEAT 2 (5-10s): CAMERA: her face changes — a flash of real anger, quickly
+schooled back into professional calm.
+BEAT 3 (10-15s): NURSE (SPEAKING; only the nurse speaks this line), careful
+and even: NURSE: "I'll let her know." She ends the call.
+Mood: professional composure absorbing someone else's cowardice. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Gathering herself
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool fluorescent style, handheld camera holding still, shallow
+depth of field. INTERIOR — hospital corridor, continuous scene.
+CAMERA (overall): a still, quiet held shot before she goes back in.
+BEAT 1 (0-5s): CAMERA: THE NURSE stands a moment in the empty corridor, the
+phone lowered in her hand.
+BEAT 2 (5-10s): CAMERA: she closes her eyes briefly, exhales, visibly
+composing her own face before it has to be read by someone else.
+BEAT 3 (10-15s): CAMERA: she turns and walks back toward the hospital room
+door.
+Mood: the private effort behind delivering bad news gently. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "He's not coming"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft clinical style, dim warm bedside lamp light, handheld camera
+holding still, shallow depth of field. INTERIOR — the hospital room,
+continuous scene.
+CAMERA (overall): a still two-shot, letting Teniola read the truth before
+it's spoken.
+BEAT 1 (0-5s): CAMERA: THE NURSE steps back into the room; TENIOLA,
+propped in the hospital bed, watching the door, her face already braced.
+BEAT 2 (5-10s): CAMERA: close on Teniola's face — she sees it in the
+nurse's expression before a single word is said; something in her simply
+goes out, like a light switched off.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks this line), flat,
+hollowed out, not crying anymore — past crying: TENIOLA: "He's not
+coming."
+Mood: the second abandonment of the night landing on top of the first.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — Alone at dawn
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft style, the first grey edge of dawn showing through a
+hospital window, handheld camera holding very still, shallow depth of
+field. INTERIOR — the hospital room, continuous scene.
+CAMERA (overall): a slow, final push toward the window light, ending the
+part on stillness.
+BEAT 1 (0-5s): NURSE (SPEAKING; only the nurse speaks this line), gently,
+sitting on the edge of the bed, taking Teniola's hand again: NURSE: "I'm
+here. Okay? I'm right here."
+BEAT 2 (5-10s): CAMERA: TENIOLA nods, once, mechanically, and turns her
+face toward the window.
+BEAT 3 (10-15s): CAMERA: slow push toward the window, the first grey edge
+of dawn just beginning to show over the Lagos skyline. Slow fade to black.
+Mood: a stillness that has nothing to do with peace. Duration: 15 seconds.
+
+================================================================================
+END OF PART 03 GROK CLIP PACK — 26 CLIPS, 6:30 TOTAL RUNTIME
+================================================================================

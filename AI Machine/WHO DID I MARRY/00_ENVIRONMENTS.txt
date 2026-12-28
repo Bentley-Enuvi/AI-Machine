@@ -1,0 +1,34 @@
+WHO DID I MARRY? - ENVIRONMENT LOCKS (CANON)
+Once a location sheet is approved, the image in 05_LOCATION_IMAGES overrides the text.
+
+ENV-01  THE ADEYEMI RESIDENCE - fictional exclusive estate, Lekki Phase One
+Contemporary 2-storey, 5-bedroom detached duplex. Starts as the dream home; becomes cold and divided
+as the marriage breaks.
+ 01A Exterior   cream limestone facade, charcoal accents, tall windows, paved driveway, ornamental
+                trees, wide charcoal-grey metal gate with pedestrian door (the LOCKOUT gate)
+ 01B Living     cream sectional sofas, walnut TV feature wall, marble floor, large windows, warm lighting
+ 01C Dining     8-seat walnut table, beige upholstered chairs, pendant lights, open to kitchen (WATER scene)
+ 01D Kitchen    ivory-and-walnut cabinetry, marble island, double-door fridge, chest freezer
+ 01E Master bed king upholstered bed, champagne-taupe wall panels, dressing mirror, ensuite
+ 01F Guest bed  cream & muted-sage, queen bed, fitted wardrobe (EP01 Nadine sleeps here)
+ 01G Office     walnut executive desk, laptop, dual monitors, leather chair, bookshelves
+ 01H Nursery    ivory cot, light-oak furniture, muted-blue decor, changing station
+ 01I Staircase  glass railings, cream walls, framed wedding photographs
+ 01J Garden     small landscaped garden, outdoor seating, evening lighting (Micah's 2nd birthday)
+APPROVED IMAGES: (none yet)
+
+PROMPT ENV-01:
+Generate exactly ONE premium Hollywood live-action photorealistic 16:9 architectural environment development master sheet of the permanent Adeyemi family residence in an exclusive residential estate in Lekki, Lagos, Nigeria. A sophisticated contemporary two-storey five-bedroom detached luxury duplex featuring cream limestone exterior cladding, charcoal architectural accents, tall windows, paved driveway, landscaped ornamental plants and a wide charcoal-grey metal entrance gate with integrated pedestrian access. Establish consistent architectural views of the exterior compound, elegant cream-and-walnut living room, eight-seat walnut dining room, large ivory-and-walnut kitchen with marble island and modern appliances, champagne-taupe master bedroom, neutral guest bedroom, walnut executive home office and staircase corridor. Every interior must belong to the same physically plausible architectural structure. Maintain permanent furniture configurations, door positions, materials, colours, window placements and spatial relationships. The residence represents sophisticated contemporary Nigerian wealth without excessive gold decorations or artificial palatial styling. Create eight equal architectural reference panels in a balanced four-column, two-row layout. Photorealistic physical materials, natural daylight, subtle cinematic lighting, realistic interior proportions and premium architectural photography. No characters. No artificial CGI appearance. STRICT OVERALL 16:9 ASPECT RATIO.
+(Note: this prompt covers 8 of the 10 rooms - nursery 01H and garden 01J need their own sheet.)
+
+ENV-02  Wedding reception - Victoria Island hotel ballroom: ivory flowers, champagne-gold decor,
+        crystal chandeliers, bridal stage. (EP00, EP01)
+ENV-03  Courtship locations - beachfront restaurants, malls, seaside resorts, parks. Warm nostalgic
+        grade to separate memories from present. (EP18 flashbacks)
+ENV-04  Private maternity suite, VI - white & pale-blue walls, bed, visitor sofa, bassinet. (EP08)
+ENV-05  Adrian's office - real estate investment HQ, panoramic windows, walnut furniture, property models.
+ENV-06  Nadine's office - brand consultancy, glass meeting rooms, presentation screens.
+ENV-07  Simone's apartment - 2-bed, cream furniture, dusty-rose accents, guest room. (EP10, EP11, EP15)
+ENV-08  Pastor Gideon's counselling office - 3 cream upholstered chairs, walnut bookshelves, plants,
+        small coffee table, minimal religious imagery. (EP16-18)
+APPROVED IMAGES: (none yet)

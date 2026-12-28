@@ -1,0 +1,850 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 05 "DISAPPEARING"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 5, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP05_Disappearing.txt) is untouched and remains the source of truth for
+  story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 24. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 24 clips x 15 seconds = 6 minutes 0 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- This episode is quieter and more restrained than Episode 1 by design — the
+  story purpose is a slow professional and social erosion, not a single loud
+  breakdown. Resist the urge to over-dramatize; the silences and the flat,
+  underplayed line readings ARE the performance here.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home she wears a soft, visibly expensive sage-green ribbed knit
+lounge dress, fitted through the body and falling to mid-thigh, short
+sleeves — loungewear, not budget wear. At the office or in more composed
+scenes she wears a fitted cream or beige knee-length dress with
+three-quarter sleeves and a thin belt at the waist, small diamond stud
+earrings, a delicate bracelet, nude pointed-toe heels. Her hands are
+expressive — she gestures when arguing, goes still when devastated.
+Signature physical tell: when she is about to cry, her jaw sets hard first,
+chin lifting slightly, before the tears actually come — she fights it
+visibly before she loses. VOICE: clear alto range, unmistakably Lagos-
+Nigerian English — rhythmic, quick consonants, rising pitch on rhetorical
+questions, can go from a rapid-fire, almost musical scold straight into a
+cracked, quiet whisper inside the same breath. When she laughs for real (not
+performed), it's a short, surprised, slightly husky bark, cut off fast, like
+she didn't mean to let it out. IN THIS EPISODE SPECIFICALLY: that usual
+rhythm is gone almost entirely — she speaks in short, flat, drained
+sentences, often just one or two words ("I know." "No." "Okay."), her
+default rising musicality replaced by a deliberate, effortful evenness, as
+if she is rationing her own voice.
+
+MR. BASSEY, early 50s — Bella's manager at the Lagos FMCG firm where she
+works as a brand manager. A stocky, solidly built Nigerian man of medium
+height, deep-brown skin, close-cropped natural hair greying at the temples
+and receding slightly at the hairline, a neatly trimmed, grey-flecked
+mustache, and thin gold-rimmed reading glasses. He wears a well-fitted but
+unshowy navy or charcoal-grey suit jacket over a pale-blue dress shirt, top
+button undone and tie loosened by the afternoon, a plain gold wedding band,
+and carries a slim black leather portfolio folder rather than a laptop.
+Signature physical tell: he takes his glasses off and folds them slowly in
+one hand right before he says the thing he's been avoiding — the glasses
+coming off is the visible cue that the real conversation is starting.
+VOICE: measured, warm-but-weary baritone, the unhurried cadence of a man who
+has delivered this exact kind of conversation many times before and still
+hates it every time; long pauses before the hard sentences, a habit of
+softening bad news by saying her name first ("Bella,") before the blow
+lands, Lagos-Nigerian accent, corporate-polished but never cold.
+
+HR OFFICER (unnamed) — a Nigerian woman in her early-to-mid 30s, slim build,
+medium-brown skin, hair in neat straight-back cornrows gathered into a low
+bun, minimal makeup, wearing a crisp black tailored blazer over a plain
+white blouse, a company photo-ID lanyard around her neck, holding a tablet
+and a printed letter inside a branded folder. Signature physical tell: she
+keeps her eyes on the document in her hands rather than on Bella's face for
+every line of the actual termination language, only looking up once she has
+finished reading it aloud. VOICE: neutral, procedural alto, even, unbroken
+pacing regardless of content, the practiced flatness of someone reading
+policy language aloud for the hundredth time — not unkind, just entirely
+uninflected, the voice of a process rather than a person.
+
+FUNKE ADEBAYO — Bella's best friend. SHOWN ON CAMERA throughout every clip
+covering this episode's hallway sequence (not left as phone-voice-only here).
+Curvier build, a big natural afro tied loosely at the top of her head, bold
+gold hoop earrings, a brightly patterned ankara-print top over jeans, hands
+constantly moving even when she isn't talking — fidgeting with her phone
+case, adjusting her bag strap, gesturing at a closed door as if Bella could
+see her through it. VOICE: elsewhere in the series she is high-energy, fast,
+loud, and theatrical, with exaggerated pitch swings played for comedy — but
+in THIS episode, outside a door that will not open, that same voice is
+dialed all the way down: rawer, quieter, cracking at the edges, the usual
+sharp comic exclamations replaced by a low, frightened urgency. Underneath
+the noise she usually makes there has always been real, unshowy loyalty —
+here, with the noise stripped away, that loyalty is the only thing left, and
+it comes through in a near-whisper instead of a shout.
+
+================================================================================
+RECURRING SETTING — GLASS-WALLED MEETING ROOM, BELLA'S OFFICE (LAGOS FMCG
+FIRM)
+================================================================================
+A modern, professional, but deliberately UNglamorous open-plan office at a
+Lagos FMCG firm. Even though Bella comes from a wealthy family, her
+workplace itself should read as an ordinary, competent corporate
+environment — never a display of family money. A rectangular glass-walled
+meeting room sits just off the main floor: frosted-glass partition walls
+with the company's understated logo etched at eye level, a plain
+laminate-wood-veneer oval conference table, black mesh-backed ergonomic
+office chairs, a wall-mounted flat-screen monitor (switched off) for
+presentations, a whiteboard with faded marker ghosting in one corner,
+vertical blinds partially drawn against the window behind. Beyond the glass,
+the ordinary hum of an open-plan floor is visible in soft focus — desks,
+monitors, colleagues moving at a distance, nobody looking directly into the
+room. Lighting is flat, practical, fluorescent-supplemented office daylight —
+cool-toned and even, deliberately less warm and less cinematic than Bella's
+home lighting elsewhere in the season, to sell the difference between her
+private world and her working one. This same room (or an identical one
+elsewhere on the floor) is reused later in the episode for the HR
+termination meeting, with a printed letter and a tablet added to the table.
+
+================================================================================
+RECURRING SETTING — HALLWAY OUTSIDE BELLA'S APARTMENT
+================================================================================
+A quiet, upscale but unremarkable high-rise residential corridor in the same
+Lekki Phase 1 tower as Bella's apartment — polished stone-tile flooring,
+pale neutral walls, a row of recessed ceiling downlights, a single potted
+areca palm near a bank of elevator doors at the far end, a small
+fire-safety placard on the wall. Bella's apartment door is a matte-black
+modern door with a brushed-brass unit-number plate and a discreet peephole.
+The corridor is otherwise empty and silent — the building's usual
+well-insulated hush.
+
+================================================================================
+RECURRING SETTING — BELLA'S APARTMENT, INTERIOR (NIGHT, DAYS INTO ISOLATION)
+================================================================================
+The same beautiful, spacious, clearly expensive high-rise apartment in Lekki
+Phase 1 established elsewhere in the season — floor-to-ceiling windows,
+polished marble or wide-plank engineered hardwood floors, a plush designer
+area rug, sleek modern furniture, tasteful art on the walls — but now
+visibly neglected rather than downgraded: heavy curtains drawn against the
+windows, the only light source a television playing on low volume with the
+sound barely audible, its blue-grey flicker washing over the walls and
+furniture, a blanket pooled on the floor near the bed, a small scatter of
+unwashed mugs and glasses on the nightstand, Bella's phone lying face-down
+and ignored. The apartment's expensive bones remain fully visible and
+intact throughout — this is decline, not poverty, and the space must never
+read as downgraded or budget.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos traffic hum, near-silent HVAC hum inside the
+glass meeting rooms, muffled keyboard clatter and the occasional distant
+phone ring from the open-plan floor beyond the glass, an occasional elevator
+chime and building hum in the hallway, and, inside the apartment at night,
+near-total silence but for the television's low murmur and Bella's own
+breathing — silence is a deliberate tool here, not an absence.
+
+================================================================================
+SCENE 1 — "THE FIRST WARNING" (Clips 1-7 | 0:00-1:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Already mid-conversation
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static or barely-moving camera, shallow depth of field, restrained and
+underplayed performance throughout — we are joining this conversation
+already three weeks into a decline, not at its beginning.
+CAMERA (overall): a locked-off medium two-shot across the conference table
+for the whole clip, deliberately un-cinematic and procedural, like security
+footage of an ordinary bad meeting — no push-ins yet, this scene earns its
+stillness slowly.
+BEAT 1 (0-5s): CAMERA: static medium two-shot across the table. INTERIOR —
+a glass-walled meeting room at a Lagos FMCG firm, frosted partition walls,
+plain laminate conference table, black mesh office chairs, flat fluorescent-
+supplemented daylight, an open-plan office visible in soft focus beyond the
+glass. MR. BASSEY, early 50s, stocky solidly-built Nigerian man, deep-brown
+skin, close-cropped hair greying at the temples, neatly trimmed grey-flecked
+mustache, thin gold-rimmed reading glasses, navy suit jacket over a pale-
+blue dress shirt with the top button undone and tie loosened, sits across
+the table from BELLA COLE, a 34-year-old Nigerian woman of fuller hourglass
+build, warm light fair skin, high cheekbones, large expressive hazel-green
+eyes, long dark wavy hair pulled back neatly, wearing a fitted cream
+knee-length dress with three-quarter sleeves and a thin belt at the waist.
+Bassey is already mid-sentence, tired but not unkind, low measured baritone,
+Lagos-Nigerian accent: MR. BASSEY: "This is the second deadline in three
+weeks, Bella. You know I don't enjoy having this conversation."
+BEAT 2 (5-10s): CAMERA: same static two-shot, unmoving. Bella's expression
+stays carefully composed, her voice flat and effortful, none of her usual
+rising musicality present: BELLA: "I know. I'm sorry." A short pause before
+she adds, quieter: "It won't happen again."
+BEAT 3 (10-15s): CAMERA: still the same locked-off two-shot, holding.
+Bassey's face doesn't change — he's heard this exact sentence before, and
+his stillness communicates that more than any reaction would. No further
+dialogue this clip.
+Mood: a tired, procedural conversation that both people are performing out
+of habit, dread sitting quietly underneath the flat corporate calm. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "You said that after the last one."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field, restrained underplayed performance.
+INTERIOR — same glass-walled meeting room, continuous scene.
+CAMERA (overall): a slow, almost imperceptible push-in on Bassey through the
+whole clip, tightening from medium to medium close-up — the stillness of
+the move mirrors how quietly damning the line is.
+BEAT 1 (0-5s): CAMERA: medium shot on Bassey, push-in just beginning. MR.
+BASSEY, early 50s, stocky solidly-built Nigerian man, deep-brown skin,
+close-cropped hair greying at the temples, grey-flecked mustache, gold-
+rimmed reading glasses, navy suit jacket, pale-blue shirt with loosened tie,
+looks at her steadily, not unkindly, low measured baritone, Lagos-Nigerian
+accent: MR. BASSEY: "You said that after the last one."
+BEAT 2 (5-10s): CAMERA: push-in continues, arriving at a medium close-up.
+His expression holds, patient but tired, waiting for a response that
+doesn't come easily.
+BEAT 3 (10-15s): CAMERA: cut to a matching medium close-up on BELLA COLE, a
+34-year-old Nigerian woman of fuller hourglass build, warm light fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+pulled back neatly, fitted cream knee-length dress with three-quarter
+sleeves and a thin belt. She has nothing left to say to this — her voice
+flat, small, drained of its usual rhythm: BELLA: "I know." She looks down at
+her own hands on the table rather than at him.
+Mood: the specific shame of being caught in a repeated failure, with no
+follow-up excuse left to offer. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Is something happening at home?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field. INTERIOR — same glass-walled meeting
+room, continuous scene.
+CAMERA (overall): a single static medium close-up on Bassey for the whole
+clip — this is the moment he offers her an out, and the camera should not
+move at all, letting the question sit in stillness.
+BEAT 1 (0-5s): CAMERA: static medium close-up. MR. BASSEY, early 50s, stocky
+solidly-built Nigerian man, deep-brown skin, close-cropped hair greying at
+the temples, grey-flecked mustache, gold-rimmed reading glasses, navy suit
+jacket, pale-blue shirt, tie loosened, leans back slightly, his voice
+softening, genuinely curious rather than accusing, low baritone, Lagos-
+Nigerian accent: MR. BASSEY: "Is something happening at home?"
+BEAT 2 (5-10s): CAMERA: same static shot, holding. He waits, glasses still
+on, watching her face carefully — this is the excuse she could take, an
+easy, believable out he is all but handing her.
+BEAT 3 (10-15s): CAMERA: still the same static medium close-up on him,
+unmoving, as the silence stretches a beat too long before her answer comes
+in the next clip.
+Mood: a quiet, genuine offer of mercy — the audience should feel exactly how
+easy it would be for her to take it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "No."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field. INTERIOR — same glass-walled meeting
+room, continuous scene.
+CAMERA (overall): static medium close-up on Bella for the whole clip,
+unmoving — pride refusing an easy exit is the entire content of this shot,
+and the stillness of the camera lets it read as a choice, not an accident.
+BEAT 1 (0-5s): CAMERA: static medium close-up. BELLA COLE, a 34-year-old
+Nigerian woman of fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair pulled
+back neatly, fitted cream knee-length dress with three-quarter sleeves and a
+thin belt, meets his eyes for exactly one beat, her expression closing over
+completely, voice flat and immediate: BELLA: "No."
+BEAT 2 (5-10s): CAMERA: same static shot, holding on her face as it gives
+nothing further away — no explanation follows the word, no softening, no
+elaboration. Her jaw sets, composed on the surface.
+BEAT 3 (10-15s): CAMERA: still static, unmoving, letting the refusal sit in
+silence for a full beat before cutting away in the next clip. She looks back
+down at her hands.
+Mood: pride keeping her from the one lie that might have actually saved her
+job — the refusal itself is the tragedy of this beat. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Pity dressed as professionalism
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field, almost entirely wordless. INTERIOR —
+same glass-walled meeting room, continuous scene.
+CAMERA (overall): a static medium two-shot for the whole clip, holding both
+faces in frame at once — the point of this clip is watching him choose not
+to push, and watching her feel it happen.
+BEAT 1 (0-5s): CAMERA: static medium two-shot. MR. BASSEY, early 50s, stocky
+solidly-built Nigerian man, deep-brown skin, close-cropped hair greying at
+the temples, grey-flecked mustache, gold-rimmed reading glasses, navy suit
+jacket, pale-blue shirt, studies her face for a long moment, quiet, patient.
+BEAT 2 (5-10s): CAMERA: same static two-shot, unmoving. He decides not to
+push further — a small, almost imperceptible exhale, a slight softening
+around his eyes; this restraint, more than anger would, is what BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+high cheekbones, hazel-green eyes, long dark wavy hair pulled back neatly,
+fitted cream knee-length dress — visibly cannot stand; her composed
+expression flickers almost imperceptibly.
+BEAT 3 (10-15s): CAMERA: still the same static two-shot, holding, no
+dialogue, letting the discomfort of unearned kindness read fully on both
+faces before the next line breaks it.
+Mood: pity dressed as professionalism — the specific ache of being treated
+gently by someone with every right to be angry. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "I won't always be able to say that."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field. INTERIOR — same glass-walled meeting
+room, continuous scene.
+CAMERA (overall): static medium close-up on Bassey for the first two beats,
+then a slow cut to Bella for the final reaction — a simple, unhurried
+shot/reverse-shot to close the scene without any camera flourish.
+BEAT 1 (0-5s): CAMERA: static medium close-up. MR. BASSEY, early 50s, stocky
+solidly-built Nigerian man, deep-brown skin, close-cropped hair greying at
+the temples, grey-flecked mustache, navy suit jacket, pale-blue shirt, tie
+loosened — takes his gold-rimmed reading glasses off and folds them slowly
+in one hand, his signature tell that the real conversation is starting, low
+weary baritone, Lagos-Nigerian accent: MR. BASSEY: "Fix it, Bella."
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. He continues, gentler
+now, glasses still folded in his hand: MR. BASSEY: "I like you." A short
+pause. "I won't always be able to say that in this room."
+BEAT 3 (10-15s): CAMERA: cut to a static medium close-up on BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+high cheekbones, hazel-green eyes, long dark wavy hair pulled back neatly,
+fitted cream knee-length dress — she nods once, small and mechanical,
+saying nothing, her eyes fixed on the table rather than on him.
+Mood: a warning delivered with real affection, which makes it land harder,
+not softer. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Sixteen missed calls
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic evening lamp
+light replacing the office's cool daylight (time and location have both
+shifted within this clip), slow handheld drift, shallow depth of field.
+INTERIOR — the same beautiful, spacious, clearly expensive high-rise
+apartment in Lekki Phase 1 established elsewhere in the season, now in
+early-evening light, curtains half-drawn, a single lamp on.
+CAMERA (overall): opens on a wide shot of Bella crossing the room, then
+settles into a static close-up on the phone screen itself for the reveal —
+the object is the point of this clip, not her face.
+BEAT 1 (0-5s): CAMERA: wide shot, slow handheld drift. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair now
+loose, still in her fitted cream office dress with the belt loosened,
+crosses her living room slowly, dropping her bag onto the sofa, exhausted.
+BEAT 2 (5-10s): CAMERA: cut to a close-up on her phone screen as she picks
+it up off the side table. The screen lights up: "16 Missed Calls — Funke."
+Her thumb hovers over the screen without pressing anything.
+BEAT 3 (10-15s): CAMERA: static close-up holding on the screen and her hand
+together. She turns the phone face-down on the table without answering or
+calling back, her expression unreadable, and walks away out of frame.
+Mood: a small, quiet, deliberate act of shutting someone out — the choice
+that opens the next scene. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE FRIEND WHO CAN'T GET IN" (Clips 8-15 | 1:45-3:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The first knock
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting,
+handheld camera drift, shallow depth of field, intercutting briefly between
+two spaces on either side of one door.
+CAMERA (overall): opens wide on the hallway, then settles into a medium shot
+on Funke at the door, with one brief interior glimpse to establish the
+"not answering" on the other side.
+BEAT 1 (0-5s): CAMERA: wide shot of the hallway. INTERIOR — a quiet, upscale
+high-rise residential corridor in the same Lekki Phase 1 tower as Bella's
+apartment, polished stone-tile floor, pale walls, recessed downlights, a
+potted areca palm near the elevators. FUNKE ADEBAYO, Bella's best friend,
+curvier build, big natural afro tied loosely, bold gold hoop earrings, a
+brightly patterned ankara-print top over jeans, walks up to a matte-black
+apartment door with a brushed-brass number plate and knocks twice, her free
+hand already fidgeting with her bag strap.
+BEAT 2 (5-10s): CAMERA: cut to a medium shot on Funke waiting, her ear tilted
+slightly toward the door. No answer comes. Her expression shifts from
+casual to faintly worried.
+BEAT 3 (10-15s): CAMERA: brief cut to INTERIOR — the same beautiful,
+expensive high-rise apartment, now dim, heavy curtains drawn, a television
+playing on low volume, its blue-grey flicker the only light. BELLA COLE, a
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+long dark wavy hair loose and uncombed, wearing a soft, visibly expensive
+sage-green ribbed knit lounge dress, sits motionless on the floor near the door,
+having heard the knock, not moving toward it.
+Mood: an ordinary, friendly knock met with a silence that is clearly a
+choice, not an absence. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Knocking harder
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting,
+handheld camera drift, shallow depth of field. INTERIOR — same hallway
+outside Bella's apartment door, continuous scene.
+CAMERA (overall): medium close-up on Funke throughout, camera holding
+steady to let her rising worry carry the clip without any camera movement
+competing for attention.
+BEAT 1 (0-5s): CAMERA: medium close-up. FUNKE ADEBAYO, Bella's best friend,
+curvier build, big natural afro tied loosely, bold gold hoop earrings,
+brightly patterned ankara-print top over jeans, knocks harder this time,
+her knuckles rapping twice against the matte-black door, her hands otherwise
+restless at her sides.
+BEAT 2 (5-10s): CAMERA: same medium close-up, holding. She calls out, voice
+raw and worried rather than her usual loud theatrical register, Lagos-
+Nigerian accent: FUNKE: "Bella! It's me. Open the door, please."
+BEAT 3 (10-15s): CAMERA: still the same close-up, unmoving. She presses her
+ear briefly to the door, and beneath the silence, a faint, muffled
+television murmur is just barely audible from inside — proof someone is
+home, and not answering.
+Mood: worry sharpening from routine concern into real alarm. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — Sitting down against the door
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting,
+slow handheld drift, shallow depth of field. INTERIOR — same hallway,
+continuous scene.
+CAMERA (overall): a single continuous shot following Funke's slide down the
+door to the floor, tracking downward with her — the movement itself
+communicates giving up on knocking and settling in to wait instead.
+BEAT 1 (0-5s): CAMERA: medium shot, beginning to tilt downward. FUNKE
+ADEBAYO, Bella's best friend, curvier build, big natural afro tied loosely,
+bold gold hoop earrings, brightly patterned ankara-print top over jeans,
+stops knocking, her shoulders dropping with visible defeat.
+BEAT 2 (5-10s): CAMERA: continues tracking down as she slides her back down
+the door and sits on the hallway floor, knees drawn up, still facing the
+door rather than away from it.
+BEAT 3 (10-15s): CAMERA: settles into a static medium shot at floor level.
+She pulls her phone from her pocket, thumb moving over the screen, and
+raises it to her ear, waiting for it to connect, her expression tightening
+in anticipation of another unanswered call.
+Mood: quiet, physical exhaustion — giving up on the door without giving up
+on her. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "It's been eleven days."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting,
+static camera, shallow depth of field. INTERIOR — same hallway, Funke
+seated on the floor against Bella's door, continuous scene.
+CAMERA (overall): a static close-up on Funke's face for the whole clip,
+unmoving, letting a voicemail be delivered as a real, unbroken piece of
+performance rather than a cut-up phone-call montage.
+BEAT 1 (0-5s): CAMERA: static close-up. FUNKE ADEBAYO, Bella's best friend,
+curvier build, big natural afro tied loosely, bold gold hoop earrings,
+brightly patterned ankara-print top over jeans, sits on the hallway floor
+with her back against the apartment door, phone to her ear, recording a
+voicemail, her voice quiet and cracking, none of her usual loud theatrical
+register present: FUNKE: "Ada, it's been eleven days."
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. She continues,
+voice thinning further: FUNKE: "I'm not even angry anymore." A short,
+unsteady breath. "I'm scared."
+BEAT 3 (10-15s): CAMERA: still the same static close-up, her eyes glassy but
+not yet spilling over, one hand pressed flat against the door behind her as
+if she could feel through it.
+Mood: fear replacing anger — the specific, quiet devastation of a friend who
+has run out of ways to reach someone. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "So I can see that you're not okay."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting
+outside, dim blue-grey television flicker inside, static camera on both
+sides, shallow depth of field, intercutting between the two sides of the
+same door.
+CAMERA (overall): a static two-part composition — Funke on one side of the
+door, Bella mirrored on the other — cut together so both women appear to be
+sitting in the exact same position, backs against the same door, without
+knowing it.
+BEAT 1 (0-5s): CAMERA: static close-up. FUNKE ADEBAYO, Bella's best friend,
+curvier build, big natural afro tied loosely, bold gold hoop earrings,
+brightly patterned ankara-print top over jeans, still seated on the hallway
+floor, phone to her ear, continues the voicemail, voice trembling but
+steady: FUNKE: "I don't need you to be okay."
+BEAT 2 (5-10s): CAMERA: cut to a static close-up INTERIOR, the same
+expensive but dim, neglected apartment, curtains drawn, television flicker
+washing the walls. BELLA COLE, 34-year-old Nigerian woman, fuller hourglass
+build, warm light fair skin, long dark wavy hair loose and uncombed, soft
+sage-green ribbed knit lounge dress, sits on the floor on the other side of the same
+door, knees drawn up in the same position as Funke, listening, her face
+wet though she makes no sound.
+BEAT 3 (10-15s): CAMERA: back to Funke's static close-up in the hallway,
+finishing the thought, voice cracking further: FUNKE: "I need you to open
+the door so I can see that you're not okay in a way I can actually help
+with."
+Mood: two women in the exact same posture, one door apart, one of them
+choosing not to move. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The long pause
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting
+outside, dim blue-grey television flicker inside, both cameras completely
+static, shallow depth of field, near-total silence, intercutting once
+between the two sides of the door.
+CAMERA (overall): two long, static, unmoving holds — one on each side of the
+door — with no dialogue at all; the stillness of both cameras is the entire
+content of this clip.
+BEAT 1 (0-5s): CAMERA: static close-up, INTERIOR hallway. FUNKE ADEBAYO,
+Bella's best friend, curvier build, big natural afro tied loosely, bold gold
+hoop earrings, brightly patterned ankara-print top over jeans, has stopped
+talking, phone still held loosely to her ear, waiting, saying nothing,
+listening to dead air.
+BEAT 2 (5-10s): CAMERA: cut to a static close-up INTERIOR, the same dim,
+neglected apartment. BELLA COLE, 34-year-old Nigerian woman, fuller
+hourglass build, warm light fair skin, long dark wavy hair loose and
+uncombed, soft sage-green ribbed knit lounge dress, remains exactly where she was,
+unmoving, hearing every word already said, her face still and wet.
+BEAT 3 (10-15s): CAMERA: holding the same static close-up on Bella, no
+movement, no dialogue, letting the silence stretch to its full, uncomfortable
+length before the next line breaks it.
+Mood: the precise, unbearable quiet of someone choosing, in real time, not
+to answer. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "I'm not going anywhere."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting,
+static camera easing into a slow rise, shallow depth of field. INTERIOR —
+same hallway, Funke on the floor against Bella's door, continuous scene.
+CAMERA (overall): a static close-up for the dialogue, then a slow, quiet
+rise with Funke as she gets back to her feet at the very end — the camera's
+only movement in the whole clip, timed to her standing up.
+BEAT 1 (0-5s): CAMERA: static close-up. FUNKE ADEBAYO, Bella's best friend,
+curvier build, big natural afro tied loosely, bold gold hoop earrings,
+brightly patterned ankara-print top over jeans, still seated against the
+door, phone to her ear, voice steadier now, gentler: FUNKE: "I'll come back
+tomorrow."
+BEAT 2 (5-10s): CAMERA: same static shot, holding. She adds, quieter still,
+the words landing like a promise rather than a threat: FUNKE: "I'm not
+going anywhere, Ada. Even if you want me to."
+BEAT 3 (10-15s): CAMERA: slow rise following her as she ends the call,
+pockets her phone, and pushes herself up off the floor to standing, one hand
+trailing briefly against the door before she lets it drop.
+Mood: quiet, stubborn devotion refusing to be turned away, even by silence.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — Alone on both sides
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool neutral hallway downlighting
+outside, dim blue-grey television flicker inside, slow static-to-wide camera
+moves, shallow depth of field, intercutting once between the two sides of
+the door for the closing image.
+CAMERA (overall): a wide shot of Funke walking away down the hallway, then a
+hard cut to a wide static shot of Bella alone inside — the widening frame on
+both sides underlines just how alone each of them now is.
+BEAT 1 (0-5s): CAMERA: wide shot, slow handheld drift. FUNKE ADEBAYO,
+Bella's best friend, curvier build, big natural afro tied loosely, bold gold
+hoop earrings, brightly patterned ankara-print top over jeans, walks slowly
+back down the hallway toward the elevators, glancing back once over her
+shoulder at the closed door.
+BEAT 2 (5-10s): CAMERA: cut to a wide static shot INTERIOR, the same
+beautiful, expensive but dim and neglected apartment, curtains drawn,
+television flicker the only light. BELLA COLE, 34-year-old Nigerian woman,
+fuller hourglass build, warm light fair skin, long dark wavy hair loose and
+uncombed, soft sage-green ribbed knit lounge dress, still sits on the floor by the
+door, alone now, her face streaked but calm.
+BEAT 3 (10-15s): CAMERA: static wide shot holding, unmoving, letting the
+emptiness of the large, expensive room around her small, huddled figure
+sit in silence for the rest of the clip.
+Mood: the isolation now complete and self-chosen, on full display in a room
+too beautiful to look this lonely. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE LETTER" (Clips 16-21 | 3:45-5:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — Two weeks later
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera opening on a close-up before revealing the wider room,
+shallow depth of field. INTERIOR — a glass-walled meeting room at the same
+Lagos FMCG firm, two weeks later.
+CAMERA (overall): opens tight on a printed letter, then pulls back to reveal
+the room and the people in it — a hard transitional device marking the time
+jump cleanly within a single clip.
+BEAT 1 (0-5s): CAMERA: extreme close-up on a printed letter on the
+conference table, company letterhead visible, the words "NOTICE OF
+TERMINATION" legible at the top in bold formal type.
+BEAT 2 (5-10s): CAMERA: slow pull-back to a medium shot, revealing the same
+glass-walled meeting room, frosted partition walls, plain laminate table,
+black mesh chairs, flat fluorescent daylight. BELLA COLE, a 34-year-old
+Nigerian woman, fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair pulled
+back neatly, wearing a fitted beige knee-length dress with three-quarter
+sleeves and a thin belt, sits very still at the table, hands folded in her
+lap.
+BEAT 3 (10-15s): CAMERA: continues pulling back to a wide shot, revealing MR.
+BASSEY, early 50s, stocky solidly-built Nigerian man, deep-brown skin,
+close-cropped greying hair, grey-flecked mustache, gold-rimmed reading
+glasses, navy suit jacket, seated beside an HR OFFICER, a Nigerian woman in
+her early-to-mid 30s, slim build, medium-brown skin, hair in neat
+straight-back cornrows gathered into a low bun, crisp black tailored blazer
+over a white blouse, a company ID lanyard, holding a tablet and the printed
+letter, both now seated across from Bella.
+Mood: the cold, procedural inevitability of a meeting whose outcome is
+already decided before anyone speaks. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Effective today."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field. INTERIOR — same glass-walled meeting
+room, continuous scene.
+CAMERA (overall): static medium close-up on the HR Officer through her
+reading, then a hard cut to Bella's flat reaction — no camera movement,
+letting the procedural language land in full.
+BEAT 1 (0-5s): CAMERA: static medium close-up. HR OFFICER, a Nigerian woman
+in her early-to-mid 30s, slim build, medium-brown skin, straight-back
+cornrows in a low bun, crisp black blazer over a white blouse, company ID
+lanyard, eyes fixed on the printed letter in her hands rather than on
+Bella's face, reads aloud in a neutral, procedural alto, evenly paced: HR
+OFFICER: "This is your formal termination notice, effective today."
+BEAT 2 (5-10s): CAMERA: same static shot, holding. She continues, voice
+unchanged, still reading rather than looking up: HR OFFICER: "Two months'
+severance, per your contract."
+BEAT 3 (10-15s): CAMERA: hard cut to a static medium close-up on BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+high cheekbones, hazel-green eyes, long dark wavy hair pulled back neatly,
+fitted beige knee-length dress. Her expression stays completely flat, no
+tears, no argument, her voice quiet and even: BELLA: "Okay."
+Mood: numbness delivered as the scarier alternative to a breakdown — the
+audience should find the flatness more unsettling than tears would be.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "I tried, Bella."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field. INTERIOR — same glass-walled meeting
+room, continuous scene.
+CAMERA (overall): static medium two-shot favoring Bassey and Bella once the
+HR Officer's attention shifts away — the camera waits for the room's
+attention to move before it does.
+BEAT 1 (0-5s): CAMERA: static medium shot. HR OFFICER, a Nigerian woman in
+her early-to-mid 30s, slim build, medium-brown skin, cornrows in a low bun,
+black blazer, company ID lanyard, finally looks up from the letter, gathers
+her tablet, and glances briefly away toward the door, her part in the
+formal reading finished.
+BEAT 2 (5-10s): CAMERA: pans slightly to a tighter two-shot of Bassey and
+Bella once the HR Officer looks away. MR. BASSEY, early 50s, stocky
+solidly-built Nigerian man, deep-brown skin, close-cropped greying hair,
+grey-flecked mustache, gold-rimmed reading glasses, navy suit jacket, leans
+in slightly, voice dropping lower, quieter than before, only for her: MR.
+BASSEY: "I tried, Bella."
+BEAT 3 (10-15s): CAMERA: static close-up on BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light fair skin, hazel-green eyes, long
+dark wavy hair pulled back neatly, fitted beige knee-length dress, her voice
+still flat but softer, almost kind: BELLA: "I know you did."
+Mood: a private moment of real feeling breaking through the room's cold
+procedure for just a few seconds. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "You're good at what you do."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+static camera, shallow depth of field. INTERIOR — same glass-walled meeting
+room, continuous scene.
+CAMERA (overall): static medium close-up on Bassey for the whole clip,
+unmoving — a simple, sincere line delivered without any visual embellishment.
+BEAT 1 (0-5s): CAMERA: static medium close-up. MR. BASSEY, early 50s,
+stocky solidly-built Nigerian man, deep-brown skin, close-cropped greying
+hair, grey-flecked mustache, gold-rimmed reading glasses, navy suit jacket,
+pale-blue shirt, tie loosened, holds her gaze, sincere, low weary baritone,
+Lagos-Nigerian accent: MR. BASSEY: "This isn't the end of anything."
+BEAT 2 (5-10s): CAMERA: same static shot, holding. He continues, gentler:
+MR. BASSEY: "You're good at what you do."
+BEAT 3 (10-15s): CAMERA: still the same static close-up, holding on his
+face as he waits for a response that doesn't come right away, his
+expression patient, hopeful despite everything.
+Mood: sincere encouragement offered into a silence that isn't ready to
+receive it yet. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Nobody has been right yet."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+slow handheld camera rising with Bella as she stands, shallow depth of
+field. INTERIOR — same glass-walled meeting room, continuous scene.
+CAMERA (overall): a single continuous shot rising with Bella from seated to
+standing, following her hands as she gathers her things — the movement
+itself carries the scene's numb, mechanical energy.
+BEAT 1 (0-5s): CAMERA: medium shot, beginning to rise. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+high cheekbones, hazel-green eyes, long dark wavy hair pulled back neatly,
+fitted beige knee-length dress, pushes her chair back and stands, not
+looking at Bassey, beginning to gather her bag and a folder of her own
+belongings from the table.
+BEAT 2 (5-10s): CAMERA: rising further, medium close-up on her hands and
+face as she works, deliberate and unhurried, her voice flat and quiet: BELLA:
+"Everybody says that."
+BEAT 3 (10-15s): CAMERA: settles into a medium close-up as she finishes the
+thought, still not looking at him, her voice not bitter, just tired,
+final: BELLA: "Nobody has been right yet."
+Mood: a quiet, devastating rebuttal delivered without raising her voice at
+all — the numbness as its own kind of grief. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Walking out alone
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat cool-toned office daylight,
+slow handheld camera following from behind, shallow depth of field.
+INTERIOR — the open-plan office floor beyond the glass-walled meeting room,
+continuous scene.
+CAMERA (overall): a slow tracking shot following Bella from behind and
+slightly to the side as she walks the length of the office — the length of
+the walk itself is the point, giving the numbness room to breathe.
+BEAT 1 (0-5s): CAMERA: medium shot from behind, tracking. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+long dark wavy hair pulled back neatly, fitted beige knee-length dress,
+walks out of the glass meeting room and across the open-plan office floor,
+her bag over one shoulder, her folder held against her chest, her pace
+even, unhurried.
+BEAT 2 (5-10s): CAMERA: continues tracking alongside her at a slight
+distance. Colleagues at nearby desks glance up as she passes, a few faces
+registering quiet sympathy or awkward avoidance, but nobody speaks to her,
+and she doesn't look at any of them.
+BEAT 3 (10-15s): CAMERA: tracking shot slows and stops as she reaches the
+office's glass entrance doors, pausing for just a moment with her hand on
+the door before pushing through into the corridor beyond, her expression
+still entirely composed, giving nothing away.
+Mood: the specific, quiet dignity of leaving a life behind without a single
+outward crack. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE SILENT CEILING" (Clips 22-24 | 5:15-6:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — Staring at the ceiling
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, near-total darkness broken only by
+faint blue-grey streetlight bleeding through drawn curtains, camera locked
+off and completely static, shallow depth of field, no dialogue, near-total
+silence. INTERIOR — the same beautiful, spacious, clearly expensive
+high-rise apartment in Lekki Phase 1 established elsewhere in the season,
+now late at night, bedroom.
+CAMERA (overall): a single locked-off wide shot for the entire clip, no
+movement whatsoever — after a whole episode of quiet erosion, total camera
+stillness is the final, correct note to end on.
+BEAT 1 (0-5s): CAMERA: static wide shot from above the foot of the bed.
+BELLA COLE, 34-year-old Nigerian woman, fuller hourglass build, warm light
+fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose and disheveled across the pillow, wearing a soft, visibly
+expensive sage-green ribbed knit lounge dress, lies flat on her back on top of the
+covers, fully dressed for bed but on top of the sheets rather than under
+them, eyes open, staring straight up at the ceiling.
+BEAT 2 (5-10s): CAMERA: same static wide shot, unmoving. She doesn't blink
+more than necessary, doesn't shift position, her chest rising and falling
+slowly and evenly, the faint blue-grey wash of distant streetlight the only
+light source in the otherwise dark, expensive room around her.
+BEAT 3 (10-15s): CAMERA: still the same locked-off wide shot, holding,
+completely unmoving, no dialogue, letting the silence and the stillness of
+the frame stretch to its full, uncomfortable length.
+Mood: total, quiet exhaustion — no tears left, no anger left, just a body
+holding still. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — Held longer
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, near-total darkness broken only by
+faint blue-grey streetlight through drawn curtains, camera locked off and
+completely static, shallow depth of field, no dialogue, near-total silence.
+INTERIOR — same bedroom, continuous scene, nothing has changed.
+CAMERA (overall): the exact same locked-off wide shot as the previous clip,
+held without a single cut or movement — deliberately repetitive, because the
+repetition itself is the point: nothing is happening, and that is the
+entire subject of this clip.
+BEAT 1 (0-5s): CAMERA: static wide shot, unchanged from before. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+long dark wavy hair loose and disheveled across the pillow, soft sage-green
+ribbed knit lounge dress, remains exactly where she was, on top of the covers, eyes
+open, staring at the ceiling, unmoving.
+BEAT 2 (5-10s): CAMERA: same static shot, holding. A very faint, distant
+sound of Lagos traffic hum drifts in from far outside, otherwise nothing
+changes in the frame at all.
+BEAT 3 (10-15s): CAMERA: still the same locked-off wide shot, holding to the
+final second, her breathing the only visible movement in the entire frame.
+Mood: grief that has stopped moving entirely — the stillness held
+deliberately long enough to become uncomfortable for the viewer, on
+purpose. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The end card
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, near-total darkness broken only by
+faint blue-grey streetlight through drawn curtains, a single slow push-in
+across the entire clip, shallow depth of field narrowing further as it
+progresses, no dialogue. INTERIOR — same bedroom, continuous scene.
+CAMERA (overall): one continuous, very slow push-in across the whole clip,
+wide shot to extreme close-up on her eyes, ending in a hard cut to black —
+the movement is the emotional engine of this final clip, exactly mirroring
+the closing push-in of Episode 1.
+BEAT 1 (0-5s): CAMERA: wide shot, push-in just beginning. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose and disheveled across the pillow, soft sage-green ribbed knit lounge
+dress, lies still on top of the covers, eyes open, staring upward, unmoving.
+BEAT 2 (5-10s): CAMERA: push-in continues steadily, now a medium close-up on
+her face. Her expression does not change — no tears, no relief, just a
+flat, open-eyed stillness, the specific look of someone who has run out of
+anything left to feel tonight.
+BEAT 3 (10-15s): CAMERA: push-in completes on an extreme close-up of her
+open, unblinking eyes, then a hard cut to black. On-screen text overlay
+fades in against the black at the very end: "Have you ever pushed away the
+people trying to help you the most? COMMENT if you've been here."
+Mood: quiet, unresolved dread ending on a direct address to the viewer.
+Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 05 GROK CLIP PACK — 24 CLIPS, 6:00 TOTAL RUNTIME
+================================================================================
+Next: once these have been test-generated and confirmed to hold character
+consistency and pacing the same way Episode 1's did, continue the same
+clip-pack breakdown, at this same depth, for the remaining episodes.
+================================================================================

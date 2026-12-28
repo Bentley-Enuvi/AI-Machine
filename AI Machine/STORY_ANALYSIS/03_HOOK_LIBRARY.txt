@@ -1,0 +1,455 @@
+================================================================================
+THE HOOK LIBRARY — OPENING-HOOK PATTERN CATALOG
+Sources: 01_OSITA_COMPLETE_SCRIPT.txt (24 episodes) + 02_HIDDEN_PASSPORT_COMPLETE_SCRIPT.txt
+(20 episodes). Every episode in both reconstructed scripts carries a "## OPENING HOOK"
+section with a FIRST 3/5/10/15-30 SECONDS breakdown and a "HOOK TYPE:" line. This document
+catalogs all 44, sorted into categories derived from what was actually found (not a
+predetermined taxonomy), then draws cross-series conclusions and states the single
+underlying mechanic the data actually supports.
+================================================================================
+
+
+================================================================================
+PART 1 — THE CATALOG (44 hooks, organized by category)
+================================================================================
+
+Every entry: [SERIES Ep# "Title"] — what happens in the first few seconds — why it works
+(condensed from the source analysis, not reinvented) — stated HOOK TYPE.
+
+--------------------------------------------------------------------------------
+CATEGORY 1 — STATUS-MISMATCH / CLASS-INVERSION SPECTACLE  (10 hooks: 8 Osita, 2 Hidden Passport)
+The visual grammar of wealth/class collides with a contradicting reality (or vice versa),
+staged specifically so the audience judges someone. This is Osita's single most-used device.
+--------------------------------------------------------------------------------
+
+[OSITA E01 "The Rich Poor Man"] Girlfriend Vero, corporate-dressed outside a glass tech
+tower, is picked up by boyfriend in a battered keke. Why it works: the contradiction is
+100% visual before a word is spoken; the question "is he oblivious or doing this on
+purpose?" resolves fast (her line lands 4 sec later), then a colleague's arrival forces an
+active on-camera lie, removing any safe moment to scroll.
+
+[OSITA E02 "The Rich Poor Man"] "Vincent" (the billionaire persona from Ep01) is shown
+personally driving the same keke, not renting a luxury car. Why it works: it directly
+contradicts the fixed mental image the audience just built in Ep01, posing a concrete,
+answerable-feeling puzzle (did the act collapse? is this a flashback?) rather than vague
+intrigue — specific questions are harder to abandon than abstract ones.
+
+[OSITA E03 "Vero's Boyfriend Buys A Car"] Balloon-and-ribbon "surprise" reveal of a car
+Vincent bought — revealed a beat later to be a 2007 Camry. Why it works: the visual grammar
+(balloons, triumphant reveal) tells the eye "celebrate," Vero's face says otherwise; the
+dissonance must be resolved, and the payoff (a savagely specific, quotable insult) converts
+into pure shareable schadenfreude.
+
+[OSITA E07 "She Thought He Was Rich"] Vero threatens a security guard over Rolls-Royce car
+keys at a mansion gate; the guard refuses to be intimidated. Why it works: opulent visuals
+(mansion, two luxury cars) collapse instantly into an ugly, petty argument — inviting
+instant moral judgment ("will the villain get what's coming to her?") that requires
+watching further, plus dramatic irony for returning viewers who know the wealth is fake.
+
+[OSITA E08 "Security Officer Refused"] Vero, in silk pajamas, is caught raiding a marble
+kitchen's fridge and threatened by a guard with eviction inside seven days. Why it works: a
+status-inversion puzzle — normally the uniform is subordinate to the silk pajamas, here the
+guard holds the real power — and the mind reflexively wants that pecking order resolved.
+
+[OSITA E13 "Luxury Built on Lies"] Extreme close-up of a duffel bag stuffed with $500,000
+in $100 bills, Osita's voice already mid-sentence over it. Why it works: raw sensory
+novelty (cash stacks) + an immediate stated task (change it to naira) + a safety objection
+from Vero, stacked in the first 10 seconds — plus built-in irony for anyone who knows he's
+a mechanic's apprentice.
+
+[OSITA E16 "The Rich Poor Man"] Osita on a church stage mid-pledge, donating 200 million
+naira with no checkbook, escalating to ~900 million naira in under 90 seconds. Why it
+works: works two tracks at once — pure aspirational-fantasy-pushed-to-absurdity for a new
+viewer, and live-con dramatic irony ("watch him do it in front of an entire congregation")
+for a returning one.
+
+[OSITA E17 "She Is Homeless"] Vero's designer luggage sits dumped outside a mansion gate;
+she's mid-scream demanding to know why. Why it works: status-reversal image (a woman in an
+elegant gown, bags on the pavement like garbage) starts AFTER the betrayal already
+happened, denying the "why" and forcing the viewer to reconstruct it from dialogue.
+
+[HIDDEN PASSPORT E09 "Family Expectations Rise..."] Kyra is dressed down by "Angela" —
+"a maid like you calling me by my name?" — in what the audience expected to be a hopeful
+arrival-in-America scene. Why it works: an explicit status-reversal shock ("you're the
+maid here") that recontextualizes the entire premise the viewer thought they understood,
+landing in the first two seconds rather than building to it.
+
+[HIDDEN PASSPORT E15 "Hidden Passport Episode 15"] Kyra begs Angela — Sammy's wronged
+wife — for a kidney donation. Why it works: a moral-inversion hook (the woman who was
+cheated on now holds literal life-or-death power over the woman who wronged her) stacked
+with an unresolved medical mystery (why does she need a second kidney at all?).
+
+--------------------------------------------------------------------------------
+CATEGORY 2 — CONSEQUENCE-BEFORE-CAUSE / CLIFFHANGER PAYOFF  (7 hooks: 4 Osita, 3 Hidden Passport)
+Opens on the aftermath of an event the audience was never shown, frequently paying off a
+prior episode's dangling thread within the first seconds.
+--------------------------------------------------------------------------------
+
+[OSITA E04 "Vincent Breaks Up With Vero"] Amanda finds her own CV, passport photo intact,
+being used to wrap suya meat at a roadside stall. Why it works: directly resolves Ep03's
+unresolved cliffhanger (payoff for returning viewers) while the object itself — a CV
+turned meat-wrapper — is inherently absurd/shareable enough to hook a cold viewer too.
+
+[OSITA E06 "Break Up"] Vero dumps a bucket of water on Vincent and declares the
+relationship over — then, almost without a breath, is on the phone sweet-talking a
+different man. Why it works: the water/breakup payoff resolves fast (satisfying, cheap),
+but is immediately re-triggered by a second, uglier hook (she already has a backup) —
+back-to-back hooks with no breathing room.
+
+[OSITA E10 "Vero Sees Him In The Ghetto"] Osita is released from Kirikiri prison; an
+older man pays his ₦750,000 balance via binding salary garnishment. Why it works: skips
+re-establishing who Osita is entirely and goes straight to the price of the arrest —
+satisfying for returning viewers, high-stakes enough (a real, named prison) for new ones.
+
+[OSITA E18 "She Wants Her Man Back"] Vero, luggage in hand, sobs at Vincent's old front
+door — a stranger answers. Why it works: the packed bags signal a bigger prior event
+(eviction) the viewer wasn't shown; the wrong-answer subversion (not Vincent) converts
+"will they reconcile" into "where did he go and why."
+
+[HIDDEN PASSPORT E04 "USA Travel Details"] Police are already at David's door mid-arrest
+of Steven, hiding inside since Ep03's bed-frame plan. Why it works: an escalation of the
+identical device used in Ep03 — this time real police, real jeopardy, and the viewer who
+invested in Ep03's plan now fears actual legal consequences.
+
+[HIDDEN PASSPORT E07b "Kyra Preparing To Leave For America"] Steven wants to "go fight
+David" over the passport — Kaira reveals she already, off-screen, got it back. Why it
+works: a total ellipsis on the show's central conflict object — the handover is never
+shown or explained — which dares the viewer to keep watching for an explanation that (in
+this episode) never comes.
+
+[HIDDEN PASSPORT E12 "Sammy Pays Kyra With Her Own Coin"] Kyra has apparently just slapped
+Sammy after an implied coercion attempt; the scene opens on the aftermath. Why it works:
+skips the actual precipitating moment entirely and moves straight into Sammy's cold,
+explicit "revenge" confession monologue — unusually fast plot delivery for a cold open.
+
+--------------------------------------------------------------------------------
+CATEGORY 3 — OBJECT-JEOPARDY / MACGUFFIN THREATENED  (4 hooks: 2 Osita, 2 Hidden Passport)
+A ticking-clock physical threat to an object the plot revolves around. Notably, both
+series' versions of this device are about an object of someone else's IDENTITY/legitimacy
+being illegitimately possessed — a real structural rhyme across otherwise-unrelated shows.
+--------------------------------------------------------------------------------
+
+[OSITA E09-EXTRA "Real Suit Owner Confrontation"] A stranger accuses Osita, mid-scene, of
+wearing his stolen suit — "who gave you my suit?" Why it works: the accusation assumes
+theft/fraud rather than building to suspicion, a much stronger hook than a slow-burn
+mystery; a crowd forming raises public-humiliation stakes instantly.
+
+[OSITA E10-EXTRA "Osita and Laundry Man Arrested"] Five armed guards flank a man demanding
+his dry-cleaned suit back from a laundromat clerk. Why it works: a wild scale mismatch
+(armed force vs. a clothing dispute) reads as absurd and threatening at once; the real
+engine is a mid-scene reveal of a second, unnamed suspect who widens the conflict.
+
+[HIDDEN PASSPORT E05 "David Wants To Revenge"] David holds Kaira's passport inches above
+an open gas flame while his mother pleads. Why it works: no backstory is needed to
+understand "document + open flame = irreversible" — pure object-jeopardy — and David
+escalates from threat to stated intent ("I must burn the passports") within 5 seconds.
+
+[HIDDEN PASSPORT E05b "The Hidden Passport Episode 5"] David threatens to throw the
+passport into a washbasin of water; a family member snatches at it. Why it works: a
+returning viewer who has followed the passport across four episodes cannot scroll away
+without knowing whether the show's entire MacGuffin survives the cold open.
+
+--------------------------------------------------------------------------------
+CATEGORY 4 — DRAMATIC-IRONY / WITHHELD-IDENTITY MYSTERY  (5 hooks: 3 Osita, 2 Hidden Passport)
+The viewer is deliberately given more or less information than the characters on screen,
+or is denied a basic identity fact that reframes everything once revealed.
+--------------------------------------------------------------------------------
+
+[OSITA E05 (untitled — Amanda's household episode)] Opens on a wealthy British-accented
+wife and her Nigerian husband arguing — neither Osita nor Vero appear. Why it works: a
+viewer four episodes into the show expects the known cast and instead gets total strangers
+in a bigger house — a disorientation hook stronger than a normal cliffhanger because it
+withholds the connection to the known show entirely, not just an answer.
+
+[OSITA E11 "Meeting Her Mother"] Osita hands a woman an envelope announcing a pregnancy to
+her mother, who calls him "in-law." Why it works: the girlfriend's identity (Vero or
+Celine?) is deliberately withheld for ~90 seconds — a small continuity puzzle stacked on a
+taboo subject (unmarried pregnancy revealed to a parent) that a viewer wants resolved.
+
+[OSITA E15 "The Rich Poor Man"] A furious "Honorable" accuses Silas of his apprentice
+stealing a customized Rolls-Royce; the episode then flashes back to "a few hours earlier."
+Why it works: trades "what happens" suspense for "how bad will this get / will he get
+caught" suspense — the audience re-watches a causal chain already knowing the outcome.
+
+[HIDDEN PASSPORT E03 (untitled)] Two people scramble to hide in a toilet from someone
+returning; cut to that person's solo POV walking toward the same room, unaware. Why it
+works: hands the viewer privileged knowledge the characters don't have (he's about to walk
+in on them) — converting simple "what's happening" curiosity into active suspense.
+
+[HIDDEN PASSPORT E08 "Kyra's Journey Begins"] A man is shown on a cliff edge, family
+pleading — only through dialogue does it become clear this is David, mid-suicide-attempt
+confession. Why it works: total orientation is withheld (who, why, will he jump) at the
+show's highest-stakes register yet, sharply departing from the domestic-scheming tone of
+prior episodes.
+
+--------------------------------------------------------------------------------
+CATEGORY 5 — PHYSICAL-DANGER / WEAPON / COUNTDOWN  (4 hooks: 1 Osita, 3 Hidden Passport)
+Real bodily jeopardy escalated past social/financial conflict — a genuinely rare register
+for Osita, a recurring one for Hidden Passport. See Part 2 for why.
+--------------------------------------------------------------------------------
+
+[OSITA E19 "The Rich Poor Man" ("Vero On Her Way To The Village")] A sleeping, homeless
+Vero is silently watched by a man, then targeted by a trio of thieves debating a plan to
+rob her. Why it works: threat-by-implication — the viewer can't yet tell if this is rescue,
+assault, or theft — and the mismatch between her expensive dress and destitute sleeping
+conditions promises an explanation worth waiting for.
+
+[HIDDEN PASSPORT E07 "The Hidden Passport"] An officer searches a woman's bag at a rural
+checkpoint over "tips of an attack"; cut to two riders escaping fast on a motorbike. Why it
+works: danger-in-progress plus a hidden object (echoing the season's passport motif) that
+is never identified — the beat ends without resolving what was hidden or how the escape
+worked.
+
+[HIDDEN PASSPORT E11 "Kyra Set To Do The Unexpected"] Sami counts down from three,
+threatening to drive his SUV into Kyra, who plants herself in front of it demanding her
+passport. Why it works: stages real bodily danger with total ambiguity about who's right —
+will he actually drive forward? — a life-threatening register the passport-confiscation
+plot hadn't reached before.
+
+[HIDDEN PASSPORT E13b "The Hidden Passport Episode 13"] Kyra holds Sammy at gunpoint —
+"my passport or your life" — in front of his unsuspecting wife. Why it works: inverts the
+power dynamic the audience has been trained to expect from a previously victimized
+character, and the six-word opening line is a complete tonal escalation of the entire
+established premise.
+
+--------------------------------------------------------------------------------
+CATEGORY 6 — MULTI-STAKES STACKED CONFRONTATION  (4 hooks: 1 Osita, 3 Hidden Passport)
+Two or three distinct jeopardy threads (financial + romantic + medical + familial) are
+compressed into the first 25–30 seconds rather than one clean question.
+--------------------------------------------------------------------------------
+
+[OSITA E14 "Truth About to Be Revealed"] Celine's mother accuses her of a blocked phone
+number, a demolished house roof, AND announces a pregnancy — three hooks in 25 seconds.
+Why it works: because Osita hasn't even appeared on screen yet, both new and returning
+viewers are pulled in purely by stacked information gaps (money, family, pregnancy).
+
+[HIDDEN PASSPORT E01 "The Hidden Passport" (series premiere)] David finds a hidden
+passport, then a US visa approval, then reveals the kidney-donation backstory, then a
+dated flight ticket — four escalating reveals inside 30 seconds. Why it works: front-loads
+disproportionate stakes (a body-part sacrifice vs. a hidden passport) before any character
+loyalty exists, and recruits the viewer as a secret-keeping confidant.
+
+[HIDDEN PASSPORT E14 "The Hidden Passport Episode 14"] A doctor announces Kyra needs a
+kidney transplant while two police officers flank her bed for an unrelated arrest. Why it
+works: restates a resolved sacrifice (David's donated kidney) as undone, stacked with an
+unexplained law-enforcement presence — two unresolved crises on one character at once.
+
+[HIDDEN PASSPORT E16 "The Hidden Passport Episode 16"] A doctor orders Kyra to call her
+family about "a kidney problem" she's hiding; an officer reveals she also has a pending
+gun-crime case. Why it works: two overlapping mysteries (what kidney problem? what
+shooting?) with the two most basic facts — whose kidney, who got shot — withheld for
+nearly 90 seconds.
+
+--------------------------------------------------------------------------------
+CATEGORY 7 — BAIT-AND-SWITCH AGAINST TITLE OR EXPECTATION  (1 hook primary, Osita only;
+1 more cross-listed from Category 4)
+Opens deliberately disconnected from the promised event (per the episode's own title) or
+from the established cast.
+--------------------------------------------------------------------------------
+
+[OSITA E20 (SERIES FINALE) "Amanda Weds Vincent"] Opens not on a wedding but on Vero,
+unrecognizable at first, refusing to pay a bus fare and threatened with ejection "into the
+bush." Why it works: recognition-plus-dread — a returning viewer eventually places her as
+Vero and wonders "what has she been reduced to, and how does this connect to the title's
+wedding?" — withholding both her identity and the promised tonal register.
+
+(Cross-referenced: OSITA E05, cataloged under Category 4, is also a bait-and-switch against
+cast expectations — it is the only other hook in either series built on this device. Hidden
+Passport never uses it: its serialized single-object plot keeps every episode tied to the
+same handful of characters, so it has no equivalent "wrong scene" cold open.)
+
+--------------------------------------------------------------------------------
+CATEGORY 8 — GENERIC ARGUMENT-ALREADY-IN-PROGRESS (baseline device, no extra distinguishing
+hook layered on)  (8 hooks: 4 Osita, 4 Hidden Passport)
+Two or more people are already at full volume; the hook is nothing more than the universal
+delivery mechanic itself (see Part 3) with no additional device on top. Notable because it
+shows the "walk into a fight, zero setup" move works as a hook on its own, unadorned, in
+roughly a fifth of the whole dataset.
+--------------------------------------------------------------------------------
+
+[OSITA E09 "The Rich Poor Man"] Vero and a guard argue at a mansion gate over a birthday
+party; the guard warns "you don't even know who truly owns this property" — a planted
+mystery the episode won't resolve for several minutes.
+
+[OSITA E11-EXTRA "Celine Warns Vero"] A door sound cue, then Celine is already shouting
+"stay away from my man!" at a seated Vero in a restaurant — resolved seconds later just
+enough (a name-drop, a pregnancy-test envelope) to reward continued watching immediately.
+
+[OSITA E12 "Luxury Promises Hidden Poverty"] Vero's manager is already mid-sentence,
+affronted, before the viewer even sees who he's talking to — a resignation-in-progress.
+
+[OSITA E18-EXTRA "Biggest Secret Exposed"] Two women are already counting a stack of
+$100 bills at a table; the mother snaps "don't touch that money" and accuses hypocrisy
+before any names are given.
+
+[HIDDEN PASSPORT E02 "She Goes To Her Boyfriend's House..."] Kyra tells her mother the
+passport and ticket are missing mid-stride, no establishing shot; the mother's disbelieving
+repetition ("what did you just say?") functions as a subtitle-friendly amplifier.
+
+[HIDDEN PASSPORT E03b "Mission Under The Bed"] Picks up literally where Ep03 left off —
+Kara and Steven are already mid-task hiding him inside a bed frame, a one-way-lock detail
+planted before any confrontation has even happened.
+
+[HIDDEN PASSPORT E10 "Kayla Set To Expose Sammy"] A phone reads "4:31 A.M."; Sammy is
+already disciplining Kyra for waking up "late" like household staff.
+
+[HIDDEN PASSPORT E13a "Hidden Passport Episode 13" (Aug 28 upload)] "What is the dog doing
+in my room and on my bed?" — Kyra is already mid-humiliation before any setup, which
+escalates within 90 seconds into an implied physical-danger cliffhanger.
+
+--------------------------------------------------------------------------------
+CATEGORY 9 — ABSURDIST COMIC INCONGRUITY  (1 hook, Hidden Passport only)
+High stakes delivered entirely through comedic tone-mismatch rather than tension.
+--------------------------------------------------------------------------------
+
+[HIDDEN PASSPORT E17 "The Hidden Passport Episode 17"] Kyra, hospitalized, begs a police
+officer for one of his kidneys, then pivots to "wasn't Michael Jackson your idol? Heal me
+with your kidney." Why it works: the incongruity (life-or-death organ request delivered as
+a comedic manipulation routine) is too bizarre to scroll past — the viewer stays to find
+out if it's a joke, a con, or genuine desperation. This is the ONLY hook in either series
+whose primary engine is comedy rather than conflict, danger, or status — everything else
+uses comic beats as garnish on a dramatic hook, not as the hook itself.
+
+
+================================================================================
+PART 2 — CROSS-SERIES PATTERN ANALYSIS
+================================================================================
+
+COUNTS (44 total: 24 Osita, 20 Hidden Passport)
+
+  Category                                      | Osita | Hidden Passport | Combined
+  -----------------------------------------------|-------|-----------------|----------
+  1. Status-mismatch / class spectacle           |   8   |        2        |    10
+  2. Consequence-before-cause / cliffhanger payoff|   4   |        3        |     7
+  3. Object-jeopardy (MacGuffin threatened)       |   2   |        2        |     4
+  4. Dramatic-irony / withheld-identity           |   3   |        2        |     5
+  5. Physical-danger / weapon / countdown         |   1   |        3        |     4
+  6. Multi-stakes stacked confrontation           |   1   |        3        |     4
+  7. Bait-and-switch vs. title/expectation         |   2   |        0        |     2
+  8. Generic argument-already-in-progress          |   4   |        4        |     8
+  9. Absurdist comic incongruity                  |   0   |        1        |     1
+  -----------------------------------------------|-------|-----------------|----------
+  TOTAL                                          |  24   |       20        |    44
+
+WHAT RECURS MOST ACROSS BOTH SERIES:
+"In-medias-res confrontation already in progress" is not one category, it is the delivery
+mechanic underneath ALL 44 hooks (see Part 3) — every single one of the 44 source
+write-ups explicitly states some version of "no title card / no establishing shot / no
+recap." On top of that universal floor, the single most common CONTENT device is
+status-mismatch/class spectacle (10 of 44, ~23%), driven almost entirely by Osita.
+
+SERIES-SPECIFIC SKEW (the honest, uneven part):
+- Osita leans hard into status-mismatch/class spectacle: 8 of its 24 hooks (33%) use this
+  device, vs. only 2 of Hidden Passport's 20 (10%). This tracks with the premise — Osita is
+  a class-passing con-artist show, so almost every episode has a wealth-signifier to
+  subvert. Hidden Passport has no equivalent recurring "con" to expose visually episode to
+  episode, so it reaches for this device far less often.
+- Hidden Passport leans hard into physical-danger/weapon hooks: 3 of 20 (15%) vs. Osita's
+  1 of 24 (4%, and that one — the sleeping-woman robbery in E19 — is petty theft, not a
+  weapon). Hidden Passport is the only series with gun standoffs, cars-used-as-weapons, and
+  a suicide-attempt cold open. Osita's most "dangerous" hooks (armed guards, threats of
+  jail) are always threats to STATUS or FREEDOM, never literal life-or-death — this is a
+  genuine tonal ceiling the con-artist-comedy genre in this dataset does not cross, while
+  the trafficking/domestic-abuse-adjacent genre of Hidden Passport crosses it repeatedly.
+- Hidden Passport also leans harder into multi-stakes stacking (3 of 20 vs. Osita's 1 of
+  24) — likely because its plot has more simultaneously live threads to draw on at any
+  given moment (a passport, a kidney, a pregnancy, an arrest, a debt) once the season's
+  mid-point is reached, whereas Osita's episodic-con structure tends to isolate one scheme
+  per episode.
+- The bait-and-switch-against-title device (Category 7) appears ONLY in Osita (2 of 24) and
+  never in Hidden Passport (0 of 20). Osita has a loose enough ensemble that it can open an
+  episode on entirely unfamiliar characters (a British wife, an absentee mansion owner) or
+  deliberately misdirect against its own finale title. Hidden Passport's plot is bound so
+  tightly to one physical object (the passport) and a small, fixed cast that it never has
+  "spare" characters or a disconnected cold open to draw on.
+- Osita never uses pure comedic incongruity as its PRIMARY hook engine (Category 9 = 0);
+  Hidden Passport uses it exactly once (E17). Comedy is a garnish on both shows' hooks (many
+  entries above note a comic beat), but only one single hook in 44 makes comedy itself the
+  reason to keep watching.
+
+A HOOK TYPE THAT WAS EXPECTED BUT NOT CLEANLY FOUND:
+A pure "flash-forward tease then rewind" hook (cold open a dramatic future moment, then cut
+to a title card reading "3 days earlier" BEFORE any other content plays) appears in only
+one clean form across all 44 — Osita E15's "few hours earlier" flashback — and even there
+it's reached only after a full confrontation scene plays out first, not as the very first
+frame. Despite how common this structure is in short-form drama generally, this dataset
+does not otherwise use it as a pure opening device.
+
+A GENUINE DATA MESS, NOT SMOOTHED OVER:
+Not every open loop planted by a hook actually gets closed. The source analyses flag this
+explicitly rather than assuming payoff: Hidden Passport E07's "what was in the bag" is never
+resolved anywhere in the analyzed material; E15's "what actually happened between Kyra and
+Sammy" is referenced by both parties retrospectively but never depicted; Osita E19's "what
+became of the stolen luggage" is dropped entirely. At least 3 of the 44 hooks plant a
+specific, concrete mystery that the show simply never pays off within the analyzed episodes.
+A "Master Story Engine" built on this material should not assume every hook is a promise
+that gets kept — some are just retention tactics that get abandoned once their scene ends.
+
+DUAL-TRACK DESIGN (a second, near-universal pattern worth flagging on its own):
+Roughly 30 of the 44 source write-ups explicitly describe the hook working on two
+simultaneous audiences: a pure curiosity-gap for a cold/new viewer (who/what/why, answered
+by watching) AND a specific payoff, callback, or dramatic-irony reward for a returning
+viewer who already knows the characters or a prior episode's cliffhanger. Episodes that are
+mid-season (roughly Osita E04 onward, Hidden Passport E03b onward) increasingly lean on this
+dual-track design; only the two pilot episodes (Osita E01, Hidden Passport E01) rely purely
+on the cold-viewer track, for the obvious reason that there is no prior episode to pay off.
+
+
+================================================================================
+PART 3 — THE UNDERLYING PRINCIPLE (tested against all 44, not assumed)
+================================================================================
+
+THE WORKING THEORY GOING IN: "normality is interrupted immediately."
+
+WHAT THE FULL DATASET ACTUALLY SHOWS — a necessary correction:
+That phrasing implies the video shows a calm, normal moment ON SCREEN and then something
+disrupts it, in view of the audience. Checked against all 44 write-ups, this is not what
+happens. In not one of the 44 episodes does the source material describe a preceding shot
+of ordinary, undisturbed life before the hook's conflict/discovery/danger begins. There is
+no "calm morning routine, then the phone rings" structure anywhere in this dataset. Every
+single hook begins AFTER the precipitating event has already happened, or in the middle of
+it already unfolding — never before it. The interruption itself, the moment normal life
+tips into crisis, is never dramatized on screen. It is skipped entirely.
+
+THE CORRECTED PRINCIPLE:
+Normality is not interrupted on screen — it is presupposed and withheld. The episode begins
+after the rupture, in its immediate consequence or mid-eruption, and the hook's actual
+psychological engine is forcing the viewer to reverse-engineer a collapse that already
+happened, rather than watching order visibly break down in real time. This is evidenced
+directly and repeatedly by the source material's own language: virtually every one of the
+44 write-ups uses some version of "no title card," "no establishing shot," "no recap," "zero
+setup," or "dropped into the middle of." A small number of hooks (Osita E11's envelope
+handoff, Hidden Passport E01's passport-pulled-from-the-bag) catch something closer to the
+precipitating action itself in real time rather than its aftermath — but even these skip
+any preceding calm shot entirely; there is no exception in the dataset to "no establishing
+normality," only variation in exactly how far past zero-point the footage begins.
+
+WHY THIS MATTERS MORE THAN THE ORIGINAL PHRASING:
+"Interrupted immediately" suggests speed as the mechanism — get to the conflict fast. The
+actual mechanism is omission, not speed: withhold the causal chain entirely and let the
+audience's need to explain what they're seeing do the retention work. The specific,
+narrow, closed-ended nature of what's withheld (a name, a date, a cause — not a vague
+mood) is what the source analyses repeatedly credit for making a hook "resolvable-feeling"
+and therefore harder to abandon than an open-ended tease. Several entries above make this
+explicit (Osita E02's "specific, resolvable-feeling question is harder to walk away from
+than a vague hook"; Hidden Passport E07b's engine is precisely that a resolution is
+withheld and never arrives).
+
+SECOND-ORDER PRINCIPLE, EQUALLY WELL-EVIDENCED: DUAL-AUDIENCE ENGINEERING.
+As shown in Part 2, most hooks are built to work on two tracks at once — an
+information-gap for someone who has never seen the show, and a specific
+payoff/callback/dramatic-irony reward for someone who has. This is not a minor detail; it
+is close to as consistent across the dataset as the "no establishing shot" rule itself, and
+it means a hook's design question is never just "what's confusing here" but also "what does
+a returning viewer already know that this scene can either confirm, weaponize, or subvert."
+
+WHAT DOESN'T HOLD UP, STATED PLAINLY:
+Not every hook resolves its own promise (see Part 2's "genuine data mess" note) — a
+minority of open loops are simply abandoned. And a handful of hooks (Osita E11's envelope
+scene, the church-pledge spectacle of E16) open on something closer to a live celebratory
+or triumphant beat than a "rupture" at all, before the show pivots to complicate it — so
+even "already in crisis" is not literally true of 100% of the 44; it is true of the vast
+majority (roughly 39–40 of 44 by a conservative read), with a small number opening on a
+big reveal-in-progress rather than a rupture. The claim that should survive into a Master
+Story Engine is the narrower, correct one: never show the moment order breaks down —
+begin after it, or inside a reveal already underway, and never before either.

@@ -1,0 +1,505 @@
+================================================================================
+THE MASTER VIRAL STORY ENGINE
+Abstracted from a complete forensic reconstruction of 44 episodes across two
+independent Marvellous.Tv AI-generated Nigerian short-drama series —
+"Osita and His Girlfriend" (24 files) and "The Hidden Passport" (20 files).
+================================================================================
+
+HOW TO READ THIS DOCUMENT
+--------------------------------------------------------------------------------
+This is not a summary of either show's plot. It contains no character names
+from either series and does not depend on their specific storylines. Every
+principle below survived being tested against BOTH shows independently — where
+the two series disagreed, or where a pattern held for only one of them, that is
+stated explicitly rather than smoothed into a false universal. Supporting
+evidence lives in files 03-08 of this project; this file is the "so what."
+
+Twelve components. They are not a checklist to apply evenly — they are a
+system, and the mirror principle (Component 2) is the single load-bearing
+piece the other eleven depend on.
+
+
+================================================================================
+COMPONENT 1 — THE SEED PREMISE
+================================================================================
+Every episode-worthy premise found in the source material reduces to one
+sentence of the shape:
+
+  "What if [a person embedded in an ordinary, economically-legible world]
+  [did one specific, unusual, sustained deception or reversal] — and what if
+  the people around them reacted the way real people actually react (badly,
+  self-servingly, in denial), not the way a hero or a narrator would?"
+
+Two load-bearing requirements inside that sentence, both confirmed across
+both shows:
+
+1. THE ORDINARY WORLD MUST BE ECONOMICALLY LEGIBLE, NOT JUST "NORMAL."
+   A real wage, a real job title, a real institution with real rules (a
+   workshop with a punishment system; a hospital that explains organs cannot
+   legally be bought; a laundromat with a same-day-return policy). The
+   audience needs to be able to do the math on how implausible the deception
+   is — that math is what makes the lie visible and the stakes real, and it
+   is not optional set dressing.
+
+2. THE INTERRUPTION MUST BE A DECISION, NOT AN ACCIDENT.
+   In every strong premise found, a character CHOOSES the deception/
+   retaliation/reversal — hides evidence rather than asking a question,
+   performs wealth rather than admitting poverty, engineers a rival's
+   downfall rather than confronting them. The interruption is an act of will,
+   which is what generates a discussion trigger later (Component 9) — an
+   accident has no one to judge.
+
+
+================================================================================
+COMPONENT 2 — THE MIRROR PRINCIPLE (the central technique)
+================================================================================
+This is the single most load-bearing, most consistently repeated structural
+device found across both series, independently produced. It is not a minor
+flourish — one show uses it at least seven separate times, the other at least
+five, and both use it as their PRIMARY method of generating new material once
+the founding premise is established, rather than inventing wholly new
+conflicts.
+
+THE RULE: build at least one second storyline, within the same world, that
+repeats the founding premise's exact mechanism with the names, genders, or
+motives swapped — and do this VISIBLY, so the audience can spot the echo
+without being told. The second occurrence is not a subplot bolted on for
+runtime; it is how the show demonstrates its own thesis without a narrator
+ever stating it.
+
+Three confirmed variants of the mirror, in order of how the source material
+actually uses them:
+
+  (a) THE SAME PERSON RUNS THE SAME TRICK ON A SECOND TARGET. The audience
+      watches the identical scam/lie/manipulation land on someone new,
+      sometimes twice in the same afternoon, using a shared real prop (a
+      real person, a real document, a real house) with a different invented
+      context for each mark. This proves the deception is a rehearsed system,
+      not a one-off impulse.
+
+  (b) A SECOND CHARACTER RUNS THE STRUCTURALLY IDENTICAL SCHEME BACK AT THE
+      FIRST VICTIM, WITH AN INVERTED MOTIVE. The person who escaped one
+      controlling/deceptive relationship walks into a second one that uses
+      the exact same control mechanism, but for a colder, more calculated
+      reason (revenge instead of wounded love; premeditation instead of
+      impulse). This is what converts a single-episode betrayal into a
+      season-length thesis: it is not one villain, it is a shape that recurs.
+
+  (c) A THIRD-DEGREE MIRROR FROM INSIDE THE PROTAGONIST'S OWN SUPPORT SYSTEM.
+      The person who appears most loyal (a sibling, a parent, a best friend)
+      is eventually revealed to be running a smaller, quieter version of the
+      same "control disguised as care" logic — for financial benefit, not
+      malice-for-its-own-sake. This is the mirror that lands hardest
+      emotionally because it requires no new villain to introduce; it recasts
+      someone already trusted.
+
+A fourth-order pattern, found in both shows, worth naming on its own: even
+FRAUDULENT AUTHORITY FIGURES (a corrupt spiritual leader, a bribed
+gatekeeper) independently voice the same underlying logic as the main
+schemer, in their own words, without ever meeting them. When two unconnected
+characters describe their own con in near-identical language, it stops
+reading as repetition and starts reading as the show's actual argument about
+how this kind of exploitation works in general — a strong sign the mirror
+principle is being used correctly rather than lazily.
+
+PRACTICAL INSTRUCTION: when you have a working premise and don't know what
+episode 2 is about, do not invent a new conflict. Ask "who else, in this same
+world, could have the identical thing happen to them, or could be quietly
+doing the identical thing to my protagonist?" The answer is almost always the
+next episode.
+
+
+================================================================================
+COMPONENT 3 — THE COLD-OPEN RULE
+================================================================================
+Across all 44 hooks cataloged in this project, not one shows a calm, ordinary
+moment on screen before the crisis begins. The original working theory going
+into this project ("normality is interrupted immediately") was tested against
+the full dataset and found to be WRONG in its literal form — there is no
+"calm morning, then the phone rings" structure anywhere in either series.
+
+THE CORRECTED RULE: never dramatize the moment order breaks down. Begin
+AFTER the rupture, or inside a reveal that is already underway. The mechanism
+is omission, not speed — withhold the causal chain (who, why, how this
+started) and let the audience's need to explain what they're seeing do the
+retention work.
+
+The withheld information must be SPECIFIC and CLOSED-ENDED, not a vague
+mood. "Who did this?" and "what happened to cause this?" are strong hooks
+because they have a findable answer. A generally ominous atmosphere with no
+answerable question is a weaker hook, confirmed by the near-total absence of
+that device across 44 tested examples.
+
+SECOND-ORDER RULE — DUAL-AUDIENCE ENGINEERING: roughly two-thirds of hooks in
+the mature (non-pilot) portion of both series are built to work on two tracks
+simultaneously — a plain curiosity-gap for a viewer who has never seen the
+show, AND a specific payoff, callback, or dramatic-irony reward for a
+returning viewer who remembers a prior episode's cliffhanger. Design every
+hook past the pilot with both audiences in mind: what does a cold viewer not
+know, and what does a warm viewer already know that this scene can confirm,
+weaponize, or subvert?
+
+HONEST CAVEAT: not every hook that opens a mystery pays it off. A working
+system should expect, and budget for, a small number of hooks (roughly 1 in
+15 in the source material) that are pure retention tactics abandoned once
+their scene ends. Do not treat every cold open as a promise you must keep —
+but do not make abandonment the default, either (see Component 5's resolution
+math).
+
+
+================================================================================
+COMPONENT 4 — THE CHARACTER-AS-NARRATOR DEVICE
+================================================================================
+Across all 44 episodes, true disembodied third-person narration appears
+exactly once, and even there it functions as an audience-facing call-to-
+action, not storytelling. Everything a narrator would normally deliver —
+who someone is, what they secretly want, what happened off-screen, how much
+time has passed, a character's true feelings — is instead delivered through
+a character alone, talking: to the camera, to an empty room, or into a phone
+with only one side heard.
+
+This device reliably does THREE jobs in a single beat, and a scene that does
+fewer than three is under-using it:
+  1. Delivers plot information the audience needs but that no other
+     character could plausibly be told without destroying the story.
+  2. Reveals the speaking character's private self — the gap between what
+     they perform for others and what they actually think or feel.
+  3. Manufactures dramatic irony by making the audience, and only the
+     audience, aware of something a character on screen does not yet know.
+
+PRACTICAL RULES DERIVED FROM THE PATTERN:
+  - Use it for anything that CANNOT be said to another character without
+    ending the deception early (a hidden plan, a private motive, a
+    confession of contempt for the person being conned).
+  - Keep the register identical to normal dialogue — the source material's
+    monologues are not written in a different, more "poetic" voice than its
+    conversations. A jarring tonal shift into monologue reads as artificial;
+    a monologue that sounds like the same person mid-conversation reads as
+    a natural extension of the character.
+  - Reuse the device on multiple characters, including ones the audience is
+    not yet sure are villains — using it only for antagonists teaches the
+    audience to treat any monologuing character as suspicious, which
+    telegraphs twists. Both source shows use it on protagonists, victims,
+    and minor one-episode characters alike.
+  - It is also the primary long-arc tool: track a single character's
+    escalation (from self-interested to violent, for example) ACROSS several
+    episodes using only their own solo asides, with no dialogue scene ever
+    showing them announcing the escalation to another person. The audience
+    should be the only party who has watched the whole arc build.
+
+ON-SCREEN TEXT — THE OTHER NARRATOR SUBSTITUTE: both shows use text cards for
+exactly two jobs and no others: (a) skipping time without dramatizing the
+skip ("a few moments later," "twelve hours later" — never used to convey new
+plot information, only to jump past a boring interval), and (b) addressing
+the audience directly at an episode's end with a poll question or share
+prompt. Do not use text cards to explain plot, backstory, or a character's
+internal state — that job belongs to Component 4's monologue device, not to
+text.
+
+
+================================================================================
+COMPONENT 5 — THE OPEN-LOOP RETENTION ENGINE
+================================================================================
+This is the mechanism the evidence most strongly supports as the actual
+reason these shows retain viewers, and it is a materially different claim
+than "well-plotted serialized drama." Across roughly 90-100 tracked open
+loops in the combined sample:
+
+  ~25-30% are resolved ON-SCREEN, cleanly, with a dedicated scene.
+  ~20-25% are resolved OFF-SCREEN — confirmed only by a single later line of
+    dialogue, with the actual event (a handover, a mission's result, a
+    confrontation) never dramatized at all.
+  ~45-50% are simply DROPPED and never mentioned again in any later episode.
+
+This is not framed here as a flaw to copy — it is framed as evidence for
+where the actual production budget of a season's attention should go.
+Specifically:
+
+RULE 1 — SPEND YOUR MOST EXPENSIVE SCENES ON SPECTACLE, NOT ON RECONCILING
+CONTINUITY. The source material consistently skips dramatizing its most
+labor-intensive reveals (a mission's actual result, an identity handover, a
+confrontation that forces a character to learn a hard truth) in favor of a
+single throwaway line delivered episodes later — while ALWAYS fully
+dramatizing cheap-to-stage, high-spectacle beats (a wedding, an arrest, a
+courtroom verdict, a prison monologue, a gunpoint standoff). If you have
+limited scenes to spend, spend them on spectacle the audience will want to
+screenshot, and let connective-tissue reveals happen via a single confirming
+line in a later scene instead.
+
+RULE 2 — A NEW BEAT SHOULD ARRIVE EVERY 30-90 SECONDS OF SCREEN TIME. Both
+series hold this rhythm almost without exception, including in their series
+finales — a location change, a status reversal, a new piece of withheld
+information, or a tonal swerve. The two places either show intentionally
+breaks rhythm and holds a beat past 90 seconds are (a) the single most
+quotable/shareable comic or ironic moment of an episode, and (b) an
+escalating interrogation/reveal scene doing double narrative duty. Reserve
+long holds for moments you have independently identified as your best
+"screenshot" material — don't let a scene run long by default.
+
+RULE 3 — DO NOT RESOLVE MORE THAN YOU DROP. The resolution math above (roughly
+half of all loops abandoned) suggests the format is not asking viewers to
+track a coherent throughline — it is asking them to want the next specific
+answer. A story engine built on this system should feel free to open loops
+faster than it closes them, provided Rule 1's spectacle beats keep landing on
+schedule to reward continued attention.
+
+RULE 4 — WHEN A LOOP IS RESOLVED OFF-SCREEN, MAKE THE CONFIRMING LINE
+UNMISTAKABLE. Every successful off-screen resolution in the source material
+is confirmed through a single, clear, quotable line ("you finally have it")
+rather than an ambiguous implication — the audience should never have to
+guess whether a loop was actually closed. Ambiguity is reserved for loops you
+intend to keep open (see Component 6), not for ones you intend to have
+quietly resolved.
+
+
+================================================================================
+COMPONENT 6 — ESCALATION LOGIC (two valid shapes)
+================================================================================
+The two source series pursue escalation differently, and BOTH shapes are
+evidenced as workable — pick based on the kind of season you want.
+
+SHAPE A — THE STEADY RATCHET (confirmed across the more serialized series):
+stakes climb roughly one-directionally: private deception -> real
+third-party collateral damage -> formal legal/financial jeopardy -> actual
+arrest -> a sentencing-tier consequence. Once the ceiling severity is reached,
+the show PLATEAUS by spreading that same severity across additional victims
+(the mirror principle, Component 2) rather than inventing a new severity
+tier, and only breaks the plateau for a finale surge that resolves several
+side plots with hard, numbers-heavy consequences at once — while leaving the
+central deception's ultimate exposure deliberately unresolved.
+
+SHAPE B — THE ESCALATE/RESET MODULE (confirmed across the more
+psychologically-driven series): the founding conflict escalates hard, then
+FULLY DE-ESCALATES via a clean, forgiving resolution — and the same four-part
+structure (Component 1's ordinary world / interruption / reaction /
+escalation) restarts from a new interruption with a new antagonist, rather
+than one throughline being stretched across the whole season. This produces
+a season that feels more like a linked anthology than one continuous plot,
+and is a legitimate, evidenced alternative to Shape A — not a failure to
+sustain a single arc.
+
+BOTH SHAPES SHARE TWO FLOOR-RAISING DEVICES, confirmed independently in each
+series as the reliable way to signal "this is now serious": (1) formal
+legal/police involvement (a threat, then an actual arrest, then a
+sentencing-tier consequence), and (2) a late-arc medical or bodily stake
+(introduced only once the season is well underway, never in the first act) —
+both series independently reach for exactly these two devices as their
+final-act intensifiers before the material runs out.
+
+
+================================================================================
+COMPONENT 7 — THE ARCHETYPE SET
+================================================================================
+Both series, produced and analyzed independently, converge on the same nine
+functional roles. This is evidence of a small, stable, reusable cast
+structure rather than a coincidence — use these as SLOTS to fill with new,
+specific characters, not as characters to copy directly.
+
+  1. THE SCHEMER/CON-ARTIST PROTAGONIST — performs a sustained deception
+     through borrowed props (a real person, a real house, a real document)
+     rather than anything genuinely their own; lies fluently to victims and
+     coldly/transactionally to themselves the instant they are alone.
+  2. THE STATUS-ANXIOUS PARTNER — defined by fear of being seen with the
+     wrong class-marker; escalates their own status performance in lockstep
+     with the schemer's, usually without realizing they are doing the same
+     thing.
+  3. THE MORAL-DISSENTER ELDER — names the lie/wrongdoing plainly, is
+     ignored, is proven right later WITHOUT being thanked for it or granted
+     a confrontation scene — vindication happens off-screen or in passing,
+     never as a satisfying "I told you so" moment played straight.
+  4. THE PRAGMATIC/COMPLICIT PARENT — enables the protagonist's risky choice
+     while performing concern about method, not goal; disciplinarian and
+     enabler in the same breath.
+  5. THE OPPORTUNISTIC SIBLING/INTIMATE — frames someone else's
+     exploitation, departure, or downfall as simple family/personal
+     financial strategy; gambles real resources on the protagonist's
+     unconfirmed future success.
+  6. THE DUPLICATE-TEMPLATE SECOND SUITOR/RIVAL — the clearest cross-series
+     structural echo (see Component 2's variant (b)); a second person who
+     runs the identical scheme shape on a second target, proving the shape
+     is systemic rather than personal.
+  7. THE FRAUDULENT AUTHORITY FIGURE — a spiritual, professional, or
+     institutional gatekeeper who runs an extraction con re-skinned in
+     legitimate-sounding language; pivots instantly from moral authority to
+     naked greed the moment cornered.
+  8. THE SKEPTICAL OUTSIDE WITNESS — an ordinary person with no stake in the
+     deception who states the obvious once, is ignored, and is proven right;
+     may be a single recurring character or distributed across several
+     one-scene functionaries (a bystander, a landlord, an employee who
+     refuses to look away).
+  9. THE COMPLICIT VICTIM WHO BECOMES A PREDATOR — someone lied to who goes
+     on to run an equivalent lie/scheme on a third party; both series use
+     this to ensure no character stays purely sympathetic for an entire
+     season.
+
+
+================================================================================
+COMPONENT 8 — REALISM TECHNIQUES (making characters feel human, not AI-generic)
+================================================================================
+Ranked by how frequently the source material uses each, and confirmed as
+deliberate rather than accidental by their internal consistency:
+
+  1. THE PRIVATE, UNWITNESSED MONOLOGUE (see Component 4) is the single most
+     common technique and should be treated as the default tool, not a
+     special case.
+  2. SPECIFIC-BUT-UNFALSIFIABLE LYING: a good in-story lie names a number, a
+     scapegoat, or a procedural detail specific enough to sound credible,
+     but positioned so it can't be checked ("I had 2,000 applications, no
+     space, so I asked my gateman to hold the hard copies"). A lie that is
+     either too vague ("I was busy") or too checkable reads as weaker.
+  3. ESCALATING, INTERNALLY-INCONSISTENT NUMBERS AS A TELL: when a character
+     is lying under pressure, let the specific figures drift upward and
+     contradict each other within the same scene or episode. This reads as
+     a liar losing track of their own story — a real human tell — far more
+     effectively than a single, too-clean invented number.
+  4. TWO CONTRADICTORY LIES TOLD IN THE SAME CONVERSATION, under pressure,
+     is a specific marker of panic-improvisation rather than careful
+     deception — use it when a character is cornered, not when they are
+     planning ahead.
+  5. REACTING BEFORE UNDERSTANDING: a protagonist's founding decision should
+     ideally be a reaction (concealment, surveillance, retaliation) rather
+     than an investigation (asking a direct question) — real people under
+     hurt or threat act first and rationalize second.
+  6. DIALOGUE THAT DOES TWO JOBS AT ONCE: the strongest lines in the source
+     material simultaneously advance plot AND reveal character, or land as
+     comedy AND pathos in the same breath, rather than choosing one job per
+     line. A useful test for any important line of dialogue: does it do only
+     one job? If so, it can likely do two.
+  7. LET SOMEONE BE RIGHT AND UNTHANKED. The moral-dissenter archetype
+     (Component 7.3) is only effective if their correctness is never
+     rewarded with vindication or gratitude on screen — real moral clarity in
+     a story about deception should feel isolating, not heroic.
+
+
+================================================================================
+COMPONENT 9 — THE DISCUSSION-TRIGGER FORMULA
+================================================================================
+Across ten distinct trigger types cataloged in the source material, the
+strongest ones (the ones independently rated as generating genuine two-sided
+argument rather than one-sided outrage, comedy, or pure speculation) all
+share the same five conditions simultaneously. Missing even one condition
+measurably weakens the trigger:
+
+  1. BOTH SIDES MUST DEFEND A LEGITIMATE VALUE, NOT JUST A CHARACTER. A
+     trigger where one side has no real argument (a straightforward theft
+     from a sleeping victim) generates outrage, not debate.
+  2. THE ACCUSING OR AGGRIEVED PARTY MUST HAVE THEIR OWN HIDDEN FAULT. This
+     is the single most reliable strength-multiplier found. A pure
+     victim-vs-villain conflict reads as exploitation, not disagreement — a
+     conflict where BOTH parties are compromised converts an embarrassment
+     into a genuine moral standoff.
+  3. THE STORY MUST WITHHOLD ITS OWN VERDICT. The moment a scene, a
+     character, or (worst of all) a closing narrator states the moral
+     outright, debate collapses into agreement. Dramatize the conflict and
+     stop — do not adjudicate it for the audience.
+  4. IT MUST MAP ONTO SOMETHING THE VIEWER HAS REAL OPINIONS ABOUT
+     INDEPENDENT OF THE PLOT — a recognizable real-world social pattern
+     (a specific kind of vanity spending, a specific kind of family pressure,
+     a specific kind of institutional fraud), not a purely fictional
+     escalation. Pure-fantasy absurdity (however extreme) reliably generates
+     laughs and shares but not argument, because there is no real position to
+     argue from.
+  5. THE ANSWER SHOULD BE DELAYED OR PERMANENTLY WITHHELD. Every trigger in
+     the source material resolved within the same scene it was raised is
+     independently rated as generating markedly less disagreement than its
+     delayed counterparts — resolving a question fast converts a debate into
+     a verdict.
+
+ON EXPLICIT TEXT-CARD POLLS: these are a DISTRIBUTION mechanism, not a
+content mechanism. A card works only when it makes literal a question the
+preceding scene work already built (the strongest examples in the source
+material simply restate, as a yes/no prompt, a conflict that already
+satisfied all five conditions above). A card with no scene-level setup behind
+it generates numbers and shares, not argument — write the trigger into the
+scene first; the card is optional packaging afterward, not a substitute for
+it.
+
+
+================================================================================
+COMPONENT 10 — CULTURAL AND ECONOMIC SPECIFICITY (the anti-generic mechanism)
+================================================================================
+The single clearest, most falsifiable finding on what keeps these premises
+from reading as generic "AI drama": every fabricated wealth claim, every
+status performance, and every moral obligation in the source material is
+anchored to a SPECIFIC, CHECKABLE NUMBER, sitting in the same scene as the
+REAL number it contradicts (a stated real salary next to a fabricated
+billion-figure claim; a real rental cost next to an imaginary payout). The
+specificity of the real number next to the fake one is what makes the fraud
+visible to an audience without any narration — not the scale of the lie.
+
+Equally load-bearing: every premise is rooted in one real, non-swappable
+cultural or institutional mechanism — a specific marriage custom that
+converts an act of sacrifice into a leverageable obligation; a specific
+diaspora-remittance or home-improvement status ritual; a specific religious-
+economy fee structure; a specific class-coded vanity-spending pattern. Test
+any new premise against this question: if you swapped the cultural detail for
+a generic equivalent, would the premise still make sense? If yes, the detail
+was decorative, not load-bearing, and the premise is closer to generic than
+it should be.
+
+
+================================================================================
+COMPONENT 11 — THE NO-CLEAN-VERDICT RULE
+================================================================================
+No character in either full run stays purely a victim or purely a villain for
+an entire season — every sympathetic character is shown lying, scheming, or
+benefiting from someone else's exploitation at least once, and every
+antagonist is given at least one scene of real, human vulnerability (fear,
+self-loathing, or a legitimate grievance). This is what keeps the discussion-
+trigger mechanic (Component 9) alive across dozens of episodes instead of
+curdling into predictability.
+
+The clearest, most extreme version of this rule, confirmed in the finale of
+the more serialized series: a season is permitted to end by giving its
+central schemer BOTH a hard punishment (a legal consequence, stated in
+specific numbers) AND an uncontested reward (a wedding, a reunion, a fresh
+start) in the same episode, without ever letting the two outcomes touch or
+reconcile on screen — and to close not with a verdict on the schemer, but
+with an invitation for the audience to sit with the two incompatible
+realities themselves. Treat an ending as one more opportunity to provoke
+discussion, not a place a lesson must be delivered cleanly.
+
+
+================================================================================
+COMPONENT 12 — WHAT NOT TO COPY (the honest exclusion list)
+================================================================================
+The source material also contains real production/writing weaknesses that
+should NOT be treated as technique, because they read as accidents, not
+choices, and they cost the material credibility rather than adding to it:
+
+  - NAME OR IDENTITY DRIFT: a character's name spelled or voiced
+    inconsistently within a single episode, or two apparently distinct
+    characters sharing one name with the confusion never addressed.
+  - VISUAL/WARDROBE DRIFT: a character's appearance changing between
+    adjacent scenes on the same night with no in-story explanation.
+  - SILENT OFF-SCREEN REVERSAL OF A MAJOR CLIFFHANGER: a hard cliffhanger
+    (a breakup, an eviction, an arrest) simply assumed resolved in a later
+    episode with zero acknowledgment of how — this is different from
+    Component 5's deliberate off-screen resolution (which always supplies an
+    unmistakable confirming line); this failure mode supplies no line at
+    all, just a changed status quo.
+  - UNDEFINED RELATIONSHIPS: a character given real trust and narrative
+    weight (a spare key, a covert mission) without ever establishing who
+    they are to the protagonist.
+  - CONTRADICTORY TIMELINES WITH NO BRIDGE: a character shown in two
+    incompatible emotional/legal states (suicidal-and-in-custody vs.
+    happily-dating) across adjacent episodes with no scene ever explaining
+    the transition.
+
+The distinction that matters: Component 5 and Component 11 describe
+DELIBERATE, LEGIBLE ambiguity or open-endedness that a viewer can recognize
+as a choice. This component describes ambiguity a viewer recognizes as a
+mistake. A story engine aiming to reproduce "feels human, not generic" should
+treat internal consistency — a name that never drifts, a wardrobe that
+tracks, a cliffhanger that is either paid off or deliberately and legibly
+time-skipped — as a baseline quality bar, precisely because the source
+material shows what happens when that bar is missed: real viewers noticed,
+flagged it, and it costs the story credibility exactly where the deliberate
+open loops earn attention.
+
+
+================================================================================
+END OF DOCUMENT — SEE 10_REUSABLE_SCRIPT_TEMPLATE.txt FOR THE PRODUCTION
+TEMPLATE BUILT FROM THIS ENGINE, AND 11_FUTURE_IDEA_GENERATOR.txt FOR HOW TO
+GENERATE AND STRESS-TEST NEW PREMISES AGAINST IT.
+================================================================================

@@ -1,0 +1,579 @@
+================================================================================
+EPISODE 07 — "SHE THOUGHT HE WAS RICH"
+Runtime: 08:23 | File: 07 - Episode 07 - She Thought He Was Rich [1334355072199018].mp4
+================================================================================
+
+## STORY PURPOSE
+This episode does three jobs at once: (1) it re-establishes, after an
+apparent off-screen reconciliation, that Vero and Osita ("Vincent") are
+together again and now ENGAGED, with Vero installed as lady-of-the-manor at a
+mansion Osita does not own; (2) it escalates the con itself — Osita adds a
+brand-new layer to his fake biography (he now claims to be a landlord who
+leases out multiple estates, explaining away the Rolls-Royce he can't
+actually hand over) — showing the lie growing more elaborate rather than
+collapsing; and (3) it delivers a long flashback origin-story, narrated by
+Vero's friend Amanda, that reframes "Vincent" as a name with real history
+(a university-era identity/nickname, not a persona invented for the con) and
+plants explicit thematic foreshadowing — via the episode's own title and
+Amanda's closing line — that Vero's belief in her fiancé's wealth is a mistake
+she has not yet discovered.
+
+## OPENING HOOK
+The episode opens cold, mid-argument, no establishing text or recap: a woman
+in sharp business-formal clothing (white blouse, black trousers, structured
+handbag) is nose-to-nose with a uniformed security guard in the driveway of a
+grand cream-colored mansion, flanked by a white Rolls-Royce Cullinan and a
+black Mercedes G-Wagon. Her first line is a threat: "For the last time, can I
+have the key to the Rolls Royce Cullinan? Or I will slap you over and over
+again." The guard doesn't flinch — he threatens her right back ("start
+looking for another job").
+
+WHAT THE VIEWER SEES FIRST: an extreme wealth-flex tableau (mansion, two
+luxury vehicles, a woman dressed for status) collapsing immediately into an
+ugly, petty class-conflict argument.
+WHY IT'S UNUSUAL: the visual grammar says "aspirational lifestyle content"
+but the audio is instantly a screaming match over something as small as a car
+key — the mismatch between the polished image and the ugly behavior is the
+hook.
+WHAT QUESTION ENTERS THE VIEWER'S MIND: Who is this woman and why does she
+feel entitled to threaten a stranger's job over a key? Is she actually rich,
+or is something about this "her house" claim off? Will the guard back down?
+WHAT'S WITHHELD: no names, no context, no explanation of the relationship
+between the woman and the mansion is given for the first stretch — the
+viewer is dropped into the middle of an established dynamic and must
+reverse-engineer it from dialogue alone.
+WHY SOMEONE WOULD HESITATE TO SCROLL AWAY: the confrontation format (a
+powerful-seeming person humiliating a working-class person) is a proven
+short-form-video magnet because it invites instant moral judgment — viewers
+want to see whether the "villain" gets what's coming to her, which requires
+watching further. The luxury-porn visuals (mansion, Rolls-Royce) add a second,
+separate curiosity hook (how rich is this person, really?) that pays off later
+in the episode via dramatic irony, since the audience already knows from prior
+episodes that "Vincent" is not actually wealthy.
+
+FIRST 3 SECONDS: Text overlay "can I have the key to the Rolls Royce" over
+the mansion/guard/Rolls-Royce tableau — luxury + tension established instantly.
+FIRST 5 SECONDS: Escalation to a direct threat of violence ("I will slap you
+over and over again").
+FIRST 10 SECONDS: The guard refuses to submit and counter-threatens her job
+security — establishing he is not intimidated, which plants a question (does
+he know something?).
+FIRST 15-30 SECONDS: Vero's insults intensify into explicit classism ("You
+were picked from the gutter and you will go back to the gutter you came
+from... you don't deserve to walk in this mansion"), fully establishing her
+as an unsympathetic, status-obsessed figure and inviting viewers to judge her.
+HOOK TYPE: In-media-res class-conflict confrontation ("watch the entitled
+person be cruel") combined with a luxury-flaunting curiosity hook, reinforced
+by dramatic irony for returning viewers who already know the wealth is fake.
+
+---
+# SCENE 01 — The Mansion Standoff
+TIME: 00:00–01:58
+LOCATION: Driveway of a large cream stone mansion (staged wealth location —
+white Rolls-Royce Cullinan, black Mercedes G-Wagon, manicured palms, ornate
+balconies visible).
+CHARACTERS: Vero (white blouse, black trousers, black structured handbag,
+long curled hair) and an unnamed uniformed Security guard (black cap,
+short-sleeve white uniform shirt marked "SECURITY," black tie and trousers).
+VISUAL ACTION: Vero paces and gestures aggressively at the guard, pointing in
+his face; the guard stands rigid, arms behind his back, holding his ground
+without backing away.
+DIALOGUE (key lines, transcribed): "For the last time, can I have the key to
+the Rolls Royce Cullinan? Or I will slap you over and over again." / Guard:
+"...I promise you I will beat you like a small child. Go be ready to start
+looking for another job now." / Vero: "You were picked from the gutter and
+you will go back to the gutter you came from. You don't deserve to walk in
+this mansion... My husband-to-be owns this place. He owns several estates. He
+is internationally connected. My life is already made." / Guard: "Are you
+even the fiance of your boss? Enough is enough! I've had it up to my neck...
+you've already lost this one. Can you even afford one tire of that vehicle?
+Can you afford the steering wheel? You just want to drive it to work so you
+can impress your colleagues." / Vero: "Don't push me. There is a limit to my
+patience... I'm pushing you! In my man's house, I'm pushing you fine, very
+fine."
+INFORMATION REVEALED: Vero is now engaged ("husband-to-be") to a man she
+believes owns this mansion plus "several estates" and is "internationally
+connected." She is living/visiting here as the lady of the house and expects
+staff deference.
+INFORMATION WITHHELD: The fiance's identity/name is not stated in this
+scene — the audience isn't told outright it's "Vincent"/Osita until the next
+scene's phone call.
+EMOTIONAL BEAT: Vero's fury and entitlement vs. the guard's calm, biting
+defiance — he throws her own logic back at her (can she even afford the
+car she's demanding?), which lands as satisfying pushback for the viewer.
+REALISM BEAT: The guard's specific insult — accusing her of only wanting the
+car "to impress your colleagues" — is a believable, textured detail (he's
+clearly dealt with status-driven behavior before), and Vero's shift from
+threats to "in my man's house, I'm pushing you fine" (asserting dominance via
+her attachment to a man, not her own standing) rings true to the show's
+established status-anxiety characterization of her.
+DISCUSSION TRIGGER: Whether the guard was right to refuse and insult her, or
+whether he crossed a line himself — an argument-baiting exchange that cuts
+both ways.
+RETENTION PURPOSE: Sustains the opening hook's tension for a full two
+minutes without resolution — will he get fired? — before pivoting to reveal
+who "the boss/husband-to-be" is.
+TRANSITION: Vero turns from the guard and phones "baby" directly, carrying
+the conflict into Scene 02.
+
+---
+# SCENE 02 — The Phone Call: Two Worlds
+TIME: 01:59–03:20
+LOCATION: Split between the mansion driveway (Vero) and Silas Luxury
+Mechanic workshop (Osita, revealed via cutaway).
+CHARACTERS: Vero; Osita, shown in his real mechanic's coveralls (dark
+navy/black, visibly grease-stained), phone to his ear, standing at a
+Mercedes with the hood up inside the workshop — signage reading "...LAS...
+MECHANIC" (Silas Luxury Mechanic) visible behind him.
+VISUAL ACTION: Vero paces on the phone, gesturing angrily; cut to Osita
+calmly continuing his mechanic work one-handed while placating her by phone —
+a direct visual juxtaposition of her fantasy setting against his real,
+working-class one.
+DIALOGUE (key lines, transcribed): Vero: "Hello baby, guess what? I was ready
+to leave for work this morning. I asked this stupid useless poverty-tricking
+security man to give me the key to the Rolls-Royce Cullinan so I could drive
+to work. He refused... He called me foolish. He insulted me and said he
+would never give me the key." / Osita: "Babe, listen to me. That Rolls Royce
+Cullinan you're seeing there doesn't belong to me. As you know, I own several
+estates and I lease them out to tenants. When people rent those houses, they
+bring their own cars and belongings. Sometimes after moving out they leave
+some of their vehicles behind temporarily before coming back to collect
+them. Those cars belong to the former tenants. The security officer cannot
+hand over the key to someone else's vehicle. Besides, I'm not even sure he
+has the keys — they are expected to return and move their vehicles soon." /
+Vero: "Babe, is that enough reason for him to call me foolish?" / Osita: "No.
+He shouldn't have called you foolish. I'll speak with him about that." /
+Vero: "Babe, if you still love me, prove it to me by sacking the security
+man. If you don't sack him, then it simply means you don't love me." /
+Osita: "Babe, please, just let it go for now. Don't allow this to spoil your
+day. Go ahead with your work and we'll sort everything out when I get back."
+INFORMATION REVEALED: Osita has expanded his fictional biography — he is now
+claiming to be a property lessor/landlord across "several estates," which is
+how he explains away not actually having access to the Rolls-Royce parked at
+the mansion. This is a new, more elaborate layer added to the con beyond the
+"billionaire" claims from earlier episodes.
+INFORMATION WITHHELD: Whether Osita will actually get the guard fired is left
+open — he deflects with "I'll speak with him," neither promising nor
+refusing outright.
+EMOTIONAL BEAT: Osita's calm, patient, slightly weary tone (a man managing a
+lie he has to keep feeding) against Vero's demanding ultimatum ("if you don't
+sack him, it means you don't love me") — reinforces her established
+status-anxiety and conditional-love framing of the relationship.
+REALISM BEAT: The visual gag of him inventing an elaborate landlord story
+while literally standing in a real mechanic shop, one hand still on an engine
+bay, feels like a believable, low-effort improvisation from someone who has
+gotten good at lying under pressure — he doesn't even pause his actual work.
+DISCUSSION TRIGGER: Vero's "if you don't sack him it means you don't love
+me" ultimatum — an easy target for viewers to criticize as manipulative and
+disproportionate over a minor incident.
+RETENTION PURPOSE: Confirms the audience's suspicion (this is the same
+Osita/Vincent con from prior episodes) while showing the lie getting more
+structurally elaborate — raises the stakes for an eventual collapse.
+TRANSITION: Hard cut with title card "Later the same day."
+
+---
+# SCENE 03 — "Later the Same Day": Vero's Boast
+TIME: 03:20–03:58
+LOCATION: Opulent mansion interior — grand staircase, chandelier, cream
+velvet sofas, a gold-and-glass coffee table set with wine glasses and white
+roses.
+CHARACTERS: Vero (same white blouse/black trousers) and a NEW character,
+Amanda — an elegantly dressed friend in a floor-length red-and-gold
+sequined/embroidered gown, elaborate braided hairstyle, seated across from
+Vero over wine.
+VISUAL ACTION: The two women sit close, wine glasses on the table between
+them; Vero speaks animatedly, hands moving, visibly proud.
+DIALOGUE (key lines, transcribed): Vero: "Amanda, you've seen how God has
+changed my life. God decided to rewrite my story. All my suffering has
+finally come to an end. Just look at where he has brought me from — dating a
+broke keke rider to living in a mansion like this."
+INFORMATION REVEALED: Vero openly frames her current fiance's wealth as a
+"rags to riches" transformation and explicitly references a past boyfriend
+who was a "broke keke [tricycle] rider" — setting up the flashback conflict
+in the next scenes.
+INFORMATION WITHHELD: It is not yet explicit whether "the broke keke rider"
+and her current "husband-to-be" fiance are meant to be understood as the
+same person or different people — this ambiguity drives the following scene.
+EMOTIONAL BEAT: Pure boastfulness and self-satisfaction from Vero, played for
+the audience to find distasteful given what we already know about the truth.
+REALISM BEAT: The specific, casually cruel detail of comparing her past life
+to her present one in front of a friend is a believable "flex" behavior for
+a status-driven character.
+DISCUSSION TRIGGER: Whether Vero's happiness is earned or built on
+willful ignorance — sets up the audience to want Amanda's pushback.
+RETENTION PURPOSE: Baits the audience with the obvious dramatic irony (we
+know it's fake) while setting up Amanda as a skeptical outside voice.
+TRANSITION: Amanda immediately challenges the narrative.
+
+---
+# SCENE 04 — Amanda Pushes Back
+TIME: 03:58–05:13
+LOCATION: Same mansion sitting area.
+CHARACTERS: Vero, Amanda.
+VISUAL ACTION: Continuous two-shot conversation on the sofas; Amanda leans in,
+increasingly serious and confrontational; Vero grows defensive, then hostile.
+DIALOGUE (key lines, transcribed): Amanda: "Vero, how did you meet this rich
+man, and how did you suddenly forget all the sacrifices Vincent made for you
+while you were both in the university?... Vincent went through hell because
+of you. I was there, I saw everything, we were classmates. Don't you think
+it's unfair to forget all those sacrifices so easily and move on as if they
+never happened?" / Vero: "Amanda, are we supposed to keep living in the
+past? Everything that happened in school should remain in school. I have
+moved on too. I can't keep holding on to the past simply because someone
+helped me years ago." / Amanda: "I don't understand what you mean by holding
+on to the past. That young man is making progress. Yes, I know he was a KK
+[keke/tricycle] rider, but the last time I saw him, he already owned a
+car — a 2007 Toyota Camry, a car that's almost 20 years old." / Vero: "Is
+that what you're calling progress?" / Amanda: "Think about it carefully.
+Within just one year after completing NYSC, he moved from riding a
+commercial tricycle to owning a car. You and I know that a tricycle in
+Nigeria costs over 4 million Naira... [he] owns a Camry worth over 9 million
+Naira. Have you stopped to imagine where he could be in the next 10 years?
+Isn't it better to grow with someone who is gradually building his future
+than to jump into wealth whose source you know nothing about? Can you
+confidently tell me how this man made his money? ...You're only enjoying the
+result. You know nothing about the process." / Vero: "Vero, you're becoming
+heartless. You don't even have the smallest atom of compassion." [self-
+referential slip in the transcript, likely Amanda's line misattributed by
+the transcription] / Vero: "Compassion left, please. If this is why you came
+here, you can leave. Just go leave my house."
+INFORMATION REVEALED: Amanda directly and explicitly poses the show's
+central unresolved question back at Vero — "Can you confidently tell me how
+this man made his money?" — a line that lands as dramatic irony for the
+audience, who already know the answer is "he can't, because it's a lie."
+Amanda also for the first time gives concrete detail on "Vincent's" real
+post-university progress: NYSC completion, then a tricycle (~4M naira) to a
+2007 Toyota Camry (~9M naira) within about a year — an actual, believable
+trajectory of a young man saving/earning modestly, contrasted against Vero's
+current situation.
+INFORMATION WITHHELD: Amanda does not yet clarify whether she believes the
+current fiance and "Vincent" are the same man or different — her phrasing
+treats them as distinct ("this rich man" vs. "Vincent"), deepening rather
+than resolving the story bible's open naming ambiguity.
+EMOTIONAL BEAT: Amanda's tone shifts from gentle needling to real moral
+urgency; Vero's shifts from dismissive to overtly hostile, ending in an
+order to leave.
+REALISM BEAT: Amanda's argument is genuinely well-constructed and
+sympathetic (grounded in real numbers and lived history as a former
+classmate) rather than a cartoonish objection, which makes Vero's
+dismissal of her feel more pointedly unreasonable to the viewer.
+DISCUSSION TRIGGER: The central debate of the whole episode — is it better
+to build a future with a slow, honest, provably-progressing partner (the
+Camry-owning ex) than to marry into wealth you cannot verify? This is
+explicitly posed as a question and deliberately left unanswered on-screen for
+the audience to argue about.
+RETENTION PURPOSE: Escalates tension toward a full expulsion/blowup, while
+seeding the specific facts (NYSC, tricycle, Camry) that reconnect this
+episode tightly to Episode 03's continuity (the Camry gift).
+TRANSITION: Vero orders Amanda out, but Amanda has a parting shot that
+launches into flashback.
+
+---
+# SCENE 05 — "Before I Leave, Never Forget This" — Flashback Begins
+TIME: 05:13–05:59
+LOCATION: Present: mansion sitting area (transition) → Flashback: a Nigerian
+university lecture hall/exam room (rows of wooden desks, students writing,
+whiteboard).
+CHARACTERS: Present: Vero, Amanda (voiceover narrator over the flashback).
+Flashback: a young Vincent/Osita (white polo shirt, short-fade haircut, light
+beard — visually distinct from the current mechanic-workshop look) seated at
+an exam desk; a young Veronica in a red-and-green patterned dress standing
+over him with an exam script.
+VISUAL ACTION: Amanda's present-day dialogue continues as voiceover while the
+picture cuts fully into the flashback; the young "Veronica" character
+approaches a young man at an exam desk mid-writing.
+DIALOGUE (key lines, transcribed): Amanda (voiceover): "Of course I'll
+leave, but before I do, never forget this. Because of you, Vincent spent an
+extra two years in the UK. He was already two years ahead of you
+academically, yet both of you graduated in the same year. Why? Because he
+loved you. He entered the examination hall to write an examination on your
+behalf while you were admitted in the hospital and couldn't write your
+papers." / Invigilator (arriving, on-screen): "Your name is Vincent. You're
+in final... let me see the name on your script." / Young Vincent: "I know
+you, what are you doing... I came to write my carry-over." / Invigilator:
+"Your name is Vincent and the name on your script is Veronica, so you are
+here for impersonation. Security! Take this young man away! He's here for
+impersonation!" / Young Veronica: "No, please! He didn't do anything!"
+INFORMATION REVEALED: This is the first time the show dramatizes the
+"Vincent" name as something that predates the current billionaire con — in
+this flashback, set explicitly during university, the young man is already
+known and addressed as "Vincent," and he impersonates "Veronica" (Vero) in an
+exam because she was hospitalized. This complicates the story bible's simple
+framing of "Vincent" as a fake persona invented for the wealth deception —
+here it reads instead as a name/identity he has genuinely carried since
+school. NOTE: the exam invigilator's ID check ("your name is Vincent... the
+name on your script is Veronica") establishes this as a real, official-name-
+level impersonation charge, not a nickname mix-up.
+INFORMATION WITHHELD: Whether "Vincent" is his true legal name (with
+"Osita" perhaps being a separate name/alias used elsewhere) is not clarified
+— this episode adds evidence but does not resolve the multi-episode
+"two Ositas" ambiguity flagged in the story bible.
+EMOTIONAL BEAT: A tender, self-sacrificing act (sitting an exam for a
+hospitalized girlfriend) escalating instantly into a criminal accusation —
+whiplash from romance to danger.
+REALISM BEAT: The exam-impersonation trope and immediate invigilator
+suspicion (checking the name against the script) is a believable and
+specific detail of real Nigerian university exam-hall security practice.
+DISCUSSION TRIGGER: Whether what young Vincent did was a noble sacrifice or
+a foolish, reckless risk of his entire academic career for someone else's
+convenience.
+RETENTION PURPOSE: A genuine mid-episode plot pivot — from present-day
+domestic drama into a dramatized backstory — that recontextualizes the whole
+Vincent/Vero relationship and raises the emotional stakes heading into the
+disciplinary hearing.
+TRANSITION: Straight cut to the university disciplinary hearing.
+
+---
+# SCENE 06 — The Disciplinary Senate
+TIME: 05:59–07:23
+LOCATION: Flashback continues — a formal university Senate/disciplinary
+hearing room; wood paneling, a large circular university crest on the wall
+(the crest reads "UNIVERSITY OF ... NIGERIA" — a Nigerian university, not a
+UK one, see CONTINUITY NOTE below), three panel members seated at a raised
+bench, nameplates reading (partially legible) something like "INIOLA" and
+"NIGOTIA."
+CHARACTERS: Young Vincent (now shown behind literal iron bars/a holding-cell
+grille in one close-up — visual metaphor for his jeopardy), young Veronica,
+a panel chairman/judge, two other panel members.
+VISUAL ACTION: Vincent stands before the panel; close-ups alternate between
+his anxious face (through bars) and the panel's stern questioning; Veronica
+testifies, visibly distressed.
+DIALOGUE (key lines, transcribed): Vincent (through the bars, anxious): "...
+deny me? Why will I deny you?" / Vincent (to Veronica, formally): "Vero, when
+we appear before the [Senate]... allow me to take the fall alone. If not,
+they might expel both of us." / Veronica: "I can't." / Vincent: "You must.
+Tell them you didn't send me to write the exam for you." / Panel Chairman
+(to Veronica): "Veronica, the allegation before this Senate is that you sent
+Vincent to sit for an examination on your behalf. Did you authorize him to
+write that examination for you?" / Veronica: "No sir, I did not... I was in
+the hospital. Vincent visited but I had no idea he would write the exam for
+me." / Chairman: "Vincent, you have heard Veronica's testimony. Is her
+statement true?" / Vincent: "Everything she has said is true. I visited her
+in the hospital and realized she would miss the examination. I made that
+decision entirely on my own. Veronica never— I only wanted to help her." /
+Chairman (to Veronica): "...you are discharged from these disciplinary
+proceedings and may leave." / Veronica: "Thank you very much, sir." / [to
+Vincent, sentencing]: "Vincent, under the university['s] regulations, the
+appropriate penalty for your misconduct is expulsion. However, having
+considered that this is your first disciplinary offense, the Senate has
+resolved to exercise leniency. You are hereby suspended for two academic
+sessions. Accordingly, instead of graduating this year, your graduation
+shall be deferred by two years. That is the decision of the Senate." /
+Vincent: "Thank you, sir." [visibly emotional, tearful close-up]
+INFORMATION REVEALED: Vincent deliberately took full blame to protect
+Veronica from expulsion, at the cost of a two-year deferral of his own
+graduation — the origin, per this flashback, of how "both of you graduated in
+the same year" despite him having been "two years ahead" academically.
+INFORMATION WITHHELD: The panel/university's exact identity/location remains
+ambiguous (see continuity note). No information is given about what became of
+the couple immediately after this, beyond what Amanda already summarized.
+EMOTIONAL BEAT: Vincent's quiet, tearful acceptance of a harsh personal
+sacrifice for love — the episode's most sincere, unguarded emotional beat,
+deliberately contrasted against the present-day Vero's callousness.
+REALISM BEAT: The panel's actual process (formal charge, individual
+testimony, a First-offense leniency provision, a specific deferred-graduation
+sanction) is rendered with enough procedural specificity to feel like a real
+disciplinary hearing rather than a vague dramatic device.
+DISCUSSION TRIGGER: Was Vincent's sacrifice genuinely noble, or does the fact
+that he made a unilateral decision "on his own" to impersonate her (without
+her consent) also implicate him in poor judgment? Also bait for "is this the
+same Vincent doing the billionaire con right now, and did we just watch the
+origin of why he's willing to lie/sacrifice this much for her?"
+RETENTION PURPOSE: Emotional gut-punch payoff for the flashback setup,
+maximizing sympathy for "Vincent" right before cutting back to present-day
+Vero dismissing the whole story as jealousy.
+CONTINUITY NOTE (flag, not resolved): The Whisper transcript renders a line
+as "he spent an extra two years in the UK" / "under the University of London
+regulations," but the on-screen crest in this scene visibly reads "UNIVERSITY
+OF [...] NIGERIA," not a UK institution. This is either a Whisper mis-hearing
+of a Nigerian university's name, or a genuine script/visual mismatch — flagged
+per the brief's instruction not to silently resolve such discrepancies.
+TRANSITION: Cut back to the present-day mansion sofa scene, mid-sentence.
+
+---
+# SCENE 07 — Return to Present: The Verdict on Vero
+TIME: 07:23–08:08
+LOCATION: Mansion sitting area (present day).
+CHARACTERS: Vero, Amanda.
+VISUAL ACTION: Both women back on the sofas as before; Amanda finishes her
+point directly to Vero's face; Vero reacts with a mocking half-laugh,
+accusing Amanda of jealousy; Amanda stands to leave.
+DIALOGUE (key lines, transcribed): Amanda: "Because of that incident, he was
+given an extra two years in the university. He sacrificed his own future
+because he loved you. After everything he did for you, you abandoned him
+simply because you met someone whose wealth you cannot even explain. Yet
+both of you graduated in the same year. Why? Because he loved you — the man
+you're proudly talking about today may not even be who he claims to be. By
+the time you discover the truth, it may already be too late." / Vero:
+"Jealousy? Is that you, Amanda? Anyway, please leave my house." / Amanda:
+"I'm leaving. I sincerely hope that one day you'll realize the value of
+genuine love before it's too late."
+INFORMATION REVEALED: Amanda states outright, as a warning rather than an
+accusation, that "the man you're proudly talking about today may not even be
+who he claims to be" — the closest any character comes in this episode to
+directly voicing the audience's own suspicion about the fraud.
+INFORMATION WITHHELD: Amanda has no proof and does not press further — this
+remains a warning, not a revelation; Vero dismisses it entirely.
+EMOTIONAL BEAT: Vero's flat refusal to engage with a warning that (from the
+audience's vantage point) is almost certainly correct — frustration/dramatic-
+irony payoff for viewers.
+REALISM BEAT: Deflecting an uncomfortable truth by accusing the messenger of
+jealousy is a very recognizable, believable defense mechanism.
+DISCUSSION TRIGGER: Direct bait for comments — "Amanda was right and Vero
+will regret this" vs. "Amanda was jealous/overstepping in a friend's
+relationship."
+RETENTION PURPOSE: Delivers the episode's clearest piece of dramatic irony
+and foreshadowing in a single, quotable line, priming viewers to expect (in
+a future episode) the exact reveal the title already promises.
+TRANSITION: Amanda exits; cut to outro.
+
+---
+# SCENE 08 — Amanda's Exit / Outro
+TIME: 08:08–08:23
+LOCATION: Mansion interior, staircase/exit implied.
+CHARACTERS: Amanda (departing), Vero (remaining, unseen reaction not shown).
+VISUAL ACTION: Amanda walks away from camera down the grand hallway; episode
+ends on ambient/outro music with no further dialogue.
+DIALOGUE: None further (final line already delivered in Scene 07);
+instrumental "MARVELLOUS TV" branded outro music plays.
+INFORMATION REVEALED: None new — this is a pure closing beat.
+INFORMATION WITHHELD: Vero's private reaction to being alone with Amanda's
+warning is not shown — the episode ends on her unresolved denial.
+EMOTIONAL BEAT: A deliberately unresolved, slightly ominous quiet after the
+confrontation.
+REALISM BEAT: N/A (transition/outro beat).
+DISCUSSION TRIGGER: None additional.
+RETENTION PURPOSE: Ends the episode on the title's implied promise ("she
+thought he was rich") rather than on a resolution, directly setting up
+audience anticipation for the reveal in a future episode.
+TRANSITION: End of episode.
+
+================================================================================
+RETENTION MAP — EPISODE 07
+================================================================================
+00:00 — Cold open: Vero threatens a security guard over Rolls-Royce keys at a
+        mansion (hook: class-conflict + luxury-flex mismatch).
+00:35 — Vero reveals she's engaged to the mansion's supposed owner
+        ("husband-to-be").
+01:20 — Guard counter-attacks, mocking whether she can even afford the car's
+        tires — reversal of the power dynamic viewers expect.
+01:59 — Cutaway phone call begins: Vero (mansion) vs. Osita, shown in his
+        real mechanic coveralls at Silas Luxury Mechanic — dramatic irony
+        reveal for returning viewers.
+02:23 — Osita improvises an entirely new lie layer: he's a landlord who
+        leases estates to tenants who leave cars behind.
+03:05 — Vero issues a love-test ultimatum: fire the guard or "you don't love
+        me."
+03:20 — Title card "Later the same day" — scene/location change.
+03:26 — Vero introduces new character Amanda and boasts about her
+        rags-to-riches transformation.
+03:58 — Amanda challenges the narrative, invoking "Vincent" as the
+        sacrificing university boyfriend — plants the episode's core
+        ambiguity (is this the same man as the current fiance?).
+04:22 — Concrete financial detail dropped: Vincent went from a ~4M-naira
+        tricycle to a ~9M-naira 2007 Camry within a year of NYSC.
+05:05 — Amanda's direct challenge, landing as dramatic irony: "Can you
+        confidently tell me how this man made his money?"
+05:13 — Vero orders Amanda to leave the house.
+05:21 — Amanda launches into flashback narration as a parting shot.
+05:35 — FLASHBACK: exam-hall impersonation scene — young Vincent caught
+        sitting Veronica's exam, "Security!" called.
+06:05 — FLASHBACK: Disciplinary Senate hearing begins; Vincent shields
+        Veronica from blame.
+07:00 — Veronica discharged from proceedings; Vincent alone faces judgment.
+07:16 — Verdict: Vincent's graduation deferred two years instead of
+        expulsion — emotional peak of the flashback.
+07:23 — Cut back to present; Amanda finishes her point directly to Vero.
+07:48 — Amanda's warning: "the man you're proudly talking about today may
+        not even be who he claims to be... it may already be too late."
+07:53 — Vero dismisses it as jealousy, repeats "please leave my house."
+08:00 — Amanda's exit line: "I sincerely hope that one day you'll realize
+        the value of genuine love before it's too late."
+08:11 — Outro music; episode ends unresolved.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 07
+================================================================================
+LOOPS FROM THE STORY BIBLE THIS EPISODE TOUCHES:
+- (2) Will "Vincent's" lie fully collapse? — DEEPENED, not closed. The con
+  gets a brand-new layer (landlord/estate-lessor backstory) rather than
+  showing any sign of collapsing; if anything the lie is more elaborate here
+  than in earlier episodes.
+- (8) Aftermath of the Episode 04 breakup confrontation — IMPLICITLY MOVED
+  PAST, not shown resolving. This episode opens with Vero and Osita already
+  reconciled and engaged, meaning whatever happened after Ep04's "get out of
+  my house" cliffhanger was resolved off-screen (presumably in Episode 05 or
+  06, which this episode does not recap). Flag for continuity: there is a
+  visible gap between Ep04's rupture and Ep07's engaged status quo.
+- (9) The "two Ositas" naming ambiguity — DEEPENED, not resolved. This
+  episode's flashback shows "Vincent" being used as an official, ID-checked
+  name back in university (the exam invigilator explicitly reads it off his
+  script), which argues against "Vincent" being purely a fake alias invented
+  for the billionaire con — it now looks like a name/identity with genuine
+  personal history. This adds evidence but does not settle whether "Vincent"
+  and the "second Osita" from Episodes 03/04 are the same figure.
+- Episode 03's Camry gift is explicitly re-referenced with matching detail
+  (2007 Toyota Camry) by Amanda, confirming continuity with that plot point.
+
+LOOPS NOT TOUCHED AT ALL THIS EPISODE: the CV/suya-wrapper scandal at
+Malvis Technology; the Chief's threat to report Osita to his boss; the
+laundromat "one more time" ultimatum; the boss's live suspicion of
+"Vincent"/Osita; Celine's seduction/pregnancy scheme. None of these
+characters or plotlines appear in Episode 07.
+
+NEW LOOPS OPENED BY THIS EPISODE:
+- Will the security guard be fired over the key incident, and if he isn't
+  (Osita only vaguely promised to "speak with him"), might his skepticism or
+  knowledge of the estate's real ownership become a future threat to the con?
+- Amanda is introduced as a new character distinct from Celine — a genuine
+  voice of caution/conscience rather than a schemer — who now knows Vero is
+  engaged and has explicitly voiced suspicion of the fiance's wealth. Will she
+  investigate further or return to confront Vero again?
+- The newly invented "estate landlord / leases to tenants" backstory is now
+  part of Osita's mythology and must be maintained consistently going
+  forward — a new specific lie for future episodes to either build on or trip
+  over.
+- The episode's own title ("She Thought He Was Rich," past tense) is itself
+  an open loop/promise to the audience that a reveal is coming.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 07
+================================================================================
+1. THE GUARD'S DEFIANCE: A low-status employee openly insults and threatens
+   back at a woman who's threatening his job. Likely reaction: viewers cheer
+   him on. Disagreement angle: some may say he was disrespectful regardless
+   of her behavior, or unwise given his job security. Not resolved on-screen
+   whether he keeps his job.
+2. THE LOVE ULTIMATUM: Vero tells Osita that failing to fire the guard means
+   he doesn't love her. Likely reaction: viewers call this manipulative and
+   entitled. Disagreement angle: some may frame it as an understandable
+   reaction to being insulted, wanting her partner to defend her.
+3. THE CENTRAL QUESTION AMANDA POSES: "Can you confidently tell me how this
+   man made his money?" This is explicitly the moral/social question of the
+   episode — should you commit to someone whose wealth source is unverified,
+   however impressive it looks, over someone whose slower, provable progress
+   you've personally witnessed? The answer is deliberately delayed — the
+   episode ends without Vero investigating or answering it.
+4. VINCENT'S EXAM SACRIFICE: Was impersonating Veronica in an exam a noble,
+   selfless act of love, or an irresponsible decision made without her full
+   consent that risked both their futures? Genuinely arguable both ways.
+5. AMANDA'S CLOSING WARNING: "The man you're proudly talking about today may
+   not even be who he claims to be." Likely reaction: viewers who know the
+   truth (from prior episodes) will want to shout at the screen; the show
+   deliberately withholds Vero's reaction/any investigation, extending
+   suspense into future episodes.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on pure anticipation rather than resolution: the title
+itself ("She Thought He Was Rich," past tense) promises the audience that
+Vero's belief is going to be proven wrong, and Amanda's final line — "I
+sincerely hope that one day you'll realize the value of genuine love before
+it's too late" — is a direct, unambiguous piece of foreshadowing planted in
+dialogue. Combined with the newly-added "estate landlord" lie (one more
+specific, falsifiable claim Osita now has to keep consistent) and the
+unresolved question of whether the insulted security guard remains employed
+and possibly dangerous to the con, the episode leaves multiple concrete
+threads (the lie's growing complexity, Amanda's suspicion, the guard's
+loyalty) that a viewer would want to keep watching to see collide.

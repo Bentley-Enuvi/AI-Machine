@@ -1,0 +1,855 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 09 "SHARP MOUTH"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 9, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP09_Sharp_Mouth.txt) is untouched and remains the source of truth for
+  story/dialogue/character. Nothing about the story, scene order, or
+  dialogue meaning has been changed here — only camera, visual, and audio
+  detail have been added.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip.
+  The character, wardrobe, prop, lighting, and voice descriptions are
+  repeated in full, in near-identical wording, every single time, on
+  purpose — that repetition is what keeps a face, a voice, and a room
+  looking/sounding like the same face, voice, and room twenty clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- DEBO BALOGUN appears two different ways in this episode: in SCENE 1 he is
+  HEARD ONLY, through the phone (audio only, no visual cutaway to him) — this
+  is intentional, matching the screenplay's "Debo (voice, phone)" character
+  note. In SCENE 2 (the six-years-earlier flashback) he is SHOWN ON CAMERA in
+  person, in full. Use his voice description alone for Scene 1 clips, and his
+  full physical + voice description for Scene 2 clips.
+- Three lines in this episode are deliberately engineered to be quotable,
+  screenshot-worthy one-liners: "slow-motion disappointment... like a movie
+  buffering" (Clip 2), "too much for YOU" (Clip 15), and "background
+  character" (Clip 17). Each of these gets its own dedicated camera
+  emphasis — a slow punch-in arriving exactly as the line lands, followed by
+  a held reaction beat — called out explicitly in that clip's CAMERA
+  (overall) line. Do not rush these; the held beat is the point.
+- Precious's worn "REASONS MEN ARE WEAK" notebook appears once, in Scene 1
+  (Clips 4-5), and should be rendered with real specificity every time it's
+  on screen: a soft, dog-eared, well-handled spiral notebook, faded cover,
+  a hand-lettered all-caps title, a numbered list visible in blue ink in her
+  own handwriting, with entries already filled in above the new one she
+  adds.
+- Generate the clips IN ORDER, 1 through 24. Copy everything inside one
+  "GROK PROMPT" block, paste it into Grok as a single prompt, generate, then
+  move to the next. Total runtime: 24 clips x 15 seconds = 6 minutes 0
+  seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor
+  Grok, then resume with the individual clip prompts.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+PRECIOUS BALOGUN, 39 — the oldest of the four women, a tall (around 5'8"),
+statuesque Nigerian woman with a bold, curvy build and confident, upright
+posture, deep espresso-brown skin, a strong squared jawline, heavy-lidded
+eyes that carry a permanent look of pre-emptive judgment, high arched
+eyebrows drawn on sharp and precise, and a wide, expressive mouth that
+curls into a smirk a half-second before it curls into a full laugh. Her
+hair styling shifts by era: in present-day scenes, a slicked-back high
+ponytail with sharply "laid" baby-hair edges, practical and polished; in
+the six-years-earlier flashback, a longer, looser side-swept weave. WARDROBE
+SIGNATURE TELL — she reads as chronically OUT OF PLACE, dressed for a
+different occasion than the one actually happening: at the late-night
+waterside gathering of four women in quiet crisis, while the others are in
+comfortable, thrown-on clothes, Precious is dressed like she's arriving at
+a party — a bold, bright, above-the-knee fitted dress, high heels even on
+gravel and grass, a full face of made-up makeup, and large gold hoop
+earrings; at home in her own kitchen, alone, she still wears a loud,
+colorful ankara wrapper thrown over a plain camisole, gold bamboo earrings,
+and a half-tied headscarf, as if performing for company that isn't there.
+SIGNATURE PROP — a worn, dog-eared spiral notebook with a faded cover, soft
+at the corners from handling, hand-lettered in her own bold all-caps
+handwriting: "REASONS MEN ARE WEAK," a numbered list visible inside in blue
+ink, a pen frequently already tucked behind one ear or in hand. VOICE: a
+big, theatrical Lagos-Nigerian alto, pitched a notch louder and faster than
+the room actually calls for, hard emphatic consonants, a habit of
+delivering devastating lines with total light, cheerful conviction — the
+cruelty and the punchline arrive in the same breath, with no tonal warning
+that a knife is coming. Her laugh is loud, quick, and lands a beat too long
+after everyone else's has already stopped. On the rare occasion something
+genuine cracks through, her voice drops instantly flat and quiet, all
+performance gone, before she snaps back to full volume just as fast,
+visibly working to bury it again.
+
+DEBO BALOGUN, early 40s — Precious's ex (they were never married; their two
+children come from a seven-year relationship that never became one), heard
+only through the phone in Scene 1 (no visual — see VOICE below), then SHOWN
+ON CAMERA in full for the Scene 2 flashback. An average-height, softly
+built Nigerian man carrying the specific tiredness of someone permanently
+managing two households' worth of stress on one income — deep-brown skin, a
+low, tightly-shaved haircut thinning slightly at the temples, tired eyes
+with faint permanent shadows beneath them, an unremarkable, decent face,
+nothing striking, nothing unkind. WARDROBE (Scene 2 flashback): dressed for
+an ordinary workday commute home — a slightly wrinkled short-sleeve button-
+down shirt loosened at the collar, dark trousers, visibly worn down by
+traffic and a long day, no polish, no performance. SIGNATURE PHYSICAL
+TELL — he never raises his voice or his hands; his only visible reaction to
+a cutting remark is a flat stillness, a slow blink, his shoulders dropping
+a fraction lower, before he looks away or simply leaves the room rather
+than escalate. VOICE: a low, even, unhurried baritone, notably flat and
+patient, long pauses before he answers, never rising in volume no matter
+the provocation — the audible sound of a man who gave up matching her
+energy years ago; his tiredness lives in the pacing of his sentences, not
+in their pitch. Lagos-Nigerian accent, plain and unpolished, no theatrical
+inflection anywhere in it.
+
+BELLA COLE, 34 — one of the four women at the waterside. A Nigerian woman
+of fuller, curvier, hourglass build, roughly 5'6", warm light, fair skin,
+high cheekbones, and large, expressive hazel-green eyes. Her hair is long,
+dark brown, softly wavy, usually worn loose past her shoulders. For this
+night scene she is dressed the way a woman looks when she has left her
+apartment mid-crisis, not dressed to be seen: an oversized soft cardigan
+thrown over a plain top, comfortable leggings or joggers, minimal or no
+makeup, hair loosely gathered rather than styled. VOICE: clear alto range,
+unmistakably Lagos-Nigerian English, rhythmic, quick consonants, capable of
+a short, surprised, husky bark of a real laugh cut off fast, and — in this
+episode — a careful, gentle, testing quality when she pushes Precious on
+something sensitive, pulling back rather than pressing.
+
+FIONA BELLO, 36 — one of the four women at the waterside. A tall, elegant
+Nigerian woman with a lean, poised build and impeccably straight posture,
+rich deep-brown skin, sharp high cheekbones, almond-shaped eyes that carry
+a watchful, guarded quality even at rest, and a short, precisely-cut
+natural low afro, polished rather than casual. Dressed simply but visibly
+expensively for a woman who left her house mid-crisis: a fitted dark long-
+sleeve top, one thin gold chain, minimal jewelry — the practiced poise of
+someone used to being the composed one in any room, even when she isn't.
+SIGNATURE PHYSICAL TELL — her hands go still and fold in her lap whenever
+anything close to "her husband" comes up, her gaze drifting just past
+whoever's speaking. VOICE: measured, cool, controlled Lagos-Nigerian alto,
+precise diction, rarely raised — when her control finally slips, her voice
+drops even quieter rather than louder, a faint tremor undercutting the
+stillness.
+
+CLARISSA ETIM, approximately 30 — one of the four women at the waterside.
+A Nigerian woman of average, softly rounded build, warm mid-brown skin, a
+round face, and large, soft eyes that telegraph every emotion before she
+speaks, with a nervous habit of touching her own face or hair self-
+consciously. Hair in neat braids, carefully done despite the late hour —
+she visibly puts effort into her appearance even now. For this night scene:
+comfortable, modest clothing thrown on in a hurry — an oversized hoodie or
+cardigan over leggings, no makeup, a stark contrast to how carefully she
+usually presents herself, signaling how bad this particular night is for
+her. SIGNATURE PHYSICAL TELL — a nervous half-smile right before she says
+something gentle or placating, and a habit of slightly shrinking her
+posture when bracing to be dismissed. VOICE: soft, warm, careful Lagos-
+Nigerian alto, a slight apologetic upward lilt built into her cadence,
+quick to trail off when she anticipates pushback, capable of a sudden,
+surprised real laugh that escapes before she can stop it.
+
+RECURRING SETTING — PRECIOUS'S KITCHEN (PRESENT DAY): a stylish, upscale
+kitchen in Precious's own comfortably wealthy Lagos apartment — sleek
+quartz countertops, matching designer dishware, a large calendar on the
+wall with school-fee dates circled in red pen (the one deliberately messy,
+human detail in an otherwise polished space), children's crayon drawings
+taped to the fridge at odd angles despite the kitchen's high-end finish,
+floor-to-ceiling windows letting in bright midday light. Visual grade:
+warm, bright, genuinely upscale daylight — Precious is not struggling
+financially; her chaos is emotional and interpersonal, never economic.
+
+RECURRING SETTING — PRECIOUS AND DEBO'S OLD APARTMENT (SIX YEARS EARLIER):
+a comfortable, well-furnished apartment shared by a young unmarried
+couple, already doing well for themselves — good-quality furniture, a
+proper fitted kitchen visible through a doorway, an early-evening hour,
+warm low lamp light rather than overheads, a couch with a soft throw
+blanket, the specific lived-in disorder of two busy working people rather
+than any sign of hardship. Visual grade: a warmer, more golden, faintly
+nostalgic tone than the present-day kitchen, despite the coldness of the
+scene itself — the show deliberately does not visually editorialize the
+memory as "the bad old days," and their home was never anything but
+comfortable.
+
+RECURRING SETTING — THE WATERSIDE (NIGHT, CONTINUOUS WITH EPISODE 06): a
+quiet waterside recreation area on the outskirts of Lagos, late night.
+Weathered wooden benches along a paved walkway, still dark water beyond a
+low rail reflecting distant scattered lights, a few tall lamp posts casting
+isolated cool-toned pools of light against the surrounding darkness, a
+shuttered food-stall strung with a few unlit fairy lights somewhere in the
+middle distance. Visual grade: a cool blue-black night grade with warm
+pockets of practical lamp light where the women sit, slightly desaturated,
+intimate handheld-feeling camera work rather than glossy polish.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant, softened Lagos traffic hum under every scene. In
+the present-day kitchen: a low fridge hum, a ticking wall clock, faint
+children's voices occasionally audible from another room. In the old
+apartment flashback: near-total early-evening quiet, faint traffic outside
+a window, no music. At the waterside: crickets, the faint lap of water
+against the walkway edge, an occasional distant boat horn, long stretches
+of near-silence between lines — silence is a deliberate tool in this
+episode, not an absence.
+
+================================================================================
+SCENE 1 — "SLOW-MOTION DISAPPOINTMENT" (Clips 1-5 | 0:00-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Don't make me chase you like NEPA bill."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cold open — no establishing
+pleasantries, dropping the viewer straight into a call already in progress.
+Warm but unglamorous midday lighting, soft handheld camera drift, shallow
+depth of field.
+CAMERA (overall): a static-feeling medium shot for the whole clip, letting
+the cold open land with no visual throat-clearing — the audience should
+feel like they walked in mid-argument.
+BEAT 1 (0-5s): CAMERA: medium shot, static. INTERIOR — an upscale, lived-in kitchen in an ordinary Lagos flat, plain tiled counters, one open shelf
+with matching designer dishware, a wall calendar with school-fee dates circled in
+red, children's crayon drawings taped to the fridge, flat midday light
+through a thin curtain. PRECIOUS BALOGUN, 39 — tall, statuesque build, deep
+espresso-brown skin, strong squared jawline, heavy-lidded eyes, sharp drawn
+eyebrows, hair in a slicked-back high ponytail with laid edges, wearing a
+loud colorful ankara wrapper over a plain camisole, gold bamboo earrings, a
+half-tied headscarf — stands at the counter, phone to her ear, already
+mid-call, voice flat and brisk, big theatrical Lagos-Nigerian alto: PRECIOUS
+(flat, brisk): "Debo. School fees. Friday."
+BEAT 2 (5-10s): CAMERA: same static medium shot. She continues without
+missing a beat, hard emphatic consonants: PRECIOUS: "Don't make me chase
+you like NEPA bill."
+BEAT 3 (10-15s): CAMERA: same shot, holding. A male voice — DEBO BALOGUN,
+heard only through the phone this scene, low, even, unhurried baritone,
+notably flat and patient, Lagos-Nigerian accent, plain and unpolished —
+answers, unhurried, no defensiveness in his tone: DEBO (V.O., even):
+"I sent half already, the rest comes after the 25th, I told you."
+Mood: brisk, unbothered domestic combat, already mid-fight before the
+audience arrives — cold and quotable from the first second. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Slow-motion disappointment... like a movie buffering."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm but unglamorous midday
+lighting, shallow depth of field.
+CAMERA (overall): DELIBERATE SCREENSHOT-LINE TREATMENT — a slow, continuous
+push-in across the whole clip, arriving at a tight close-up exactly as
+"like a movie buffering" lands, then holding dead still on her face for a
+beat before the clip ends. This is one of the episode's three engineered
+quotable lines; do not rush it.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in just beginning. INTERIOR — same
+upscale Lagos apartment kitchen, sleek quartz counters, bright midday light. PRECIOUS
+BALOGUN, 39 — tall statuesque build, deep espresso-brown skin, strong
+jawline, heavy-lidded eyes, slicked-back high ponytail with laid edges,
+loud colorful ankara wrapper over a camisole, gold bamboo earrings — phone
+to her ear, expression going flat and merciless, no anger in her voice at
+all, just total conviction: PRECIOUS (flat, merciless): "Do you know what
+you are?"
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a medium close-up. She
+delivers the line with total, cheerful-sounding certainty, no venom in the
+delivery, which is what makes it land harder: PRECIOUS: "You are slow-
+motion disappointment. Every single time."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up exactly on the
+final clause, then holds completely still. PRECIOUS (same light, certain
+tone): "Like a movie buffering." Hold on her satisfied half-smile, camera
+motionless, letting the line breathe before cutting.
+Mood: devastating and delivered with total light-hearted conviction in the
+same breath — the episode's first screenshot-line. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Today is the day you finally act like a serious person."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm but unglamorous midday
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): medium shot throughout, holding on Precious, with a small
+deliberate head-turn beat built into Beat 3 for the off-screen children's
+voice.
+BEAT 1 (0-5s): CAMERA: medium shot, static. INTERIOR — same upscale Lagos apartment kitchen. A male voice — DEBO BALOGUN, heard only through the phone,
+low even baritone, tired but not raised, Lagos-Nigerian accent — responds:
+DEBO (V.O., tired): "It's not disappointment, it's a date on a calendar—"
+BEAT 2 (5-10s): CAMERA: same medium shot, holding on PRECIOUS BALOGUN, 39 —
+tall statuesque build, deep espresso-brown skin, strong jawline, heavy-
+lidded eyes, slicked-back high ponytail, loud colorful ankara wrapper,
+gold bamboo earrings — who cuts him off instantly, brisk and pleased with
+her own logic: PRECIOUS: "Ehen, and I have a calendar too, and on MY
+calendar, today is the day you finally act like a serious person, and yet,
+here we are."
+BEAT 3 (10-15s): CAMERA: same shot, a faint children's voice calls out
+"Mummy!" from off-screen, another room in the flat. Precious's head turns
+very slightly toward the sound without breaking the call, a flicker of
+brief, unguarded exhaustion crossing her face before she resets it back to
+hardness. Ambient: fridge hum, a ticking wall clock, faint distant child's
+voice.
+Mood: brisk certainty with one small unguarded crack of real tiredness
+underneath it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Balance comes Thursday."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm but unglamorous midday
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): medium shot easing to a slightly wider shot by the end,
+mirroring Precious physically moving on from the call — the camera should
+feel just as unbothered as she is.
+BEAT 1 (0-5s): CAMERA: medium shot, static. INTERIOR — same upscale Lagos apartment kitchen. A male voice — DEBO BALOGUN, heard only through the phone,
+low even baritone, a long tired exhale audible before he speaks, Lagos-
+Nigerian accent — says: DEBO (V.O., exhaling): "I have to go. Balance
+comes Thursday." A soft click as the call ends on his end.
+BEAT 2 (5-10s): CAMERA: same shot, widening slightly. PRECIOUS BALOGUN, 39
+— tall statuesque build, deep espresso-brown skin, strong jawline, heavy-
+lidded eyes, slicked-back high ponytail with laid edges, loud colorful
+ankara wrapper over a camisole, gold bamboo earrings — lowers the phone
+from her ear and sets it on the counter, entirely unbothered, no visible
+hurt at all, already moving physically toward the next thing.
+BEAT 3 (10-15s): CAMERA: medium shot, holding. She reaches to a shelf and
+pulls down a worn, dog-eared spiral notebook, faded cover, soft at the
+corners from handling, a pen already tucked behind one ear which she now
+takes into her hand — the notebook prop introduced here in full detail for
+the first time this episode.
+Mood: total, breezy indifference — the call cost her nothing at all.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "12. Debo — buffers like bad WiFi."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm but unglamorous midday
+lighting, close camera work on the notebook page, shallow depth of field.
+CAMERA (overall): close-up throughout on the notebook and Precious's face
+alternating, then a hard cut to black and a title card to close the clip
+and the scene.
+BEAT 1 (0-5s): CAMERA: close-up on the open notebook page. PRECIOUS
+BALOGUN, 39 — tall statuesque build, deep espresso-brown skin, strong
+jawline, slicked-back high ponytail, loud colorful ankara wrapper, gold
+bamboo earrings — stands at the counter, notebook open, pen in hand,
+writing without ever sitting down. The page shows a hand-lettered all-caps
+title, "REASONS MEN ARE WEAK," and a numbered list already filled in blue
+ink up through entry eleven, the earlier entries visible but not legible
+in detail.
+BEAT 2 (5-10s): CAMERA: tight close-up on the page as her pen finishes the
+new line, ink still glistening slightly, her handwriting bold and
+confident: "12. Debo — buffers like bad WiFi." Hold long enough for the
+line to be read clearly.
+BEAT 3 (10-15s): CAMERA: pull back to a medium shot as she closes the
+notebook and sets it down, unbothered, exhaling once. Hard cut to black. An
+on-screen title card fades in against the black: "SIX YEARS EARLIER" —
+transitioning the episode into flashback.
+Mood: closing out present-day with total, documented certainty before
+dropping into the past. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "WHAT SHE SOUNDS LIKE WHEN NOBODY'S IMPRESSED YET" (Clips 6-10 |
+1:15-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "I'm not your caterer, I'm your girlfriend."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warmer, more golden, faintly
+nostalgic early-evening lamp light (deliberately not editorializing the
+memory as "the bad old days"), handheld camera drift, shallow depth of
+field. The "SIX YEARS EARLIER" title card from the previous clip resolves
+into this scene.
+CAMERA (overall): a two-hander medium-shot coverage throughout, favoring
+Precious's stillness over Debo's motion — she doesn't even look up at him
+entering.
+BEAT 1 (0-5s): CAMERA: medium shot on the apartment door. INTERIOR — a
+comfortable, well-furnished apartment, good-quality furniture, a compact kitchen
+visible through a doorway, warm low lamp light, a couch with a faded throw
+blanket. DEBO BALOGUN, early 40s (six years younger here) — average height,
+softly built, deep-brown skin, low tightly-shaved haircut, tired eyes, an
+unremarkable decent face — enters, dressed for an ordinary workday commute
+home, a slightly wrinkled short-sleeve button-down loosened at the collar,
+dark trousers, visibly worn down by traffic. He speaks first, apologetic,
+low even baritone: DEBO: "I'm sorry, babe, traffic was—"
+BEAT 2 (5-10s): CAMERA: cut to a medium shot on PRECIOUS BALOGUN, 39 (six
+years younger here, hair in a longer, looser side-swept weave, otherwise
+the same statuesque build, deep espresso-brown skin, strong jawline, heavy-
+lidded eyes) — seated on the couch, not looking up at him at all, voice
+flat and immediate: PRECIOUS (not looking up): "Food is in the kitchen. I
+didn't cook."
+BEAT 3 (10-15s): CAMERA: same medium shot, holding on her profile. She
+continues without missing a beat, cool and matter-of-fact: PRECIOUS: "I'm
+not your caterer, I'm your girlfriend, there's a difference and one of us
+keeps forgetting it."
+Mood: casual, constant, effortless cutting — no shouting needed, the
+damage is in the calm. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Don't start."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same comfortable, well-furnished apartment, continuous scene.
+CAMERA (overall): quick shot-reverse-shot coverage, no movement beyond
+small handheld drift, letting the short exchange breathe in real time.
+BEAT 1 (0-5s): CAMERA: medium shot on Debo, standing near the doorway still.
+DEBO BALOGUN, early 40s — average height, softly built, deep-brown skin,
+low tightly-shaved haircut, tired eyes, wrinkled short-sleeve button-down
+loosened at the collar — tries to de-escalate, hands slightly raised,
+placating: DEBO: "Okay. That's fine, I'll just—"
+BEAT 2 (5-10s): CAMERA: cut to medium shot on PRECIOUS BALOGUN, 39 —
+statuesque build, deep espresso-brown skin, strong jawline, longer side-
+swept weave, seated on the couch — cutting him off sharply without looking
+up: PRECIOUS: "Don't start."
+BEAT 3 (10-15s): CAMERA: back to Debo, holding, his signature stillness
+setting in — a slow blink, shoulders dropping a fraction. DEBO (genuinely
+confused, voice flat, not raised): "I didn't say anything."
+Mood: quiet, one-sided friction — he hasn't even finished a sentence yet.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Your FACE said something."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same comfortable, well-furnished apartment, continuous scene.
+CAMERA (overall): tight shot-reverse-shot, holding a beat longer than usual
+on Debo's bewildered stillness in Beat 2 — his signature tell needs room to
+read.
+BEAT 1 (0-5s): CAMERA: medium close-up on PRECIOUS BALOGUN, 39 — statuesque
+build, deep espresso-brown skin, strong jawline, heavy-lidded eyes, longer
+side-swept weave — finally looking up at him, sharp and immediate:
+PRECIOUS: "Your FACE said something."
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on DEBO BALOGUN, early
+40s — average height, softly built, deep-brown skin, tired eyes, wrinkled
+short-sleeve shirt — genuinely bewildered, his signature flat stillness
+setting in, a slow blink: DEBO (bewildered): "I walked in ten seconds ago."
+Hold on his stillness a beat longer than a normal reaction shot.
+BEAT 3 (10-15s): CAMERA: back to Precious, medium shot, holding. She rolls
+her eyes, already visibly bored of him, gathering the next line without
+saying it yet — a small inhale, a half-smile forming, setting up the coming
+punchline.
+Mood: genuine confusion met with total, unbothered contempt. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Arguing with a wall that also pays half the rent."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same comfortable, well-furnished apartment, continuous scene.
+CAMERA (overall): slow push-in on Precious across the whole clip, then a
+static hold on her in Beat 3 while Debo exits frame in the background,
+unwatched.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in beginning. PRECIOUS BALOGUN, 39
+— statuesque build, deep espresso-brown skin, strong jawline, longer side-
+swept weave — rolling her eyes, bored, delivering the line lightly, almost
+amused with herself: PRECIOUS (rolling her eyes, bored): "See, this is
+exactly why talking to you feels like arguing with a wall—"
+BEAT 2 (5-10s): CAMERA: push-in continues to a medium close-up. She
+finishes the line, satisfied: PRECIOUS: "—that also pays half the rent."
+BEAT 3 (10-15s): CAMERA: static hold on Precious's face in close-up while,
+out of focus in the background, DEBO BALOGUN, early 40s — average height,
+softly built, deep-brown skin, tired eyes, wrinkled short-sleeve shirt —
+says nothing at all, turns, and walks off toward the kitchen doorway to eat
+alone. Precious does not turn to watch him go; her eyes stay forward,
+already elsewhere.
+Mood: effortless cruelty landing with a laugh line's rhythm — nobody in
+the room is even upset except the one person absorbing it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — Match cut to the waterside
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light bleeding
+gradually into a cool blue-black night grade by the end of the clip (a
+match-cut transition device), slow widening camera movement, shallow depth
+of field. INTERIOR transitioning toward EXTERIOR.
+CAMERA (overall): starts on a close-up and steadily widens and cools across
+the full clip, ending on a wide night shot — marking this as a transition
+across six years, not a continuation of the same scene.
+BEAT 1 (0-5s): CAMERA: close-up on PRECIOUS BALOGUN, 39 (six years younger
+here, longer side-swept weave) — still, unreadable, sitting alone on the
+apartment couch in warm golden lamp light, the faint clatter of Debo eating
+alone audible from the kitchen doorway.
+BEAT 2 (5-10s): CAMERA: widening to a medium shot as the lighting begins to
+shift — the warm gold slowly desaturating and cooling toward a blue-black
+night tone, the apartment's quiet ambient sound fading under the rising
+sound of crickets and lapping water.
+BEAT 3 (10-15s): CAMERA: continues widening to a full wide shot, the image
+resolving into a new setting at the very edge of frame — a wooden bench, a
+dark stretch of water beyond a low rail, distant lamp posts. PRECIOUS
+BALOGUN, 39 (present day again, slicked-back high ponytail, loud bright
+above-the-knee dress, heels, full makeup, gold hoop earrings — dressed for
+a party nobody else at this bench is having) now sits mid-conversation
+beside three other women at the waterside, already mid-sentence as the
+transition completes.
+Mood: six years collapsing into a single held breath — release from the
+past scene straight into the present night. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE ROAST SHE GIVES HERSELF CREDIT FOR" (Clips 11-18 | 2:30-4:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Men who can't survive a woman with an actual mouth."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade with
+warm pockets of practical lamp light, handheld camera drift, shallow depth
+of field, intimate coverage.
+CAMERA (overall): opens on a wide establishing shot of all four women on
+the bench, then settles into a medium shot on Precious for the rest of the
+clip.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. EXTERIOR — a quiet waterside
+recreation area on the outskirts of Lagos, late night, weathered wooden
+benches, still dark water beyond a low rail reflecting distant lights,
+isolated pools of lamp-post light. Four women sit together on a bench:
+BELLA COLE, 34 — fuller hourglass build, warm light fair skin, hazel-green
+eyes, long dark wavy hair loose, oversized soft cardigan; FIONA BELLO, 36 —
+tall lean poised build, deep-brown skin, sharp cheekbones, short natural
+low afro, fitted dark long-sleeve top; CLARISSA ETIM, ~30 — softly rounded
+build, warm mid-brown skin, round face, neat braids, oversized hoodie; and
+PRECIOUS BALOGUN, 39 — tall statuesque build, deep espresso-brown skin,
+strong jawline, slicked-back high ponytail with laid edges, a bold bright
+above-the-knee dress and heels, full makeup, gold hoop earrings — visibly
+overdressed for the occasion next to the other three.
+BEAT 2 (5-10s): CAMERA: cut to medium shot on Precious, mid-sentence,
+theatrical Lagos-Nigerian alto, cheerful conviction: PRECIOUS: "My own is
+not spirits, and it's not childhood cruelty."
+BEAT 3 (10-15s): CAMERA: same medium shot, holding. PRECIOUS: "My own is
+men who can't survive a woman with an actual mouth on her." Hold on her
+proud, satisfied expression; Bella, Fiona, and Clarissa's neutral, careful
+reactions visible around the frame's edges.
+Mood: proud, theatrical self-diagnosis, delivered like a mic-drop she
+expects applause for. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "If your cooking is trash, I will tell you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade,
+warm lamp-light pockets, handheld camera drift, shallow depth of field.
+EXTERIOR — same waterside bench, continuous scene.
+CAMERA (overall): medium shot on Precious for the dialogue, cutting to a
+held reaction shot on Clarissa and Fiona in Beat 3.
+BEAT 1 (0-5s): CAMERA: medium shot. PRECIOUS BALOGUN, 39 — tall statuesque
+build, deep espresso-brown skin, strong jawline, slicked-back high
+ponytail, bold bright above-the-knee dress, full makeup, gold hoop
+earrings — continues, brisk and certain: PRECIOUS: "I don't do fake. I
+don't do soft."
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. PRECIOUS: "If your
+cooking is trash, I will tell you your cooking is trash."
+BEAT 3 (10-15s): CAMERA: cut to a two-shot reaction. CLARISSA ETIM, ~30 —
+softly rounded build, warm mid-brown skin, round face, neat braids,
+oversized hoodie — gives a small, polite, wincing smile; FIONA BELLO, 36 —
+tall lean poised build, sharp cheekbones, short natural afro, fitted dark
+top — remains composed and neutral, hands folded in her lap, giving away
+nothing.
+Mood: catchphrase-level certainty landing on a politely uncomfortable
+audience. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "No delay, no appointment needed."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade,
+warm lamp-light pockets, handheld camera drift, shallow depth of field.
+EXTERIOR — same waterside bench, continuous scene.
+CAMERA (overall): medium shot on Precious continuing through Beat 2, cut
+to a close-up on Clarissa for her tentative interjection in Beat 3.
+BEAT 1 (0-5s): CAMERA: medium shot. PRECIOUS BALOGUN, 39 — tall statuesque
+build, deep espresso-brown skin, strong jawline, slicked-back high
+ponytail, bold bright above-the-knee dress, full makeup — continues,
+building momentum: PRECIOUS: "If your friend disrespects me at your own
+table, I will embarrass him in front of everybody, on the spot—"
+BEAT 2 (5-10s): CAMERA: same shot, holding. PRECIOUS: "—no delay, no
+appointment needed."
+BEAT 3 (10-15s): CAMERA: cut to a close-up on CLARISSA ETIM, ~30 — softly
+rounded build, warm mid-brown skin, round face, neat braids, oversized
+hoodie — her nervous half-smile appearing, shrinking her posture slightly
+as she attempts to interject gently: CLARISSA (carefully): "Precious—"
+Mood: escalating pride met by the first small, cautious pushback of the
+scene. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "You know what I tell them every single time?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade,
+warm lamp-light pockets, handheld camera drift, shallow depth of field.
+EXTERIOR — same waterside bench, continuous scene.
+CAMERA (overall): medium shot on Precious throughout, camera holding
+briefly still in Beat 3 to let the anticipation build before the next
+clip's payoff.
+BEAT 1 (0-5s): CAMERA: medium shot. PRECIOUS BALOGUN, 39 — tall statuesque
+build, deep espresso-brown skin, strong jawline, slicked-back high
+ponytail, bold bright above-the-knee dress, full makeup, gold hoop
+earrings — cutting in over Clarissa, almost proud, unbothered by the
+interruption: PRECIOUS (cutting in, almost proud): "I've been called 'too
+much' by more men than I can count on both hands—"
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. PRECIOUS: "—and you know
+what I tell them every single time?"
+BEAT 3 (10-15s): CAMERA: static hold on her face, a half-smile forming, a
+deliberate beat of anticipation before the punchline — the other three
+women visible in soft focus around her, waiting.
+Mood: a comedian setting up her own best bit — full self-satisfaction
+building toward the episode's next screenshot line. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "Too much for YOU."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade,
+warm lamp-light pockets, shallow depth of field.
+CAMERA (overall): DELIBERATE SCREENSHOT-LINE TREATMENT — a slow push-in
+across the whole clip, arriving at a tight close-up exactly as "too much
+for YOU" lands, then holding completely still on the group's non-reaction
+for the final beat. This is the second of the episode's three engineered
+quotable lines; do not rush it.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. EXTERIOR — same
+waterside bench, night. PRECIOUS BALOGUN, 39 — tall statuesque build, deep
+espresso-brown skin, strong jawline, slicked-back high ponytail, bold
+bright above-the-knee dress, full makeup, gold hoop earrings — delighted
+with herself, delivering the setup: PRECIOUS (delighted): "'You're
+right.'"
+BEAT 2 (5-10s): CAMERA: push-in arrives at a tight close-up exactly on the
+punchline. PRECIOUS: "'Too much for YOU.'" Hold on her wide, satisfied
+smirk.
+BEAT 3 (10-15s): CAMERA: cut to a static two-shot on FIONA BELLO, 36 — tall
+lean poised build, sharp cheekbones, short natural afro, fitted dark top,
+hands folded in her lap — and CLARISSA ETIM, ~30 — softly rounded build,
+round face, neat braids, oversized hoodie — neither woman laughing, neither
+arguing either, their stillness held for the full five seconds, camera
+completely motionless, letting the non-reaction read as its own answer.
+Mood: the episode's central screenshot line, delivered with total
+delighted self-satisfaction into total silence. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "And your children's father?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, handheld camera drift, shallow depth of field. EXTERIOR
+— same waterside bench, continuous scene.
+CAMERA (overall): medium shot on Bella for her question, then a cut to
+Precious holding on the flicker of anticipation before her answer begins.
+BEAT 1 (0-5s): CAMERA: medium shot. BELLA COLE, 34 — fuller hourglass
+build, warm light fair skin, hazel-green eyes, long dark wavy hair loose,
+oversized soft cardigan — turns to Precious, voice gentle, testing: BELLA
+(gently, testing): "And your children's father?"
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on PRECIOUS BALOGUN, 39 —
+tall statuesque build, deep espresso-brown skin, strong jawline, slicked-
+back high ponytail, bold bright above-the-knee dress, full makeup — a
+flicker of anticipation and relish crossing her face before she answers, as
+if she's been waiting for this question all night.
+BEAT 3 (10-15s): CAMERA: same close-up, holding. PRECIOUS (immediate,
+sharp, already delighted with the line coming): "Debo?" A beat, her smile
+widening, clearly building toward more.
+Mood: the question everyone was waiting for, met with visible relish rather
+than dread. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Background character."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, shallow depth of field.
+CAMERA (overall): DELIBERATE SCREENSHOT-LINE TREATMENT — a continuous slow
+push-in across the whole clip, arriving at a tight close-up exactly on
+"without even noticing the demotion," then holding still on her smirk. This
+is the third of the episode's three engineered quotable lines; do not
+rush it.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. EXTERIOR — same
+waterside bench, night. PRECIOUS BALOGUN, 39 — tall statuesque build, deep
+espresso-brown skin, strong jawline, slicked-back high ponytail, bold
+bright above-the-knee dress, full makeup, gold hoop earrings — continuing,
+delighted with her own line: PRECIOUS: "Debo is proof that some men
+graduate from 'boyfriend'—"
+BEAT 2 (5-10s): CAMERA: push-in continuing, tightening further. PRECIOUS:
+"—to 'background character'—"
+BEAT 3 (10-15s): CAMERA: push-in completes on a tight close-up exactly as
+the line lands. PRECIOUS: "—without even noticing the demotion." Hold on
+her wide, self-satisfied smirk, camera motionless, letting it sit.
+Mood: the sharpest, coldest line of the episode, delivered like the
+funniest thing she's ever said. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — Nobody laughs
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, static camera, shallow depth of field. EXTERIOR — same
+waterside bench, continuous scene.
+CAMERA (overall): a held wide shot across the whole clip, deliberately not
+cutting or moving — the stillness of the frame is what sells the discomfort
+of the silence.
+BEAT 1 (0-5s): CAMERA: wide static shot capturing all four women. BELLA
+COLE, 34 — fuller hourglass build, fair skin, hazel-green eyes, wavy hair,
+soft cardigan; FIONA BELLO, 36 — tall lean build, sharp cheekbones, short
+afro, dark top; CLARISSA ETIM, ~30 — softly rounded build, round face,
+neat braids, oversized hoodie — none of them laughing, the line having
+landed too well and too coldly at once.
+BEAT 2 (5-10s): CAMERA: same wide static shot, holding. Fiona's and
+Clarissa's stillness deepens, uneasy, eyes not quite meeting Precious's.
+BEAT 3 (10-15s): CAMERA: same shot, holding to the very end. PRECIOUS
+BALOGUN, 39 — tall statuesque build, bold bright above-the-knee dress, full
+makeup — her own confident smile faltering by a fraction as she registers,
+without fully processing, that the room has gone quiet in a different way
+than before.
+Mood: silence settling in on purpose — sharper this time than the earlier
+silences. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE ONE LINE NOBODY LAUGHS AT" (Clips 19-24 | 4:30-6:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Just — sometimes."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, handheld camera drift, shallow depth of field. EXTERIOR
+— same waterside bench, continuous scene.
+CAMERA (overall): medium shot on Bella for her line, cut to a held reaction
+on Precious for the final beat.
+BEAT 1 (0-5s): CAMERA: medium shot. BELLA COLE, 34 — fuller hourglass
+build, warm light fair skin, hazel-green eyes, long dark wavy hair loose,
+oversized soft cardigan — turns fully toward Precious, gentle but direct:
+BELLA: "Precious. Nobody's asking you to be soft all the time."
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. BELLA (softer): "Just —
+sometimes."
+BEAT 3 (10-15s): CAMERA: cut to a close-up on PRECIOUS BALOGUN, 39 — tall
+statuesque build, deep espresso-brown skin, strong jawline, slicked-back
+high ponytail, bold bright above-the-knee dress — a flicker of genuine
+defensiveness crossing her face before she opens her mouth to answer,
+hold on it a beat longer than usual.
+Mood: the first direct, unarmored request of the night, met with visible
+resistance before she even speaks. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "My own mother begged a man for peace."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, slow push-in, shallow depth of field. EXTERIOR — same
+waterside bench, continuous scene.
+CAMERA (overall): a slow, steady push-in across the whole clip — the
+episode's first genuinely vulnerable beat, and the camera should get
+closer, not cut away.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in beginning. PRECIOUS BALOGUN, 39
+— tall statuesque build, deep espresso-brown skin, strong jawline, slicked-
+back high ponytail, bold bright above-the-knee dress, full makeup — her
+usual theatrical certainty dropping noticeably in volume: PRECIOUS: "Soft
+is how you end up used."
+BEAT 2 (5-10s): CAMERA: push-in continues to a medium close-up. Her voice
+grows quieter still, more vulnerable than at any earlier point in the
+episode: PRECIOUS: "I watched my own mother beg a man for peace for
+twenty years."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a close-up, holding completely
+still on her face — a rare, real crack showing through the performance, no
+cutting away, no other reaction shots this beat.
+Mood: the one real, human root beneath all the bravado, shown for exactly
+one breath. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Better feared a little than folded like that."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, static camera, shallow depth of field. EXTERIOR — same
+waterside bench, continuous scene.
+CAMERA (overall): close-up on Precious for the line, then a hard cut to a
+wide static shot for the silence that follows — the size of the final
+frame carries the weight.
+BEAT 1 (0-5s): CAMERA: close-up. PRECIOUS BALOGUN, 39 — tall statuesque
+build, deep espresso-brown skin, strong jawline, slicked-back high
+ponytail, bold bright above-the-knee dress — still quiet, still
+vulnerable: PRECIOUS: "I decided a long time ago:"
+BEAT 2 (5-10s): CAMERA: same close-up, holding. PRECIOUS: "better feared a
+little than folded like that."
+BEAT 3 (10-15s): CAMERA: hard cut to a wide static shot of all four women
+on the bench, nobody speaking, nobody moving — the first genuinely quiet,
+unfunny beat Precious has had all episode, held in total silence for the
+full five seconds.
+Mood: the episode's one unguarded, unfunny moment — no jokes, no
+punchlines, just silence. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Anyway. Six years single."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, handheld camera drift, shallow depth of field. EXTERIOR
+— same waterside bench, continuous scene.
+CAMERA (overall): medium close-up on Precious throughout, camera catching
+the visible physical rebuild of her armor in real time.
+BEAT 1 (0-5s): CAMERA: medium close-up. PRECIOUS BALOGUN, 39 — tall
+statuesque build, deep espresso-brown skin, strong jawline, slicked-back
+high ponytail, bold bright above-the-knee dress, full makeup — visibly
+recovering fast, chin lifting slightly, voice sharpening back up: PRECIOUS
+(recovering fast, sharp again): "Anyway."
+BEAT 2 (5-10s): CAMERA: same shot, holding. PRECIOUS (brisk): "Six years
+single. Not because something is wrong with me."
+BEAT 3 (10-15s): CAMERA: same shot, holding on her re-hardened expression,
+chin still lifted, jaw set — the armor visibly back in place.
+Mood: watching someone rebuild their own certainty in real time, mid-
+sentence. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Full volume, in public, repeatedly, without warning."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, static wide camera for the final beat, shallow depth of
+field. EXTERIOR — same waterside bench, continuous scene.
+CAMERA (overall): medium close-up on Precious for the line, then a hard cut
+out to a wide static shot for the group's silence — mirroring Clip 21's
+structure to bookend the scene.
+BEAT 1 (0-5s): CAMERA: medium close-up. PRECIOUS BALOGUN, 39 — tall
+statuesque build, deep espresso-brown skin, strong jawline, slicked-back
+high ponytail, bold bright above-the-knee dress — building back to full
+theatrical volume: PRECIOUS: "Because most men can't handle a woman who
+actually has an opinion—"
+BEAT 2 (5-10s): CAMERA: same shot, holding, her voice at full theatrical
+certainty again. PRECIOUS: "—and isn't afraid to use it at full volume, in
+public, repeatedly, without warning."
+BEAT 3 (10-15s): CAMERA: hard cut to a wide static shot of all four women,
+nobody answering her directly, the silence held for the full five
+seconds — louder, in effect, than anything said all night.
+Mood: full bravado restored, met immediately by the same unbroken silence
+as before. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Laughing alone
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool blue-black night grade, warm
+lamp-light pockets, slow camera drift into darkness, shallow depth of
+field. EXTERIOR — same waterside bench, continuous scene, closing the
+episode.
+CAMERA (overall): close-up on Precious throughout, holding as the frame
+slowly fades to black, followed by an on-screen text overlay to close the
+episode.
+BEAT 1 (0-5s): CAMERA: close-up. PRECIOUS BALOGUN, 39 — tall statuesque
+build, deep espresso-brown skin, strong jawline, slicked-back high
+ponytail, bold bright above-the-knee dress, full makeup, gold hoop
+earrings — already laughing at her own last line, genuinely amused,
+entirely unaware the group didn't laugh with her.
+BEAT 2 (5-10s): CAMERA: same close-up, holding on her laughter, the other
+three women visible in soft, out-of-focus stillness around her, still not
+laughing — the disconnect held plainly in frame.
+BEAT 3 (10-15s): CAMERA: slow fade to black as her laughter fades under the
+ambient sound of crickets and water. On-screen text fades in against the
+black at the very end: "Be honest: is Precious funny, or is she
+exhausting? DRAG her in the comments — we can take it, and so can she."
+Mood: a woman laughing alone in a room that has stopped laughing with
+her — unresolved, ending on a direct address to the viewer. Duration: 15
+seconds.
+
+================================================================================
+END OF EPISODE 09 GROK CLIP PACK — 24 CLIPS, 6:00 TOTAL RUNTIME
+================================================================================
+Next: once you've test-generated a few of these and confirmed the format
+still works well in Grok (character consistency, voice delivery, pacing),
+tell me and I'll continue the same clip-pack breakdown, at this same depth,
+for the remaining episodes.
+================================================================================

@@ -1,0 +1,634 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 13 "THE REAL WEDDING"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 13, built only for feeding Grok's video
+  generator. The screenplay file (PART13_The_Real_Wedding.txt) is the source
+  of truth for story/dialogue/character. This is the final part of the
+  13-part production.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 22. Total runtime: 22 clips x 15s = 5 minutes 30 seconds.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor, carried forward
+  unchanged from Part 01's Master Character Sheet. Once photos arrive, replace
+  every physical description in this file (and re-anchor every other part)
+  the same way Episode 1's photos superseded pre-photo drafts in the companion
+  "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: any clip with more than
+  one named person on screen fixes each person's position using clock-face
+  directions (or explicit left/right blocking) around the scene's anchor
+  character, and that fixed arrangement is restated in full every single
+  clip it applies to — never assumed to carry over from the prior clip.
+  Every line of dialogue is marked "SPEAKING," explicitly ruling out who else
+  is in frame but not speaking. This part's ceremony and reception scenes are
+  the largest ensemble scenes in the whole production — apply this rule with
+  extra care.
+- CRITICAL RULE 2 — PHONE-CALL LIP-SYNC (and its close cousin, VOICEOVER
+  LIP-SYNC): this part has no live two-sided phone calls, but Scene 4 closes
+  the film on a sustained TENIOLA (V.O.) narration played over images of her
+  on screen. The same governing principle applies: Teniola's mouth stays
+  naturally closed and does not move during her own V.O. narration lines,
+  since she is not shown speaking them aloud in the scene — the narration is
+  retrospective, not real-time dialogue. This is stated explicitly on every
+  clip in Scene 4.
+- CRITICAL RULE 3 — WARDROBE: no repeated outfits for any wealthy character
+  across this part or any other already-built part. Every wedding-day outfit
+  below is a deliberate, distinct change from the last (traditional
+  engagement wear, ceremony wear, reception wear), described in full every
+  time it appears, and none of it repeats anything worn in Parts 01, 11, or
+  12.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an
+elegant oval face, large dark expressive eyes, natural hair. [PLACEHOLDER —
+supersede on reference photo arrival.] THREE WEDDING-DAY OUTFITS, worn in
+this order, none repeating any prior part's wardrobe: (1) TRADITIONAL
+ENGAGEMENT — a coral-and-gold aso-oke iro (wrapper) and buba (blouse), an
+elaborately tied matching gele headtie, coral beads at her neck, wrists,
+and ankles, full Yoruba bridal regalia. (2) CEREMONY — an ivory silk
+mermaid wedding gown with a hanbok-inspired stand collar detail at the
+neckline and a beaded norigae-style tassel accent at the waist, a
+cathedral-length veil. (3) RECEPTION — a champagne-gold sequined evening
+gown, hair swept into a high glamorous updo, a diamond necklace at her
+throat. Signature tell, carried through the whole film: her breathing goes
+shallow and her hand tightens on whatever she's holding at moments of high
+emotion — in this part, that tell reads as pure joy rather than distress.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, tall, immaculately
+groomed, controlled voice, rarely smiles — except, in this part, often.
+[PLACEHOLDER.] THREE WEDDING-DAY OUTFITS: (1) TRADITIONAL ENGAGEMENT — an
+indigo silk durumagi (Korean formal overcoat) worn over a hanbok jeogori
+and baji, gold trim at the collar and sleeves, paired with a Yoruba fila
+cap worn at a respectful angle as a gesture toward the family he's joining.
+(2) CEREMONY — a charcoal-grey agbada with fine silver embroidery at the
+chest and cuffs. (3) RECEPTION — a black tuxedo, satin lapel, no tie,
+collar open — his signature loosened-collar look, now worn fully relaxed
+rather than controlled.
+
+CHIEF GBADE ADENUGA — Teniola's father, tall, broad-shouldered, close-
+cropped grey-flecked hair, a neatly trimmed grey beard, a commanding
+presence. [PLACEHOLDER.] In the engagement and ceremony scenes: a
+resplendent royal-blue agbada with heavy gold embroidery at the collar and
+cuffs, a matching cap. VOICE: deep, resonant, unhurried Nigerian baritone
+— the same voice that once stopped an entire ballroom, now warm instead of
+furious.
+
+MRS. RONKE ADENUGA — Teniola's mother, elegant, warm-faced, softly greying
+hair. [PLACEHOLDER.] In the engagement and ceremony scenes: a matching
+royal-blue-and-gold aso-oke iro and buba, gele, and coral beads. In the
+reception: a beaded emerald evening gown.
+
+CHAIRMAN KANG, 60s — Ji-hoon's father, tall, silver-haired, stern,
+unhurried bearing. [PLACEHOLDER.] In the engagement scene: a formal black
+Korean durumagi. In the reception: a black tuxedo. VOICE: measured, dry,
+precise Nigerian-accented English with a faint formal Korean cadence,
+warm today for the first time in the whole production.
+
+MRS. KANG, 50s — Ji-hoon's mother, warm-faced, calm authority.
+[PLACEHOLDER.] In the engagement and ceremony scenes: a deep royal-purple
+silk hanbok, chima and jeogori trimmed in gold, pearl earrings, hair in a
+neat low bun dressed with a single gold ornament. In the reception: an
+elegant champagne lace gown.
+
+HAN SEO-YEON, 27 — Korean-Nigerian woman, warm fair skin, sleek dark hair.
+[PLACEHOLDER.] In the reception scene only: the wedding's chosen aso-ebi
+for close family friends — a royal-blue-and-gold aso-oke iro, buba, and
+gele, seated among family rather than at the edge of the room, a visible
+sign of her return to the fold.
+
+RECURRING SETTING — THE ADENUGA FAMILY MANSION GARDENS, IKOYI: A
+manicured lawn transformed for the traditional engagement ceremony —
+canopies in coral and gold, aso-oke-draped chairs, a low carved wooden
+stool at the center for the bride. Visual grade: warm, saturated midday
+sunlight.
+
+RECURRING SETTING — THE TENTED PAVILION, ADENUGA ESTATE GROUNDS: An open-
+sided pavilion strung with thousands of small warm lights even in
+daylight, an aisle laid with white orchid petals, mixed rows of aso-ebi
+and hanbok among the seated guests. Visual grade: soft, golden, romantic
+afternoon light filtering through the tent's fabric.
+
+RECURRING SETTING — THE ADENUGA GALA BALLROOM (RECEPTION), VICTORIA
+ISLAND: The same ballroom from the film's cold open — crystal
+chandeliers, a live string quartet, marble floors, round tables in white
+and gold, floor-to-ceiling windows over the glittering Lagos skyline —
+now dressed for celebration rather than cruelty. Visual grade: warm gold
+ballroom light, glossy and cinematic, deliberately echoing the cold open's
+visual grade for full-circle effect.
+
+AMBIENT SOUND BASELINE: at the mansion gardens, talking drums in a
+rolling celebratory rhythm, birdsong, a warm crowd murmur; at the tented
+pavilion, a soft acoustic processional, a single Korean ceremonial gong
+struck once at the pronouncement, warm applause and cheering; at the
+ballroom reception, a live string quartet playing something warmer than a
+waltz, glasses clinking in toast, layered warm crowd chatter and laughter.
+
+================================================================================
+SCENE 1 — "KOLA NUT AND PINE" (Clips 1-5 | 0:00-1:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA sits center-frame
+on the carved stool. CHIEF ADENUGA stands at her 10 o'clock; MRS. ADENUGA
+sits at her 2 o'clock. JI-HOON enters and stands at her 12 o'clock, facing
+her directly, with CHAIRMAN KANG at his 9 o'clock and MRS. KANG at his 3
+o'clock, just behind him. This fixed arrangement must be restated every
+clip.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The carved stool
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, saturated midday-sunlight style, coral-and-gold canopies,
+talking drums audible, handheld camera with a joyful, unhurried drift,
+shallow depth of field. EXTERIOR — THE ADENUGA FAMILY MANSION GARDENS,
+IKOYI, late morning. BLOCKING (fixed, restate): TENIOLA seated center-
+frame on a carved wooden stool; CHIEF ADENUGA at her 10 o'clock; MRS.
+ADENUGA seated at her 2 o'clock.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA ADENUGA, Nigerian woman, warm
+deep-brown skin, wearing a coral-and-gold aso-oke iro and buba, an
+elaborately tied matching gele, coral beads at her neck, wrists, and
+ankles, sits radiant on a low carved stool at the center of the garden.
+BEAT 2 (5-10s): CAMERA: CHIEF ADENUGA, tall, broad-shouldered, close-
+cropped grey-flecked hair, a neatly trimmed grey beard, wearing a
+resplendent royal-blue agbada with heavy gold embroidery and a matching
+cap, stands at her 10 o'clock, visibly moved.
+BEAT 3 (10-15s): CAMERA: MRS. RONKE ADENUGA, at her 2 o'clock, wearing a
+matching royal-blue-and-gold aso-oke iro and buba, gele, and coral beads,
+dabs at her eyes with a lace handkerchief.
+Mood: a bride unhidden, radiant, exactly the opposite of the plain grey
+t-shirt she once wore in private. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — Ji-hoon arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, saturated midday-sunlight style, talking drums, handheld
+camera, shallow depth of field. EXTERIOR — THE ADENUGA FAMILY MANSION
+GARDENS, continuous scene. BLOCKING (fixed, restate): TENIOLA seated
+center-frame; CHIEF ADENUGA at her 10 o'clock; MRS. ADENUGA at her 2
+o'clock; JI-HOON entering, taking position at her 12 o'clock; CHAIRMAN
+KANG at Ji-hoon's 9 o'clock; MRS. KANG at Ji-hoon's 3 o'clock.
+BEAT 1 (0-5s): CAMERA: wide shot. JI-HOON, tall, immaculately groomed,
+wearing an indigo silk durumagi over a hanbok jeogori and baji with gold
+trim, and a Yoruba fila cap worn at a respectful angle, enters through the
+garden gate at her 12 o'clock.
+BEAT 2 (5-10s): CAMERA: behind him, CHAIRMAN KANG, tall, silver-haired,
+wearing a formal black Korean durumagi, at his 9 o'clock; and MRS. KANG,
+warm-faced, wearing a deep royal-purple silk hanbok with gold trim, pearl
+earrings, at his 3 o'clock.
+BEAT 3 (10-15s): CAMERA: close on Teniola's face, center-frame, watching
+him approach, radiant.
+Mood: two families' traditions arriving into one frame at once. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The kola nut
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, saturated midday-sunlight style, talking drums, handheld
+camera, shallow depth of field. EXTERIOR — THE ADENUGA FAMILY MANSION
+GARDENS, continuous scene. BLOCKING (fixed, restate): JI-HOON at Teniola's
+12 o'clock, facing an unnamed MASTER OF CEREMONIES entering at his own 11
+o'clock carrying a tray.
+BEAT 1 (0-5s): CAMERA: an unnamed MASTER OF CEREMONIES, warm, booming,
+generic formal Nigerian attire, presents a carved wooden tray holding a
+kola nut to Ji-hoon.
+BEAT 2 (5-10s): MASTER OF CEREMONIES (SPEAKING; only the MC speaks this
+line, grinning): MC: "Before this family gives you their daughter, sir,
+you will present kola nut — and eat the bitterness first, so you remember
+it, before you ever get to the sweetness."
+BEAT 3 (10-15s): CAMERA: Ji-hoon takes the kola nut, breaks it, and eats a
+piece without hesitation; a warm, approving murmur rises from the
+assembled relatives seated around the garden.
+Mood: tradition honored fully and without irony. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "The difference"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, saturated midday-sunlight style, talking drums, handheld
+camera, shallow depth of field. EXTERIOR — THE ADENUGA FAMILY MANSION
+GARDENS, continuous scene. BLOCKING (fixed, restate): CHIEF ADENUGA at
+Teniola's 10 o'clock, now the focal speaker; JI-HOON at her 12 o'clock,
+facing him.
+BEAT 1 (0-5s): CHIEF ADENUGA (her 10 o'clock, booming, the same voice that
+once stopped an entire ballroom, now warm) — SPEAKING; only Chief Adenuga
+speaks this line: CHIEF ADENUGA: "The last time I raised my voice for this
+girl in public, I was defending her from a room that didn't know who she
+was."
+BEAT 2 (5-10s): CHIEF ADENUGA (continuing, SPEAKING; only Chief Adenuga
+speaks, to Ji-hoon directly): CHIEF ADENUGA: "Today I raise it for the
+opposite reason. You will marry a woman worth more than every name in
+Lagos combined, and not because of her father's company. Do you understand
+the difference?"
+BEAT 3 (10-15s): JI-HOON (her 12 o'clock, steady) — SPEAKING; only Ji-hoon
+speaks: JI-HOON: "Yes, sir. I learned it the hard way, on a set of stone
+steps, at four in the morning. I don't intend to forget it again."
+Mood: full-circle approval from the same man whose booming voice once
+ended the film's cold open. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Two mothers
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, saturated midday-sunlight style, talking drums swelling,
+handheld camera, shallow depth of field. EXTERIOR — THE ADENUGA FAMILY
+MANSION GARDENS, continuous scene. BLOCKING (fixed, restate): MRS. ADENUGA
+at Teniola's 2 o'clock; MRS. KANG at Ji-hoon's 3 o'clock, the two mothers
+now near each other, center-back of frame.
+BEAT 1 (0-5s): CAMERA: Chief Adenuga claps Ji-hoon once, hard, on the
+shoulder — a blessing that needs no more words.
+BEAT 2 (5-10s): CAMERA: Mrs. Adenuga, royal-blue-and-gold aso-oke, and
+Mrs. Kang, deep royal-purple hanbok, standing near each other for the first
+time as almost-family, share a small, delighted, tearful look.
+BEAT 3 (10-15s): CAMERA: wide shot, the drums swelling, the whole garden
+of both families rising in warm applause. Fade to the next scene's
+location.
+Mood: two very different worlds fully, joyfully united. Duration: 15
+seconds.
+
+================================================================================
+SCENE 2 — "THE VOWS" (Clips 6-11 | 1:15-2:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): JI-HOON stands at the
+altar, facing the aisle, center-frame. TENIOLA enters from camera-left
+along the petal-strewn aisle. The OFFICIANT stands at Ji-hoon's 12
+o'clock, facing both of them. This fixed arrangement must be restated
+every clip.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Down the aisle
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, golden, romantic-afternoon style, warm string lights strung
+overhead even in daylight, white orchid petals along the aisle, handheld
+camera with a slow, reverent drift, shallow depth of field. INTERIOR
+(open-sided) — THE TENTED PAVILION, ADENUGA ESTATE GROUNDS, afternoon.
+BLOCKING (fixed, restate): JI-HOON standing at the altar, facing the
+aisle, center-frame; TENIOLA entering from camera-left.
+BEAT 1 (0-5s): CAMERA: wide shot, mixed rows of guests in aso-ebi and
+hanbok seated on both sides of the aisle.
+BEAT 2 (5-10s): CAMERA: TENIOLA, entering from camera-left, wearing an
+ivory silk mermaid wedding gown with a hanbok-inspired stand collar detail
+and a beaded norigae-style tassel accent at the waist, a cathedral-length
+veil trailing behind her held by two flower girls, walks the aisle.
+BEAT 3 (10-15s): CAMERA: close on JI-HOON, center-frame at the altar,
+wearing a charcoal-grey agbada with fine silver embroidery, his face doing
+nothing to hide how he feels watching her — a soft ripple of laughter and
+sighs from the guests.
+Mood: unguarded devotion, publicly, finally, without a single flinch of
+shame. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The shared cup
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, golden, romantic-afternoon style, handheld camera, shallow
+depth of field. INTERIOR (open-sided) — THE TENTED PAVILION, continuous
+scene. BLOCKING (fixed, restate): JI-HOON and TENIOLA together at the
+altar, center-frame; MRS. ADENUGA at Teniola's 2 o'clock, MRS. KANG at
+Ji-hoon's 10 o'clock, both mothers stepping forward together.
+BEAT 1 (0-5s): CAMERA: medium shot, both mothers stepping forward. MRS.
+ADENUGA, royal-blue-and-gold aso-oke, pours a measure of tea into a single
+shared cup.
+BEAT 2 (5-10s): CAMERA: MRS. KANG, deep royal-purple hanbok, pours a
+second measure of tea into the same shared cup, the two traditions
+combining in one vessel.
+BEAT 3 (10-15s): CAMERA: the cup is offered to the couple together; Ji-hoon
+and Teniola each take a sip, the OFFICIANT nodding approvingly beside them.
+Mood: a literal, visual fusion of both families' traditions. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Not as a contract"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, golden, romantic-afternoon style, handheld camera, shallow
+depth of field. INTERIOR (open-sided) — THE TENTED PAVILION, continuous
+scene. BLOCKING (fixed, restate): JI-HOON and TENIOLA facing each other,
+center-frame; OFFICIANT at Ji-hoon's 12 o'clock, facing both.
+BEAT 1 (0-5s): OFFICIANT (12 o'clock) — SPEAKING; only the Officiant
+speaks this line: OFFICIANT: "Kang Ji-hoon, do you take this woman, not as
+a contract, not as an arrangement between families, but as your wife, for
+as long as you both live?"
+BEAT 2 (5-10s): JI-HOON (center-frame, clear, unhesitating) — SPEAKING;
+only Ji-hoon speaks: JI-HOON: "I do. I already did, the moment I stopped
+being able to imagine a version of my life that didn't have her cold feet
+finding my leg at two in the morning."
+BEAT 3 (10-15s): CAMERA: a warm laugh ripples through the guests; TENIOLA,
+center-frame, laughs too, through tears, shaking her head at him.
+Mood: an intimate, private joke made public and joyful. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Real and quiet"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, golden, romantic-afternoon style, handheld camera, shallow
+depth of field. INTERIOR (open-sided) — THE TENTED PAVILION, continuous
+scene. BLOCKING (fixed, restate): JI-HOON and TENIOLA facing each other,
+center-frame; OFFICIANT at Ji-hoon's 12 o'clock.
+BEAT 1 (0-5s): OFFICIANT (12 o'clock) — SPEAKING; only the Officiant
+speaks this line: OFFICIANT: "Teniola Adenuga, do you take this man, not
+as an escape from anyone's cruelty, but as your husband, for as long as
+you both live?"
+BEAT 2 (5-10s): TENIOLA (center-frame, voice full, steady, radiant) —
+SPEAKING; only Teniola speaks: TENIOLA: "I do. I spent six years being
+loved for a version of myself that wasn't real, and one very long year
+being loved, without a single word said out loud, for exactly who I
+actually am."
+BEAT 3 (10-15s): TENIOLA (continuing, SPEAKING; only Teniola speaks): "I'll
+take real and quiet over loud and false for the rest of my life, gladly."
+Mood: the thesis of the entire film spoken aloud, at last, in public.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The rings
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, golden, romantic-afternoon style, handheld camera, shallow
+depth of field. INTERIOR (open-sided) — THE TENTED PAVILION, continuous
+scene. BLOCKING (fixed, restate): JI-HOON and TENIOLA facing each other,
+center-frame, hands joined.
+BEAT 1 (0-5s): CAMERA: close insert on their joined hands, exchanging the
+same ring we last saw sitting alone on a pillow — now sliding permanently
+into place.
+BEAT 2 (5-10s): OFFICIANT (12 o'clock) — SPEAKING; only the Officiant
+speaks this line: OFFICIANT: "By the power vested in me, I now pronounce
+you married."
+BEAT 3 (10-15s): CAMERA: the pavilion erupts — drums, cheering, a single
+ceremonial Korean gong sounding once alongside the celebration.
+Mood: pure, unqualified joy, the accumulated payoff of the entire film.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — The kiss
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, golden, romantic-afternoon style, handheld camera pulling
+back into a wide celebratory shot, shallow depth of field. INTERIOR
+(open-sided) — THE TENTED PAVILION, continuous scene.
+BEAT 1 (0-5s): CAMERA: close two-shot, Ji-hoon kissing his wife for the
+first time as something other than a signature on a document.
+BEAT 2 (5-10s): CAMERA: wide shot, the full pavilion on its feet, cheering,
+mixed rows of aso-ebi and hanbok guests applauding together.
+BEAT 3 (10-15s): CAMERA: petals thrown into the air above the couple as
+they turn to face the crowd together, both laughing. Fade to the next
+scene's location.
+Mood: an entire film's worth of held breath finally released. Duration:
+15 seconds.
+
+================================================================================
+SCENE 3 — "ELEVEN DAYS, STILL COUNTING" (Clips 12-17 | 2:45-4:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA and JI-HOON stand
+or sit together at the head table, center-frame, facing the room. CHAIRMAN
+KANG stands to rise at his own seat, camera-left (roughly 9-10 o'clock
+relative to the couple). CHIEF ADENUGA stands to rise at his own seat,
+camera-right (roughly 2-3 o'clock relative to the couple). This fixed
+arrangement must be restated every clip.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The same ballroom
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, crystal chandeliers, a live string
+quartet visible on a small platform, marble floors, floor-to-ceiling
+windows over the glittering Lagos skyline, handheld camera with a slow,
+elegant drift — deliberately echoing the film's cold-open visual grade,
+shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, Victoria
+Island, night. BLOCKING (fixed, restate): TENIOLA and JI-HOON together at
+the head table, center-frame.
+BEAT 1 (0-5s): CAMERA: wide shot, the same crystal-chandeliered ballroom
+from the film's cold open, now dressed for celebration, round tables in
+white and gold, every guest smiling toward the couple at its center.
+BEAT 2 (5-10s): CAMERA: TENIOLA, center-frame, now wearing a champagne-gold
+sequined evening gown, hair swept into a high glamorous updo, a diamond
+necklace at her throat, seated beside JI-HOON, center-frame, wearing a
+black tuxedo, satin lapel, no tie, collar open, entirely relaxed.
+BEAT 3 (10-15s): CAMERA: close on Seo-yeon, seated nearby among family, not
+at the room's edge, wearing the wedding's chosen royal-blue-and-gold
+aso-oke iro, buba, and gele — smiling, genuinely, at the couple.
+Mood: the same room, transformed from cruelty to celebration. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Eleven days over"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera, shallow depth of
+field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING
+(fixed, restate): CHAIRMAN KANG rising at his own seat, camera-left; TENIOLA
+and JI-HOON at the head table, center-frame.
+BEAT 1 (0-5s): CAMERA: CHAIRMAN KANG, camera-left, tall, silver-haired,
+now wearing a black tuxedo, rises with a champagne glass in hand; the room
+quiets.
+BEAT 2 (5-10s): CHAIRMAN KANG (camera-left, dry, warm) — SPEAKING; only
+Chairman Kang speaks this line: CHAIRMAN KANG: "I'm told a certain
+newspaper once reported that this marriage had eleven days left on it.
+That was several weeks ago."
+BEAT 3 (10-15s): CHAIRMAN KANG (camera-left, continuing) — SPEAKING; only
+Chairman Kang speaks: CHAIRMAN KANG: "I've had my lawyers check. As of
+tonight, by my count, the marriage is still — comfortably — running eleven
+days over."
+Mood: a countdown once meant as a weapon, reclaimed as a joke. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — The room roars
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera, shallow depth of
+field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING
+(fixed, restate): TENIOLA and JI-HOON at the head table, center-frame.
+BEAT 1 (0-5s): CAMERA: wide shot, the whole room roaring with laughter at
+Chairman Kang's toast.
+BEAT 2 (5-10s): CAMERA: close two-shot, JI-HOON, center-frame, laughing
+properly, pulling TENIOLA closer by the waist.
+BEAT 3 (10-15s): CAMERA: TENIOLA, center-frame, burying her laughing face
+briefly in his shoulder, shaking with it.
+Mood: an inside joke shared by an entire ballroom, at the villain's own
+expense, without malice. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "The only kind of love worth having"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera, shallow depth of
+field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING
+(fixed, restate): CHIEF ADENUGA rising at his own seat, camera-right;
+TENIOLA and JI-HOON at the head table, center-frame.
+BEAT 1 (0-5s): CAMERA: CHIEF ADENUGA, camera-right, tall, broad-shouldered,
+now wearing a formal black tuxedo, rises, raising his own glass, booming,
+delighted.
+BEAT 2 (5-10s): CHIEF ADENUGA (camera-right) — SPEAKING; only Chief
+Adenuga speaks this line: CHIEF ADENUGA: "To my daughter — who let a room
+full of fools decide she was worth nothing, and then let exactly one man
+decide, all on his own, before he ever knew better, that she was worth
+everything."
+BEAT 3 (10-15s): CHIEF ADENUGA (camera-right, continuing) — SPEAKING; only
+Chief Adenuga speaks: CHIEF ADENUGA: "That's the only kind of love worth
+having, and the only kind worth this much champagne."
+Mood: the film's central theme, spoken plainly, by the same voice that
+began the cold open. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — Glasses rise
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera, shallow depth of
+field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene.
+BEAT 1 (0-5s): CAMERA: wide shot, glasses rising across the room — the
+Adenugas, the Kangs, the Yoons, the Hans, old money and older heritage
+seated together, toasting as one.
+BEAT 2 (5-10s): CAMERA: the live string quartet strikes up something
+warmer than a waltz.
+BEAT 3 (10-15s): CAMERA: JI-HOON leading TENIOLA onto the dance floor,
+both center-frame, the room parting warmly around them.
+Mood: an entire fractured community made whole again around one couple.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — The dance
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera with a slow, elegant
+circling drift, shallow depth of field. INTERIOR — THE ADENUGA GALA
+BALLROOM, continuous scene.
+BEAT 1 (0-5s): CAMERA: wide shot, Ji-hoon and Teniola dancing, unhurried
+and easy, on the exact floor where a cruel circle of women once formed
+around her.
+BEAT 2 (5-10s): CAMERA: slow circling drift around the dancing couple, the
+watching guests softly blurred at the frame's edges.
+BEAT 3 (10-15s): CAMERA: close on both their faces, foreheads nearly
+touching, entirely unwatched-feeling despite the whole room watching.
+Mood: quiet intimacy inside public celebration. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT A NAME CAN'T MEASURE" (Clips 18-22 | 4:15-5:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — By the window
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light softening toward the evening's end,
+handheld camera holding still, shallow depth of field. INTERIOR — THE
+ADENUGA GALA BALLROOM, later that night. BLOCKING: TENIOLA standing alone,
+center-frame, at the same floor-to-ceiling window from the film's cold
+open; JI-HOON crossing to join her at her 9 o'clock.
+BEAT 1 (0-5s): CAMERA: wide shot, the party softened toward its end,
+slower music, guests drifting into small warm knots of conversation.
+TENIOLA, champagne-gold sequined gown, stands alone near the window,
+looking out at the glittering city.
+BEAT 2 (5-10s): CAMERA: JI-HOON, black tuxedo, crosses to stand beside her
+at her 9 o'clock, saying nothing, simply present. She leans her head
+against his shoulder.
+BEAT 3 (10-15s): CAMERA: close two-shot, he covers her hand with his; both
+look out at the skyline together in comfortable silence.
+Mood: the quiet after the celebration, just as full as the celebration
+itself. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "A version of me that cost them nothing"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera holding still, shallow
+depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene.
+IMPORTANT — VOICEOVER LIP-SYNC NOTE: this clip is scored to a sustained
+TENIOLA (V.O.) narration. Teniola's mouth stays completely closed and does
+not move at all during the V.O. lines below — she is shown only visually,
+not speaking in real time; the voice is retrospective narration laid over
+the image.
+BEAT 1 (0-5s): CAMERA: close on Teniola's face at the window, calm,
+reflective, mouth still and closed.
+TENIOLA (V.O.), warm, unhurried, reflective: "For six years, I let people
+love a version of me that cost them nothing to stand beside. I thought
+that made me safe. It only made me small."
+BEAT 2 (5-10s): CAMERA: slow push-in on her face, still not speaking on
+camera, her expression calm and open.
+TENIOLA (V.O.), continuing: "It took one cruel room, one true man, and
+eleven days I never actually needed, to teach me the only thing that was
+ever really true."
+BEAT 3 (10-15s): CAMERA: hold on her face, then a slow pan to Ji-hoon
+beside her, also quiet, watching the skyline.
+Mood: the film's thesis delivered in her own reflective voice. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "A name can open a door"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera holding still, shallow
+depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene.
+IMPORTANT — VOICEOVER LIP-SYNC NOTE: Teniola's mouth stays completely
+closed and does not move at all during the V.O. lines below.
+BEAT 1 (0-5s): CAMERA: wide shot, the couple together at the window, the
+glowing ballroom behind them.
+TENIOLA (V.O.), continuing: "A name can open a door. It can silence a
+room, or fill one, or make an entire city recalculate what it thinks you're
+worth overnight."
+BEAT 2 (5-10s): CAMERA: slow, quiet pan across the softened ballroom behind
+them — guests, tables, the string quartet still playing gently.
+TENIOLA (V.O.), continuing: "But it was never the name that made me worth
+loving. It was the six years before anyone knew it."
+BEAT 3 (10-15s): CAMERA: back to the couple at the window, still, quiet.
+TENIOLA (V.O.), continuing: "The sacrifices no one saw, the dignity I kept
+even when a room decided I didn't deserve any."
+Mood: the story's full arc summarized without a single line spoken aloud
+on camera. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Everyone else just finally caught up"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera holding still, slow
+pull-back beginning, shallow depth of field. INTERIOR — THE ADENUGA GALA
+BALLROOM, continuous scene. IMPORTANT — VOICEOVER LIP-SYNC NOTE: Teniola's
+mouth stays completely closed and does not move at all during the V.O.
+lines below.
+BEAT 1 (0-5s): CAMERA: close two-shot at the window, Ji-hoon's hand laced
+through hers.
+TENIOLA (V.O.), continuing: "Wealth can buy a lot of things in this city.
+It never once bought character."
+BEAT 2 (5-10s): CAMERA: slow pull-back beginning through the same window
+frame from the cold open.
+TENIOLA (V.O.), continuing: "I already had that, for free, the whole
+time."
+BEAT 3 (10-15s): CAMERA: pull-back continuing, the couple growing smaller
+in frame against the golden ballroom and the lit skyline beyond.
+TENIOLA (V.O.), finishing: "Everyone else just finally caught up."
+Mood: the closing line of the film's thesis, unhurried and complete.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — Final image
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold ballroom light, handheld camera in a slow, final pull-
+back, shallow depth of field, ending on a static hold. INTERIOR — THE
+ADENUGA GALA BALLROOM, continuous scene, closing the film.
+BEAT 1 (0-5s): CAMERA: wide shot through the same floor-to-ceiling window
+from the cold open — Teniola and Ji-hoon framed together against the lit
+Lagos skyline, his hand laced through hers, her head resting easily on his
+shoulder.
+BEAT 2 (5-10s): CAMERA: the shot holds, unhurried, the whole warm golden
+ballroom glowing softly behind them, the live string quartet's melody
+swelling gently underneath.
+BEAT 3 (10-15s): CAMERA: slow fade to a soft, warm black. TITLE CARD fades
+in, centered, elegant white serif: "THE WOMAN THEY THOUGHT WAS POOR."
+Mood: a full-circle final image — the same window, the same room, an
+entirely different truth. Duration: 15 seconds.
+
+================================================================================
+END OF PART 13 GROK CLIP PACK — 22 CLIPS, 5:30 TOTAL RUNTIME
+END OF PRODUCTION — ALL 13 PARTS COMPLETE
+================================================================================

@@ -1,0 +1,236 @@
+================================================================================
+REUSABLE SCRIPT TEMPLATE — FOR ORIGINAL SHORT-FORM SERIALIZED DRAMA
+Built from 09_MASTER_STORY_ENGINE.txt. Contains no plot, character, or premise
+content from either analyzed series — every field below is a blank to be
+filled by a NEW original idea, with a one-line instruction (and, where useful,
+a reminder of which Engine Component governs it) in place of an example.
+================================================================================
+
+
+================================================================================
+PART A — SERIES BIBLE (fill once, before writing Episode 1)
+================================================================================
+
+ORIGINAL STORY TITLE:
+  ______________________________________________________________________
+
+PREMISE (one paragraph):
+  Describe the ordinary, economically-legible world and the one specific
+  decision that interrupts it. [Engine Component 1]
+  ______________________________________________________________________
+
+THE "WHAT IF?" QUESTION (one sentence, the shape from Component 1):
+  "What if [a person embedded in an ordinary, legible world] [made one
+  specific, sustained deceptive/retaliatory decision] — and the people
+  around them reacted the way real people actually react, not the way a
+  narrator would?"
+  ______________________________________________________________________
+
+HUMAN CONFLICT (what does this cost, emotionally, to the people involved —
+not the plot mechanics, the feeling):
+  ______________________________________________________________________
+
+SOCIAL/MORAL QUESTION (the question the whole series will keep asking
+without answering — see Component 9, condition 3: the story must never
+answer this outright):
+  ______________________________________________________________________
+
+MAIN CHARACTER:
+  Name: __________  Real economic situation (a specific number — wage, debt,
+  rent): __________  What they want: __________  What they're willing to do
+  to get it: __________
+
+CHARACTER FLAW (the specific, human imperfection that drives their choices —
+pick from Component 8's techniques, e.g. reacts before understanding, lies
+specifically-but-unfalsifiably, escalates numbers when cornered):
+  ______________________________________________________________________
+
+UNUSUAL EVENT (the single decision/discovery that starts the series — must
+be a choice, not an accident; see Component 1, requirement 2):
+  ______________________________________________________________________
+
+CAST SLOTS (fill each functional role from Component 7 with a NEW, specific
+character — do not leave any slot empty; a slot can double up on one
+character if the story is small, but name who fills each one):
+  1. The Schemer / instigator of the central deception: __________
+  2. The Status-Anxious counterpart: __________
+  3. The Moral-Dissenter Elder (named plainly, ignored, vindicated
+     off-screen, never thanked): __________
+  4. The Pragmatic/Complicit enabler: __________
+  5. The Opportunistic sibling/intimate: __________
+  6. The Duplicate-template second schemer/rival (Component 2b — running the
+     identical scheme on a second target): __________
+  7. The Fraudulent authority figure: __________
+  8. The Skeptical outside witness: __________
+  9. The Complicit victim who will become a predator later: __________
+
+MIRROR MAP (Component 2 — plan at least two of these before writing Episode
+1, even if they don't appear until later episodes):
+  Mirror (a) — same schemer, second target, same trick: __________
+  Mirror (b) — second schemer, same mechanism, inverted motive
+  (revenge/calculation instead of the first schemer's original reason):
+  __________
+  Mirror (c) — someone inside the protagonist's own trusted circle running a
+  quieter version of the same "control disguised as care" logic: __________
+
+ESCALATION SHAPE (Component 6 — choose one for this season):
+  [ ] Shape A: Steady ratchet, plateau via spreading severity across more
+      victims, finale surge with hard numbers, central deception left
+      deliberately unexposed.
+  [ ] Shape B: Escalate-then-fully-resolve, then restart the same 4-part
+      structure with a new antagonist (anthology-style season).
+
+CULTURAL/ECONOMIC ANCHOR (Component 10 — the one real, non-swappable
+institution or custom this premise depends on; write the specific real
+numbers you will keep consistent all season — a wage, a rent, a bribe scale,
+a debt):
+  Institution/custom: __________
+  Real number(s) to stay consistent: __________
+
+
+================================================================================
+PART B — PER-EPISODE TEMPLATE (copy this section for every new episode)
+================================================================================
+
+EPISODE ___ — TITLE: ______________________________________________________
+
+STORY PURPOSE (one paragraph — what does THIS episode accomplish in the
+larger arc; which Mirror Map entry, if any, does it advance):
+  ______________________________________________________________________
+
+OPENING HOOK [Component 3 — the cold-open rule]
+  What does the viewer see FIRST — and confirm this is AFTER the rupture or
+  mid-reveal, never a calm moment before it:
+  ______________________________________________________________________
+  What SPECIFIC, closed-ended fact is withheld (a name/cause/date — not a
+  vague mood)?
+  ______________________________________________________________________
+  Cold-viewer track (what question does a first-time viewer need answered?):
+  ______________________________________________________________________
+  Returning-viewer track (what does a viewer who remembers last episode
+  already know that this hook confirms, weaponizes, or subverts?):
+  ______________________________________________________________________
+  HOOK TYPE (pick or name your own — status-mismatch, object-jeopardy,
+  consequence-before-cause, dramatic-irony/withheld-identity, physical-
+  danger/countdown, multi-stakes-stacked, bait-and-switch, or plain
+  argument-already-in-progress):
+  ______________________________________________________________________
+
+SCENE 01 — NAME: __________
+  Visual: __________
+  Camera (only if you can actually observe/plan it — don't invent detail you
+  won't shoot):  __________
+  Action: __________
+  Dialogue (key lines — check at least one line against Component 8's
+  "two jobs at once" test before finalizing):
+  __________
+  Narration/monologue (if used — confirm it does the THREE jobs from
+  Component 4: plot info no one else could be told + private self-reveal +
+  dramatic irony):
+  __________
+  Human reaction (pick a behavior from Component 8's catalog — overreacting,
+  lying badly, lying well, hiding something, reacting before understanding):
+  __________
+  Comedy/emotion beat:
+  __________
+  Information revealed:
+  __________
+  Information withheld:
+  __________
+  Open loop created or advanced (name it, and note whether you intend it to
+  resolve on-screen, resolve off-screen with an unmistakable confirming
+  line, or stay open — Component 5):
+  __________
+  Transition to next scene:
+  __________
+
+SCENE 02 — [repeat the Scene 01 fields]
+
+SCENE 03 — [repeat]
+
+... continue for as many scenes as the episode's actual content needs — do
+not force a fixed scene count. Aim for a new beat (location change, status
+reversal, new information, tonal swerve) roughly every 30-90 seconds of
+planned runtime [Component 5, Rule 2] — check your scene list against this
+before finalizing.
+
+MID-EPISODE ESCALATION
+  What new severity tier or new victim does this episode add (per your
+  chosen Escalation Shape)?
+  ______________________________________________________________________
+
+REVERSAL
+  What expectation, set up earlier this episode or in a prior one, gets
+  inverted here?
+  ______________________________________________________________________
+
+DISCUSSION TRIGGER [Component 9 — check all five conditions before locking
+this scene]
+  What happens: __________
+  Which legitimate value does each side defend (name both — if you can only
+  name one side's value, this trigger is weak; revise):
+  __________
+  Does the aggrieved/accusing party have their own hidden fault? (required
+  for a strong trigger):
+  __________
+  Real-world pattern this maps onto (a viewer's own experience/opinion this
+  taps, independent of your plot):
+  __________
+  Is the answer delayed or permanently withheld? (a trigger resolved in this
+  same scene will read as weaker — confirm you are NOT resolving it here):
+  __________
+  Optional text-card version of this trigger (write this only after the
+  scene-level trigger above already stands on its own):
+  __________
+
+FINAL REVEAL (if this episode has one — not every episode needs to end on a
+reveal; some should end on pure escalation or a hook into the next open
+loop):
+  ______________________________________________________________________
+
+CLIFFHANGER
+  What is unresolved at the exact moment this episode ends? Confirm this is
+  a SPECIFIC unresolved question, not a vague "things are tense" ending:
+  ______________________________________________________________________
+
+QUESTION CARRIED INTO NEXT EPISODE (the one thing a viewer needs answered to
+come back):
+  ______________________________________________________________________
+
+CONTINUITY CHECK BEFORE MOVING ON [Component 12 — do not skip this]
+  - Is every character's name spelled/said the same way it was last episode?
+  - Is every character's described appearance consistent with their last
+    appearance, or is any change explained on screen?
+  - If a prior episode ended on a hard cliffhanger, does THIS episode either
+    dramatize its resolution, or supply an unmistakable single confirming
+    line — never a silent, unexplained changed status quo?
+  - Is every character's relationship to the protagonist established before
+    they're given real narrative weight (a secret, a key, a mission)?
+
+
+================================================================================
+PART C — SEASON-LEVEL CHECKLIST (revisit every few episodes)
+================================================================================
+  [ ] Has at least one Mirror Map entry (Part A) been activated yet? If you
+      are past episode 3-4 and haven't used the mirror principle, you are
+      under-using the Engine's most load-bearing device.
+  [ ] Is any single character reading as purely a victim or purely a villain
+      for multiple consecutive episodes? If so, give them a scene that
+      complicates it (Component 11).
+  [ ] Are your escalating numbers/claims internally consistent with a real
+      number stated earlier, or have they drifted implausibly without that
+      drift being used as a deliberate character tell (Component 8, rule 3)?
+  [ ] Tally your open loops: are you resolving MORE than you're opening? If
+      so, you are probably being too tidy for this format — the source
+      evidence supports leaving roughly half of all opened loops unresolved
+      or only off-screen-confirmed (Component 5).
+  [ ] If you are approaching a finale: will you allow an ending that holds
+      two incompatible outcomes (punishment and reward, exposure and escape)
+      without reconciling them on screen, per Component 11 — or are you
+      defaulting to a single tidy verdict? Consider deliberately resisting
+      the tidy version.
+
+
+================================================================================
+[END OF TEMPLATE]
+================================================================================

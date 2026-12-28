@@ -1,0 +1,902 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 14 "THE MIRROR PRECIOUS WON'T LOOK INTO"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 14, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP14_The_Mirror_Precious_Wont_Look_Into.txt) is untouched and remains the
+  source of truth for story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 26. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 26 clips x 15 seconds = 6 minutes 30 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- This episode introduces two characters to the Grok pipeline for the first
+  time: CLARISSA ETIM, DOZIE, PRECIOUS BALOGUN, and FIONA BELLO have never
+  had a Grok clip pack built before this one (no EP07/EP08/EP09/EP13 packs
+  exist yet), so their physical descriptions below are being established as
+  CANONICAL starting now — reuse this exact phrasing in any future episode
+  pack featuring them, the same way EP01's Bella/Adrian sheet is reused here.
+  EMMANUEL "MANNY" OKOYE is a brand-new character appearing for the first
+  time in the story itself — his description below is also now canonical
+  for the remainder of the season.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes. For this evening's rooftop
+event she wears a fitted emerald-green cocktail dress with a thin
+crisscross strap detail at the back, small diamond stud earrings, a
+delicate gold bracelet, and nude pointed-toe heels — dressed up, but never
+gaudy. Her hands are expressive — she gestures when talking, goes still
+when moved. Signature physical tell: when she is genuinely emotional, her
+jaw sets hard first, chin lifting slightly, before the tears actually
+come. VOICE: clear alto range, unmistakably Lagos-Nigerian English —
+rhythmic, quick consonants, rising pitch on rhetorical questions, capable
+of a short, surprised, slightly husky bark of a real laugh cut off fast.
+
+FIONA BELLO, 36 — A Nigerian woman of tall, slender, elegant build, deep-
+brown skin, striking almond-shaped eyes that carry a faint, permanent
+watchfulness behind whatever she's saying out loud, sleek shoulder-length
+hair in a neat silk-press or sew-in, worn straight and glossy. For this
+evening's rooftop event she wears a simple, elegant navy column dress with
+a modest slit, minimal gold jewelry — a thin chain, small gold hoops — and
+low block heels, composed and understated rather than flashy. Her posture
+is very upright, poised even mid-laugh. VOICE: measured, cool alto,
+unhurried cadence, rarely raised — she is the group's calmest register,
+the one whose stillness reads as strength rather than passivity. Lagos-
+Nigerian accent, softened and precise.
+
+CLARISSA ETIM, ~30 — A Nigerian woman of fuller, curvy build, warm deep-
+brown skin, a round, open, expressive face, wide brown eyes that crinkle
+fully at the corners when she genuinely laughs, natural coily hair worn
+tonight in a neat, glossy high bun with soft edges laid at the hairline —
+groomed with visible care and, since her Episode 13 transformation, worn
+with new confidence rather than apology. For tonight's event — which she
+believes is "a work thing" — she wears a fitted wine-red long-sleeve midi
+dress, modest block heels, a delicate gold pendant necklace, her makeup
+done with genuine skill now (soft, warm-toned, a far cry from the
+disastrous first attempt weeks earlier) — put-together, quietly lovely,
+but not dressed for a spectacle, because she doesn't know she's the
+spectacle. Signature physical/verbal tic, carried over from her
+introduction: when overwhelmed, she instinctively turns any nearby
+reflective surface into a conversation partner, muttering her own
+invented nicknames for herself under her breath ("Foundation Queen,"
+"Miss Correct Package") — tonight it surfaces as a nervous, half-audible
+mutter rather than her usual full performance. VOICE: warm, quick to
+laugh, a slight rasp creeping in when she's emotional, clear Lagos-
+Nigerian accent, her laugh since the transformation has grown fuller and
+less apologetic, less quick to cut itself off.
+
+DOZIE, early-to-mid 30s — Clarissa's colleague and, as of tonight, her
+fiancé. A Nigerian man of medium, solid build, warm deep-brown skin, a
+low, neat taper haircut, a closely trimmed light mustache-and-jaw beard,
+warm, steady, unhurried brown eyes, and an easy, genuine smile that
+reaches his whole face rather than just his mouth. For tonight he wears a
+crisp white dress shirt, sleeves rolled neatly to the mid-forearm, tucked
+into tailored charcoal trousers, no tie, a plain silver watch at his
+wrist — smart, deliberate, but understated; he has dressed carefully
+without letting Clarissa notice he's dressed carefully. His hands are
+calm, controlled — he does not fidget even when nervous, which is itself
+the tell that tonight matters enormously to him. VOICE: warm tenor,
+steady and unhurried cadence, sincere rather than showy, clear Lagos-
+Nigerian accent — a man who says exactly what he means and no more,
+which is why his one big speech tonight lands as earned rather than
+rehearsed.
+
+PRECIOUS BALOGUN, 39 — the oldest of the four friends. A Nigerian woman
+of tall, statuesque, hourglass build, deep-brown skin, sharp, dramatically
+arched eyebrows, a wide, quick, theatrical smile that tends to arrive a
+half-beat too early or too late for whatever the room's actual mood is,
+and an elaborate, glamorous lace-front wig tonight — big, bouncy curls
+past her shoulders. For the rooftop event she is, true to form,
+overdressed for the room's actual register: a fitted, floor-length gold
+sequined gown that catches every light source, a dramatic full face of
+makeup (bold contour, a sharp winged liner, a bright matte lip), tall gold
+stiletto heels, layered gold necklaces and large gold hoop earrings — the
+look of someone dressed for a red carpet at what is, in fact, a warm,
+understated engagement party. Her manicured nails are long, a glossy
+statement color, and she gestures with them often, sharply, for emphasis.
+Signature physical tell: when she is about to say something cutting, her
+chin lifts and her eyes narrow slightly first, a half-second telegraph
+before the line lands — and when unbothered or smug, she reaches for her
+phone to add a fresh line to her running "REASONS MEN ARE WEAK" notes
+list. VOICE: sharp-edged, quick, theatrical delivery, cutting precision —
+she delivers even casual insults like punchlines she is proud of, her
+laugh a beat too loud and too sudden for the room. Clear Lagos-Nigerian
+accent, rhythms built for maximum quotability.
+
+EMMANUEL "MANNY" OKOYE, late 30s — NEW CHARACTER, appearing for the first
+time this episode; the first man in the whole season who does not
+disappear. A Nigerian man, tall (roughly 6'1"), a solid, steady, "carries-
+a-toddler-on-one-hip" build rather than gym-sculpted, deep espresso-brown
+skin, low-cut natural hair with a few premature grey strands visible at
+the temples, a full, well-groomed beard also lightly greying at the chin
+— visible signs of a man who has lived through real loss, not styled to
+look young. His eyes are warm brown and hold steady eye contact rather
+than flicking away, even when what he's saying is difficult; his smile is
+wide, easy, and unhurried, reaching his eyes fully. He wears an open-
+collar pale-blue linen shirt, sleeves rolled to the forearm, dark tailored
+trousers, a simple leather-strap watch, and a plain silver band on his
+right hand (not a wedding ring, worn on the wrong hand for that — a quiet
+widower's habit; he turns it slowly with his thumb whenever a conversation
+turns serious or reminds him of his late wife, a physical tell that recurs
+whenever he appears). Signature physical tell: he tilts his head slightly
+and goes quiet for a full beat before he says something honest, visibly
+weighing whether it is kind as well as true before he lets it out. VOICE:
+warm, steady baritone, unhurried cadence, Lagos-Nigerian accent softened
+by warmth rather than formality — the opposite register from Adrian's
+guarded flatness in Episode 1. He lets silences sit without rushing to
+fill them, and delivers even a pointed observation gently, without
+cruelty, like a man who has learned the hard way that saying the true
+thing plainly, once, is kinder than saying nothing for years and then
+vanishing.
+
+THE WAITER — a young Lagos event-staff waiter, generic uniform (white
+shirt, black waistcoat, black trousers), carrying a drinks tray, seen
+only in this one incident. VOICE: apologetic, flustered, a young Lagos-
+Nigerian accent, words tumbling out quickly.
+
+THE COLLEAGUE — an unnamed young woman colleague of Clarissa's from the
+office, seen only briefly leading Clarissa onto the rooftop, plain smart-
+casual office wear, deliberately withholding a knowing smile.
+
+RECURRING SETTING — THE ROOFTOP EVENT SPACE, LAGOS: An open-air rooftop
+venue high above the city, string lights crisscrossing overhead in warm
+amber bulbs, a sweeping view of the Lagos skyline glittering as dusk
+turns to full night, a small raised platform/screen area at one end for
+the projected photos, clusters of low lounge furniture and high cocktail
+tables scattered across polished concrete or wood-decking flooring,
+potted palms and soft uplighting along the parapet edge, a small live DJ
+or acoustic setup providing ambient music, a bar cart with a uniformed
+bartender. Visual grade: warm, glowing, golden-hour-into-night color
+palette, gently glamorous and celebratory — soft bokeh from the string
+lights and skyline in every wide shot, a real sense of romance and warmth,
+distinct from the harder, brighter daylight grade of the Cole family
+dining room or the cooler, more intimate grade of the quieter corner
+table and the car later in the episode.
+
+RECURRING SETTING — PRECIOUS'S CAR, NIGHT: The interior of a well-kept
+mid-size sedan, dashboard instrument lights glowing soft blue-white, the
+rearview mirror catching intermittent flashes of passing streetlight and
+the red wash of brake lights, the window glass beaded faintly with humidity,
+Lagos night traffic — other cars, occasional roadside stalls still lit,
+the orange glow of streetlamps — sliding past outside. Visual grade: cool,
+low-key, moody night-driving lighting, tight and intimate, a deliberate
+contrast to the warm glow of the rooftop — the mirror scene should feel
+private and enclosed, the whole world narrowed to the space behind the
+wheel.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): ROOFTOP SCENES — distant Lagos traffic hum far below,
+layered under a low buzz of party chatter and clinking glasses, soft
+ambient live music (guitar/keys or a DJ's low-volume set) under dialogue,
+a light night breeze audible against microphones. CAR SCENES — steady
+engine hum, muffled night traffic outside, the intermittent whoosh of
+passing vehicles, near-total quiet inside the cabin except for breathing
+and dialogue — silence is a deliberate tool in the car scenes, the same
+way it was in Bella's apartment in Episode 1.
+
+================================================================================
+SCENE 1 — "THE PROPOSAL" (Clips 1-10 | 0:00-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "A work thing, on a Saturday?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm early-evening light turning
+toward dusk, soft handheld camera drift, shallow depth of field. EXTERIOR/
+INTERIOR TRANSITION — a corridor leading toward a rooftop event space,
+Lagos, string-light glow just beginning to be visible ahead.
+CAMERA (overall): handheld, walking backward ahead of Clarissa to hold her
+confused face in frame as she's led forward — a classic "reveal" walk-and-
+talk setup.
+BEAT 1 (0-5s): CAMERA: medium shot, walking backward, holding on Clarissa's
+face. CLARISSA ETIM — a Nigerian woman of fuller, curvy build, warm deep-
+brown skin, round expressive face, wide brown eyes, natural coily hair in
+a neat glossy high bun with edges laid, wearing a fitted wine-red long-
+sleeve midi dress and modest block heels, a delicate gold pendant
+necklace — walks down the corridor beside THE COLLEAGUE, an unnamed young
+office colleague in plain smart-casual wear, glancing at her phone,
+frowning slightly. CLARISSA (confused, half-laughing): "A work thing, on a
+Saturday? Who does that?"
+BEAT 2 (5-10s): CAMERA: continues walking backward, tightening slightly.
+THE COLLEAGUE keeps her eyes forward, deliberately withholding a knowing
+smile, not answering directly. THE COLLEAGUE (light, evasive): "Just trust
+me. Come."
+BEAT 3 (10-15s): CAMERA: holds on Clarissa as she notices a warm amber
+glow and faint music growing ahead of them, her confusion shifting toward
+curiosity. Clarissa slows slightly, craning her neck to see past the
+colleague toward the light source, brow still furrowed.
+Mood: ordinary, mildly suspicious curiosity, completely unaware of what's
+coming — dramatic irony the audience is in on and she isn't. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "The lights come up"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm glowing string-light
+illumination against a darkening dusk sky, camera opening wide then
+tightening, shallow depth of field. EXTERIOR — the rooftop event space,
+Lagos: string lights crisscrossing overhead, sweeping Lagos skyline
+glittering behind, clusters of lounge furniture, a small platform/screen
+area at one end.
+CAMERA (overall): opens on a sweeping wide establishing shot of the full
+rooftop to sell the scale and warmth of the space, then cuts to a medium
+shot on Clarissa for her reaction.
+BEAT 1 (0-5s): CAMERA: wide establishing shot, slow push forward. CLARISSA
+ETIM — fuller, curvy build, warm deep-brown skin, round expressive face,
+wide brown eyes, natural coily hair in a neat glossy high bun, wine-red
+long-sleeve midi dress, delicate gold pendant necklace — steps through a
+curtained doorway onto the rooftop proper as the space is fully revealed:
+string lights, skyline, a small gathered crowd.
+BEAT 2 (5-10s): CAMERA: cut to medium shot sweeping across the guests.
+BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large hazel-green eyes, long dark wavy hair loose, fitted
+emerald-green cocktail dress — and FIONA BELLO — tall, slender, elegant
+build, deep-brown skin, sleek shoulder-length hair, simple navy column
+dress — stand together near the front, both beaming, holding drinks,
+already watching Clarissa's face.
+BEAT 3 (10-15s): CAMERA: whip to a medium close-up on Clarissa's face as
+her eyes land on DOZIE — medium solid build, warm deep-brown skin, low
+neat taper haircut, trimmed beard, crisp white shirt sleeves rolled,
+charcoal trousers — standing at the front near the platform, and her
+confusion visibly cracks into dawning shock.
+Mood: the reveal beat — confusion tipping fast into disbelief and joy
+about to happen. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Their story, projected"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, a large
+projection screen glowing softly at one end of the rooftop, gentle
+handheld camera, shallow depth of field. EXTERIOR — same rooftop event
+space, Lagos, continuous scene.
+CAMERA (overall): alternates between the projection screen itself and
+Clarissa's reacting face, holding each a beat longer than expected to let
+the photos register as real, unfiltered documentation, not a polished
+highlight reel.
+BEAT 1 (0-5s): CAMERA: medium shot of the projection screen. A photo
+appears, unfiltered, candid — Clarissa and Dozie in a fluorescent-lit
+office conference room, mid-laugh, caught off-guard by whoever took the
+picture, no flattering angle chosen.
+BEAT 2 (5-10s): CAMERA: cut to a second projected photo — Clarissa and
+Dozie at a casual lunch table, her head thrown back laughing, him grinning
+at her rather than the camera. CAMERA holds a beat, then cuts to Clarissa
+watching, her hand rising slowly to cover her mouth.
+BEAT 3 (10-15s): CAMERA: a third projected photo — a quiet dinner, both of
+them close together, unposed and warm. CLARISSA ETIM — fuller, curvy
+build, warm deep-brown skin, round expressive face, wide brown eyes,
+natural coily hair in a neat glossy high bun, wine-red long-sleeve midi
+dress — stands frozen watching, eyes glassy, tears just beginning to well.
+Mood: tender, unhurried, the specific ache of being seen exactly as you
+are and finding out it was enough. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "I didn't fall for a filtered version"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, camera
+holding steady on a two-shot then tightening on Dozie, shallow depth of
+field. EXTERIOR — same rooftop event space, Lagos, continuous scene, the
+crowd hushed and watching.
+CAMERA (overall): slow, steady push-in on Dozie as he speaks, arriving at
+a close-up exactly as his key line lands.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in beginning. DOZIE — medium
+solid build, warm deep-brown skin, low neat taper haircut, trimmed beard,
+warm steady brown eyes, crisp white shirt sleeves rolled to the mid-
+forearm, charcoal trousers, plain silver watch — steps forward toward
+Clarissa, hands calm and still at his sides, voice warm and unhurried,
+clear Lagos-Nigerian accent: DOZIE: "I didn't fall for a filtered version
+of you."
+BEAT 2 (5-10s): CAMERA: push-in continues, now a medium close-up. Dozie
+holds Clarissa's gaze steadily, his voice sincere, no performance in it:
+DOZIE: "I fell for the version that walks into a room like she owns it—"
+BEAT 3 (10-15s): CAMERA: arrives at a close-up on Dozie exactly as the
+line completes. DOZIE: "—whether or not she remembers she's allowed to."
+CUT to CLARISSA ETIM — fuller, curvy build, warm deep-brown skin, wine-red
+midi dress — already crying, silent, both hands pressed to her chest.
+Mood: warm, unguarded sincerity — the emotional centerpiece line of the
+whole proposal, allowed to land fully. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "He kneels"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm glowing string lights, a
+soft collective gasp audible from the crowd, camera dropping in height
+with Dozie's kneel, shallow depth of field. EXTERIOR — same rooftop event
+space, Lagos, continuous scene.
+CAMERA (overall): the camera itself lowers smoothly as Dozie kneels,
+ending at his eye level looking slightly up at Clarissa — a deliberate
+low, reverent angle for the whole beat.
+BEAT 1 (0-5s): CAMERA: medium shot at standing height. DOZIE — medium
+solid build, warm deep-brown skin, low neat taper haircut, trimmed beard,
+crisp white shirt sleeves rolled, charcoal trousers — reaches into his
+pocket and produces a small ring box, the crowd around them audibly
+gasping and murmuring.
+BEAT 2 (5-10s): CAMERA: lowering smoothly with him. Dozie drops to one
+knee on the rooftop decking, opening the box, his hands finally showing
+the faintest tremor now that the calm control has broken.
+BEAT 3 (10-15s): CAMERA: settles at his kneeling eye-level, looking
+slightly up toward Clarissa. DOZIE (steady, earnest, voice catching just
+slightly): "Marry me?" Hold on his face, open and unguarded, waiting.
+Mood: hushed, reverent, the whole rooftop holding its breath. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "Yes!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm glowing string lights,
+camera tight on Clarissa's face then widening for the embrace, shallow
+depth of field. EXTERIOR — same rooftop event space, Lagos, continuous
+scene.
+CAMERA (overall): close-up holding on Clarissa through the "yes," then
+pulling back to a medium two-shot for the ring and embrace.
+BEAT 1 (0-5s): CAMERA: tight close-up on Clarissa's face. CLARISSA ETIM —
+fuller, curvy build, warm deep-brown skin, round expressive face, wide
+brown eyes streaming with tears, natural coily hair in a neat glossy high
+bun, wine-red long-sleeve midi dress — has both hands pressed over her
+mouth, nodding before any word comes out, shoulders shaking.
+BEAT 2 (5-10s): CAMERA: holds the close-up. CLARISSA (through tears,
+breathless): "Yes!" She reaches both hands down toward Dozie, still
+kneeling, pulling him up.
+BEAT 3 (10-15s): CAMERA: pulls back to a medium two-shot. DOZIE — medium
+solid build, warm deep-brown skin, crisp white shirt, charcoal trousers —
+slides the ring onto her finger, then rises and pulls her into a tight
+embrace, both of them laughing and crying at once, foreheads touching.
+Mood: pure, unguarded joy — no irony, no undercutting, exactly the
+"complete" spectacle beat the story calls for. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "The crowd erupts — Bella and Fiona"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm glowing string lights,
+camera sweeping through the cheering crowd, shallow depth of field.
+EXTERIOR — same rooftop event space, Lagos, continuous scene.
+CAMERA (overall): a wide shot of the crowd bursting into applause, then a
+handheld sweep picking out Bella and Fiona's individual reactions.
+BEAT 1 (0-5s): CAMERA: wide shot of the gathered guests bursting into
+applause and cheering, glasses raised, string lights glowing overhead
+against the darkening skyline.
+BEAT 2 (5-10s): CAMERA: sweeps to a medium close-up on Bella. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+fitted emerald-green cocktail dress — claps hard, one hand pressed to her
+chest, visibly moved, eyes glassy.
+BEAT 3 (10-15s): CAMERA: sweeps to a medium close-up on Fiona. FIONA
+BELLO — tall, slender, elegant build, deep-brown skin, sleek shoulder-
+length hair, simple navy column dress, minimal gold jewelry — claps warmly
+with composed, genuine delight, her usual watchfulness softened completely
+into open happiness.
+Mood: communal, warm celebratory relief. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Even Precious"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm glowing string lights,
+camera finding Precious in the crowd, shallow depth of field. EXTERIOR —
+same rooftop event space, Lagos, continuous scene.
+CAMERA (overall): medium close-up, holding steady on Precious to let her
+unguarded joy read as completely genuine — no comic undercut in the
+camera's treatment here, unlike her usual scenes.
+BEAT 1 (0-5s): CAMERA: medium close-up. PRECIOUS BALOGUN — tall,
+statuesque hourglass build, deep-brown skin, sharp arched eyebrows,
+elaborate lace-front wig with big bouncy curls, fitted floor-length gold
+sequined gown catching the string lights, bold winged eyeliner and bright
+matte lip, tall gold stiletto heels, layered gold necklaces — claps loudly,
+whooping with real, uncomplicated delight, her whole face open.
+BEAT 2 (5-10s): CAMERA: holds the same framing. Precious wipes at the
+corner of one eye theatrically with a manicured finger, laughing at her
+own tears, genuinely happy rather than performing happiness.
+BEAT 3 (10-15s): CAMERA: widens slightly to a medium shot as Bella and
+Fiona step into frame beside her, all three friends embracing each other
+sideways while still watching Clarissa and Dozie, none of them looking
+away from the couple.
+Mood: simple, complete joy, allowed to stand without irony. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "The ring, the embrace"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm glowing string lights,
+close-up opening to a wide celebratory pull-back, shallow depth of field.
+EXTERIOR — same rooftop event space, Lagos, continuous scene.
+CAMERA (overall): opens on an extreme close-up of the ring, then pulls
+back steadily to a wide shot of the whole celebrating rooftop.
+BEAT 1 (0-5s): CAMERA: extreme close-up on Clarissa's hand, the new ring
+catching and scattering the warm string-light glow.
+BEAT 2 (5-10s): CAMERA: pulls back to a medium two-shot. CLARISSA ETIM —
+fuller, curvy build, warm deep-brown skin, wine-red long-sleeve midi
+dress — and DOZIE — medium solid build, warm deep-brown skin, crisp white
+shirt, charcoal trousers — stand in a tight embrace, foreheads touching,
+both still laughing through tears.
+BEAT 3 (10-15s): CAMERA: continues pulling back to a full wide shot of the
+entire rooftop — string lights, Lagos skyline glittering behind, the party
+resuming into full celebration, guests clinking glasses, embracing,
+laughter rising into the night air.
+Mood: expansive, warm, triumphant release. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Later that same night"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, string lights now fully glowing
+against a completely dark night sky, warm party atmosphere, camera
+drifting slowly across the space, shallow depth of field. EXTERIOR — same
+rooftop event space, Lagos, time-advanced later in the evening.
+CAMERA (overall): a slow lateral drift across the party in full swing,
+ending by settling on a quieter corner table — the transition device into
+the next scene.
+BEAT 1 (0-5s): CAMERA: wide drifting shot across the rooftop — a small DJ
+booth now playing softly, guests dancing in loose clusters, string lights
+glowing warm against full darkness, the Lagos skyline lit up behind
+everything.
+BEAT 2 (5-10s): CAMERA: continues drifting past scattered guest clusters,
+laughter and clinking glasses audible, the celebratory energy still high
+but settling into a looser, later-night rhythm.
+BEAT 3 (10-15s): CAMERA: settles into a medium shot on a quieter corner
+table at the far edge of the rooftop, away from the music. PRECIOUS
+BALOGUN — tall, statuesque hourglass build, deep-brown skin, elaborate
+lace-front wig, fitted gold sequined gown, bold makeup, tall gold stiletto
+heels — sits alone with a drink, checking her phone, restlessly people-
+watching the party from its edge.
+Mood: the party's warmth continuing at a distance, narrowing toward a
+quieter, more private beat. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "PRECIOUS MEETS MANNY" (Clips 11-20 | 2:30-5:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "The stranger sits down"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow softened
+at this quieter corner of the rooftop, sharper and more intimate handheld
+camera coverage than the proposal scene — this is a real character pivot,
+not a spectacle beat — shallow depth of field. EXTERIOR — same rooftop
+event space, Lagos, a quieter corner table, later in the evening.
+CAMERA (overall): tighter, more restless handheld framing than Scene 1's
+glowing wide shots — closer, slightly unsteady, intimate rather than
+celebratory.
+BEAT 1 (0-5s): CAMERA: medium shot, handheld, slightly close. PRECIOUS
+BALOGUN — tall, statuesque hourglass build, deep-brown skin, sharp arched
+eyebrows, elaborate lace-front wig with big bouncy curls, fitted floor-
+length gold sequined gown, bold winged eyeliner and bright matte lip, tall
+gold stiletto heels, layered gold necklaces — sits alone, scrolling her
+phone, sipping her drink, glancing occasionally at the distant dance
+floor.
+BEAT 2 (5-10s): CAMERA: handheld, following EMMANUEL "MANNY" OKOYE as he
+approaches. MANNY — tall, roughly 6'1", solid steady build, deep espresso-
+brown skin, low-cut natural hair with a few grey strands at the temples, a
+full well-groomed beard lightly greying at the chin, warm steady brown
+eyes, open-collar pale-blue linen shirt with sleeves rolled to the
+forearm, dark tailored trousers, a plain silver band on his right hand —
+walks up easily, unhurried, and sits across from her without waiting for
+an invitation, smiling warmly.
+BEAT 3 (10-15s): CAMERA: medium close-up on Manny as he speaks, warm
+steady baritone, Lagos-Nigerian accent softened by warmth: MANNY: "You're
+the one who shouted 'go and marry somebody else then' — Clarissa told me
+about you." Precious looks up from her phone, caught off guard.
+Mood: warm, easy, a little charged — the first spark of real interest.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "That story keeps following me"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow at the
+quiet corner table, intimate handheld camera, shallow depth of field.
+EXTERIOR — same rooftop event space, Lagos, quieter corner, continuous
+scene.
+CAMERA (overall): close, handheld two-shot coverage, favoring whoever is
+listening as much as whoever is speaking.
+BEAT 1 (0-5s): CAMERA: medium close-up on Precious. PRECIOUS BALOGUN —
+tall, statuesque hourglass build, deep-brown skin, elaborate lace-front
+wig, gold sequined gown, bold makeup, layered gold jewelry — laughs, real
+and surprised, genuinely charmed, sitting up a little straighter. PRECIOUS
+(laughing): "That story keeps following me around."
+BEAT 2 (5-10s): CAMERA: cut to medium close-up on Manny, relaxed and
+settled into his seat. MANNY — tall, solid steady build, deep espresso-
+brown skin, low-cut natural hair with grey at the temples, full greying
+beard, pale-blue linen shirt sleeves rolled — grins, easy and warm,
+holding her gaze without flinching.
+BEAT 3 (10-15s): CAMERA: holds on Manny as he speaks. MANNY (warm,
+steady): "I liked it. Most people don't have that kind of nerve." A beat —
+Precious visibly pleased, chin lifting slightly, pleased with herself.
+Mood: easy, warm, mutual interest building fast. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Talking easily"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, intimate
+handheld camera drifting gently between the two of them, shallow depth of
+field. EXTERIOR — same rooftop event space, Lagos, quieter corner,
+continuous scene.
+CAMERA (overall): slow handheld drift between the two faces, letting the
+conversation's easy rhythm carry the shot rather than cutting hard on
+every line.
+BEAT 1 (0-5s): CAMERA: medium shot, drifting. PRECIOUS BALOGUN — tall,
+statuesque build, deep-brown skin, elaborate lace-front wig, gold sequined
+gown, bold makeup — gestures animatedly with both manicured hands, mid-
+story, clearly enjoying having a captive, appreciative audience.
+BEAT 2 (5-10s): CAMERA: drifts to Manny. MANNY — tall, solid steady build,
+deep espresso-brown skin, low-cut natural hair with grey at the temples,
+full greying beard, pale-blue linen shirt — laughs at something she says,
+a real, warm, unguarded laugh, shaking his head slightly.
+BEAT 3 (10-15s): CAMERA: settles into a close two-shot, both faces
+comfortable, leaning slightly toward each other across the small table,
+the rapport between them visibly real and warm.
+Mood: genuine warmth and chemistry, unhurried. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "The waiter approaches"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, intimate
+handheld camera, shallow depth of field, background activity coming into
+focus behind the two-shot. EXTERIOR — same rooftop event space, Lagos,
+quieter corner, continuous scene.
+CAMERA (overall): holds the intimate two-shot in the foreground while
+racking focus briefly to the waiter approaching in the background — a
+visual setup for the incident to come.
+BEAT 1 (0-5s): CAMERA: medium close-up on Precious, mid-anecdote, relishing
+the telling. PRECIOUS BALOGUN — tall, statuesque build, deep-brown skin,
+elaborate lace-front wig, gold sequined gown, bold makeup, layered gold
+jewelry — leans in, delivering a sharp-tongued line with visible relish.
+BEAT 2 (5-10s): CAMERA: cut to Manny, grinning, shaking his head slightly
+amused, clearly not put off by her edge. MANNY — tall, solid steady build,
+deep espresso-brown skin, greying beard, pale-blue linen shirt — leans
+back, comfortable.
+BEAT 3 (10-15s): CAMERA: racks focus past the two-shot to the background,
+where THE WAITER — young Lagos event-staff, white shirt, black waistcoat,
+carrying a full drinks tray — weaves quickly through the crowd toward
+their table, slightly distracted, eyes on the tray rather than the path
+ahead.
+Mood: warm conversation continuing, a small note of coming disruption
+building quietly in the background. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "The bump"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, a quick,
+slightly jarring handheld camera move timed to the spill, shallow depth of
+field. EXTERIOR — same rooftop event space, Lagos, quieter corner,
+continuous scene.
+CAMERA (overall): a single sharp handheld jolt timed to the moment of
+contact, breaking the previously calm, warm rhythm of the scene.
+BEAT 1 (0-5s): CAMERA: medium shot, both Precious and Manny still mid-
+conversation, unaware. THE WAITER — young Lagos event-staff, white shirt,
+black waistcoat, drinks tray held aloft — passes too close behind Manny's
+chair, momentarily distracted.
+BEAT 2 (5-10s): CAMERA: a quick, sharp handheld jolt as the tray's edge
+catches Manny's drink glass, knocking it off balance, the glass tipping
+and spilling across the edge of the table with a sudden clatter.
+BEAT 3 (10-15s): CAMERA: settles to a medium shot on the waiter, flustered,
+already reaching for a napkin, voice tumbling out quickly, young Lagos-
+Nigerian accent: WAITER (flustered): "I'm so sorry, sir, let me—"
+Mood: a sudden, small disruption cutting through the previous warmth.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Precious explodes"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow,
+handheld camera whipping sharply toward Precious on her outburst, shallow
+depth of field, nearby tables visibly reacting. EXTERIOR — same rooftop
+event space, Lagos, quieter corner, continuous scene.
+CAMERA (overall): a hard whip-pan to Precious exactly on her raised voice,
+then holding there — the camera itself registering the volume, the way it
+did for Bella's scream in Episode 1.
+BEAT 1 (0-5s): CAMERA: whip-pan to a tight close-up on Precious's face,
+already sharpening. PRECIOUS BALOGUN — tall, statuesque build, deep-brown
+skin, sharp arched eyebrows narrowing, elaborate lace-front wig, gold
+sequined gown, bold makeup — rounds on the waiter immediately, voice sharp
+and sudden, immediate.
+BEAT 2 (5-10s): CAMERA: holds the tight close-up, unmoving. PRECIOUS
+(sharp, loud, cutting): "Can you people not watch where you're going? This
+is exactly the kind of carelessness that ruins an evening." Her voice
+carries clearly over the ambient music, loud enough that nearby guests'
+heads visibly turn.
+BEAT 3 (10-15s): CAMERA: pulls back to a medium shot capturing the wider
+reaction — THE WAITER apologizing again, visibly flustered and embarrassed,
+hurrying off with the tray, several nearby guests at other tables glancing
+over, a ripple of awkward attention.
+Mood: sudden, jarring, socially excruciating — the exact "chronically out
+of place" tell the whole season has built toward. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Manny watches"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow now
+feeling slightly cooler and more still, intimate handheld camera holding
+very steady, shallow depth of field. EXTERIOR — same rooftop event space,
+Lagos, quieter corner, continuous scene.
+CAMERA (overall): the camera goes notably still here after the previous
+clip's sharp whip-pan — the stillness itself signals Manny's quiet,
+unhurried attention.
+BEAT 1 (0-5s): CAMERA: medium close-up on Manny, static. MANNY — tall,
+solid steady build, deep espresso-brown skin, low-cut natural hair with
+grey at the temples, full greying beard, warm steady brown eyes, pale-
+blue linen shirt — watches Precious, his expression not shocked exactly,
+more quietly recognizing something, his head tilting slightly — his
+signature tell before he says something honest.
+BEAT 2 (5-10s): CAMERA: holds the same static close-up. A beat of real
+silence between them, the earlier warmth visibly cooling by a few
+degrees, the ambient party noise continuing distantly around this frozen
+moment.
+BEAT 3 (10-15s): CAMERA: still holding, unmoving. MANNY (quietly, steady,
+warm baritone, no cruelty in it): "That was a lot, for a spilled drink."
+Mood: quiet, observant, the first real crack in the evening's warmth.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Immediately defensive"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, intimate
+handheld camera holding close on Precious, shallow depth of field.
+EXTERIOR — same rooftop event space, Lagos, quieter corner, continuous
+scene.
+CAMERA (overall): tight, static close-up on Precious throughout, letting
+her defensiveness read in full without any cutting away.
+BEAT 1 (0-5s): CAMERA: close-up, static. PRECIOUS BALOGUN — tall,
+statuesque build, deep-brown skin, sharp arched eyebrows, elaborate lace-
+front wig, gold sequined gown, bold makeup, layered gold jewelry — her
+face shifts instantly to defensive, chin lifting, shoulders squaring.
+BEAT 2 (5-10s): CAMERA: holds the close-up. PRECIOUS (immediately
+defensive, sharp): "I'm just someone who says what I think." A short,
+clipped exhale follows.
+BEAT 3 (10-15s): CAMERA: still holding. PRECIOUS (continuing, firm):
+"Most people appreciate that eventually." Her eyes challenge him directly,
+daring him to disagree.
+Mood: reflexive defensiveness, armor going up fast. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Do they, or do they just stop telling you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, camera
+holding an unbroken two-shot, very still, letting the line land without
+any cutting, shallow depth of field. EXTERIOR — same rooftop event space,
+Lagos, quieter corner, continuous scene.
+CAMERA (overall): one static, unbroken medium two-shot for the entire
+clip — deliberately withholding a cut, the same technique EP01 used for
+its most pivotal single lines.
+BEAT 1 (0-5s): CAMERA: static medium two-shot. MANNY — tall, solid steady
+build, deep espresso-brown skin, low-cut natural hair with grey at the
+temples, full greying beard, warm steady brown eyes, pale-blue linen
+shirt — holds Precious's gaze steadily, unhurried, his head still tilted
+slightly from the beat before.
+BEAT 2 (5-10s): CAMERA: same static two-shot, unmoving. MANNY (calm,
+warm, no edge of cruelty in it): "Do they? Or do they just stop telling
+you—"
+BEAT 3 (10-15s): CAMERA: still the same static two-shot, holding through
+to the end. MANNY: "—when they don't?" PRECIOUS BALOGUN — tall,
+statuesque build, deep-brown skin, elaborate lace-front wig, gold sequined
+gown — opens her mouth to fire back, and for the first time all season, no
+answer comes; her face goes still, genuinely caught.
+Mood: the emotional pivot point of the whole episode — quiet, exact, no
+cruelty, landing harder for it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "The pause, badly recovered"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm string-light glow, intimate
+handheld camera drifting slightly, shallow depth of field. EXTERIOR — same
+rooftop event space, Lagos, quieter corner, continuous scene.
+CAMERA (overall): a slow handheld drift across the silence, then a
+slightly unsteady move as Precious breaks the moment badly — the camera's
+instability mirroring her own recovery.
+BEAT 1 (0-5s): CAMERA: medium two-shot, static, holding the silence. A
+long beat passes between PRECIOUS BALOGUN and MANNY, the distant party
+noise the only sound, neither of them speaking.
+BEAT 2 (5-10s): CAMERA: slight handheld drift in on Precious. PRECIOUS —
+tall, statuesque build, deep-brown skin, elaborate lace-front wig, gold
+sequined gown, bold makeup — looks away first, reaching for her drink,
+her hand not quite steady as she lifts the glass.
+BEAT 3 (10-15s): CAMERA: settles on a medium two-shot. Precious forces a
+short, brittle laugh, changing the subject too quickly, reaching for her
+phone as a shield, scrolling with sudden, unnecessary focus; MANNY — tall,
+solid steady build, deep espresso-brown skin, greying beard, pale-blue
+linen shirt — watches her a moment longer, still warm but visibly quieter
+now, letting the moment pass without pushing further.
+Mood: an unresolved, awkward recovery — the warmth of earlier still there,
+but bruised. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE WALK HOME" (Clips 21-26 | 5:00-6:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Alone in the car"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, cool, low-key night-driving
+lighting, dashboard instrument glow, city lights streaking past the
+windows, slow handheld camera drift inside the cabin, shallow depth of
+field. INTERIOR — Precious's car, night, driving through Lagos.
+CAMERA (overall): tight, enclosed medium shots throughout, the framing
+deliberately narrow and private — a strong visual contrast to the wide,
+warm rooftop scenes just before.
+BEAT 1 (0-5s): CAMERA: medium shot from the passenger side, dashboard
+glow lighting her face from below. PRECIOUS BALOGUN — tall, statuesque
+hourglass build, deep-brown skin, sharp arched eyebrows, elaborate lace-
+front wig with big bouncy curls, gold sequined gown, layered gold
+jewelry — drives alone, city lights sliding past the windows, replaying
+the conversation in her head, expression tight.
+BEAT 2 (5-10s): CAMERA: holds the same medium shot, slight drift. Her jaw
+sets, brow furrowing, muttering under her breath, agitated.
+BEAT 3 (10-15s): CAMERA: tightens to a close-up. PRECIOUS (muttering,
+sharp): "'Do they, or do they just stop telling you.' Who does he think
+he is."
+Mood: private irritation, replaying an unwelcome truth. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Red light"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, cool night-driving lighting, red
+brake-light glow washing the cabin, other cars idling around, static
+camera holding steady, shallow depth of field. INTERIOR — Precious's car,
+stopped at a red light, night.
+CAMERA (overall): static medium shot for the whole clip, camera motionless
+— the stillness letting the moment of self-confrontation begin to build
+uninterrupted.
+BEAT 1 (0-5s): CAMERA: static medium shot. The car slows to a stop at a
+red light, brake lights glowing red in the dark, other vehicles idling
+alongside, their headlights briefly sweeping across the interior.
+BEAT 2 (5-10s): CAMERA: same static shot, unmoving. PRECIOUS BALOGUN —
+tall, statuesque build, deep-brown skin, elaborate lace-front wig, gold
+sequined gown, layered gold jewelry — drums her manicured fingers on the
+steering wheel, waiting, visibly agitated, eyes flicking around the
+dashboard.
+BEAT 3 (10-15s): CAMERA: still static, holding. Her eyes drift upward,
+catching her own reflection in the rearview mirror, and for the first time
+in the clip her hands go still on the wheel.
+Mood: quiet, coiled tension, a private moment about to tip into
+self-recognition. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Doesn't look away"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, cool night-driving lighting, red
+brake-light glow, an extreme close-up on the rearview mirror's reflection,
+camera holding completely still, shallow depth of field. INTERIOR —
+Precious's car, still stopped at the red light, night.
+CAMERA (overall): one unbroken extreme close-up on her eyes in the mirror
+reflection for the entire clip, deliberately withholding any cut — the
+same "no relief" technique EP01 used for its most private emotional
+beats.
+BEAT 1 (0-5s): CAMERA: extreme close-up on the rearview mirror, Precious's
+eyes reflected in it. PRECIOUS BALOGUN — deep-brown skin, sharp arched
+eyebrows, elaborate lace-front wig visible at the frame's edge — stares at
+her own reflection, and for once doesn't immediately look away the way
+she usually would.
+BEAT 2 (5-10s): CAMERA: still the same extreme close-up, unmoving. A long,
+held beat as she studies her own face in the glass, something unreadable
+moving behind her eyes.
+BEAT 3 (10-15s): CAMERA: holding, unbroken. A flicker crosses her
+expression — the first real crack of genuine self-recognition the whole
+season has shown her having, brief and unguarded.
+Mood: rare, quiet vulnerability — a half-second of real self-awareness.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "That's not a flaw, that's honesty"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, cool night-driving lighting, the
+light shifting from red to green, camera holding steady then easing
+forward with the car's motion, shallow depth of field. INTERIOR —
+Precious's car, the light changing, night.
+CAMERA (overall): static through the defensive dialogue, then a small
+forward ease as the car moves off — the camera's own motion mirroring her
+retreat back into denial.
+BEAT 1 (0-5s): CAMERA: medium close-up, static. PRECIOUS BALOGUN — tall,
+statuesque build, deep-brown skin, elaborate lace-front wig, gold sequined
+gown, layered gold jewelry — straightens up, breaking her own gaze in the
+mirror, visibly rebuilding her composure.
+BEAT 2 (5-10s): CAMERA: holds, unmoving. PRECIOUS (quieter, firmer): "I
+say what I think because it's true."
+BEAT 3 (10-15s): CAMERA: the light outside turns green, camera easing
+gently forward as the car pulls away. PRECIOUS: "That's not a flaw. That's
+honesty." Her hands tighten slightly on the wheel as she drives on.
+Mood: defensive retreat, armor going back up. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Debo used to say something like that too"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, cool night-driving lighting,
+dashboard glow catching her face softly, passing streetlights sliding
+across the cabin, camera holding very still, shallow depth of field.
+INTERIOR — Precious's car, driving, night.
+CAMERA (overall): static close-up for the entire clip, no movement at
+all — after the previous clips' small motions, the stillness here signals
+this is the clip's real emotional center.
+BEAT 1 (0-5s): CAMERA: close-up, static. PRECIOUS BALOGUN — deep-brown
+skin, sharp arched eyebrows, elaborate lace-front wig — drives in silence,
+her face unguarded for a moment in the passing dashboard glow, a rare
+softness visible.
+BEAT 2 (5-10s): CAMERA: holds, unmoving. PRECIOUS (quieter still, almost
+to herself, no performance in it): "Debo used to say something like that
+too."
+BEAT 3 (10-15s): CAMERA: still static, holding on her face as the
+admission settles, her eyes flickering with something unresolved and
+uncomfortable before she catches herself.
+Mood: the episode's quietest, most honest beat — immediately at risk of
+being buried again. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "Fade to black"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, cool night-driving lighting
+fading gradually toward black, camera pulling back from inside the car to
+an exterior wide shot, shallow depth of field narrowing into darkness.
+INTERIOR/EXTERIOR — Precious's car, driving through Lagos at night, no
+music, silence.
+CAMERA (overall): starts on a close interior shot and pulls back steadily
+to an exterior wide shot of the car's taillights receding — the opposite
+move from Clip 23's tight, unbroken close-up, marking this as the
+episode's true closing beat.
+BEAT 1 (0-5s): CAMERA: close-up, interior. PRECIOUS BALOGUN — deep-brown
+skin, sharp arched eyebrows, elaborate lace-front wig — shakes her head
+sharply, as if physically dismissing the thought, jaw setting, eyes fixed
+forward on the road, driving on in silence.
+BEAT 2 (5-10s): CAMERA: cuts to an exterior wide shot from behind the car,
+taillights glowing red, receding down a quiet, sparsely lit Lagos street,
+no other dialogue.
+BEAT 3 (10-15s): CAMERA: holds the wide exterior shot as the whole frame
+slowly fades to black, no music, only the faint sound of the engine and
+distant traffic fading with it. On-screen text overlay fades in against
+the black at the very end: "Clarissa got her proposal. Precious got a
+mirror. Which episode hit you harder? COMMENT."
+Mood: quiet, unresolved, deliberately unmusical — no neat button on the
+emotional question just raised. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 14 GROK CLIP PACK — 26 CLIPS, 6:30 TOTAL RUNTIME
+================================================================================
+Next: once test-generated and confirmed to hold character consistency for
+Clarissa, Dozie, Precious, Fiona, and Manny across this pack, this same
+depth of treatment continues for the remaining episodes. Manny's physical/
+voice description above is now canonical for every later episode in which
+he recurs.
+================================================================================

@@ -1,0 +1,1195 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 08 "WHAT I ORDERED VS. WHAT ARRIVED"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 8, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP08_What_I_Ordered_Vs_What_Arrived.txt) is untouched and remains the
+  source of truth for story/dialogue/character. Nothing about the story,
+  scene order, or dialogue meaning has been changed here — only camera,
+  visual, and audio detail has been added on top of it.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room twenty clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 32. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 32 clips x 15 seconds = 8 minutes 0 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- Structural note: this episode uses a cold-open device. Clip 1 shows
+  Kingsley's face already mid-reaction, WITHOUT revealing what/who he is
+  reacting to. Clips 2-5 then jump backward in time to that same morning
+  (the mirror scene). Clips 6-10 return to the restaurant and replay/expand
+  the same moment teased in Clip 1, now with full context, before continuing
+  the scene forward. This is deliberate dramatic-irony structure from the
+  source screenplay — do not "fix" the apparent repetition; generate it as
+  written.
+- Fiona Bello and Precious Balogun appear on screen for the first time in
+  this pack (Episode 8's closing waterside scene). Their descriptions below
+  are the CANONICAL anchor for both characters going forward — pull from
+  here when building Episode 7 (Fiona) and Episode 9 (Precious), the same
+  way this file pulled Bella's, Adrian's, and Funke's canonical look from
+  EP01_GROK_CLIP_PROMPTS.txt's Master Character Sheet.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+CLARISSA ETIM, 30 — a Nigerian woman of medium height, roughly 5'4", a soft,
+rounded build, warm deep-brown skin, a full round face with wide, expressive
+dark-brown eyes and a wide, easy smile that only reaches its full, unguarded
+wattage in front of a mirror or around people she deeply trusts — everywhere
+else it is a half-size smaller, held slightly in reserve. Her hair is a neat
+short natural cut, sometimes a sleek short bob-style wig for occasions,
+often finished with a small, precise side-part. She dresses with visible,
+careful effort — fitted, brightly colored outfits, lace, ankara, jewelry
+always deliberately matched — like someone who has learned to compensate for
+a lifelong fear of being overlooked with meticulous, put-together polish; her
+makeup is applied with real, practiced skill (she does her own). Signature
+physical tell: a self-conscious habit of angling her body slightly away from
+mirrors and cameras before catching herself and visibly squaring back up
+into performed confidence — and, specifically in front of a mirror, a habit
+of pointing at her own reflection like it's a separate audience she is
+addressing. VOICE: warm, husky-bright Lagos-Nigerian alto, quick and
+performative when she is "on" — doing a bit for the mirror, overselling a
+joke — the pitch climbing into a theatrical singsong for her own invented
+nicknames ("Foundation Queen," "Miss Correct Package"), delivered like
+she's announcing a celebrity walking a red carpet. Underneath the
+performance, her real, unguarded voice is softer, lower, and far quicker to
+thicken with tears than she would ever want witnessed.
+
+KINGSLEY OKAFOR, mid-30s — a Nigerian man, tall, slim-athletic build, rich
+deep-brown skin, a sharp jawline, a closely trimmed goatee, a low, neat
+taper-fade haircut. He has an easy, camera-ready smile that never quite
+reaches his eyes. Dressed in expensive, brand-obvious smart-casual — a
+fitted designer polo or shirt worn half-tucked into tailored trousers,
+box-fresh designer sneakers, a large, flashy wristwatch, sunglasses pushed
+up on top of his head even indoors — the look of a man performing wealth
+and ease as a full-time job. Signature physical tell: his practiced,
+camera-ready smile has a visible on/off switch — it flickers and drops
+instantly the moment he believes no one who matters is watching, or the
+instant something threatens his own self-image. VOICE: smooth, performative
+Lagos-Nigerian accent, pitched to sound relaxed and charming, but with a
+reflexive, overbright brittleness the moment he's caught off guard (a
+too-fast, too-loud "Yes! Wow."); his warmth sounds rehearsed rather than
+felt. The moment he is talking about someone behind their back, his voice
+drops into a careless, mocking register with none of the charm left,
+delivered like he genuinely believes he is being funny.
+
+WALE, early 30s — a Nigerian man, stocky, average build, deep-brown skin,
+close-cropped hair, an easygoing, rounded face, dressed in the day's
+matching wedding aso-ebi — a bright orange-and-blue geometric-patterned
+shirt with a matching soft cap. Signature physical tell: fumbling, overeager
+hands — the exact clumsy urgency of someone realizing, in real time, that he
+has just caused a disaster, hands flailing for his own phone a half-second
+too late to stop it. VOICE: easy, jovial Lagos-Nigerian accent at full
+wedding-party volume, collapsing instantly into a stammering, horrified
+register the moment the voice note plays — his words tripping over each
+other in the apology that follows.
+
+YOUNG CLARISSA, around 9 — the same wide, dark-brown eyes and full round
+face as her adult self, in miniature. Hair in neat plaited cornrows finished
+with small colored barrettes, wearing a simple, modest party dress for a
+family birthday gathering. Signature physical tell (planted here, paying off
+as Clarissa's adult tic): after hearing something that hurts her, she
+doesn't react outwardly in the moment — she simply, quietly, stops smiling
+for photographs from that day forward. VOICE: a child's light, unguarded
+Lagos-Nigerian-accented voice, mostly heard laughing or greeting relatives
+in this episode rather than speaking lines — the hurt in this sequence is
+carried by her face and stillness, not by dialogue.
+
+FIONA BELLO, 36 — [CANONICAL — first full appearance] a Nigerian woman,
+tall, statuesque build, deep dark-brown skin, striking high cheekbones, a
+long elegant neck, and sleek hair worn straightened or silk-pressed, styled
+in a high bun. She wears minimal but visibly expensive jewelry — a single
+fine gold chain, small gold studs — and dresses with expensive restraint:
+muted jewel-toned, well-tailored pieces, the look of a successful woman who
+has learned to armor herself in elegance even off-duty. Signature physical
+tell: an unconscious habit of touching her own throat lightly whenever she
+is unsettled. VOICE: low, cultured, carefully controlled alto, a
+Lagos-Nigerian accent softened by private education, every sentence
+measured and complete — she rarely raises her voice, and when dread creeps
+in, her voice does not rise, it goes quieter and flatter, which reads as far
+more unsettling than a shout would.
+
+PRECIOUS BALOGUN, 39 — [CANONICAL — first full appearance] a Nigerian
+woman, the oldest of the four, a curvier, solid build, deep-brown skin, a
+strong, expressive face often caught mid-reaction a half-beat too late or
+too loud, hair styled in a bold, statement look (long braids or a large,
+voluminous wig) that reads as slightly too much for whatever room she is
+actually in. She dresses expensively but with a chronic tell of being
+subtly wrong for the occasion — a touch more done-up than a quiet gathering
+calls for. Signature physical tell: she leans in a half-second before it is
+her turn to speak, visibly unable to hold back the sharp thing she is about
+to say, and she laughs a half-beat out of sync with the rest of the room's
+own timing. VOICE: loud, confident, unwavering Lagos-Nigerian alto that
+never rises to justify itself because she never doubts she is right — she
+delivers devastating verdicts on other people in the same warm, casual tone
+she'd use to ask for a glass of water; total, unblinking conviction is the
+whole engine of her voice, comic in small doses, corrosive in larger ones.
+
+--------------------------------------------------------------------------------
+RECURRING SETTING — CLARISSA'S BEDROOM & MIRROR
+--------------------------------------------------------------------------------
+A comfortable, tastefully decorated bedroom in Clarissa's own nice
+apartment — a neatly made bed with a quality patterned throw, an elegant
+wooden dressing table beneath a large round mirror ringed with a string of
+warm vanity bulbs (a proper vanity setup, not improvised), a curated
+scatter of makeup, a lipstick tube, and a hairbrush on the table's polished
+surface, soft warm morning light filtering through a fine patterned
+curtain. Visual grade: warm, domestic, intimate — a loved, lived-in,
+genuinely nice space; a quieter, cozier register than the Cole family's
+marble-and-gold world, but comfortably well-off in its own right, never
+downscale.
+
+--------------------------------------------------------------------------------
+RECURRING SETTING — THE LAGOS RESTAURANT
+--------------------------------------------------------------------------------
+A mid-range, softly upscale casual restaurant — warm wood-toned tables,
+hanging pendant lights, large windows letting in bright midday Lagos
+daylight, other diners and waitstaff moving in soft-focus in the background.
+Visual grade: bright, warm, naturalistic daylight, shallow depth of field
+keeping the background diners a soft blur so the two-hander at the table
+stays the eye's only sharp anchor.
+
+--------------------------------------------------------------------------------
+RECURRING SETTING — THE WEDDING OWAMBE (RECEPTION HALL)
+--------------------------------------------------------------------------------
+A large, decorated event marquee for a Lagos wedding reception — round
+tables draped in white-and-gold cloth, a live band on a small stage (talking
+drum, guitar, keyboard, a soloist in a matching agbada), a packed dance
+floor, balloon and floral arches, strings of bright bulb lighting overhead,
+aso-ebi (matching coordinated guest attire) in bold colors filling the room
+table after table. Visual grade: warm, saturated, celebratory lighting —
+bright bulb strings and stage lighting mixing into a golden, slightly
+overexposed glow — the specific loud, joyful chaos of a Nigerian wedding
+reception in full swing, right up until the room's energy is disrupted.
+
+--------------------------------------------------------------------------------
+RECURRING SETTING — THE WEDDING VENUE BATHROOM
+--------------------------------------------------------------------------------
+A quieter side room off the main reception hall — pale tiled walls, a long
+counter with several sinks set beneath a long mirror, a stack of folded
+paper towels by the basin, a single stall door visible in frame. The band
+and crowd noise from the reception bleed through the walls, muffled and
+distant. Visual grade: harsher, flatter, cooler light than the warm glow of
+the reception itself — fluorescent-adjacent, unflattering, a deliberate
+tonal drop from the golden wedding light just outside the door.
+
+--------------------------------------------------------------------------------
+RECURRING SETTING — CLARISSA'S CHILDHOOD HOME (FLASHBACK)
+--------------------------------------------------------------------------------
+A comfortable, well-kept family home interior decorated for a child's
+birthday party — a professionally printed banner, a beautifully iced cake
+on a fine tablecloth, matching rented event chairs, family and neighbors
+gathered warmly in a spacious sitting room. Visual grade: a distinctly
+warmer, slightly desaturated, faintly grainy nostalgic color treatment
+with a soft vignette at the edges of frame — marking this sequence
+unmistakably as a memory, visually distinct from every present-day scene
+in the episode; the family's comfortable means are never in question, only
+the cruelty of one careless remark.
+
+--------------------------------------------------------------------------------
+RECURRING SETTING — THE WATERSIDE (LAGOS OUTSKIRTS)
+--------------------------------------------------------------------------------
+A quiet waterside recreation area on the outskirts of Lagos, late night — a
+wooden bench facing dark, still water, the distant lights of boats and a
+far-off bridge reflected faintly on the surface, a single working lamppost
+casting a small, warm pool of light, tall grass and scattered rocks at the
+water's edge. Visual grade: cool, dim, near-black outside the lamp's small
+pool of warm light — an intimate island of visibility inside a large dark
+landscape, matching the continuity of Episodes 6 and 7's night setting.
+
+--------------------------------------------------------------------------------
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it)
+--------------------------------------------------------------------------------
+Bedroom: near-total quiet but for Clarissa's own voice and the small clinks
+of makeup containers. Restaurant: soft ambient clatter of cutlery, low
+background chatter, distant kitchen noise. Wedding hall: loud live band
+music, a packed crowd's chatter and laughter, occasional cheering, glasses
+clinking — until the disruption, when the band drops to a quiet interlude
+and the crowd noise falls away almost entirely. Wedding bathroom: muffled
+band and crowd noise bleeding faintly through the wall, otherwise an
+echoing, tiled near-silence. Childhood home: warm, layered chatter of a
+packed party, distant highlife music on a radio, occasional child laughter.
+Waterside: distant Lagos traffic hum, water lapping softly, crickets, an
+occasional distant boat horn — silence is a deliberate tool here, not an
+absence.
+
+================================================================================
+SCENE 1 — COLD OPEN: "THE REACTION" (Clip 1 | 0:00-0:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — A face reacting to something we can't see yet
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm bright daylight restaurant
+lighting, shallow depth of field, camera deliberately withholding the
+reverse angle — the audience must not see what or who Kingsley is looking
+at in this clip.
+CAMERA (overall): a single held extreme close-up on Kingsley's face for the
+full fifteen seconds, no cutaway, no reverse shot — the entire clip is
+designed to tease a reaction without yet revealing its cause.
+BEAT 1 (0-5s): CAMERA: extreme close-up, static, centered on Kingsley's
+face. INTERIOR — a mid-range, softly upscale casual Lagos restaurant, warm
+wood tables, hanging pendant lights, bright midday daylight through large
+windows, soft-focus diners in the background. KINGSLEY OKAFOR, a Nigerian
+man in his mid-30s — tall, slim-athletic build, rich deep-brown skin, sharp
+jawline, closely trimmed goatee, low neat taper-fade haircut, easy
+camera-ready smile that never quite reaches his eyes, wearing a fitted
+designer polo half-tucked into tailored trousers, box-fresh designer
+sneakers, a large flashy wristwatch, sunglasses pushed up on his head — has
+just stopped mid-motion, mouth slightly open, eyes fixed on something
+off-camera, his face performing a full, complicated, silent sentence of
+shock and dismay he is visibly trying to suppress.
+BEAT 2 (5-10s): CAMERA: same extreme close-up, unmoving. His jaw tightens
+almost imperceptibly, his easy public smile flickering once — visibly
+trying and failing to reassert itself — before dropping again entirely, his
+eyes still locked on the same unseen point off-camera.
+BEAT 3 (10-15s): CAMERA: still the same static extreme close-up, holding
+through to a hard cut. He exhales slowly through his nose, forces the
+camera-ready smile back into place, a visible act of will, right as the
+image cuts to black.
+Mood: dramatic-irony tease — a reaction handed to the audience with its
+cause deliberately withheld, designed to be answered later in the episode.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE MIRROR" (Clips 2-5 | 0:15-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Big day."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm domestic morning lighting,
+soft handheld camera drift, shallow depth of field.
+CAMERA (overall): medium shot on Clarissa at her mirror for the whole clip,
+camera holding steady to let the comic performance read clearly.
+BEAT 1 (0-5s): CAMERA: medium shot, static, framing both Clarissa and her
+own reflection in the same frame. INTERIOR — a comfortable, tastefully decorated
+one-bedroom flat, a small wooden dressing table beneath a large round
+mirror ringed with warm vanity bulbs, scattered makeup on the table's
+surface, soft warm morning light through a thin patterned curtain. CLARISSA
+ETIM, a 30-year-old Nigerian woman — medium height, soft rounded build,
+warm deep-brown skin, full round face, wide expressive dark-brown eyes,
+neat short natural hair — wearing a satin slip, stands at the mirror
+blotting lipstick, addressing her own reflection like a separate person.
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. She speaks to the
+mirror, warm husky-bright Lagos-Nigerian alto, playful and performative:
+CLARISSA: "Okay, Foundation Queen." A beat, still blotting. "Big day."
+BEAT 3 (10-15s): CAMERA: slow push-in beginning toward her reflection. She
+steps back from the mirror to inspect her own reflection fully, tilting her
+head, a self-conscious half-turn away before catching herself and squaring
+back up into performed confidence.
+Mood: warm, silly, affectionate comic setup — establishing the tic played
+purely for joy before anything curdles. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Miss Correct Package"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm domestic morning lighting,
+soft handheld camera drift, shallow depth of field.
+CAMERA (overall): medium close-up throughout, camera holding steady on the
+comic beat, framing Clarissa and her mirror reflection together.
+BEAT 1 (0-5s): CAMERA: medium close-up, static. INTERIOR — same comfortable, tastefully decorated bedroom, dressing table beneath a round vanity-bulb mirror, soft
+warm morning light. CLARISSA ETIM, a 30-year-old Nigerian woman — medium
+height, soft rounded build, warm deep-brown skin, full round face, wide
+expressive dark-brown eyes, neat short natural hair, wearing a satin slip —
+gasps theatrically at her own reflection, one hand flying to her own chest.
+BEAT 2 (5-10s): CAMERA: same medium close-up, unmoving. She speaks to the
+mirror, voice climbing into a theatrical singsong, warm husky-bright
+Lagos-Nigerian alto: CLARISSA: "Ah-ah, who is this fine woman?" A beat, then
+bigger, announcing it like a celebrity: "Miss Correct Package herself!"
+BEAT 3 (10-15s): CAMERA: slight push-in, holding on her face and the
+mirror's reflection together. She points at the mirror as though it just
+paid her a compliment, then catches her own reflection's eye and bursts out
+laughing at herself — a real, unguarded laugh, head tipping back slightly.
+Mood: broad, warm comedy — the signature nickname tic fully on display for
+the first time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "We are one body."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm domestic morning lighting,
+soft handheld camera drift, shallow depth of field.
+CAMERA (overall): medium shot held steady throughout, letting the comic
+monologue play out without cutting away.
+BEAT 1 (0-5s): CAMERA: medium shot, static. INTERIOR — same comfortable, tastefully decorated bedroom, dressing table beneath a round vanity-bulb mirror, soft
+warm morning light. CLARISSA ETIM, a 30-year-old Nigerian woman — medium
+height, soft rounded build, warm deep-brown skin, full round face, wide
+expressive dark-brown eyes, neat short natural hair, wearing a satin slip —
+still laughing at herself in the mirror, waves a scolding finger at her own
+reflection.
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. She addresses the mirror
+directly, warm but mock-serious, warm husky-bright Lagos-Nigerian alto:
+CLARISSA: "You are unserious. Completely unserious." A beat, still pointing
+at the glass: "Kingsley better come and meet Miss Correct Package today and
+not disgrace me—"
+BEAT 3 (10-15s): CAMERA: slight push-in on her face and the mirror
+together. She finishes the thought, voice rising playfully, still pointing:
+CLARISSA: "—or I will personally deal with you — yes YOU, in the mirror,
+you will feel it too, we are one body." She laughs again at her own joke.
+Mood: peak comic energy — the nickname game and the self-address at their
+warmest, most affectionate register. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Out the door
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm domestic morning lighting,
+handheld camera following her movement across the room, shallow depth of
+field.
+CAMERA (overall): camera starts static on the mirror, then follows Clarissa
+in a handheld tracking move as she crosses the room and exits — the first
+camera movement of the scene, marking her literal exit from the private
+moment into the day ahead.
+BEAT 1 (0-5s): CAMERA: medium shot, static, on Clarissa at the mirror.
+INTERIOR — same comfortable, tastefully decorated bedroom, dressing table beneath a round
+vanity-bulb mirror, soft warm morning light. CLARISSA ETIM, a 30-year-old
+Nigerian woman — medium height, soft rounded build, warm deep-brown skin,
+full round face, wide expressive dark-brown eyes, neat short natural hair —
+now dressed for her date in a fitted coral wrap dress with delicate gold
+jewelry, blows a kiss at her own reflection in the mirror.
+BEAT 2 (5-10s): CAMERA: begins a handheld tracking move as she turns from
+the mirror and crosses the room. She grabs a small clutch bag off the bed,
+her face lit with unguarded hope and excitement, humming under her breath.
+BEAT 3 (10-15s): CAMERA: tracking continues to the door, following her out.
+She bounces out the door, full of a hope the audience already knows, from
+the cold open, is about to be detonated — the camera holds a beat on the
+closing door after she exits.
+Mood: bright, hopeful, unknowingly doomed — the dramatic irony of the cold
+open hanging over an otherwise joyful exit. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "WOW" (Clips 6-10 | 1:15-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — He stops dead
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight restaurant
+lighting, handheld camera drift, shallow depth of field. This clip resumes
+and expands the cold open teased in Clip 1 — the same reaction, now with
+full context revealed.
+CAMERA (overall): opens wide to establish the restaurant and reveal
+Clarissa for the first time, then holds on Kingsley's reaction — the wide
+shot is what Clip 1 deliberately withheld.
+BEAT 1 (0-5s): CAMERA: wide shot of the restaurant entrance and dining
+floor. INTERIOR — a mid-range, softly upscale casual Lagos restaurant, warm
+wood tables, hanging pendant lights, bright midday daylight through large
+windows. KINGSLEY OKAFOR, a Nigerian man in his mid-30s — tall,
+slim-athletic build, rich deep-brown skin, sharp jawline, closely trimmed
+goatee, low neat taper-fade haircut, wearing a fitted designer polo
+half-tucked into tailored trousers, box-fresh designer sneakers, a large
+flashy wristwatch, sunglasses pushed up on his head — enters, scanning the
+room.
+BEAT 2 (5-10s): CAMERA: cut to a medium shot revealing CLARISSA ETIM, a
+30-year-old Nigerian woman — medium height, soft rounded build, warm
+deep-brown skin, full round face, wide expressive dark-brown eyes, neat
+short natural hair, wearing a fitted coral wrap dress with delicate gold
+jewelry — seated at a table, waving at him, beaming, completely unaware of
+anything wrong.
+BEAT 3 (10-15s): CAMERA: cut back to a tight close-up on Kingsley — the same
+framing as Clip 1 — as he stops dead, a full beat too long, his face
+performing the same silent sentence of shock and dismay from the cold open,
+now with its cause fully visible to the audience for the first time.
+Mood: dramatic irony resolved — the audience finally sees what he sees, and
+what he sees is a woman who has done nothing wrong. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Yes! Wow."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight restaurant
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): medium shot throughout, camera holding steady to let the
+mismatch between his recovery and his real reaction read clearly on his
+face.
+BEAT 1 (0-5s): CAMERA: medium close-up on Kingsley. INTERIOR — same
+mid-range Lagos restaurant, warm wood tables, bright midday daylight.
+KINGSLEY OKAFOR, a Nigerian man in his mid-30s — tall, slim-athletic build,
+rich deep-brown skin, sharp jawline, closely trimmed goatee, low neat
+taper-fade haircut, fitted designer polo, box-fresh designer sneakers,
+large flashy wristwatch — checks his phone quickly, as if hoping a profile
+picture will have changed, then looks up at her again.
+BEAT 2 (5-10s): CAMERA: cut to medium shot on Clarissa, camera static.
+CLARISSA ETIM, a 30-year-old Nigerian woman — medium height, soft rounded
+build, warm deep-brown skin, full round face, wide expressive dark-brown
+eyes, neat short natural hair, fitted coral wrap dress, delicate gold
+jewelry — calls out, hopeful, clear warm Lagos-Nigerian alto: CLARISSA:
+"Kingsley?"
+BEAT 3 (10-15s): CAMERA: cut back to medium shot on Kingsley, walking
+toward the table now, his public smile snapping fully back into place.
+KINGSLEY (recovering, voice pitched too bright, smooth Lagos-Nigerian
+accent): "Yes! Wow."
+Mood: a charming mask reasserting itself in real time — the overbright
+recovery is the joke and the warning at once. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "You... look different."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight restaurant
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): a true reverse-angle two-shot pattern, cutting between
+matching close-ups on each face so the audience watches both reactions
+build against each other.
+BEAT 1 (0-5s): CAMERA: medium close-up on Clarissa, camera static. INTERIOR
+— same mid-range Lagos restaurant, warm wood tables, bright midday
+daylight, the two now seated across from each other. CLARISSA ETIM, a
+30-year-old Nigerian woman — medium height, soft rounded build, warm
+deep-brown skin, full round face, wide expressive dark-brown eyes, neat
+short natural hair, fitted coral wrap dress, delicate gold jewelry — asks,
+shy and delighted, warm Lagos-Nigerian alto: CLARISSA: "What?"
+BEAT 2 (5-10s): CAMERA: cut to a matching medium close-up on Kingsley, same
+eye-line, same framing. KINGSLEY OKAFOR, a Nigerian man in his mid-30s —
+tall, slim-athletic build, rich deep-brown skin, sharp jawline, closely
+trimmed goatee, low neat taper-fade haircut, fitted designer polo, large
+flashy wristwatch — replies, his camera-ready smile faltering slightly,
+smooth but strained Lagos-Nigerian accent: KINGSLEY: "You... look
+different."
+BEAT 3 (10-15s): CAMERA: cut back to a tight close-up on Clarissa's face as
+her smile falters, just slightly — the first hairline crack. BELSSING
+COLE'S smile dims by a fraction, her voice quieter now, still hopeful:
+CLARISSA: "Different how?"
+Mood: the first small crack in an otherwise happy reunion, underplayed and
+therefore more unsettling. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The overcorrection, and the laugh that costs him
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight restaurant
+lighting, a subtle time-jump within the clip (minutes passing at the same
+table), handheld camera drift, shallow depth of field.
+CAMERA (overall): opens on a tight two-shot for the overcorrected line, then
+holds on Kingsley alone as his mask drops for the second time, letting the
+audience watch it happen without cutting away.
+BEAT 1 (0-5s): CAMERA: medium close-up on Kingsley, static. INTERIOR — same
+mid-range Lagos restaurant, warm wood tables, bright midday daylight,
+seated across from Clarissa. KINGSLEY OKAFOR, a Nigerian man in his mid-30s
+— tall, slim-athletic build, rich deep-brown skin, sharp jawline, closely
+trimmed goatee, low neat taper-fade haircut, fitted designer polo, large
+flashy wristwatch — answers too quickly, overcorrecting, smooth
+Lagos-Nigerian accent: KINGSLEY: "I mean — more beautiful. Obviously." She
+lets it go, and they settle into conversation; a soft dissolve marks minutes
+passing.
+BEAT 2 (5-10s): CAMERA: cut to medium close-up on Clarissa, some time later
+at the same table. CLARISSA ETIM, a 30-year-old Nigerian woman — medium
+height, soft rounded build, warm deep-brown skin, full round face, wide
+expressive dark-brown eyes, neat short natural hair, fitted coral wrap
+dress — laughs at something he's said, genuinely, unguarded, head thrown
+back, a real, warm laugh with nothing performed about it.
+BEAT 3 (10-15s): CAMERA: cut to a tight close-up on Kingsley's face as he
+watches her laugh — his expression changes again, visibly, a flicker of
+something close to disgust crossing his features before he catches it. He
+stands abruptly. KINGSLEY (too bright, standing): "I'm coming."
+Mood: warmth curdling instantly and privately, the audience catching what
+Clarissa cannot yet see. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The wait
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight restaurant
+lighting shifting subtly cooler as time passes within the shot, slow,
+barely-moving camera, shallow depth of field.
+CAMERA (overall): a single held wide-to-medium shot across the whole clip,
+the empty seat across from Clarissa doing more storytelling than any
+cutaway could — deliberately static to let the mounting absence read.
+BEAT 1 (0-5s): CAMERA: wide static shot of the table, Kingsley's seat now
+empty. INTERIOR — same mid-range Lagos restaurant, warm wood tables, bright
+daylight now beginning to feel later in the afternoon. CLARISSA ETIM, a
+30-year-old Nigerian woman — medium height, soft rounded build, warm
+deep-brown skin, full round face, wide expressive dark-brown eyes, neat
+short natural hair, fitted coral wrap dress — checks her phone for the
+first time, smile still fixed in place.
+BEAT 2 (5-10s): CAMERA: same static shot, slow push-in beginning. Five,
+then ten minutes have visibly passed — a soft time-lapse quality to the
+light — Clarissa glances toward the restaurant entrance, her smile holding
+but her eyes losing their earlier warmth.
+BEAT 3 (10-15s): CAMERA: push-in completes on a medium close-up. Twenty
+minutes have now passed; she keeps her smile fixed in place for the benefit
+of a passing waiter, for the benefit of nobody, refusing to let her face
+fall in public — a small, private act of dignity.
+Mood: quiet, mounting humiliation absorbed in real time, refused any public
+outward expression. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE GROUP CHAT, LIVE" (THE CENTERPIECE) (Clips 11-20 | 2:30-5:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — The wedding, in full swing
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting (bright bulb strings mixing with stage light into a golden glow),
+handheld camera drift through a crowd, shallow depth of field.
+CAMERA (overall): opens wide to establish the full scale and joy of the
+reception, then settles into a warm medium shot on Clarissa at her table —
+establishing the height of happiness this scene is about to shatter.
+BEAT 1 (0-5s): CAMERA: wide establishing shot of the reception hall.
+INTERIOR — a large decorated event marquee for a Lagos wedding reception,
+round tables draped in white-and-gold cloth, a live band on a small stage
+(talking drum, guitar, keyboard, a soloist in a matching agbada), a packed
+dance floor, balloon and floral arches, strings of bright bulb lighting
+overhead, aso-ebi in bold coordinated colors filling the room table after
+table, loud festive music and crowd noise.
+BEAT 2 (5-10s): CAMERA: settling into a medium shot at one round table.
+CLARISSA ETIM, a 30-year-old Nigerian woman — medium height, soft rounded
+build, warm deep-brown skin, full round face, wide expressive dark-brown
+eyes, neat short natural hair — dressed in the day's aso-ebi, a fitted
+burgundy-and-gold lace outfit with a matching gele (elaborately folded head
+tie) and gold jewelry, a small beaded clutch on the table — is mid-laugh
+with friends at her table, completely at ease.
+BEAT 3 (10-15s): CAMERA: holding the medium shot, WALE, a Nigerian man in
+his early 30s — stocky, average build, deep-brown skin, close-cropped hair,
+easygoing rounded face, dressed in matching orange-and-blue geometric
+aso-ebi with a soft cap — is seated beside her, laughing along, his phone
+resting face-up on the table between them.
+Mood: warm, joyful, ordinary celebration — the emotional high point right
+before the fall. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The phone starts buzzing
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): a slow push-in from the table's wide activity down to a
+close-up on the buzzing phone screen, isolating the coming disaster from
+the celebration around it.
+BEAT 1 (0-5s): CAMERA: medium shot on the table, push-in beginning.
+INTERIOR — same wedding reception hall, warm golden bulb-string lighting,
+band playing, crowd noise. WALE, a Nigerian man in his early 30s — stocky,
+average build, deep-brown skin, close-cropped hair, easygoing rounded face,
+orange-and-blue geometric aso-ebi, matching cap — sits beside CLARISSA
+ETIM, a 30-year-old Nigerian woman — medium height, soft rounded build,
+warm deep-brown skin, full round face, wide expressive dark-brown eyes,
+neat short natural hair, burgundy-and-gold lace aso-ebi, matching gele —
+his phone on the table between them beginning to buzz.
+BEAT 2 (5-10s): CAMERA: push-in continues, tighter medium shot on the
+phone. The buzzing intensifies, rapid and nonstop, notifications stacking
+on the lock screen so fast they pile into a solid wall of grey message
+bubbles, visible even from across the table.
+BEAT 3 (10-15s): CAMERA: close-up arrives on the phone screen itself, the
+notification stack now covering most of the display. Neither Wale nor
+Clarissa looks at it directly yet — Wale still mid-conversation with
+someone else at the table, oblivious to how fast it's accumulating.
+Mood: an ordinary, mundane detail (a buzzing phone) quietly loaded with
+dramatic irony the characters can't yet see. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — An idle glance
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, handheld camera, shallow depth of field.
+CAMERA (overall): a slow, almost lazy pan from Clarissa's face down to the
+phone screen, mirroring the unthinking, idle nature of the glance itself.
+BEAT 1 (0-5s): CAMERA: medium close-up on Clarissa, still mid-laugh at
+something else at the table. INTERIOR — same wedding reception hall, warm
+golden lighting, band playing, crowd noise. CLARISSA ETIM, a 30-year-old
+Nigerian woman — medium height, soft rounded build, warm deep-brown skin,
+full round face, wide expressive dark-brown eyes, neat short natural hair,
+burgundy-and-gold lace aso-ebi, matching gele — laughs, relaxed, at ease.
+BEAT 2 (5-10s): CAMERA: slow pan down and across toward the buzzing phone
+on the table beside her. Without thinking, on pure impulse — the exact way
+anyone at a table glances at a buzzing phone nearby — her eyes flick toward
+the screen.
+BEAT 3 (10-15s): CAMERA: arrives on a close-up of her eyes and the phone
+screen together in the same shallow-focus frame. Her gaze catches on the
+screen and holds there, her laugh fading slightly as something on it starts
+to register.
+Mood: the pivot moment — a completely innocent, human impulse about to
+detonate everything. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Her own name, her own face
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting dimming slightly in feel for tension, handheld camera, shallow
+depth of field.
+CAMERA (overall): extreme close-up on the phone screen itself for the first
+half, then a hard cut to Clarissa's face registering it — the screen's
+content must be legible before we see the reaction.
+BEAT 1 (0-5s): CAMERA: extreme close-up on the phone screen, held steady.
+INTERIOR — same wedding reception hall, warm golden lighting, band playing.
+The group chat notification stack resolves into a visible message: her own
+name, CLARISSA, typed in the chat by someone else, unmistakable even in a
+quick glance.
+BEAT 2 (5-10s): CAMERA: same extreme close-up on the screen. Beneath the
+name, a photo loads into view — her own restaurant selfie from the earlier
+date, the coral wrap dress unmistakable, screenshotted from wherever she'd
+posted it and reposted into the chat by someone else entirely.
+BEAT 3 (10-15s): CAMERA: hard cut to a tight close-up on Clarissa's face.
+CLARISSA ETIM, a 30-year-old Nigerian woman — medium height, soft rounded
+build, warm deep-brown skin, full round face, wide expressive dark-brown
+eyes, neat short natural hair, burgundy-and-gold lace aso-ebi, matching gele
+— stares at the screen, her face going very still, the laugh completely
+gone now.
+Mood: the ground shifting under a happy evening in real time, silent and
+sickening. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The accidental speaker
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, handheld camera with a small jolt of urgency, shallow depth of
+field.
+CAMERA (overall): cutting rapidly between the phone screen and Wale's
+fumbling hands, building the specific chaotic panic of someone realizing
+too late what he's about to do.
+BEAT 1 (0-5s): CAMERA: close-up on the phone screen. INTERIOR — same
+wedding reception hall, warm golden lighting, band playing. On the screen,
+Kingsley's message has been blown up huge in the chat — enlarged, pinned,
+impossible to miss — with a small play-icon beside a voice-note bubble
+attached to it.
+BEAT 2 (5-10s): CAMERA: cut to a close-up on Wale's hands as he notices the
+phone finally and grabs for it. WALE, a Nigerian man in his early 30s —
+stocky, average build, deep-brown skin, close-cropped hair, easygoing
+rounded face, orange-and-blue geometric aso-ebi, matching cap — snatches
+the phone up, meaning only to silence it, his fumbling, overeager hands
+fumbling the screen.
+BEAT 3 (10-15s): CAMERA: extreme close-up on his thumb missing the mute
+button and instead striking the speaker icon by accident. His face shifts
+instantly to horror as he realizes what he's just done, a half-second too
+late to stop it.
+Mood: a small, human clumsy mistake about to become an irreversible public
+catastrophe. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — The voice note begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, camera holding very still — the stillness itself building the
+horror of the sound about to play.
+CAMERA (overall): a static wide shot of the table widening the frame right
+as the sound hits, so the audience sees how many people are in earshot at
+the exact moment it starts.
+BEAT 1 (0-5s): CAMERA: wide static shot of the table and the surrounding
+tables. INTERIOR — same wedding reception hall, warm golden lighting, the
+band's music unexpectedly dropping into a quiet interlude by cruel
+coincidence right at this exact moment, the crowd noise softening with it.
+BEAT 2 (5-10s): CAMERA: push-in beginning toward the phone at the center of
+the table, held at full volume. Kingsley's recorded voice note begins
+playing through the phone's speaker, unmistakably his voice, horribly
+audible in the sudden quiet: KINGSLEY (V.O., through the phone speaker):
+"...guys I'm not lying, meeting her in person was literally what I ordered
+online versus—"
+BEAT 3 (10-15s): CAMERA: close-up on the phone as the voice continues,
+mercilessly clear now that the band has gone quiet. KINGSLEY (V.O.,
+continuing): "—what arrived—" Nearby heads at adjoining tables are already
+beginning to turn toward the sound.
+Mood: a private cruelty detonating in the worst possible public moment,
+amplified by pure bad luck. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "God punish whoever—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, camera holding still through the audio, one sharp cut on the
+scramble to end it.
+CAMERA (overall): static close-up on the phone through the worst of the
+line, then a fast cut to Wale's lunge as he finally succeeds in silencing
+it — the cut arriving a beat too late on purpose.
+BEAT 1 (0-5s): CAMERA: close-up on the phone, static. INTERIOR — same
+wedding reception hall, the band still in its quiet interlude, the crowd
+noise fallen away almost entirely. Kingsley's voice note continues at full
+volume: KINGSLEY (V.O., through the phone speaker): "—I nearly ran out the
+restaurant, God punish whoever—"
+BEAT 2 (5-10s): CAMERA: fast cut to a close-up on Wale lunging for the
+phone, finally silencing it mid-sentence. WALE, a Nigerian man in his early
+30s — stocky, average build, deep-brown skin, close-cropped hair, easygoing
+rounded face, orange-and-blue geometric aso-ebi, matching cap — grabs the
+phone and kills the sound, his face frozen in horror, but the damage is
+already done — three full seconds have played at wedding-reception volume.
+BEAT 3 (10-15s): CAMERA: pull back to a wide shot of the table and its
+immediate surroundings, static, letting the silence register. The band's
+quiet interlude means the words carried even further than they would have
+a moment earlier; the sudden dead silence at the table is total.
+Mood: the exact instant a private cruelty becomes irreversibly, publicly
+real. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — The cascade of turning heads
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, slow, deliberate camera pan across the room, shallow depth of
+field narrowing on faces as it moves.
+CAMERA (overall): one continuous, slow pan across the room, tracking the
+turning heads one by one rather than cutting between them — the unbroken
+movement is what sells the cascade as a single, unstoppable social event.
+BEAT 1 (0-5s): CAMERA: slow pan beginning at the head table, moving outward.
+INTERIOR — same wedding reception hall, warm golden lighting, the band
+still quiet, the crowd noise all but gone. A guest at the nearest table
+turns first, nudging the person beside her, both now looking toward
+Clarissa's table.
+BEAT 2 (5-10s): CAMERA: pan continues, wider now, sweeping across two more
+tables. More heads turn in sequence, not all at once but in a slow,
+mortifying cascade — one guest nudging the next, whispers passing table to
+table, at least a dozen people Clarissa knows now looking her way.
+BEAT 3 (10-15s): CAMERA: pan arrives back at Clarissa's own table, settling
+into a static wide shot holding every turned head in frame at once. The
+entire table has gone silent, every face turned toward her, nobody moving,
+nobody speaking.
+Mood: the specific, agonizing slowness of public humiliation spreading
+through a crowd in real time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — Frozen, fork halfway
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, camera holding completely still — deliberately withholding any
+movement to let the stillness of her reaction carry the full weight of the
+moment.
+CAMERA (overall): a locked-off close-up for the entire clip, no movement at
+all — after eight clips of rising camera energy, this stillness is the
+loudest choice in the whole scene.
+BEAT 1 (0-5s): CAMERA: tight close-up, locked off. INTERIOR — same wedding
+reception hall, warm golden lighting, dead silence at the table. CLARISSA
+ETIM, a 30-year-old Nigerian woman — medium height, soft rounded build,
+warm deep-brown skin, full round face, wide expressive dark-brown eyes,
+neat short natural hair, burgundy-and-gold lace aso-ebi, matching gele —
+sits completely frozen, a fork halfway raised to her mouth, untouched.
+BEAT 2 (5-10s): CAMERA: same locked-off close-up, no movement whatsoever.
+Her face does nothing at all — no tears, no visible reaction, just total
+stillness — the specific, devastating blankness of someone whose body has
+not yet caught up to what just happened.
+BEAT 3 (10-15s): CAMERA: still the same locked-off close-up, holding to the
+very end of the clip. A full three seconds pass in complete silence before
+the faintest flicker crosses her eyes — not tears yet, just the first sign
+that she is about to have to do something with this.
+Mood: the loudest possible silence — stillness as the most devastating
+possible reaction. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "It's fine, Wale."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm saturated wedding-reception
+lighting, handheld camera following her at a controlled, unhurried walking
+pace, shallow depth of field.
+CAMERA (overall): a single continuous tracking shot following Clarissa from
+the table to the corridor, matching her deliberately controlled walking
+pace exactly — the camera's steadiness mirrors the enormous effort her
+composure is costing her.
+BEAT 1 (0-5s): CAMERA: medium shot, beginning the tracking move as she
+rises. INTERIOR — same wedding reception hall, warm golden lighting, the
+table still silent around her. CLARISSA ETIM, a 30-year-old Nigerian
+woman — medium height, soft rounded build, warm deep-brown skin, full round
+face, wide expressive dark-brown eyes, neat short natural hair,
+burgundy-and-gold lace aso-ebi, matching gele — stands very calmly, smooths
+her dress, and excuses herself with a smile so brittle it looks like it
+might crack her own face.
+BEAT 2 (5-10s): CAMERA: tracking continues alongside her as she walks
+toward the corridor at a controlled, unhurried pace. WALE, a Nigerian man
+in his early 30s — stocky, average build, deep-brown skin, close-cropped
+hair, easygoing rounded face, orange-and-blue geometric aso-ebi, matching
+cap — chases after her, mortified, his voice tripping over itself: WALE:
+"Clarissa — Clarissa wait, I didn't mean—"
+BEAT 3 (10-15s): CAMERA: tracking shot completing as she reaches the
+corridor without breaking stride, not turning back. CLARISSA (not
+stopping, voice perfectly level, warm husky Lagos-Nigerian alto held
+completely steady): "It's fine, Wale. Enjoy the wedding." She disappears
+around the corner.
+Mood: composure as its own form of devastation — calm that costs
+everything to maintain. Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "THE MIRROR, AGAIN" (Clips 21-24 | 5:00-6:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — The same posture
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, harsher, flatter, cooler bathroom
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): a deliberate visual callback to Clip 2's framing — the
+same medium shot on Clarissa facing a mirror — so the repetition reads
+instantly even without narration.
+BEAT 1 (0-5s): CAMERA: medium shot, static. INTERIOR — the wedding venue's
+bathroom, a quieter side room off the main reception hall, pale tiled
+walls, a long counter with sinks beneath a long mirror, muffled band and
+crowd noise bleeding faintly through the wall. CLARISSA ETIM, a 30-year-old
+Nigerian woman — medium height, soft rounded build, warm deep-brown skin,
+full round face, wide expressive dark-brown eyes, neat short natural hair,
+burgundy-and-gold lace aso-ebi, gele now slightly askew — locks a stall
+door, then walks to the sink.
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. She stands at the sink
+facing the mirror, the exact same posture as the morning's mirror scene —
+the callback deliberate and unmissable — but her face is already wet with
+tears she hasn't wiped yet.
+BEAT 3 (10-15s): CAMERA: slow push-in beginning toward her reflection. She
+stares into the glass, her expression somewhere between exhaustion and
+dread, bracing herself for what she's about to say to it.
+Mood: a visual echo of the morning's joy, now returning as dread —
+recognition and reversal in the same shot. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Look at you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, harsher, flatter, cooler bathroom
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): tight close-up throughout, camera holding steady on her
+face as the tears begin, no cutaway offered.
+BEAT 1 (0-5s): CAMERA: tight close-up, static. INTERIOR — same wedding
+venue bathroom, pale tiled walls, sinks beneath a long mirror, muffled band
+noise through the wall. CLARISSA ETIM, a 30-year-old Nigerian woman —
+medium height, soft rounded build, warm deep-brown skin, full round face,
+wide expressive dark-brown eyes, neat short natural hair, burgundy-and-gold
+lace aso-ebi, gele slightly askew — addresses her own reflection, voice
+shaking, warm Lagos-Nigerian alto now thin and unsteady: CLARISSA: "So,
+Miss Correct Package. Foundation Queen." A beat. "Look at you."
+BEAT 2 (5-10s): CAMERA: same tight close-up, unmoving. A tear falls, then
+another, faster than she can wipe them, tracking down through her makeup.
+BEAT 3 (10-15s): CAMERA: still the same tight close-up. She presses the
+back of her hand briefly against her mouth, composing herself for a second
+before continuing, breath audibly unsteady.
+Mood: the exact comic device from Scene 2, now delivered as raw grief — the
+episode's clearest thematic statement. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "In front of everybody."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, harsher, flatter, cooler bathroom
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): alternating close-ups between her face and her hand
+gripping the sink, so the physical tension carries equal weight to the
+dialogue.
+BEAT 1 (0-5s): CAMERA: close-up on Clarissa's face. INTERIOR — same wedding
+venue bathroom, pale tiled walls, muffled band noise through the wall.
+CLARISSA ETIM, a 30-year-old Nigerian woman — medium height, soft rounded
+build, warm deep-brown skin, full round face, wide expressive dark-brown
+eyes, neat short natural hair, burgundy-and-gold lace aso-ebi, gele slightly
+askew — continues, voice cracking: CLARISSA: "What I ordered versus what
+arrived. That's what he called you." A beat, quieter, more devastated: "In
+front of everybody."
+BEAT 2 (5-10s): CAMERA: cut to a close-up on her hand gripping the sink
+edge, knuckles visibly whitening — the same physical image as her own
+private nickname game, now curdled completely.
+BEAT 3 (10-15s): CAMERA: cut back to a tight close-up on her face, voice
+rising into something raw and questioning: CLARISSA: "Why did God make me
+like this? Why couldn't I just be beautiful, for ONE day, without a whole
+group chat agreeing I'm a joke?"
+Mood: the tic's private, comic mechanism now fully weaponized against
+herself. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Scrubbing at her own face
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, harsher, flatter, cooler bathroom
+lighting, handheld camera drift, shallow depth of field.
+CAMERA (overall): close-up throughout, holding on the physical act of
+scrubbing before finally widening as another person enters the frame.
+BEAT 1 (0-5s): CAMERA: close-up on Clarissa's face and hands. INTERIOR —
+same wedding venue bathroom, pale tiled walls, sinks beneath a long mirror,
+a stack of folded paper towels by the basin. CLARISSA ETIM, a 30-year-old
+Nigerian woman — medium height, soft rounded build, warm deep-brown skin,
+full round face, wide expressive dark-brown eyes, neat short natural hair,
+burgundy-and-gold lace aso-ebi, gele slightly askew — grabs a paper towel
+and scrubs hard at her own makeup, smearing rather than removing it.
+BEAT 2 (5-10s): CAMERA: same close-up, holding. She scrubs harder, hard
+enough to visibly hurt, her under-eye makeup smearing into dark streaks, her
+breathing ragged.
+BEAT 3 (10-15s): CAMERA: widening slightly to a medium shot as the door
+opens behind her. A BRIDESMAID (background character, matching aso-ebi,
+concerned expression) enters and finds her there, several minutes having
+passed, and stops short in the doorway, taking in the scene.
+Mood: private self-punishment interrupted by the first sign of outside
+kindness. Duration: 15 seconds.
+
+================================================================================
+SCENE 6 — "WHERE IT STARTED" (Clips 25-28 | 6:00-7:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Years earlier."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, a distinctly warmer, slightly
+desaturated, faintly grainy nostalgic flashback color treatment with a soft
+vignette, static-feeling camera with only gentle drift, shallow depth of
+field.
+CAMERA (overall): opens on an on-screen time-card, then a wide establishing
+shot of the party — a visual register shift signaling a flashback the
+instant it begins.
+BEAT 1 (0-5s): CAMERA: static shot on a simple on-screen text card reading
+"Years earlier," fading in against a soft dissolve. Sound bridges from the
+bathroom's ambient hush into distant, warm party chatter.
+BEAT 2 (5-10s): CAMERA: dissolve to a wide shot of the party itself.
+INTERIOR — a comfortable, well-kept family home decorated for a child's birthday party, a
+handmade paper banner, a simple iced cake on a lace tablecloth, plastic
+patio chairs, family and neighbors packed shoulder to shoulder into a small
+sitting room, warm nostalgic grainy lighting. YOUNG CLARISSA, around 9 —
+the same wide dark-brown eyes and full round face as her adult self in
+miniature, hair in neat plaited cornrows with small colored barrettes,
+wearing a simple modest party dress — moves happily through the crowd of
+relatives, greeting people, laughing.
+BEAT 3 (10-15s): CAMERA: settling into a medium shot near a cluster of
+adult relatives standing close together, drinks in hand, mid-conversation,
+Young Clarissa passing near them without yet noticing she's about to be
+discussed.
+Mood: warm, ordinary, nostalgic family celebration — deceptively gentle
+just before the wound is planted. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — The offhand cruelty
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, slightly desaturated,
+faintly grainy nostalgic flashback color treatment with a soft vignette,
+static camera, shallow depth of field.
+CAMERA (overall): a static medium shot holding both the relative and Young
+Clarissa in frame together, refusing to look away from either the words or
+the child's reaction.
+BEAT 1 (0-5s): CAMERA: medium shot, static. INTERIOR — same comfortable, well-kept family
+home, birthday party in full swing, warm nostalgic grainy lighting. A
+RELATIVE (background adult character, mid-40s, dressed for the party,
+unremarkable and ordinary), mid-conversation with another adult, does not
+lower her voice as YOUNG CLARISSA passes close by: RELATIVE: "It's a good
+thing she's smart, because see her face now."
+BEAT 2 (5-10s): CAMERA: same static shot, holding on Young Clarissa's face
+now instead of the adults. YOUNG CLARISSA, around 9 — the same wide
+dark-brown eyes and full round face as her adult self in miniature, neat
+plaited cornrows, small colored barrettes, simple modest party dress —
+stands close enough to have heard every word, her expression not changing
+outwardly at all, her body going very slightly still.
+BEAT 3 (10-15s): CAMERA: same static shot. She continues walking past the
+adults exactly as if she hadn't heard anything, no outward reaction
+whatsoever — the stillness itself the entire performance of this beat.
+Mood: an ordinary, throwaway cruelty landing on a child who gives no
+outward sign of having felt it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — The smile closing, photo by photo
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, slightly desaturated,
+faintly grainy nostalgic flashback color treatment, a photo-montage
+structure within a single continuous clip, minimal camera movement.
+CAMERA (overall): a series of still-photograph-style freeze frames
+presented in quick succession within the clip, each one a fixed camera
+setup mimicking a family photograph, marking the passage of years.
+BEAT 1 (0-5s): CAMERA: a still, photograph-style frame, family group posed
+formally. INTERIOR/EXTERIOR — a sequence of family gatherings across
+several years, each framed like a posed family photograph, warm nostalgic
+grainy color grade. YOUNG CLARISSA, around 9 in the first photo — the same
+wide dark-brown eyes and full round face as her adult self in miniature,
+neat plaited cornrows, small colored barrettes — smiles fully, openly, for
+the camera, unchanged from the party.
+BEAT 2 (5-10s): CAMERA: cut to a second still, photograph-style frame, the
+same girl visibly a year or two older now. Her smile in this photo is
+noticeably smaller, more guarded, not reaching her eyes the way it did in
+the first frame.
+BEAT 3 (10-15s): CAMERA: cut to a third still, photograph-style frame,
+older again. Her smile has closed further still, nearly a neutral
+expression now, the change gradual but unmistakable across the sequence of
+photographs.
+Mood: a slow-motion closing-down rendered through still images, years of
+quiet damage compressed into one clip. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — Rehearsing in the mirror behind the group
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, slightly desaturated,
+faintly grainy nostalgic flashback color treatment, a final still
+photograph-style frame with a subtle push-in, minimal camera movement.
+CAMERA (overall): holds on the final photograph in the series, then a slow
+push-in toward the background detail that makes it different from all the
+others — the whole point of the shot is what's happening behind the posed
+group.
+BEAT 1 (0-5s): CAMERA: a still, photograph-style wide frame of a family
+group posed together, push-in just beginning. INTERIOR — a family
+gathering, warm nostalgic grainy color grade. A posed group of relatives
+smiles for the camera in the foreground; a wall mirror is visible in the
+background behind them.
+BEAT 2 (5-10s): CAMERA: push-in continues toward the mirror in the
+background. YOUNG CLARISSA, around 9 (now older within this final photo,
+matching the montage's progression), the same wide dark-brown eyes and
+full round face as her adult self in miniature, neat plaited cornrows —
+stands slightly apart from the posed group, visible in the mirror's
+reflection rather than facing the camera directly, mouthing something
+silently to her own reflection.
+BEAT 3 (10-15s): CAMERA: push-in arrives close on the mirror reflection
+itself. She is caught mid-sentence to herself in the glass, already
+rehearsing the private game that will become, years later, both her comic
+signature and her private wound — the image holds on this detail as the
+clip ends.
+Mood: the origin of the tic revealed as a coping mechanism formed in
+childhood, quietly devastating in retrospect. Duration: 15 seconds.
+
+================================================================================
+SCENE 7 — "SAYING IT TO THE GROUP" (Clips 29-32 | 7:00-8:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — Back at the waterside
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool dim nighttime lighting with a
+single warm lamppost pool of light, slow handheld camera drift, shallow
+depth of field.
+CAMERA (overall): a wide establishing shot of the four women together,
+settling into a warm medium group shot as Clarissa begins to speak —
+continuing directly from Episode 6 and 7's timeline.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. EXTERIOR — a quiet waterside
+recreation area on the outskirts of Lagos, late night, a wooden bench facing
+dark still water, distant boat lights faintly reflected on the surface, a
+single lamppost casting a small warm pool of light, tall grass at the
+water's edge. Four women sit close together near the bench, continuous with
+the same night from Episodes 6 and 7.
+BEAT 2 (5-10s): CAMERA: settling into a medium group shot. CLARISSA ETIM, a
+30-year-old Nigerian woman — medium height, soft rounded build, warm
+deep-brown skin, full round face, wide expressive dark-brown eyes, neat
+short natural hair, now wearing a simple, soft off-duty outfit (a loose
+t-shirt and joggers), no makeup, hair down and unstyled — sits among the
+group, beginning to speak quietly.
+BEAT 3 (10-15s): CAMERA: same medium group shot, holding. FIONA BELLO, a
+36-year-old Nigerian woman — tall statuesque build, deep dark-brown skin,
+high cheekbones, sleek hair in a high bun, minimal expensive jewelry, a
+relaxed but still elegant monochrome outfit — and PRECIOUS BALOGUN, a
+39-year-old Nigerian woman — curvier solid build, deep-brown skin, bold
+statement braids or a voluminous wig, an outfit subtly more done-up than
+the quiet night calls for — both listen, attentive, as Clarissa prepares to
+speak.
+Mood: quiet, intimate, nighttime vulnerability among trusted new friends.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "Every small thing before him"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool dim nighttime lighting with a
+single warm lamppost pool of light, handheld camera drift, shallow depth of
+field.
+CAMERA (overall): medium close-up on Clarissa throughout her monologue,
+cutting once to Precious's hand reaching for hers — a quiet camera, letting
+the words and the small gesture carry the scene.
+BEAT 1 (0-5s): CAMERA: medium close-up on Clarissa, static. EXTERIOR — same
+quiet waterside recreation area, late night, warm lamppost light. CLARISSA
+ETIM, a 30-year-old Nigerian woman — medium height, soft rounded build,
+warm deep-brown skin, full round face, wide expressive dark-brown eyes,
+neat short natural hair, simple soft off-duty outfit, no makeup — speaks
+quietly, warm Lagos-Nigerian alto now steady and reflective: CLARISSA: "I
+stopped believing anybody could love me. Not because of one man, and not
+even because of one group chat playing his voice note in front of
+everybody I know."
+BEAT 2 (5-10s): CAMERA: same medium close-up, holding. She continues, voice
+still quiet: CLARISSA: "Because of every small thing before him that made
+his joke feel true instead of cruel."
+BEAT 3 (10-15s): CAMERA: cut to a close-up on PRECIOUS BALOGUN, a
+39-year-old Nigerian woman — curvier solid build, deep-brown skin, bold
+statement braids or voluminous wig, an outfit subtly more done-up than the
+night calls for — unusually silent, reaching over without a word and taking
+Clarissa's hand in hers.
+Mood: quiet, hard-won honesty met with an equally quiet, uncharacteristic
+tenderness. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — "His phone falls in a pit toilet"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool dim nighttime lighting with a
+single warm lamppost pool of light, handheld camera drift, shallow depth of
+field.
+CAMERA (overall): medium close-up on Precious for the line itself, then
+widening to the full group for the shared laugh — the widen-out is what
+sells the release.
+BEAT 1 (0-5s): CAMERA: medium close-up on Precious, static. EXTERIOR — same
+quiet waterside recreation area, late night, warm lamppost light. PRECIOUS
+BALOGUN, a 39-year-old Nigerian woman — curvier solid build, deep-brown
+skin, bold statement braids or voluminous wig, an outfit subtly more
+done-up than the night calls for — delivers her verdict in the same warm,
+casual, totally unblinking tone she'd use for anything else, loud confident
+Lagos-Nigerian alto: PRECIOUS: "That man is an idiot, and I hope his
+business fails—"
+BEAT 2 (5-10s): CAMERA: same medium close-up, holding. She finishes the
+line, deadpan and specific: PRECIOUS: "—and I hope his phone falls in a pit
+toilet."
+BEAT 3 (10-15s): CAMERA: widening to a medium group shot of all four women.
+The group bursts into laughter — dark, specific, exactly the kind that
+lands through tears rather than instead of them. CLARISSA ETIM, wiping her
+face, laughs for real, unguarded, the same real laugh from the mirror scene
+finally returning.
+Mood: dark comic release cutting cleanly through grief — the exact tonal
+signature the show has built all episode. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — "Miss Correct Package thanks you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool dim nighttime lighting with a
+single warm lamppost pool of light softening further as the clip closes,
+slow camera pull-back, shallow depth of field widening into deep focus by
+the end.
+CAMERA (overall): a slow, continuous pull-back across the entire clip,
+medium close-up widening to a wide group shot — the opposite move from the
+episode's tightest, most claustrophobic beats, marking release and
+closeness as the final note.
+BEAT 1 (0-5s): CAMERA: medium close-up on Clarissa, pull-back just
+beginning. EXTERIOR — same quiet waterside recreation area, late night,
+warm lamppost light. CLARISSA ETIM, a 30-year-old Nigerian woman — medium
+height, soft rounded build, warm deep-brown skin, full round face, wide
+expressive dark-brown eyes, neat short natural hair, simple soft off-duty
+outfit — still laughing, wipes her eyes, says quietly through the laugh:
+CLARISSA: "Miss Correct Package thanks you."
+BEAT 2 (5-10s): CAMERA: pull-back continues to a medium group shot. FIONA
+BELLO and PRECIOUS BALOGUN exchange a brief, faintly puzzled glance — the
+reference not fully landing for them yet — but the small private joke
+returning to Clarissa on her own terms is visible on her face regardless.
+BEAT 3 (10-15s): CAMERA: pull-back completes on a wide shot of all four
+women together by the dark water, the lamppost's warm light holding them in
+its small pool against the night. The four women settle closer together
+than the scene began, a comfortable quiet returning, as the image slowly
+fades to black.
+Mood: warmth, hard-won and unresolved-but-safer — the episode's closing
+note of quiet solidarity. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 08 GROK CLIP PACK — 32 CLIPS, 8:00 TOTAL RUNTIME
+================================================================================
+Canonical appearance notes carried forward from this episode:
+- CLARISSA ETIM's physical/voice description above (Master Character Sheet)
+  is now the canonical anchor for all future episodes.
+- KINGSLEY OKAFOR and WALE are now canonically anchored per the Master
+  Character Sheet above (Kingsley does not reappear after Episode 8;
+  Wale is a one-episode character).
+- FIONA BELLO and PRECIOUS BALOGUN receive their FIRST full physical/voice
+  descriptions in this file. Episode 7 (Fiona's own backstory episode) and
+  Episode 9 (Precious's own backstory episode) should treat these
+  descriptions as canonical starting points, expanding wardrobe/setting
+  detail as needed for their own episodes' specific scenes, without
+  contradicting the build, skin tone, face, hair, or voice established here.
+Next: once test-generated and confirmed, proceed to the same clip-pack
+treatment, at this same depth, for the remaining episodes (2-7, 9-20).
+================================================================================

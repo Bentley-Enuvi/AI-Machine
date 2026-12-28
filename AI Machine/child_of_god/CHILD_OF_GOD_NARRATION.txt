@@ -1,0 +1,299 @@
+================================================================================
+CHILD OF GOD — 5-MINUTE TRAILER
+ELEVENLABS NARRATION & DIALOGUE SCRIPT
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is the audio-only companion to CHILD_OF_GOD_DOLA_PROMPTS.txt. Record
+  every line from THIS file in ElevenLabs — the lines inside the Dola prompts
+  file are there only as lip-sync reference, not as the audio source.
+- Lines are listed in the exact order they occur, clip by clip, with the
+  timestamp, speaker, and a voice-direction note for ElevenLabs (tone, pace,
+  emotional read) so each generation is consistent even without shared memory
+  between takes.
+- VOICE CAST:
+    ELARA (NARRATOR)  — the retrospective voice-over. She is speaking from
+        AFTER the ending, one of the only people left who still remembers.
+        Quiet and aching, but NEVER flat or sedated — every line carries a
+        held-back charge, like she's forcing herself to stay composed while
+        reliving it. Let the emotional temperature rise and fall clip to
+        clip; even the "calm" early clips should have an undertow of
+        tension or longing in the read, never a neutral or sleepy delivery.
+    ELARA (IN-SCENE)  — her spoken dialogue lines inside scenes. Same voice
+        as the narrator (same actress/model), but grounded and present-tense
+        — natural conversational energy, not the reflective narrator tone.
+    AZAREL            — low, warm, guarded, growing graver and more urgent
+        as the story escalates.
+    DEUTROS           — young, soft, innocent, curious; weaker and fading in
+        Clip 19.
+    THE COMMANDER     — deep, cold, unhurried, absolute — never shouts, never
+        needs to.
+    CROWD / GROUP LINES — written as overlapping ordinary voices, not a
+        single performer; direct ElevenLabs (or a group VO pass) to layer
+        multiple takes rather than clean unison.
+    RESTORED WOMAN    — ordinary, raw, emotional — she has just come back
+        from the edge of death.
+- PHONE-CALL / OFFSCREEN RULE carries over from the prompts file: any line
+  marked "(offscreen / not lip-synced on camera)" is audio-only in that beat
+  — the on-camera face must NOT be lip-synced to it in Dola.
+
+================================================================================
+CLIP 01 — "SOMETHING IS COMING" (0:00-0:15)
+================================================================================
+ELARA (NARRATOR) — quiet, aching, retrospective, building dread:
+"When my labour began, the entire house changed. Lights failed. The walls
+trembled. And the pain felt as though my body was trying to bring something
+into this world that didn't belong here."
+
+================================================================================
+CLIP 02 — "THE BIRTH" (0:15-0:30)
+================================================================================
+ELARA (NARRATOR) — hushed, awed:
+"And then he came. The room became completely silent. The woman beside me
+stared at my child as though she had seen something creation had
+forgotten."
+
+ELARA (IN-SCENE) — exhausted, urgent, reaching:
+"Give me my baby."
+
+================================================================================
+CLIP 03 — "BEFORE ALL OF THIS" (0:30-0:45)
+================================================================================
+ELARA (NARRATOR) — bright, alive, almost teasing herself for how little she
+knew, with a dry edge of dread already curling under the last line:
+"Five months earlier, I was completely ordinary. I didn't believe in
+angels. I didn't believe in Heaven's wars. And I certainly didn't know that
+the stranger watching me had been hiding on Earth for centuries."
+
+================================================================================
+CLIP 04 — "THE HIDDEN ANGEL" (0:45-1:00)
+================================================================================
+ELARA (NARRATOR) — fond but charged, the memory pulling at her:
+"His name was Azarel. He was quiet, strange...and somehow lonelier than
+anyone I had ever met. I thought he was simply a man with a past he didn't
+want to discuss."
+
+AZAREL (IN-SCENE) — low, guarded, a warning wrapped in intimacy:
+"There are things about me you wouldn't believe."
+
+ELARA (IN-SCENE) — warm but daring, leaning in rather than pulling back:
+"Try me."
+
+================================================================================
+CLIP 05 — "FORBIDDEN LOVE" (1:00-1:15)
+================================================================================
+ELARA (NARRATOR) — breathless and tender, then snapping into cold unease on
+the last line — a hard emotional turn, not a soft fade:
+"The night we finally gave ourselves completely to each other, something
+passed between us. I didn't understand it then. But the next morning...my
+body had begun to change."
+
+================================================================================
+CLIP 06 — "HER EARS CHANGED" (1:15-1:30)
+================================================================================
+ELARA (NARRATOR) — fear rising sharply with each sentence, voice tightening,
+a heavy pause before the final word lands like a verdict:
+"My ears changed first. Slowly. Day after day. I thought I was sick. But
+when Azarel saw them...he didn't look confused."
+[beat / pause]
+"He looked afraid."
+
+ELARA (IN-SCENE) — frightened, small:
+"What is happening to me?"
+
+================================================================================
+CLIP 07 — "THE TRUTH BEGINS" (1:30-1:45)
+================================================================================
+ELARA (NARRATOR) — grave, quickening pace, urgency building word to word:
+"That was when Azarel finally admitted he wasn't human. But before I could
+understand what that meant...we discovered something even he believed was
+impossible."
+
+ELARA (IN-SCENE) — quiet, stunned:
+"I'm pregnant."
+
+AZAREL (IN-SCENE) — voice collapsing, dread:
+"Elara...that cannot happen."
+
+================================================================================
+CLIP 08 — "BACK TO THE NIGHT" (1:45-2:00)
+================================================================================
+ELARA (NARRATOR) — fierce, overflowing with love, almost defiant:
+"But it had happened. And months later, I held something neither Heaven
+nor Earth had ever created before."
+
+ELARA (IN-SCENE) — fierce and tender at once, claiming him:
+"Deutros. His name is Deutros."
+
+AZAREL (IN-SCENE) — low, grave, final:
+"Then no one can ever know he exists."
+
+================================================================================
+CLIP 09 — "FIFTEEN YEARS IN DAYS" (2:00-2:15)
+================================================================================
+ELARA (NARRATOR) — awed, unsettled, the wonder curdling as she speaks:
+"Deutros didn't grow like us. Every sunrise changed him. Within days, the
+newborn I had carried against my chest appeared fifteen years old."
+[beat / pause]
+"But he was still only days old inside."
+
+================================================================================
+CLIP 10 — "THE BOY BEHIND THE WINDOW" (2:15-2:30)
+================================================================================
+DEUTROS (IN-SCENE) — young, innocent, quiet, the ache audible under the
+words:
+"Mama...why can't they see me?"
+
+ELARA (NARRATOR) — sorrowful, guilt-stricken, explaining herself as much as
+him:
+"We hid him because we were afraid people would fear what they couldn't
+understand."
+
+AZAREL (IN-SCENE) — low, grave, looking upward:
+"People are not what I'm afraid of."
+
+================================================================================
+CLIP 11 — "DEUTROS STEPS OUTSIDE" (2:30-2:45)
+================================================================================
+ELARA (NARRATOR) — tightening, foreboding:
+"Then one morning, Deutros did the one thing we had forbidden."
+[beat / pause]
+"He went outside."
+
+[SOUND CUE ONLY — no dialogue]: screeching tires, crash sound, music cuts
+dead.
+
+================================================================================
+CLIP 12 — "THE MIRACLE" (2:45-3:00)
+================================================================================
+ELARA (NARRATOR) — hushed, wondering:
+"He found a woman whose life had slipped away after an accident. Deutros
+had never seen death before. He touched her...and somehow called her
+back."
+
+CROWD (overlapping, layered, not unison):
+"She's breathing!"
+"What is he?"
+
+================================================================================
+CLIP 13 — "CHILD OF GOD" (3:00-3:15)
+================================================================================
+ELARA (NARRATOR) — tense, quietly dreading what's coming:
+"Nobody knew his name. They only saw a celestial boy standing beside a
+woman everyone believed was gone."
+[beat / pause]
+"And somewhere in that crowd...someone gave my son another name."
+
+CROWD (whisper building steadily into a chant, layered voices):
+"Child of God."
+"The Child of God."
+
+================================================================================
+CLIP 14 — "HEAVEN FINDS HIM" (3:15-3:30)
+================================================================================
+ELARA (NARRATOR) — cold dread creeping in:
+"Humanity's name for him travelled across the world."
+[beat / pause]
+"And somehow...beyond it."
+
+THE COMMANDER (IN-SCENE) — deep, cold, absolute:
+"Azarel's child lives."
+[beat]
+"Prepare the host."
+
+================================================================================
+CLIP 15 — "HEAVEN DESCENDS" (3:30-3:45)
+================================================================================
+ELARA (NARRATOR) — heavy, resigned:
+"That night, Heaven came for the secret we had tried so desperately to
+hide."
+
+THE COMMANDER (IN-SCENE) — cold, addressed to Azarel:
+"You knew the law."
+
+ELARA (IN-SCENE) — sharp, defiant, stepping forward:
+"What law?"
+
+================================================================================
+CLIP 16 — "WHY DEUTROS CANNOT EXIST" (3:45-4:00)
+================================================================================
+THE COMMANDER (IN-SCENE) — deep, unhurried, absolute:
+"Celestial power was never meant to exist beside human free will."
+
+ELARA (NARRATOR) — realizing, quiet:
+"They weren't afraid of what Deutros had done."
+[beat, over the flash of Deutros beside the restored woman]
+"They were afraid of what he might one day choose to do."
+
+THE COMMANDER (IN-SCENE) — final, cold:
+"Before the next sunrise, the child must be taken."
+
+================================================================================
+CLIP 17 — "HUMANITY SAYS NO" (4:00-4:15)
+================================================================================
+RESTORED WOMAN (IN-SCENE) — raw, emotional, defiant:
+"He gave me back my life."
+
+THE COMMANDER (IN-SCENE) — cold, commanding, expecting instant compliance:
+"Move."
+
+[SOUND/BEAT CUE ONLY]: nobody moves — held silence, no line.
+
+ELARA (NARRATOR) — quiet, disbelieving wonder:
+"For one impossible moment...the world stood between my child and
+Heaven."
+
+================================================================================
+CLIP 18 — "THE WAR / DEUTROS' FINAL CHOICE" (4:15-4:30)
+================================================================================
+ELARA (NARRATOR) — grief rising underneath awe:
+"War began because of him. But Deutros refused to become the thing Heaven
+feared."
+
+DEUTROS (IN-SCENE) — calm, resolved, young voice steady despite the fear:
+"If someone must stop this..."
+[beat, looking toward Elara off-frame]
+"...let it be me."
+
+[SOUND CUE ONLY]: white light fills the frame, hard cut to silence.
+
+================================================================================
+CLIP 19 — "THE SON AND THE FATHER" (4:30-4:45)
+================================================================================
+DEUTROS (IN-SCENE) — very weak, fading:
+"Mama..."
+
+ELARA (IN-SCENE) — holding him, breaking:
+"I'm here."
+
+ELARA (NARRATOR) — devastated, flat with grief:
+"They took my son."
+[beat, over the chains taking Azarel]
+"And then they came for his father."
+
+AZAREL (IN-SCENE) — desperate, calling out, being pulled away:
+"ELARA!"
+
+================================================================================
+CLIP 20 — "EVERYONE FORGETS" (4:45-5:00)
+================================================================================
+ELARA (NARRATOR) — somber, distant:
+"Azarel was condemned to fall beneath creation for a billion years. I was
+spared...and healed."
+[beat, over the memory-wipe wave crossing the cities]
+"Then Heaven erased Deutros from every human mind."
+[longer beat, holding on the feather]
+"Every mind except mine."
+
+ELARA (IN-SCENE) — barely a whisper, alone, direct to camera:
+"I remember you, Deutros."
+
+================================================================================
+END TITLE CARD LINES (on-screen text only — NOT voiced by ElevenLabs)
+================================================================================
+"CHILD OF GOD"
+"HE WAS BORN BETWEEN TWO WORLDS."
+"HUMANITY CALLED HIM A MIRACLE."
+"HEAVEN CALLED HIM A MISTAKE."
+"HIS MOTHER CALLED HIM DEUTROS."

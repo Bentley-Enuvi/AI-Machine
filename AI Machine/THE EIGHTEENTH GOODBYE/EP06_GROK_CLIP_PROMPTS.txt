@@ -1,0 +1,1235 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 06 "THE ROOFTOP"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: FLOOR SEMICIRCLE, ZOOM-IN/ZOOM-OUT
+FLASHBACK GRAMMAR, CORRECTED SKIN TONES, NETFLIX-BRIGHT, STEADY CAMERA]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP06_The_Rooftop.txt. This file is the
+  Grok production version only.
+- Grok does not remember earlier prompts. Every clip is fully self-
+  sufficient: every character's full attire, hair, makeup and skin tone, and
+  the named location, are repeated in full every time, on purpose. Paste
+  ONE "GROK PROMPT" block per generation.
+- PICTURE RULE — NETFLIX-STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, clean professional lighting, rich natural
+  colour, high-key and crisp. The rooftop at night is flooded with white LED
+  floodlight and white light strips; every flashback is bright daylight or a
+  brightly lit interior. Never describe any shot or any skin with the words
+  warm, amber, golden glow, grainy, dim, moody or candlelit.
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld. Every clip is written as SHOT 1 / SHOT 2 / SHOT 3 / SHOT 4
+  (sometimes SHOT 5) with timings and hard cuts. No slow push-ins, no dead
+  holds, nobody just standing — every clip has action. Inserts on every
+  important detail (hands, shoes, phone screens with the exact text
+  readable, rings, letters, bangles). Cut to the LISTENER'S reaction.
+- FLASHBACK GRAMMAR — SHOWN, NEVER NARRATED:
+  ENTER: the teller begins to speak; a FAST, smooth, steady zoom (1-2
+  seconds) into an extreme close-up of her face/eyes; a one-frame bright
+  white flash; we open into the past.
+  INSIDE: acted scenes — people in her past talk to each other, on named
+  locations, in described outfits. No voice-over narration.
+  EXIT: back to an extreme close-up of her PRESENT-DAY face on the rooftop,
+  then a smooth steady ZOOM OUT to the semicircle of four women; she says
+  "That's my own story"; the listeners react on camera and speak.
+- SKIN TONES — LOCKED, LIGHTEST TO DARKEST: BELLA very light fair (the
+  lightest) — CLARISSA light fair-honey — PRECIOUS smooth caramel — FIONA
+  very deep dark ebony (the ONLY dark-skinned woman). No other woman on
+  screen, including flashback women, is dark-skinned.
+- SEATING RULE: from CLIP 8 on, the four women SIT DIRECTLY ON THE FLOOR — on
+  the teak decking, backs against low white stone planters, shoes kicked
+  off, in a loose semicircle facing each other. Fixed positions LEFT to
+  RIGHT in every rooftop clip: PRECIOUS — FIONA — BELLA — CLARISSA.
+- CRITICAL RULE — PHONE CALLS / ONE FACE ON SCREEN: unseen callers are
+  labelled "(male V.O., audio-only)" / "(female V.O., audio-only)" and the
+  visible character's mouth is stated to stay closed during those lines.
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN: every character's LEFT-to-RIGHT
+  position is restated next to her name each time, and every spoken line is
+  marked SPEAKING with the other visible characters ruled out.
+- Generate IN ORDER, 1 through 28. Total runtime: 28 x 15s = 7:00.
+
+================================================================================
+MASTER CHARACTER SHEET — ROOFTOP NIGHT (EP06-EP09 share this one continuous
+night and these exact rooftop looks)
+================================================================================
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest of the four women), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage, loose and
+wind-blown. ROOFTOP OUTFIT: oversized cream knit cardigan over a fitted
+white camisole, dark jeans, white sneakers (off once they sit), thin gold
+bracelet. Tell: jaw sets hard, chin lifts, before tears. VOICE: clear Lagos
+alto; short husky surprised laugh, cut off fast.
+
+CLARISSA ETIM, ~30 — Nigerian woman, soft curvy build, 5'4", light fair-
+honey skin, round open expressive face, deep dimples, small gap in her front
+teeth — pretty in an easy way men notice immediately. ROOFTOP OUTFIT: lilac
+satin button-down blouse, white wide-leg trousers, flat gold sandals (off
+once they sit), medium-length knotless box braids pulled over one shoulder,
+small pearl studs. Tell: palm pressed flat against her chest when something
+feels "wrong." VOICE: soft, slightly hesitant, a quick nervous laugh.
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth caramel skin, full glam (bold wine-red lipstick, dramatic lashes,
+razor-sharp brows). ROOFTOP OUTFIT (overdressed): emerald-green sequined
+bodycon gown, gold stilettos (kicked off in CLIP 8), stack of gold bangles
+that clink when she gestures, oversized sunglasses pushed up on her head, a
+long wavy burgundy lace-front wig. Tell: fingers tick an invisible tally
+against her thumb; laugh a half-beat too loud and too late. VOICE: loud,
+theatrical; a fake British accent that slips into hard Lagos pidgin.
+
+FIONA BELLO, 36 — Nigerian woman, tall, statuesque, 5'9", very deep dark
+ebony skin, sculpted cheekbones, long neck, large almond eyes, full lips.
+ROOFTOP LOOK (weird, try-hard, not classy): foundation four shades too
+light, ashy-grey against her dark neck, ears and hands, a hard line at the
+jawline where it stops; chalky white powder under her eyes; brows drawn too
+thick and too high; glitter-blue eyeshadow; pale pink lipstick overlined in
+dark brown; a cheap long straight honey-blonde wig with a visible lace edge;
+a tight mustard-yellow midi dress with a clashing red belt, a leopard-print
+handbag, too many gold bangles and chains, nude block heels (off once they
+sit). Tell: pulls the wig's hair over her cheek and turns her face from
+bright light; eyes to the floor; one-word answers. VOICE: soft, careful, a
+defensive edge.
+
+FLASHBACK-ONLY CHARACTERS (this episode):
+- THE MAN IN THE BLUE SUIT (relationship #6) — Nigerian man, early 30s,
+  slim, medium-brown skin, clean-shaven, neat low cut, royal-blue slim-fit
+  suit, white shirt, silver watch.
+- THE LEXUS MAN (relationship #11) — Nigerian man, mid-30s, stocky, dark-
+  brown skin, goatee, white polo shirt, designer sunglasses, black Lexus.
+- ADRIAN (relationship #18) — Nigerian man, mid-30s, athletic-broad build,
+  deep-brown skin, closely cropped fade, full groomed black beard, small
+  silver ear stud; office look: tailored charcoal-grey suit, white open-
+  collar shirt.
+- ELIOT — Nigerian man, late 30s, lean-athletic, 6'0", mid-brown skin, low
+  neat fade, trimmed full beard; fitted heather-grey crewneck t-shirt, dark-
+  grey joggers.
+- TEMI ADEYEMI — Eliot's fiancée, late 20s, petite, smooth medium-brown
+  skin, sleek short side-parted bob, blush-pink satin lounge set, round-cut
+  diamond engagement ring on her left hand.
+- MR. BASSEY — Bella's manager, Nigerian man, 50s, heavyset, medium-brown
+  skin, greying hair, rimless glasses, navy suit, burgundy tie.
+- YOUNG CLARISSA, 7 (final clip only) — Nigerian girl, light fair-honey
+  skin, round face, deep dimples, two puff ponytails with pink bobbles, a
+  pink one-piece swimsuit, a pink inflatable swim ring.
+- THE MAN IN WHITE (final clip only) — tall, handsome Nigerian man, deep-
+  brown skin, calm sculpted face, cold unblinking eyes, dressed entirely in
+  flowing white, standing perfectly still under clear turquoise water.
+
+================================================================================
+RECURRING SETTING — THE ROOFTOP
+================================================================================
+The open rooftop terrace of a 30-storey tower in Victoria Island, Lagos,
+late night. Teak decking and grey stone tiles, a waist-high frameless glass
+safety railing along the edge, tall potted palms in low white stone
+planters, a shuttered rooftop bar with three high chrome stools. The whole
+terrace is BRIGHTLY and crisply lit by white LED floodlights on tall poles
+and white light strips glowing under the railing. All around: the glittering
+Lagos skyline, the lit cables of the Lekki-Ikoyi Link Bridge, the Eko
+Atlantic towers, the lagoon reflecting city lights. From CLIP 8 on, the four
+women sit directly on the teak decking beside the palms, backs against the
+low white planters, shoes scattered beside them.
+LOOK: Netflix-standard, bright, crisp, high-key, clean whites, vivid natural
+colour, steady camera.
+AMBIENT SOUND: a steady rooftop breeze, distant Lagos traffic far below, a
+faint horn now and then, the hum of the floodlights, palm fronds rustling.
+No music under dialogue; a light percussive whoosh on flashback zooms.
+
+================================================================================
+SCENE 1 — "FOUR WOMEN, ONE ROOFTOP" (Clips 1-7 | 0:00-1:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The edge
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts, no slow push-ins, no dead holds.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights on
+tall poles and white light strips under a waist-high frameless glass
+railing; teak decking, grey stone tiles, tall palms in low white stone
+planters; the glittering Lagos skyline and the lit Lekki-Ikoyi Link Bridge
+all around.
+SHOT 1 (0-3s) — EXTREME CLOSE-UP INSERT, low angle: a pair of clean white
+sneakers stepping right up to the base of the glass railing; through the
+glass, a dizzying thirty-floor drop to brightly lit roads and tiny moving
+cars.
+SHOT 2 (3-6s) — CLOSE-UP INSERT: a very light-skinned woman's hand with a
+thin gold bracelet pressing flat against the glass railing, fingers
+trembling.
+SHOT 3 (6-11s) — MEDIUM CLOSE-UP, steady front angle from outside the
+railing: BELLA COLE, 34, Nigerian woman — fuller hourglass build, very light
+fair skin, high cheekbones, large hazel-green eyes, long dark brown softly
+wavy balayage hair loose and wind-blown; oversized cream knit cardigan over
+a fitted white camisole, dark jeans, white sneakers, thin gold bracelet —
+staring down at the drop, eyes wet, jaw set hard, breeze lifting her hair.
+She leans forward one inch. She says nothing.
+SHOT 4 (11-15s) — WIDE SHOT from behind her on a dolly: Bella small against
+the huge bright skyline. A loud woman's voice cuts in from off-screen behind
+her, Lagos accent: PRECIOUS (off-screen, female voice): "Madam, if you are
+jumping, abeg shift small. I came here first." Bella's head snaps around.
+Bella's mouth stays closed during this line.
+AUDIO: rooftop wind, far-below traffic; the voice lands sharp and loud.
+Mood: danger broken by a line that is completely wrong for the moment.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "You are standing in my spot."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts, no slow push-ins.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+frameless glass railing, teak decking, palms in low white planters, a
+shuttered rooftop bar with high chrome stools, the Lagos skyline all around.
+POSITIONS: BELLA at the railing on the LEFT of frame; PRECIOUS at the bar on
+the RIGHT of frame.
+SHOT 1 (0-3s) — MEDIUM CLOSE-UP on BELLA (LEFT), turning from the railing
+toward the voice. BELLA COLE, 34 — fuller hourglass build, very light fair
+skin, hazel-green eyes, long dark brown wavy balayage hair wind-blown;
+oversized cream knit cardigan, white camisole, dark jeans, white sneakers.
+SPEAKING, only Bella, stunned: BELLA: "Excuse me?"
+SHOT 2 (3-8s) — MEDIUM SHOT, reverse angle across the terrace: PRECIOUS
+BALOGUN (RIGHT), 39, Nigerian woman — statuesque, full-figured, smooth
+caramel skin, full glam (bold wine-red lipstick, dramatic lashes, razor-
+sharp brows), long wavy burgundy lace-front wig; emerald-green sequined
+bodycon gown, gold stilettos, stack of gold bangles, oversized sunglasses
+pushed up on her head — sits cross-legged on a high chrome stool at the
+shuttered bar, phone in hand, looking Bella up and down. Exaggerated British
+accent. SPEAKING, only Precious, not Bella: PRECIOUS: "I said, you are
+standing in my spot."
+SHOT 3 (8-12s) — CLOSE-UP on PRECIOUS (RIGHT), wrinkling her nose, flicking
+her wrist at Bella's outfit, bangles flashing under the floodlight.
+SPEAKING, only Precious: PRECIOUS: "And darling — a cardigan? For THIS? At
+least dress for the occasion."
+SHOT 4 (12-15s) — CLOSE-UP INSERT then REACTION: Precious's manicured hand
+sweeping down her own emerald sequins; hard cut to Bella's face (LEFT) —
+pure disbelief, a half-laugh of outrage caught in her throat, tears still in
+her eyes. Bella's mouth stays closed.
+AUDIO: bangles clinking, wind, distant traffic.
+Mood: absurd, infuriating comedy on the edge of tragedy. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "In London we queue."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+teak decking, grey stone tiles, glass railing, palms in low white planters,
+the shuttered bar, the Lagos skyline and Link Bridge lights behind.
+POSITIONS: BELLA on the LEFT of frame; PRECIOUS on the RIGHT, walking in.
+SHOT 1 (0-3s) — CLOSE-UP INSERT, low angle, dolly tracking: gold stilettos
+stepping down off the chrome stool and clicking across the grey stone tiles,
+the emerald sequin hem glittering.
+SHOT 2 (3-7s) — CLOSE-UP on BELLA (LEFT) — very light fair skin, hazel-green
+eyes, wind-blown wavy balayage hair, oversized cream knit cardigan, white
+camisole — furious now. SPEAKING, only Bella, not Precious: BELLA: "Who even
+are you?"
+SHOT 3 (7-12s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT) — smooth caramel skin,
+wine-red lipstick, dramatic lashes, burgundy lace wig, emerald sequined
+gown, gold bangles, sunglasses on her head — stopping a metre from Bella,
+chin high, British accent. SPEAKING, only Precious, not Bella: PRECIOUS:
+"Somebody who arrived before you. In London we queue."
+SHOT 4 (12-15s) — TWO-SHOT, side profile at the railing, the skyline
+glittering between them: Bella's mouth opens — nothing comes out. Precious
+checks her nails. The audacity.
+AUDIO: heels on stone, bangles, wind.
+Mood: rage-bait rudeness, and yet Bella is no longer looking at the drop.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Don't." / "Is that a person or a ghost?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+frameless glass railing, teak decking, palms in low white planters, the
+Lagos skyline behind.
+POSITIONS: FIONA at the far railing on the LEFT of frame; BELLA CENTER;
+PRECIOUS on the RIGHT.
+SHOT 1 (0-4s) — WIDE SHOT from the far corner: FIONA BELLO (LEFT), 36,
+Nigerian woman — tall, statuesque, very deep dark ebony skin, sculpted
+cheekbones, long neck, large almond eyes, full lips; weird try-hard makeup:
+foundation four shades too light, ashy-grey against her dark neck, ears and
+hands, a hard line at the jaw where it stops, chalky white powder under her
+eyes, brows drawn too thick and too high, glitter-blue eyeshadow, pale pink
+lipstick overlined in dark brown; a cheap long straight honey-blonde wig
+with a visible lace edge; tight mustard-yellow midi dress with a clashing
+red belt, leopard-print handbag, too many gold bangles and chains, nude
+block heels — turns from the railing where she had been standing alone.
+SPEAKING, only Fiona, one quiet word: FIONA: "Don't."
+SHOT 2 (4-7s) — QUICK REACTION: CLOSE-UP on BELLA (CENTER, very light fair
+skin, cream cardigan) jolting; CLOSE-UP on PRECIOUS (RIGHT, caramel skin,
+burgundy wig, emerald sequins) jumping, hand slapping her chest.
+SHOT 3 (7-12s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT), squinting at Fiona's
+face under the floodlight. SPEAKING, only Precious, not Fiona or Bella:
+PRECIOUS: "Jesus of Nazareth! Is that a person or a ghost? Who did your
+makeup, sister — your enemy?"
+SHOT 4 (12-15s) — CLOSE-UP on FIONA (LEFT): she steps under a floodlight and
+instantly turns her face away from it, her dark hand pulling the blonde wig
+hair forward over her too-light cheek, eyes dropping to the floor. Her mouth
+stays closed.
+AUDIO: wind; Precious's gasp; Fiona's heels on stone.
+Mood: a cruel joke that lands on the one person who can't take it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Don't care." / "Two fines."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+glass railing, teak decking, the Lagos skyline behind.
+POSITIONS: FIONA on the LEFT of frame; BELLA CENTER; PRECIOUS on the RIGHT.
+SHOT 1 (0-3s) — CLOSE-UP on FIONA (LEFT) — very deep dark ebony skin;
+foundation four shades too light and ashy-grey against her dark neck and
+ears, hard jawline where it stops, chalky white under-eye powder, too-thick
+too-high brows, glitter-blue eyeshadow, pale pink lipstick overlined in dark
+brown; cheap honey-blonde wig with visible lace edge; mustard-yellow dress,
+red belt, leopard-print bag, gold chains — a small flat shrug. SPEAKING,
+only Fiona: FIONA: "Don't care."
+SHOT 2 (3-5s) — EXTREME CLOSE-UP INSERT: Fiona's dark knuckles gripping the
+leopard-print bag strap so hard they strain, the gold bangles trembling.
+She cares.
+SHOT 3 (5-10s) — TWO-SHOT: BELLA (CENTER) — very light fair skin, hazel-
+green eyes, cream cardigan, wavy hair — stepping toward Fiona. SPEAKING,
+only Bella, gentle: BELLA: "Are you okay?" Cut to FIONA (LEFT), eyes on the
+floor. SPEAKING, only Fiona: FIONA: "Fine." Back to BELLA (CENTER).
+SPEAKING, only Bella: BELLA: "Me too. I'm fine."
+SHOT 4 (10-15s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT) — smooth caramel skin,
+wine-red lipstick, burgundy lace wig, emerald sequins, gold bangles —
+holding up two fingers, not lowering her voice at all. SPEAKING, only
+Precious, not Bella or Fiona: PRECIOUS: "Two 'fines.' That answer has buried
+plenty of people." Quick cut: Bella's face — the line hits; it is cruel,
+and it is true.
+AUDIO: wind, bangles, a distant horn.
+Mood: two women lying, one woman saying the quiet part out loud. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The fourth woman, on the floor
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+tall palms in low white stone planters on teak decking, glass railing, the
+Lagos skyline behind.
+SHOT 1 (0-4s) — WIDE SHOT across the rooftop on a slider: sitting on the
+floor against a low white planter beneath the palms, a fourth woman nobody
+had noticed. CLARISSA ETIM, ~30, Nigerian woman — soft curvy build, light
+fair-honey skin, round expressive face, deep dimples, small gap in her
+front teeth; lilac satin button-down blouse, white wide-leg trousers, flat
+gold sandals, medium-length knotless box braids over one shoulder, small
+pearl studs — knees drawn up on the teak decking, crying, a water bottle
+beside her.
+SHOT 2 (4-9s) — MEDIUM CLOSE-UP on Clarissa, tear-streaked, looking up.
+SPEAKING, only Clarissa, voice wet and shaking: CLARISSA: "Please... can
+everybody just come away from that edge?"
+SHOT 3 (9-12s) — CLOSE-UP INSERT: Clarissa's light fair-honey palm pressing
+flat against her chest over the lilac satin, fingers spread.
+SHOT 4 (12-15s) — THREE-SHOT from Clarissa's low point of view: at the
+railing, LEFT to RIGHT, FIONA (very deep dark ebony skin, ashy too-light
+foundation, honey-blonde wig, mustard dress, red belt), BELLA (very light
+fair skin, cream cardigan, wavy hair) and PRECIOUS (caramel skin, burgundy
+wig, emerald sequins) all turning toward her at once, stunned. Nobody
+speaks.
+AUDIO: Clarissa's shaky breathing, wind in the palms.
+Mood: the loneliness of four people who each thought they were alone.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Is this rooftop a bus stop?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+glass railing, teak decking, palms in low white planters, the Lagos skyline.
+POSITIONS: at the railing, LEFT to RIGHT: FIONA — BELLA — PRECIOUS.
+CLARISSA sits on the floor by the palms in the background.
+SHOT 1 (0-5s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT) — smooth caramel skin,
+full glam, wine-red lipstick, long wavy burgundy lace wig, emerald-green
+sequined gown, gold stilettos, gold bangles, sunglasses on her head —
+throwing both hands up, pure Lagos now, the British accent gone. SPEAKING,
+only Precious, not Fiona or Bella: PRECIOUS: "Ah-ahn! Is this rooftop a bus
+stop? How many of us are here? Are they sharing something free up here?"
+SHOT 2 (5-8s) — CLOSE-UP on FIONA (LEFT) — very deep dark ebony skin under
+ashy too-light foundation, chalky under-eye powder, glitter-blue eyeshadow,
+honey-blonde wig with lace edge — a startled wet laugh escapes her; she
+covers it with her dark hand.
+SHOT 3 (8-11s) — CLOSE-UP INSERT, low angle: Bella's white sneakers taking
+one step BACK from the base of the glass railing.
+SHOT 4 (11-15s) — WIDE SHOT on a dolly: all four women in one bright frame
+for the first time — Bella (very light fair skin, cream cardigan), Fiona
+(mustard dress, red belt, blonde wig) and Precious (emerald sequins,
+burgundy wig) walking away from the edge toward Clarissa (light fair-honey
+skin, lilac blouse, box braids) sitting on the floor by the palms, the
+skyline glittering behind them.
+AUDIO: a nervous laugh, footsteps on teak, wind.
+Mood: the first step back from the edge. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "ON THE FLOOR / NUMBER EIGHTEEN" + BELLA'S FLASHBACK (Clips 8-19 |
+1:45-4:45)
+================================================================================
+FROM HERE ON, ALL FOUR SIT DIRECTLY ON THE TEAK DECKING, LEFT TO RIGHT:
+PRECIOUS — FIONA — BELLA — CLARISSA.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The shoes come off; everybody sits on the floor
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts, action in every shot.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights
+and white light strips under the glass railing; tall palms in low white
+stone planters on teak decking; the Lagos skyline and Link Bridge behind.
+POSITIONS (as they settle, LEFT to RIGHT): PRECIOUS (far LEFT) — FIONA
+(CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT, already sitting
+on the floor against a planter).
+SHOT 1 (0-4s) — MEDIUM SHOT: PRECIOUS BALOGUN (far LEFT) — statuesque, full-
+figured, smooth caramel skin, full glam (wine-red lipstick, dramatic
+lashes, sharp brows), long wavy burgundy lace-front wig, emerald-green
+sequined bodycon gown, gold stilettos, gold bangles, sunglasses on her head
+— looks down at the decking, looks at her sequins, sighs. SPEAKING, only
+Precious: PRECIOUS: "My feet have finished their assignment for today."
+SHOT 2 (4-7s) — CLOSE-UP INSERT, low angle: Precious kicking off her gold
+stilettos one after the other, the shoes clattering and tumbling onto the
+teak decking.
+SHOT 3 (7-11s) — MEDIUM SHOT: Precious DROPS onto the floor with a thud and a
+clash of bangles, legs stretched out, sequins spread. Beside her FIONA
+BELLO (CENTER-LEFT) — very deep dark ebony skin; foundation four shades too
+light, ashy-grey against her dark neck, ears and hands, hard line at the
+jaw, chalky white under-eye powder, too-thick too-high brows, glitter-blue
+eyeshadow, pale pink lipstick overlined in dark brown; cheap long honey-
+blonde wig with visible lace edge; tight mustard-yellow midi dress, clashing
+red belt, leopard-print handbag, too many gold bangles and chains — lowers
+herself slowly onto the decking, tucking the dress under her knees,
+slipping off her nude block heels and setting them neatly beside her.
+SHOT 4 (11-15s) — WIDE FRONTAL SHOT: BELLA COLE (CENTER-RIGHT) — very light
+fair skin, hazel-green eyes, long dark brown wavy balayage hair, oversized
+cream knit cardigan, white camisole, dark jeans — pulls off her white
+sneakers and sits on the floor next to CLARISSA ETIM (far RIGHT) — light
+fair-honey skin, deep dimples, gap in her front teeth, lilac satin blouse,
+white wide-leg trousers, knotless box braids over one shoulder, pearl studs,
+gold sandals kicked off. Four women on the floor in a loose semicircle,
+backs against the low white planters, shoes scattered on the teak.
+AUDIO: stilettos clattering on wood, bangles, wind.
+Mood: strangers giving up the standing position — the first act of staying.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "This last one was number eighteen."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women sitting on the teak decking against low white planters under
+tall palms, the Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, burgundy lace wig,
+emerald sequined gown, barefoot, gold bangles, sunglasses on head. FIONA —
+very deep dark ebony skin, too-light ashy-grey foundation with a hard jaw
+line, chalky under-eye powder, too-thick brows, glitter-blue eyeshadow, pale
+pink lips overlined in dark brown, cheap honey-blonde wig with lace edge,
+mustard-yellow dress, red belt, leopard bag, gold chains. BELLA — very light
+fair skin, hazel-green eyes, wavy balayage hair, cream knit cardigan, white
+camisole, dark jeans. CLARISSA — light fair-honey skin, dimples, lilac satin
+blouse, white trousers, box braids, pearl studs, holding a water bottle.
+SHOT 1 (0-4s) — CLOSE-UP on CLARISSA (far RIGHT), wiping her face with the
+back of her hand, turning to Bella. SPEAKING, only Clarissa, not Bella:
+CLARISSA: "What happened to you?"
+SHOT 2 (4-9s) — CLOSE-UP on BELLA (CENTER-RIGHT), a dry tired laugh.
+SPEAKING, only Bella, not Clarissa: BELLA: "Which one? This last one was
+number eighteen."
+SHOT 3 (9-12s) — CLOSE-UP INSERT: the water bottle slipping out of
+Clarissa's light fair-honey hand and rolling across the teak decking.
+SHOT 4 (12-15s) — CLOSE-UP on CLARISSA (far RIGHT), eyes huge. SPEAKING,
+only Clarissa: CLARISSA: "Eighteen?"
+AUDIO: the bottle's hollow roll on wood, wind.
+Mood: the number landing on new ears. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Recruitment agency?" → FAST ZOOM into Bella's face
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts, ends on a fast smooth steady zoom and
+a one-frame bright white flash.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, dramatic lashes,
+burgundy lace wig, emerald sequined gown, barefoot, gold bangles, sunglasses
+on head. FIONA — very deep dark ebony skin, too-light ashy-grey foundation,
+hard jaw line, chalky under-eye powder, too-thick high brows, glitter-blue
+eyeshadow, pale pink lips overlined dark brown, cheap honey-blonde wig with
+lace edge, mustard-yellow dress, red belt, leopard bag, gold chains. BELLA —
+very light fair skin, hazel-green eyes, wavy balayage hair, cream knit
+cardigan, white camisole, dark jeans, gold bracelet. CLARISSA — light fair-
+honey skin, dimples, lilac satin blouse, white trousers, box braids, pearl
+studs.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT), leaning forward,
+eyebrows shooting up, bangles clanging. SPEAKING, only Precious, not the
+others: PRECIOUS: "Eighteen MEN? Madam, are you running a recruitment
+agency?"
+SHOT 2 (4-7s) — CLOSE-UP on FIONA (CENTER-LEFT) glancing sideways at
+Precious in disbelief, then back to the floor, pulling the blonde wig over
+her cheek.
+SHOT 3 (7-11s) — CLOSE-UP on BELLA (CENTER-RIGHT), weary, looking out at the
+skyline, jaw setting. SPEAKING, only Bella: BELLA: "Please don't start."
+Then, quieter, starting anyway: BELLA: "The first time somebody left me, I
+thought — okay, he's the problem..."
+SHOT 4 (11-15s) — FAST, smooth, steady 1.5-second ZOOM from Bella's close-up
+into an EXTREME CLOSE-UP of her face and hazel-green eyes, the bright city
+lights reflected in them — then a single bright white flash-frame (the
+flashback transition).
+AUDIO: bangles, wind; a soft percussive whoosh on the zoom and flash.
+Mood: the door into her past swinging open. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — FLASHBACK: "You're too much for me, Bella."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, FLASHBACK, sharp 4K detail,
+bright sunny daylight, high-key, crisp clean natural colour, steady camera
+(tripod, dolly and gimbal only, no handheld shake), fast editing, four
+distinct camera angles with hard cuts.
+LOCATION: INTERIOR — an upscale restaurant in Ikoyi, Lagos, midday, bright
+sunlight through floor-to-ceiling windows, white tablecloths, green plants,
+polished marble floor, other diners in the background.
+POSITIONS: BELLA on the LEFT side of the table; THE MAN IN THE BLUE SUIT on
+the RIGHT.
+SHOT 1 (0-3s) — WIDE SHOT of the bright restaurant: BELLA COLE (LEFT), 34,
+Nigerian woman — fuller hourglass build, very light fair skin, hazel-green
+eyes; FLASHBACK LOOK: a red off-shoulder fitted dress, hair in a sleek high
+ponytail, gold hoop earrings, red lipstick — sits across from a Nigerian
+man (RIGHT), early 30s, slim, medium-brown skin, clean-shaven, neat low cut,
+royal-blue slim-fit suit, white shirt, silver watch.
+SHOT 2 (3-6s) — CLOSE-UP INSERT: his hand sliding a small white gift box
+with a gold ribbon back across the white tablecloth toward her hand.
+SHOT 3 (6-10s) — MEDIUM CLOSE-UP on THE MAN (RIGHT), avoiding her eyes.
+SPEAKING, only the man, not Bella: MAN IN BLUE SUIT: "You're too much for
+me, Bella." Cut to BELLA (LEFT). SPEAKING, only Bella, not the man: BELLA:
+"Too much what?"
+SHOT 4 (10-15s) — CLOSE-UP on Bella (LEFT), stunned, as behind her the man
+stands, buttons his jacket and walks out of frame; she doesn't turn around.
+Insert for one second: his chair left pushed back, the gift box alone on the
+tablecloth.
+AUDIO: restaurant chatter, cutlery, his chair scraping.
+Mood: the first goodbye of the montage — fast and cold. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — FLASHBACK: the text, the Lexus
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, FLASHBACK, sharp 4K detail,
+bright daylight, high-key, crisp clean natural colour, steady camera
+(tripod, dolly and gimbal only, no handheld shake), fast montage editing,
+five camera angles with hard cuts, two locations.
+SHOT 1 (0-3s) — LOCATION: INTERIOR — Bella's beautiful high-rise apartment
+in Lekki Phase 1, bright morning sun through floor-to-ceiling windows, white
+marble floor, designer cream sofa, fresh white orchids. BELLA COLE, 34 —
+fuller hourglass build, very light fair skin, hazel-green eyes; FLASHBACK
+LOOK: a yellow silk pajama set, hair in a messy top bun — reading her phone,
+her smile fading.
+SHOT 2 (3-6s) — EXTREME CLOSE-UP INSERT on her phone screen, a WhatsApp
+message clearly readable: "It's not you. It's me. Take care of yourself."
+SHOT 3 (6-8s) — MEDIUM SHOT: she throws the phone onto the cream sofa; it
+bounces off a cushion.
+SHOT 4 (8-12s) — LOCATION: EXTERIOR — a bright office car park in Victoria
+Island, midday sun, glass office tower behind. POSITIONS: BELLA standing on
+the LEFT, the black Lexus on the RIGHT. Bella — FLASHBACK LOOK: a fitted
+peach knee-length office dress, hair loose and wavy, holding a white gift
+bag — at the open driver's window of a black Lexus. Inside, the LEXUS MAN
+(RIGHT) — Nigerian man, mid-30s, stocky, dark-brown skin, goatee, white polo
+shirt, designer sunglasses. SPEAKING, only the Lexus man, not Bella: LEXUS
+MAN: "Bella, I have a meeting. We'll talk." SPEAKING, only Bella: BELLA:
+"You said that in March—"
+SHOT 5 (12-15s) — CLOSE-UP INSERT: the tinted window gliding up in her face
+mid-sentence; hard cut to a wide shot of the Lexus pulling away, Bella left
+standing alone in the sun holding the gift bag.
+AUDIO: phone buzz; then an engine, tyres on concrete.
+Mood: goodbye after goodbye, rapid-fire. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — FLASHBACK: Adrian — "I have to go." / "Please don't
+call me again."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, FLASHBACK, sharp 4K detail,
+brightly lit interiors, high-key, crisp clean natural colour, steady camera
+(tripod, dolly and gimbal only, no handheld shake), fast editing, four
+distinct camera angles with hard cuts, two locations.
+SHOT 1 (0-3s) — LOCATION: INTERIOR — Adrian's upscale bedroom in a high-rise
+apartment, pre-dawn, bedside lamps and ceiling lights on so the room is
+clearly and brightly lit, grey linen, floor-to-ceiling windows. POSITIONS:
+BELLA on the LEFT side of the bed, ADRIAN on the RIGHT. ADRIAN (RIGHT) —
+Nigerian man, mid-30s, athletic-broad build, deep-brown skin, closely
+cropped fade, full groomed black beard, small silver ear stud, bare-chested
+— jolts upright in bed, gasping, drenched in sweat.
+SHOT 2 (3-8s) — MEDIUM SHOT: Adrian (RIGHT) yanking on a white t-shirt and
+grabbing his car keys from the nightstand, not looking back. BELLA (LEFT) —
+very light fair skin, hazel-green eyes; FLASHBACK LOOK: a champagne satin
+slip nightdress, hair loose and tousled — kneeling on the bed, reaching for
+him. SPEAKING, only Bella, not Adrian: BELLA: "Adrian, talk to me. What did
+you see?" SPEAKING, only Adrian, not Bella, flat: ADRIAN: "I have to go."
+SHOT 3 (8-12s) — LOCATION: INTERIOR — Adrian's high-rise office in Victoria
+Island, bright afternoon, Lagos skyline through the glass. ADRIAN, alone on
+screen — tailored charcoal-grey suit, white open-collar shirt — standing at
+the window, phone to his ear. SPEAKING, only Adrian: ADRIAN: "Please don't
+call me again." He lowers the phone.
+SHOT 4 (12-15s) — EXTREME CLOSE-UP INSERT: Bella's phone screen in her very
+light fair hand, clearly readable: "Call ended — Adrian ♥ — 0:07". Her thumb
+trembles over his name.
+AUDIO: gasping breath; a door shutting; his flat baritone; the call-ended
+tone.
+Mood: number eighteen — the one she still doesn't understand. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — FLASHBACK: the ring that wasn't hers
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, FLASHBACK, sharp 4K detail,
+brightly lit interior, high-key, crisp clean natural colour, steady camera
+(tripod, dolly and gimbal only, no handheld shake), fast editing, four
+distinct camera angles with hard cuts.
+LOCATION: INTERIOR — Eliot's modern apartment in Lekki, evening, bright white
+ceiling lights, grey sofa, clean minimalist décor, the front door open to a
+brightly lit corridor.
+POSITIONS: TEMI on the LEFT (holding the door), ELIOT in the CENTER behind
+her, BELLA on the RIGHT (in the doorway).
+SHOT 1 (0-4s) — MEDIUM SHOT from inside the apartment: the door swings open
+on BELLA COLE (RIGHT) — very light fair skin, hazel-green eyes; FLASHBACK
+LOOK: a fitted black wrap dress, hair in a low knot, small gold studs.
+Facing her: TEMI ADEYEMI (LEFT) — petite, smooth medium-brown skin, sleek
+short side-parted bob, blush-pink satin lounge set — smiling politely,
+confused. SPEAKING, only Temi, not Bella or Eliot: TEMI: "Good evening...
+can I help you?"
+SHOT 2 (4-7s) — EXTREME CLOSE-UP INSERT: Temi's left hand resting on the door
+edge, a large round-cut diamond engagement ring catching the white light.
+SHOT 3 (7-11s) — MEDIUM CLOSE-UP on ELIOT (CENTER, behind Temi) — lean-
+athletic, mid-brown skin, low neat fade, trimmed full beard, fitted heather-
+grey crewneck t-shirt, dark-grey joggers — freezing mid-step, a TV remote
+slipping from his hand, face draining.
+SHOT 4 (11-15s) — CLOSE-UP on Bella (RIGHT): her jaw sets hard, her chin
+lifts — and then her face breaks, eyes flooding. Her mouth stays closed.
+Nobody else speaks.
+AUDIO: the door handle; a TV murmuring inside; the remote hitting the floor;
+silence.
+Mood: the betrayal in one image. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — FLASHBACK: the letter, the car
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, FLASHBACK, sharp 4K detail,
+bright office daylight, high-key, crisp clean natural colour, steady camera
+(tripod, dolly and gimbal only, no handheld shake), fast editing, four
+distinct camera angles with hard cuts, two locations.
+SHOT 1 (0-4s) — LOCATION: INTERIOR — a bright glass-walled HR meeting room at
+an FMCG company office in Victoria Island, white table, daylight flooding
+in. POSITIONS: MR. BASSEY on the LEFT of the table, BELLA on the RIGHT. MR.
+BASSEY (LEFT) — Nigerian man, 50s, heavyset, medium-brown skin, greying
+hair, rimless glasses, navy suit, burgundy tie — slides a white envelope
+across the table. SPEAKING, only Mr. Bassey, not Bella: MR. BASSEY: "Bella...
+I'm sorry. It's out of my hands."
+SHOT 2 (4-7s) — EXTREME CLOSE-UP INSERT: the letter pulled half out of the
+envelope, heading clearly readable: "NOTICE OF TERMINATION OF EMPLOYMENT."
+SHOT 3 (7-10s) — CLOSE-UP on BELLA COLE (RIGHT) — very light fair skin,
+hazel-green eyes; FLASHBACK LOOK: a crisp white silk blouse and a grey
+pencil skirt, hair pulled back in a low ponytail — completely numb.
+SPEAKING, only Bella, not Mr. Bassey: BELLA: "Everything is out of somebody's
+hands."
+SHOT 4 (10-15s) — LOCATION: INTERIOR — Bella's white Mercedes SUV in the
+bright office car park, sun through the windscreen. Bella alone behind the
+wheel, the envelope on the cream leather passenger seat; she grips the
+steering wheel, then finally breaks down, sobbing into her hands.
+AUDIO: office hum; then the car's closed-in silence and her sobs.
+Mood: the last thing she had, gone. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — EXIT: ZOOM OUT — "That's my own story."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts; opens on an extreme close-up and a
+smooth steady zoom OUT.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women sitting on the teak decking against low white planters under
+tall palms; the Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, dramatic lashes,
+burgundy lace wig, emerald sequined gown, barefoot, gold bangles, sunglasses
+on head. FIONA — very deep dark ebony skin, too-light ashy-grey foundation,
+hard jaw line, chalky under-eye powder, too-thick high brows, glitter-blue
+eyeshadow, pale pink lips overlined dark brown, cheap honey-blonde wig with
+lace edge, mustard-yellow dress, red belt, leopard bag, gold chains. BELLA —
+very light fair skin, hazel-green eyes, wind-blown wavy balayage hair, cream
+knit cardigan, white camisole, dark jeans. CLARISSA — light fair-honey skin,
+dimples, lilac satin blouse, white trousers, box braids, pearl studs.
+SHOT 1 (0-2s) — EXTREME CLOSE-UP on BELLA's present-day face on the rooftop
+at night (cream cardigan collar, wind-blown hair, city lights in her hazel-
+green eyes) — dry-eyed now, exhausted.
+SHOT 2 (2-5s) — SMOOTH, STEADY ZOOM OUT from her face, pulling back to the
+full semicircle of four women sitting on the floor, all facing Bella
+(CENTER-RIGHT).
+SHOT 3 (5-11s) — CLOSE-UP on BELLA (CENTER-RIGHT). SPEAKING, only Bella, not
+the others: BELLA: "That's my own story. Eighteen. And today — this
+afternoon — I lost my job too."
+SHOT 4 (11-15s) — CLOSE-UP on CLARISSA (far RIGHT), both hands flying to her
+mouth, then away. SPEAKING, only Clarissa, not Bella or the others:
+CLARISSA: "Ahn-ahn! God forbid bad thing!"
+AUDIO: wind, a distant horn.
+Mood: the story lands on strangers who get it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Your village people are working overtime." / A real
+laugh
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, dramatic lashes,
+burgundy lace wig, emerald sequined gown, barefoot, gold bangles, sunglasses
+on head. FIONA — very deep dark ebony skin, too-light ashy-grey foundation,
+hard jaw line, chalky under-eye powder, too-thick high brows, glitter-blue
+eyeshadow, pale pink lips overlined dark brown, cheap honey-blonde wig with
+lace edge, mustard-yellow dress, red belt, leopard bag, gold chains. BELLA —
+very light fair skin, hazel-green eyes, wavy balayage hair, cream knit
+cardigan, white camisole, dark jeans. CLARISSA — light fair-honey skin, deep
+dimples, gap in her front teeth, lilac satin blouse, white trousers, box
+braids, pearl studs.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT), a loud exhale, both
+palms slapping her sequined thighs. SPEAKING, only Precious, not the others:
+PRECIOUS: "Ehn! Eighteen goodbyes and a sack letter. Your own village people
+are working overtime."
+SHOT 2 (4-9s) — CLOSE-UP on CLARISSA (far RIGHT), careful and kind, leaning
+toward Bella. SPEAKING, only Clarissa, not Bella: CLARISSA: "I'm not judging
+you. I'm just trying to understand how you had strength left after number
+nine."
+SHOT 3 (9-12s) — CLOSE-UP on BELLA (CENTER-RIGHT): a real laugh bursts out
+of her — short, surprised, husky, cut off fast — the first of the night.
+SHOT 4 (12-15s) — CLOSE-UP INSERT then WIDE: Clarissa's dimples deepening as
+she smiles back; hard cut to the wide semicircle on the floor, shoulders
+loosening, Fiona (CENTER-LEFT) glancing up for one second.
+AUDIO: Bella's husky laugh, bangles, wind.
+Mood: the first crack of light. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Look at the root."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, tall palms
+rustling above them, the Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, burgundy lace wig,
+emerald sequined gown, barefoot, gold bangles, sunglasses on head. FIONA —
+very deep dark ebony skin, too-light ashy-grey foundation, hard jaw line,
+chalky under-eye powder, too-thick high brows, glitter-blue eyeshadow, pale
+pink lips overlined dark brown, cheap honey-blonde wig with lace edge,
+mustard-yellow dress, red belt, leopard bag, gold chains. BELLA — very light
+fair skin, hazel-green eyes, wavy balayage hair, cream knit cardigan, white
+camisole, dark jeans. CLARISSA — light fair-honey skin, dimples, lilac
+satin blouse, white trousers, box braids, pearl studs.
+SHOT 1 (0-6s) — CLOSE-UP on CLARISSA (far RIGHT), gazing up at the palm
+fronds moving in the wind, remembering. SPEAKING, only Clarissa, not Bella:
+CLARISSA: "My grandmother used to say — when a tree keeps losing its fruit,
+don't only blame the wind. Look at the root."
+SHOT 2 (6-8s) — CLOSE-UP INSERT: a palm frond above them shaking in a gust,
+one dry leaf tearing loose and falling onto the decking between the women.
+SHOT 3 (8-11s) — CLOSE-UP on BELLA (CENTER-RIGHT), the laugh fading from her
+face. SPEAKING, only Bella, not Clarissa: BELLA: "What does that mean?"
+SHOT 4 (11-15s) — CLOSE-UP on CLARISSA (far RIGHT), a quick nervous laugh,
+her palm drifting to her chest. SPEAKING, only Clarissa: CLARISSA: "I don't
+know. Maybe nothing." Quick cut: Bella holding her look a second too long.
+AUDIO: palm fronds rattling, wind.
+Mood: a proverb that sounds like comfort and lands like a warning.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The written application / "...Sorry."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, dramatic lashes,
+burgundy lace wig, emerald sequined gown, barefoot, gold bangles, sunglasses
+on head. FIONA — very deep dark ebony skin, too-light ashy-grey foundation,
+hard jaw line, chalky under-eye powder, too-thick high brows, glitter-blue
+eyeshadow, pale pink lips overlined dark brown, cheap honey-blonde wig with
+lace edge, mustard-yellow dress, red belt, leopard bag, gold chains. BELLA —
+very light fair skin, hazel-green eyes, wavy balayage hair, cream knit
+cardigan, white camisole, dark jeans. CLARISSA — light fair-honey skin,
+dimples, lilac satin blouse, white trousers, box braids, pearl studs.
+SHOT 1 (0-5s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT), fingers ticking an
+invisible tally against her thumb, deadpan. SPEAKING, only Precious, not
+the others: PRECIOUS: "Me, if my first five had behaved like that, number six
+would need a written application. With passport photograph. And a reference
+letter from his pastor."
+SHOT 2 (5-8s) — CLOSE-UP INSERT: Precious slapping her open palm down on the
+teak decking like an official stamp, bangles clattering.
+SHOT 3 (8-11s) — WIDE SHOT: all four burst out laughing together on the
+floor — Precious's laugh a half-beat too loud and too late; Fiona (CENTER-
+LEFT) laughing, then catching herself, covering her mouth with her dark
+hand and turning her face from the floodlight, pulling the blonde wig over
+her cheek.
+SHOT 4 (11-15s) — TWO-SHOT: FIONA (CENTER-LEFT) and BELLA (CENTER-RIGHT).
+Fiona, eyes still down, barely audible. SPEAKING, only Fiona, not Bella:
+FIONA: "...Sorry." Cut to Bella turning to her, the laugh gone, deeply
+touched — one word that lands harder than anything anyone has said tonight.
+Bella's mouth stays closed.
+AUDIO: four laughs overlapping, then Fiona's whisper, then only wind.
+Mood: communal release — and the smallest word doing the most work.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THREE TEASES" (Clips 20-23 | 4:45-5:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Men don't leave me. Things happen to them."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, dramatic lashes,
+burgundy lace wig, emerald sequined gown, barefoot, gold bangles, sunglasses
+on head. FIONA — very deep dark ebony skin, too-light ashy-grey foundation,
+hard jaw line, chalky under-eye powder, too-thick high brows, glitter-blue
+eyeshadow, pale pink lips overlined dark brown, cheap honey-blonde wig with
+lace edge, mustard-yellow dress, red belt, leopard bag, gold chains. BELLA —
+very light fair skin, hazel-green eyes, wavy balayage hair, cream knit
+cardigan, white camisole, dark jeans. CLARISSA — light fair-honey skin,
+dimples, gap in her front teeth, lilac satin blouse, white trousers, box
+braids, pearl studs.
+SHOT 1 (0-4s) — CLOSE-UP on BELLA (CENTER-RIGHT), looking from one woman to
+the next as the laughter dies. SPEAKING, only Bella, not the others: BELLA:
+"And you people? You didn't come up here for the view."
+SHOT 2 (4-6s) — CLOSE-UP INSERT: Clarissa's light fair-honey palm pressing
+flat against her chest over the lilac satin blouse.
+SHOT 3 (6-11s) — CLOSE-UP on CLARISSA (far RIGHT), quiet, certain, not
+smiling. SPEAKING, only Clarissa, not Bella or the others: CLARISSA: "Men
+don't leave me. Things happen to them."
+SHOT 4 (11-15s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT), one sharp brow up,
+unimpressed. SPEAKING, only Precious, not Clarissa: PRECIOUS: "Things like
+what? Traffic?"
+AUDIO: wind; Precious's bangles.
+Mood: a chill arriving under the bright lights. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "The day they get serious... it starts."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline and the lagoon behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, burgundy lace wig,
+emerald sequined gown, barefoot, gold bangles, sunglasses on head. FIONA —
+very deep dark ebony skin, too-light ashy-grey foundation, hard jaw line,
+chalky under-eye powder, too-thick high brows, glitter-blue eyeshadow, pale
+pink lips overlined dark brown, cheap honey-blonde wig with lace edge,
+mustard-yellow dress, red belt, leopard bag, gold chains. BELLA — very light
+fair skin, hazel-green eyes, wavy balayage hair, cream knit cardigan, white
+camisole, dark jeans. CLARISSA — light fair-honey skin, dimples, lilac
+satin blouse, white trousers, box braids, pearl studs.
+SHOT 1 (0-7s) — CLOSE-UP on CLARISSA (far RIGHT), not laughing, counting on
+her fingers, eyes fixed on the lagoon far below. SPEAKING, only Clarissa,
+not the others: CLARISSA: "A shop that burned. An account that froze. A car
+that spun on Third Mainland Bridge."
+SHOT 2 (7-9s) — CLOSE-UP INSERT: Clarissa's three light fair-honey fingers
+held up, trembling slightly, a pearl stud glinting at the edge of frame.
+SHOT 3 (9-12s) — CLOSE-UP on CLARISSA (far RIGHT), quieter. SPEAKING, only
+Clarissa: CLARISSA: "The day they get serious... it starts."
+SHOT 4 (12-15s) — FAST REACTION CUTS: BELLA (CENTER-RIGHT) pulling her cream
+cardigan tighter; PRECIOUS (far LEFT), lips parted, for once without a
+comeback; a gust rattling the palm fronds overhead. Nobody speaks.
+AUDIO: a sudden gust through the palms, then only wind.
+Mood: nobody makes the joke. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Nothing." / The filtered lock screen / "Not my
+portion jare."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, five
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, burgundy lace wig,
+emerald sequined gown, barefoot, gold bangles, sunglasses on head. FIONA —
+very deep dark ebony skin; foundation four shades too light, ashy-grey
+against her dark neck, ears and hands, a hard line at the jaw where it
+stops; chalky white powder under her eyes; brows drawn too thick and too
+high; glitter-blue eyeshadow; pale pink lipstick overlined in dark brown;
+cheap long straight honey-blonde wig with a visible lace edge; tight
+mustard-yellow midi dress with a clashing red belt, leopard-print handbag,
+too many gold bangles and chains. BELLA — very light fair skin, hazel-green
+eyes, wavy balayage hair, cream knit cardigan, white camisole, dark jeans.
+CLARISSA — light fair-honey skin, dimples, lilac satin blouse, white
+trousers, box braids, pearl studs.
+SHOT 1 (0-3s) — CLOSE-UP on BELLA (CENTER-RIGHT) turning to Fiona. SPEAKING,
+only Bella, not Fiona: BELLA: "And you?" Cut to FIONA (CENTER-LEFT), eyes
+on the floor. SPEAKING, only Fiona, not Bella: FIONA: "Nothing."
+SHOT 2 (3-6s) — EXTREME CLOSE-UP INSERT: Fiona's phone lock screen lighting
+up in her lap — a heavily filtered selfie of her, skin edited many shades
+lighter, eyes enlarged, face slimmed, a pop-up notification readable:
+"Facebook — 3 new messages." Her very dark thumb flips the phone face-down
+fast.
+SHOT 3 (6-8s) — CLOSE-UP on BELLA (CENTER-RIGHT), who saw it. SPEAKING,
+only Bella, softly: BELLA: "That's not nothing."
+SHOT 4 (8-13s) — CLOSE-UP on FIONA (CENTER-LEFT), a careless shrug that
+doesn't reach her eyes, pulling the blonde wig over her cheek. SPEAKING,
+only Fiona, not Bella: FIONA: "Men. Marriage. Not my portion jare. I'm
+enjoying my life."
+SHOT 5 (13-15s) — EXTREME CLOSE-UP INSERT: Fiona's dark hand on the face-
+down phone, trembling, the gold bangles shivering against each other.
+AUDIO: the phone's buzz, wind.
+Mood: "I don't care" on the outside; a hand that can't stop shaking.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "I don't do fake." vs. the iroko proverb
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — smooth caramel skin, bold wine-red lipstick, dramatic
+lashes, razor-sharp brows, long wavy burgundy lace-front wig, emerald-green
+sequined bodycon gown, barefoot, stack of gold bangles, oversized
+sunglasses on her head. FIONA — very deep dark ebony skin, too-light ashy-
+grey foundation, hard jaw line, chalky under-eye powder, too-thick high
+brows, glitter-blue eyeshadow, pale pink lips overlined dark brown, cheap
+honey-blonde wig with lace edge, mustard-yellow dress, red belt, leopard
+bag, gold chains. BELLA — very light fair skin, hazel-green eyes, wavy
+balayage hair, cream knit cardigan, white camisole, dark jeans. CLARISSA —
+light fair-honey skin, deep dimples, lilac satin blouse, white trousers, box
+braids, pearl studs.
+SHOT 1 (0-2s) — EXTREME CLOSE-UP INSERT: Precious's manicured fingers
+ticking an invisible tally against her thumb, gold bangles shifting.
+SHOT 2 (2-8s) — MEDIUM CLOSE-UP on PRECIOUS (far LEFT), British accent back
+on, total conviction, flicking a hand dismissively. SPEAKING, only
+Precious, not the others: PRECIOUS: "Me, mine isn't strange. Lagos men
+cannot handle a woman who came back from London with her own money. They
+come with their Corolla and their 'I'm managing' and their shoe that is
+smiling at the front. Please. I don't do fake."
+SHOT 3 (8-12s) — CLOSE-UP on CLARISSA (far RIGHT), quietly, eyes innocent.
+SPEAKING, only Clarissa, not Precious: CLARISSA: "The lizard that jumped
+from the high iroko said he would praise himself if nobody else did." Cut
+to PRECIOUS (far LEFT) turning slowly. SPEAKING, only Precious: PRECIOUS:
+"Is that an insult?"
+SHOT 4 (12-15s) — CLOSE-UP on CLARISSA (far RIGHT), dimples, all innocence.
+SPEAKING, only Clarissa: CLARISSA: "It's a proverb." Quick cut: BELLA
+(CENTER-RIGHT) biting down a laugh; FIONA (CENTER-LEFT) staring at the
+floor, shoulders shaking; Precious adjusting her sunglasses, oblivious.
+AUDIO: bangles, a stifled laugh, wind.
+Mood: a creed delivered as fact — and a proverb that punctures it.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE SAME DARK PLACE" (Clips 24-28 | 5:45-7:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "Why did each of us come up here tonight?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights
+and white light strips under the frameless glass railing a few metres from
+the women; teak decking, low white planters, palms, the Lagos skyline.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, burgundy lace wig,
+emerald sequined gown, barefoot, gold bangles, sunglasses on head. FIONA —
+very deep dark ebony skin, too-light ashy-grey foundation, hard jaw line,
+chalky under-eye powder, too-thick high brows, glitter-blue eyeshadow, pale
+pink lips overlined dark brown, cheap honey-blonde wig with lace edge,
+mustard-yellow dress, red belt, leopard bag, gold chains. BELLA — very light
+fair skin, hazel-green eyes, wavy balayage hair, cream knit cardigan, white
+camisole, dark jeans. CLARISSA — light fair-honey skin, dimples, lilac
+satin blouse, white trousers, box braids, pearl studs.
+SHOT 1 (0-4s) — CLOSE-UP on BELLA (CENTER-RIGHT), quiet. SPEAKING, only
+Bella, not the others: BELLA: "Why did each of us come up here tonight?"
+SHOT 2 (4-7s) — FOUR FAST CLOSE-UPS, one per woman, LEFT to RIGHT — Precious,
+Fiona, Bella, Clarissa — each pair of eyes sliding in the same direction.
+SHOT 3 (7-10s) — POV INSERT: the frameless glass railing lit from below, and
+the thirty-floor drop beyond it, tiny cars moving on the lit road.
+SHOT 4 (10-15s) — CLOSE-UP on CLARISSA (far RIGHT), tears running, dimples
+gone. SPEAKING, only Clarissa, not the others: CLARISSA: "I don't want to
+say it out loud." Hard cut: INSERT of Fiona's (CENTER-LEFT) very dark
+fingers pulling the long blonde wig hair across her too-light cheek like a
+curtain.
+AUDIO: the wind louder for a moment; traffic far below.
+Mood: the unspoken reason, shared. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "My God." / "This cannot end here."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women on the teak decking against low white planters, palms, the
+Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT): PRECIOUS (far LEFT, springs to her feet in
+SHOT 4) — FIONA (CENTER-LEFT, sitting) — BELLA (CENTER-RIGHT, sitting) —
+CLARISSA (far RIGHT, sitting).
+WARDROBE: PRECIOUS — smooth caramel skin, bold wine-red lipstick, dramatic
+lashes, razor-sharp brows, long wavy burgundy lace-front wig, emerald-green
+sequined bodycon gown, barefoot, stack of gold bangles, sunglasses on her
+head. FIONA — very deep dark ebony skin, too-light ashy-grey foundation,
+hard jaw line, chalky under-eye powder, too-thick high brows, glitter-blue
+eyeshadow, pale pink lips overlined dark brown, cheap honey-blonde wig with
+lace edge, mustard-yellow dress, red belt, leopard bag, gold chains. BELLA —
+very light fair skin, hazel-green eyes, wavy balayage hair, cream knit
+cardigan, white camisole, dark jeans. CLARISSA — light fair-honey skin,
+lilac satin blouse, white trousers, box braids, pearl studs, tear-streaked.
+SHOT 1 (0-3s) — EXTREME CLOSE-UP INSERT: Precious's wrist, the stack of gold
+bangles utterly still for the first time tonight.
+SHOT 2 (3-6s) — CLOSE-UP on PRECIOUS (far LEFT), no performance at all, a
+whisper. SPEAKING, only Precious: PRECIOUS: "My God." Then, flat and
+sudden: PRECIOUS: "No."
+SHOT 3 (6-8s) — CLOSE-UP on BELLA (CENTER-RIGHT). SPEAKING, only Bella, not
+Precious: BELLA: "No what?"
+SHOT 4 (8-15s) — LOW ANGLE, MEDIUM SHOT on a dolly: Precious springs up
+barefoot in her emerald sequins, towering over the three women on the
+floor, loud again — but this time the right volume. SPEAKING, only
+Precious, not the others: PRECIOUS: "This cannot end here. Nobody is
+jumping tonight. Nobody!" Hard cut: CLARISSA (far RIGHT) looking up at her,
+tears spilling, nodding.
+AUDIO: sequins rustling, wind.
+Mood: the least likely person taking charge. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "We are four sticks. So sit." / "Okay."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts, action in every shot.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+teak decking, low white planters, tall palms, a broom leaning against the
+shuttered rooftop bar in the background, the Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT): PRECIOUS (far LEFT, standing, then
+dropping back to the floor) — FIONA (CENTER-LEFT, sitting) — BELLA (CENTER-
+RIGHT, sitting) — CLARISSA (far RIGHT, sitting).
+WARDROBE: PRECIOUS — smooth caramel skin, wine-red lipstick, dramatic
+lashes, burgundy lace wig, emerald-green sequined gown, barefoot, gold
+bangles, sunglasses on head. FIONA — very deep dark ebony skin, too-light
+ashy-grey foundation, hard jaw line, chalky under-eye powder, too-thick
+high brows, glitter-blue eyeshadow, pale pink lips overlined dark brown,
+cheap honey-blonde wig with lace edge, mustard-yellow dress, red belt,
+leopard bag, gold chains. BELLA — very light fair skin, hazel-green eyes,
+wavy balayage hair, cream knit cardigan, white camisole, dark jeans.
+CLARISSA — light fair-honey skin, dimples, lilac satin blouse, white
+trousers, box braids, pearl studs.
+SHOT 1 (0-5s) — MEDIUM SHOT on PRECIOUS (far LEFT, standing), pointing at
+each of them in turn, bangles clinking. SPEAKING, only Precious, not the
+others: PRECIOUS: "Everybody stay down and talk. I am not going home to see
+four of us on Instablog tomorrow morning."
+SHOT 2 (5-9s) — CLOSE-UP on PRECIOUS, holding up one manicured finger, then
+four. SPEAKING, only Precious: PRECIOUS: "One broomstick, you can break it
+with one hand. Tie four together — try it. We are four sticks. So sit."
+SHOT 3 (9-11s) — CLOSE-UP INSERT: Precious's bare caramel feet and the
+emerald sequin hem as she DROPS back onto the teak decking with a thud,
+bangles clashing, her kicked-off gold stilettos beside her.
+SHOT 4 (11-15s) — CLOSE-UP on FIONA (CENTER-LEFT), a wet laugh through her
+tears, almost a smile. SPEAKING, only Fiona, one word, not the others:
+FIONA: "Okay." Hard cut: WIDE SHOT — the four shuffle closer across the
+floor, knees nearly touching, a tight circle under the floodlights.
+AUDIO: sequins, the thud on wood, laughter through tears, wind.
+Mood: a decision made without anyone saying it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "It started in the water. I was seven." → FAST ZOOM
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod, dolly
+and gimbal only, no handheld shake), fast social-media editing, four
+distinct camera angles with hard cuts, ends on a fast smooth steady zoom and
+a one-frame bright white flash.
+LOCATION: EXTERIOR — the open rooftop terrace of a 30-storey tower in
+Victoria Island, Lagos, late night, brightly lit by white LED floodlights;
+the four women in a tight circle on the teak decking against low white
+planters, palms, the Lagos skyline behind.
+POSITIONS (fixed, LEFT to RIGHT, all sitting on the floor): PRECIOUS (far
+LEFT) — FIONA (CENTER-LEFT) — BELLA (CENTER-RIGHT) — CLARISSA (far RIGHT).
+WARDROBE: PRECIOUS — caramel skin, wine-red lipstick, burgundy lace wig,
+emerald sequined gown, barefoot, gold bangles, sunglasses on head. FIONA —
+very deep dark ebony skin, too-light ashy-grey foundation, hard jaw line,
+chalky under-eye powder, too-thick high brows, glitter-blue eyeshadow, pale
+pink lips overlined dark brown, cheap honey-blonde wig with lace edge,
+mustard-yellow dress, red belt, leopard bag, gold chains. BELLA — very light
+fair skin, hazel-green eyes, wavy balayage hair, cream knit cardigan, white
+camisole, dark jeans. CLARISSA — light fair-honey skin, round face, deep
+dimples, gap in her front teeth, lilac satin blouse, white wide-leg
+trousers, knotless box braids over one shoulder, pearl studs.
+SHOT 1 (0-4s) — CLOSE-UP on CLARISSA (far RIGHT), a long breath. SPEAKING,
+only Clarissa, not the others: CLARISSA: "Then I'll go first."
+SHOT 2 (4-6s) — THREE-SHOT from Clarissa's side: PRECIOUS (far LEFT), FIONA
+(CENTER-LEFT) and BELLA (CENTER-RIGHT) all turning to her together.
+SHOT 3 (6-12s) — CLOSE-UP on CLARISSA (far RIGHT), her light fair-honey palm
+pressing flat to her chest. SPEAKING, only Clarissa: CLARISSA: "Men don't
+leave me. I told you. But it didn't start with a man. It started in the
+water. I was seven."
+SHOT 4 (12-15s) — FAST, smooth, steady 1.5-second ZOOM from Clarissa's
+close-up into an EXTREME CLOSE-UP of her face and wide eyes — then a single
+bright white flash-frame.
+AUDIO: wind; a soft percussive whoosh on the zoom and flash; beneath it,
+the faint muffled sound of water.
+Mood: the next door opening — onto something none of them expect.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — FLASH: the man in white beneath the water → CUT TO
+BLACK
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, FLASHBACK, sharp 4K detail,
+bright midday sun, high-key, crisp clean natural colour, dreamlike and eerie
+but NOT horror, steady camera (tripod, underwater dolly and gimbal only, no
+handheld shake), very fast editing, four distinct camera angles with hard
+cuts, ending in a hard cut to black with on-screen text.
+LOCATION: EXTERIOR / UNDERWATER — a large swimming pool at a beach resort in
+Lekki, Lagos, bright midday, blue sky, white sun loungers and palm trees on
+the pool deck; below the surface, clear turquoise water with bright white
+sunlight rippling in shifting patterns across the pale tiles.
+SHOT 1 (0-3s) — WIDE SHOT from above the pool: YOUNG CLARISSA, 7 — Nigerian
+girl, light fair-honey skin, round face, deep dimples, two puff ponytails
+with pink bobbles, pink one-piece swimsuit, a pink inflatable swim ring
+around her waist — paddling alone in the bright sparkling pool, laughing.
+SHOT 2 (3-7s) — UNDERWATER SHOT, steady, looking up: the little girl's legs
+kicking beneath the pink swim ring, sunlight streaming through the clear
+turquoise water. Then the camera turns — and deep below her, on the pale
+pool floor, stands a tall, handsome Nigerian man with deep-brown skin and a
+calm sculpted face, dressed entirely in flowing white, perfectly still —
+not swimming, not floating, STANDING — the white fabric drifting slowly
+around him.
+SHOT 3 (7-11s) — UNDERWATER CLOSE-UP: his cold, unblinking eyes open, fixed
+upward on the child; he slowly holds out one open hand toward her.
+SHOT 4 (11-13s) — CLOSE-UP INSERT, underwater: the little girl's small light
+fair-honey hand reaching down from the swim ring toward his, their
+fingertips an inch apart, bright ripples of sunlight across both hands.
+SHOT 5 (13-15s) — HARD CUT TO BLACK. On-screen text: "Four strangers. One
+rooftop. One reason. Clarissa is going first. Would YOU have taken the
+hand? COMMENT."
+AUDIO: children's laughter and a splash above the surface; underwater, a
+muffled hush and a single faint, deep echoing whisper; then dead silence on
+black.
+Mood: a cliffhanger straight into Clarissa's story — beautiful, bright and
+wrong. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 06 GROK CLIP PACK — 28 CLIPS, 7:00 TOTAL RUNTIME
+================================================================================
+

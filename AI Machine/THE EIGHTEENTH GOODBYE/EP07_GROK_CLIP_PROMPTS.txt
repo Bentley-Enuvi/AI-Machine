@@ -1,0 +1,804 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 07 "THE HUSBAND NOBODY CAN SEE"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: CLARISSA'S STORY AS ACTED FLASHBACK,
+NETFLIX-STANDARD, ALWAYS BRIGHT, STEADY CAMERA, 4 SHOTS PER CLIP]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP07_The_Husband_Nobody_Can_See.txt.
+  This file is the Grok production version only.
+- Grok does not remember earlier prompts. EVERY clip is fully self-
+  sufficient: every character's face, skin tone, full outfit, hair, and the
+  named location are written out in full every time, on purpose. Never
+  shorten a clip to "same as above."
+- PICTURE RULE — NETFLIX-STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, clean professional lighting, high-key, crisp,
+  vivid natural colour. Daytime = bright daylight. Night = brightly lit by
+  the location's own white light sources. The underwater world is bright
+  and dreamlike: clear turquoise water, sunbeams, shimmering white and
+  silver light — eerie, NOT a horror film. Never write or allow a dim,
+  amber, grainy, moody, candlelit or colour-graded "warm" look.
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld, ever. "Steady camera" is written in every STYLE line.
+- SHOT RULE: every clip has at least three, usually four, SHOTS with
+  timings and hard cuts. Inserts on details (hands, rings, phone screens
+  with the exact text readable, broken objects, water surfaces). Cut to the
+  REACTION — the listener's face matters as much as the speaker's. No slow
+  push-ins, no dead holds, no people just standing. Action in every clip.
+- FLASHBACK RULE: Clarissa's story is NEVER narrated. EP06 already made the
+  fast zoom into her face; Clips 1-25 are INSIDE her past — people talking
+  to each other on location. There is NO voice-over narration anywhere.
+  Clip 26 returns to her present-day face on the rooftop and ZOOMS OUT to
+  the group. Clip 30 ends on a fast zoom into Fiona's face and CUT TO BLACK.
+- SKIN TONE RULE: Bella = very light fair (lightest). Clarissa = light
+  fair-honey. Precious = smooth caramel. Fiona = very deep dark ebony — the
+  ONLY dark-skinned woman. No other woman, major or minor, is dark-skinned.
+- CRITICAL RULE — PHONE CALLS / ONE FACE ON SCREEN: an unseen caller is
+  labeled "(female V.O., audio-only)" or "(male V.O., audio-only)", and the
+  prompt states that the visible character's mouth stays closed and does
+  not move during that line. The same applies to THE WHISPER ("SHE IS
+  MINE"): it is "(male V.O., audio-only)" and Clarissa's mouth stays closed.
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN: every multi-person shot fixes
+  each character to a stated LEFT-to-RIGHT position, restated next to the
+  name every time they appear, and every line is marked SPEAKING with the
+  other visible people ruled out. ROOFTOP (Clips 26-30), fixed, LEFT to
+  RIGHT: PRECIOUS — FIONA — BELLA — CLARISSA, all SITTING ON THE FLOOR on
+  the teak decking, backs against low planters, shoes kicked off, in a
+  loose semicircle. Never on a bench.
+- Generate IN ORDER, 1 through 30. Paste one "GROK PROMPT" block per
+  generation. Total runtime: 30 x 15s = 7:30.
+- If a face drifts, paste the MASTER CHARACTER SHEET once at the start of a
+  session to re-anchor Grok, then resume with the individual clips.
+
+================================================================================
+MASTER CHARACTER SHEET
+================================================================================
+
+--- ROOFTOP NIGHT (present day; EP06-EP09 share this one continuous night) ---
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest of the four women), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage, loose and
+wind-blown. Rooftop outfit: oversized cream knit cardigan over a fitted
+white camisole, dark jeans, white sneakers (kicked off beside her), thin
+gold bracelet. Tell: jaw sets hard, chin lifts, before tears. Voice: clear
+Lagos alto; short husky surprised laugh.
+
+CLARISSA ETIM, ~30 — Nigerian woman, soft curvy build, 5'4", light fair-
+honey skin, round open expressive face, deep dimples, small gap in her
+front teeth. Rooftop outfit: lilac satin button-down blouse, white wide-leg
+trousers, flat gold sandals (kicked off beside her), medium-length knotless
+box braids pulled over one shoulder, small pearl studs. Tell: palm flat
+against her chest. Voice: soft, slightly hesitant, a quick nervous laugh.
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth caramel skin, full glam (bold wine-red lipstick, dramatic lashes,
+razor-sharp brows). Rooftop outfit (overdressed): emerald-green sequined
+bodycon gown, gold stilettos (kicked off beside her), stack of gold
+bangles, oversized sunglasses pushed up on her head, long wavy burgundy
+lace-front wig. Tell: fingers tick an invisible tally; laugh a half-beat too
+loud. Voice: loud, theatrical; fake British accent slipping into hard Lagos
+pidgin.
+
+FIONA BELLO, 36 — Nigerian woman, tall, statuesque, 5'9", very deep dark
+ebony skin, sculpted cheekbones, long neck, large almond eyes, full lips.
+Rooftop look (weird, not classy): foundation four shades too light, ashy-
+grey against her dark neck, ears and hands, a hard line at the jawline where
+it stops; chalky white powder under her eyes; brows drawn too thick and too
+high; glitter-blue eyeshadow; pale pink lipstick overlined in dark brown; a
+cheap long straight honey-blonde wig with a visible lace edge; a tight
+mustard-yellow midi dress with a clashing red belt, a leopard-print
+handbag, too many gold bangles and chains, nude block heels (kicked off
+beside her). Tell: pulls the wig's hair over her cheek and turns her face
+from bright light or cameras; eyes to the floor; one-word answers. Voice:
+soft, careful, a defensive edge.
+
+--- CLARISSA'S FLASHBACK (face, build and voice locked; outfit and hair
+change in every flashback — the exact look is written in each clip) ---
+
+LITTLE CLARISSA, 7 (1999) — Nigerian girl, chubby cheeks, light fair-honey
+skin, deep dimples, a baby-tooth gap, two round afro puffs tied with yellow
+plastic bobbles, a yellow ruffled swimsuit.
+TEENAGE CLARISSA, 16 (2008) — same face, slimmer, light fair-honey skin,
+dimples, the small gap in her front teeth.
+CLARISSA, 25-29 (2020-2025) — the adult face from the rooftop sheet: soft
+curvy build, 5'4", light fair-honey skin, round open face, deep dimples,
+small gap in her front teeth.
+
+THE MAN IN WHITE — tall, broad-shouldered, strikingly handsome Nigerian
+man, ageless, smooth deep-brown skin, close-cropped black hair, very still
+pale-grey cold eyes that never blink, a calm unsmiling mouth; long flowing
+white linen robes that drift in the water, a single strand of white pearls
+at his throat, barefoot. He never hurries. His voice, when heard, is a
+calm, layered male whisper, as if two voices speak at once.
+
+THE WATER CHILDREN — three beautiful children (two girls about 7 and 5, a
+boy about 6), light fair skin, the same pale-grey eyes as the man, in
+simple flowing white clothes, hair decorated with tiny white pearls.
+
+MAMA ETIM — Clarissa's mother. Nigerian woman, soft rounded build, light
+fair-caramel skin, Clarissa's same dimples. 1999 (late 30s): pink-and-white
+Ankara kaftan, wide straw sunhat, sunglasses. 2008 (mid 40s): lilac cotton
+house kaftan, hair in a satin scarf. 2020 (50s): well-tailored orange-and-
+green Ankara buba and wrapper, short grey-streaked natural hair, gold
+earrings.
+
+TUNDE BAKARE — Nigerian man, early 30s, medium build, medium-brown skin,
+short twists, a small moustache, a big open laugh. Outfits change per clip.
+
+OBINNA OKEKE — Nigerian man, early 30s, tall, athletic, medium-brown skin,
+low fade, neat full beard, easy grin.
+
+DOZIE NWANKWO, ~35 — tall, lean Nigerian man, dark-brown skin, neat low cut,
+trimmed beard, a kind easy smile, rimless glasses; a structural engineer.
+Outfits change per clip.
+
+MINOR CHARACTERS (full looks written in each clip): the LIFEGUARD; NGOZI
+(Clarissa's bank colleague, light-caramel skin); ALHAJI SULE (trader); the
+BANK TELLER; IYA TUNDE (Tunde's mother, light-brown skin); KELECHI; AYO;
+the WEDDING MC; TOLU (Clarissa's friend, light-brown skin) and her husband
+SEUN.
+
+================================================================================
+RECURRING SETTING — THE ROOFTOP (Clips 26-30)
+================================================================================
+The open rooftop terrace of a 30-storey tower in Victoria Island, Lagos,
+late night. Grey stone tiles and teak decking, a waist-high frameless glass
+safety railing, tall potted palms in low square planters, a shuttered
+rooftop bar. The whole terrace is BRIGHTLY and crisply lit by white LED
+floodlights on tall poles and white light strips under the railing. All
+around: the glittering Lagos skyline, the lit cables of the Lekki-Ikoyi Link
+Bridge, Eko Atlantic towers, the lagoon reflecting city lights. The four
+women sit ON THE FLOOR on the teak decking, backs against the low planters,
+shoes kicked off, in a loose semicircle — LEFT to RIGHT: PRECIOUS — FIONA —
+BELLA — CLARISSA. AMBIENT: steady breeze, far-below traffic, floodlight hum.
+
+================================================================================
+SCENE 1 — THE WATER (Clips 1-6 | 0:00-1:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The hand under the water
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key underwater cinematography, crisp clean vivid colour, steady camera
+(stabilized underwater rig, smooth, no shake), fast social-media editing,
+four distinct angles with hard cuts, no slow push-ins. FLASHBACK, 1999.
+Bright and dreamlike, eerie but NOT horror.
+LOCATION: UNDERWATER and POOLSIDE — the large turquoise swimming pool of
+Palm Coast Beach Resort, Lekki, Lagos, a bright sunny Saturday afternoon;
+white tiles on the pool floor, sunbeams slicing down through clear water,
+white loungers and palm trees at the pool's edge, the Atlantic glittering
+beyond the resort wall.
+SHOT 1 (0-3s) — UNDERWATER CLOSE-UP INSERT: a large man's hand, open, palm
+up, held out in clear bright turquoise water; the sleeve of a white linen
+robe drifting around the wrist. A tiny girl's hand, a yellow plastic bobble
+bracelet on its wrist, reaches up toward it. The fingertips almost touch.
+SHOT 2 (3-7s) — UNDERWATER MEDIUM SHOT, side angle: THE MAN IN WHITE — tall,
+broad-shouldered, strikingly handsome Nigerian man, smooth deep-brown skin,
+close-cropped black hair, pale-grey cold unblinking eyes, long flowing white
+linen robes drifting, a strand of white pearls at his throat, barefoot —
+STANDING calmly on the pool floor as if on dry land. Facing him, floating,
+LITTLE CLARISSA, 7 — Nigerian girl, chubby cheeks, light fair-honey skin,
+deep dimples, two round afro puffs with yellow bobbles, yellow ruffled
+swimsuit — not struggling, SMILING at him, reaching out.
+SHOT 3 (7-10s) — UNDERWATER CLOSE-UP on the man's face: calm, unsmiling,
+pale eyes fixed on the child, the water shimmering white and silver around
+him.
+SHOT 4 (10-15s) — FAST ACTION, from below the surface: a woman's arm in a
+pink-and-white Ankara sleeve PLUNGES into the water in a burst of bubbles,
+grabs the girl around the waist and YANKS her up and out through the bright
+surface. The man's open hand stays where it was, empty.
+AUDIO: muffled underwater hush, a soft high shimmer, then a violent SPLASH
+and a woman's scream above the surface: "CLARISSA!"
+Mood: beautiful, bright, wrong. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "There is nobody in that pool."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp vivid natural colour, steady camera (dolly and
+tripod, no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins. FLASHBACK, 1999.
+LOCATION: EXTERIOR — poolside at Palm Coast Beach Resort, Lekki, Lagos,
+bright sunny afternoon: turquoise pool, white loungers, striped towels,
+palm trees, the Atlantic glittering beyond a low white resort wall.
+POSITIONS: MAMA ETIM kneeling on the LEFT holding the child; LITTLE CLARISSA
+in the CENTRE; the LIFEGUARD arriving on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP: MAMA ETIM (LEFT) — Nigerian woman, late 30s,
+soft rounded build, light fair-caramel skin, dimples, soaked pink-and-white
+Ankara kaftan, wide straw sunhat knocked askew — wrapping LITTLE CLARISSA
+(CENTRE) — 7, light fair-honey skin, chubby cheeks, afro puffs with yellow
+bobbles, yellow ruffled swimsuit — in a striped towel, shaking her. SPEAKING,
+only Mama Etim: MAMA ETIM: "Clarissa! Look at me! You wanted to kill me
+today?"
+SHOT 2 (4-8s) — CLOSE-UP on Little Clarissa (CENTRE), calm, coughing a
+little water, pointing at the pool. SPEAKING, only the child: LITTLE
+CLARISSA: "Mummy, I was talking to the uncle in white. He said I am his
+own."
+SHOT 3 (8-11s) — MEDIUM SHOT: the LIFEGUARD (RIGHT) — young Nigerian man,
+lean, medium-brown skin, red swim shorts, white vest printed "LIFEGUARD",
+whistle on a cord — jogs in, looks at the pool, confused. SPEAKING, only the
+lifeguard: LIFEGUARD: "Madam... there is nobody in that pool."
+SHOT 4 (11-15s) — HIGH-ANGLE INSERT: the pool — perfectly still, perfectly
+empty, bright blue. On the white tiles at the edge, ONE large wet adult
+footprint, drying in the sun. Quick cut to Mama Etim's face (LEFT) as she
+sees it, pulling the child tight. MAMA ETIM (whispering): "Blood of Jesus."
+AUDIO: resort birds, the sea beyond the wall, water lapping.
+Mood: a mother's fear, a child's calm. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The palace under the water
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium fantasy-drama look, sharp 4K detail, bright
+high-key dream cinematography, crisp vivid colour, clear turquoise water,
+shimmering white and silver light, steady camera (smooth gimbal and slider
+moves, no shake), fast editing, four angles with hard cuts. FLASHBACK DREAM,
+2008. Eerie and beautiful, NOT horror.
+LOCATION: THE PALACE UNDER THE WATER — a vast shimmering hall on the seabed:
+tall pillars of white coral and mother-of-pearl, a floor of pale sand, open
+arches with schools of silver fish drifting through, bright sunbeams pouring
+down from the surface far above, a throne carved from white coral at the
+far end.
+SHOT 1 (0-3s) — WIDE ESTABLISHING SHOT: the palace hall, bright and
+glittering, silver fish flashing through the arches.
+SHOT 2 (3-7s) — MEDIUM TRACKING SHOT (smooth dolly): TEENAGE CLARISSA, 16 —
+Nigerian girl, slim, light fair-honey skin, round face, deep dimples, small
+gap in her front teeth, in a flowing white-and-silver gown, long loose
+waves threaded with tiny white pearls, barefoot — walks across the sand,
+hair and gown drifting in the water, looking around in wonder.
+SHOT 3 (7-11s) — MEDIUM SHOT: THREE WATER CHILDREN — two girls (about 7 and
+5) and a boy (about 6), light fair skin, pale-grey eyes, flowing white
+clothes, tiny pearls in their hair — run to her joyfully and wrap their arms
+around her waist. SPEAKING, only the older girl: WATER CHILD (GIRL): "Mama!
+Mama, you came back!" Then, SPEAKING, only the boy: WATER CHILD (BOY):
+"Mama, don't go up again. Stay with us."
+SHOT 4 (11-15s) — CLOSE-UP on Teenage Clarissa: confused, but her hands are
+already stroking their heads, as if she has done it a hundred times.
+SPEAKING, only Clarissa: TEENAGE CLARISSA: "I'm not your mama... am I?"
+AUDIO: a soft high underwater shimmer, children's voices echoing, faint
+bubbles; no music beneath the lines.
+Mood: dreamlike, tender, deeply wrong. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The pearl ring; she wakes soaked
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting in both worlds, crisp vivid colour, steady camera (no
+handheld shake), fast editing, four angles with hard cuts. FLASHBACK, 2008.
+Eerie, NOT horror.
+LOCATION: first THE PALACE UNDER THE WATER (white coral pillars, pale sand,
+bright sunbeams, clear turquoise water); then HARD CUT to Clarissa's
+childhood bedroom in Mama Etim's house, Alagomeji, Yaba, Lagos, bright early
+morning — pale-yellow walls, a white wooden bed, school books on a desk,
+sunlight through a CLOSED window.
+SHOT 1 (0-4s) — UNDERWATER MEDIUM SHOT: THE MAN IN WHITE — tall, handsome,
+smooth deep-brown skin, close-cropped hair, pale-grey cold eyes, flowing
+white linen robes, strand of white pearls — rises from a white coral throne
+and takes the left hand of TEENAGE CLARISSA, 16 (light fair-honey skin,
+dimples, white-and-silver gown, pearl-threaded loose waves). His lips barely
+move. THE MAN IN WHITE (layered male whisper): "You have always been mine."
+SHOT 2 (4-6s) — UNDERWATER EXTREME CLOSE-UP INSERT: he slides a ring of
+smooth white pearl onto her fourth finger.
+SHOT 3 (6-11s) — HARD CUT, MEDIUM SHOT, the Yaba bedroom: Teenage Clarissa
+jerks upright in bed, gasping — her cornrows DRIPPING, her pale-pink cotton
+nightdress soaked through, the sheets dark with water. The window is shut;
+the ceiling is dry. MAMA ETIM — mid 40s, light fair-caramel skin, lilac
+house kaftan, hair in a satin scarf — bursts through the door and stops
+dead. SPEAKING, only Mama Etim: MAMA ETIM: "Clarissa! Did you pour water on
+yourself?"
+SHOT 4 (11-15s) — EXTREME CLOSE-UP INSERT: Clarissa's shaking left hand held
+up to the light — no ring, but a thin pale line circling her fourth finger
+exactly where a ring would sit. SPEAKING, only Clarissa, trembling: TEENAGE
+CLARISSA: "Mummy... he put a ring on me." Then, THE WHISPER (male V.O.,
+audio-only, a calm layered whisper): "SHE IS MINE." Clarissa's and Mama
+Etim's mouths stay closed and do not move during the whisper.
+AUDIO: underwater shimmer, a hard gasp, dripping water on the floor tiles.
+Mood: the dream came home with her. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The bathtub with no bottom
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp vivid colour, steady camera (tripod and smooth
+underwater rig, no shake), fast editing, four angles with hard cuts.
+FLASHBACK, 2020. Eerie, NOT horror.
+LOCATION: INTERIOR — the bathroom of Clarissa's bright, nicely furnished two-
+bedroom flat in Yaba, Lagos, daytime: glossy white tiles, a white freestanding
+bathtub full of bubbles, a green potted plant, bright light from a frosted
+window and white ceiling lights.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a phone propped on the rim of the tub, the
+screen showing a music app playing "Asa — Jailer", bubbles around it.
+SHOT 2 (3-6s) — MEDIUM SHOT: CLARISSA, 25 — Nigerian woman, soft curvy build,
+light fair-honey skin, round face, deep dimples, small gap in her front
+teeth, hair piled in a big curly puff on top of her head, a thin gold chain
+— relaxing in the bath, humming, smiling. She takes a breath and slides
+under the water to rinse her face.
+SHOT 3 (6-11s) — UNDERWATER SHOT looking DOWN past her face: the bathtub has
+no bottom. Far below, in clear bright turquoise water, the white coral
+palace glitters, and THREE WATER CHILDREN (light fair skin, pale-grey eyes,
+white clothes, pearls in their hair) look up at her, waving. CHILDREN
+(children's V.O., audio-only, echoing up through the water): "Mama! Mama,
+come home!" Clarissa's mouth stays closed during their voices.
+SHOT 4 (11-15s) — FAST ACTION, above water: Clarissa BURSTS up out of the
+bath, gasping, water splashing across the white tiles, palm pressed flat
+to her chest. Quick INSERT: the phone on the rim — still playing, screen
+completely dry.
+AUDIO: soft Asa music, muffled underwater hush, children's echo, a huge
+splash and a gasp.
+Mood: it followed her into her own home. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The reflection in the lagoon; "TUNDE calling"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key midday sunlight, crisp vivid natural colour, steady camera (dolly
+and tripod, no handheld shake), fast editing, four angles with hard cuts.
+FLASHBACK, 2020.
+LOCATION: EXTERIOR — the Ozumba Mbadiwe waterfront promenade, Victoria
+Island, Lagos, bright lunchtime: a steel railing along the lagoon, glittering
+water, the Lekki-Ikoyi Link Bridge in the distance, joggers, a small-chops
+hawker, glass office towers behind.
+POSITIONS: NGOZI on the LEFT, CLARISSA on the RIGHT, at the railing.
+SHOT 1 (0-5s) — MEDIUM TWO-SHOT: NGOZI (LEFT) — Nigerian woman, late 20s,
+slim, light-caramel skin, short pixie cut, grey bank skirt suit, a staff ID
+lanyard — and CLARISSA (RIGHT) — 25, soft curvy build, light fair-honey
+skin, dimples, gap tooth, navy bank skirt suit with a white blouse, a name
+badge "CLARISSA ETIM — RELATIONSHIP OFFICER", hair in a sleek low bun — eat
+small chops from a paper tray. SPEAKING, only Ngozi (LEFT), teasing:
+NGOZI: "That man from Computer Village has come to the bank three times this
+week. Nobody's phone spoils three times in one week." Clarissa (RIGHT)
+laughs, dimples deep: CLARISSA: "Ngozi, leave me."
+SHOT 2 (5-8s) — INSERT, looking down at the lagoon surface: Clarissa's bright
+reflection in the water — and standing directly behind her reflection, THE
+MAN IN WHITE (tall, smooth deep-brown skin, pale-grey eyes, white robes,
+pearls), perfectly still.
+SHOT 3 (8-11s) — FAST ACTION, MEDIUM SHOT: Clarissa (RIGHT) spins around —
+behind her only joggers, a hawker, bright sun. Nobody in white. Ngozi (LEFT)
+stares at her. SPEAKING, only Ngozi: NGOZI: "Clarissa? You've gone pale.
+What did you see?" Clarissa, palm flat on her chest: CLARISSA: "Nothing."
+SHOT 4 (11-15s) — CLOSE-UP INSERT: Clarissa's phone buzzing in her hand, the
+screen reading "TUNDE (Computer Village) calling". Cut to her face — the
+fear melting into a small shy smile. She swipes to answer.
+AUDIO: lagoon breeze, joggers' footsteps, a hawker calling "Puff-puff!",
+a phone ringtone.
+Mood: the water is watching; a new man is calling. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — TUNDE: THE MAN WHO GOT SERIOUS (Clips 7-13 | 1:30-3:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "A man that wants to see a woman every day..."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp vivid natural colour, steady camera (dolly and
+tripod, no handheld shake), fast editing, four angles with hard cuts.
+FLASHBACK, 2020.
+LOCATION: INTERIOR/EXTERIOR — TUNDEX PHONES & GADGETS, a bright, well-stocked
+shop in Computer Village, Ikeja, Lagos, midday: glass counters full of
+phones, accessories hanging on the walls, a lit red-and-white "TUNDEX PHONES
+& GADGETS" sign above the door, a busy crowd passing outside.
+POSITIONS: TUNDE behind the counter on the LEFT; CLARISSA on a stool on the
+RIGHT.
+SHOT 1 (0-3s) — WIDE ESTABLISHING SHOT: the busy Computer Village street,
+then the "TUNDEX PHONES & GADGETS" sign (insert).
+SHOT 2 (3-8s) — MEDIUM TWO-SHOT across the counter: TUNDE BAKARE (LEFT) —
+Nigerian man, early 30s, medium build, medium-brown skin, short twists, a
+small moustache, mustard-yellow short-sleeve shirt — hands a phone back to
+CLARISSA (RIGHT) — 25, light fair-honey skin, dimples, gap tooth, a bright
+yellow sleeveless sundress, shoulder-length Senegalese twists, small gold
+hoops. SPEAKING, only Tunde: TUNDE: "Madam, this phone is fine. It was fine
+yesterday too. A man that wants to see a woman every day must find
+something to repair." Clarissa laughs.
+SHOT 3 (8-11s) — CLOSE-UP INSERT: the phone in her hand — its new wallpaper
+is a selfie of Tunde and Clarissa at this counter, both laughing.
+SHOT 4 (11-15s) — CLOSE-UP on Tunde (LEFT), suddenly serious. SPEAKING, only
+Tunde: TUNDE: "Clarissa, I'm not playing again. I want to see your mother.
+This Sunday." Quick REACTION CLOSE-UP on Clarissa (RIGHT): dimples, joy —
+then her palm drifts to her chest for half a second.
+AUDIO: Computer Village buzz, hawkers, a generator hum, their laughter.
+Mood: sweet, flirty, then real. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The prostration; the glass that ripples
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp vivid natural colour, steady camera (tripod and
+slider, no handheld shake), fast editing, four angles with hard cuts.
+FLASHBACK, 2020.
+LOCATION: INTERIOR — Mama Etim's bright, nicely furnished sitting room,
+Alagomeji, Yaba, Lagos, Sunday afternoon: cream sofas, family photos on the
+walls, a glass centre table with a bottle of wine and glasses of water, a
+patterned rug, sunlight through white curtains.
+POSITIONS: MAMA ETIM seated on the LEFT sofa; TUNDE flat on the rug in the
+CENTRE; CLARISSA standing on the RIGHT.
+SHOT 1 (0-4s) — WIDE SHOT: TUNDE BAKARE (CENTRE) — early 30s, medium-brown
+skin, short twists, small moustache, a cream kaftan and matching cream fila
+cap — lies FLAT on the rug in full Yoruba prostration before MAMA ETIM
+(LEFT) — 50s, soft rounded build, light fair-caramel skin, dimples, a well-
+tailored orange-and-green Ankara buba and wrapper, short grey-streaked
+natural hair, gold earrings — who laughs, delighted. SPEAKING, only Mama
+Etim: MAMA ETIM: "Get up, my son! You will tear that fine kaftan!"
+SHOT 2 (4-8s) — LOW ANGLE CLOSE-UP on Tunde (CENTRE), still on the floor,
+looking up. SPEAKING, only Tunde: TUNDE: "Mama, I want to marry your
+daughter. Properly. With my people."
+SHOT 3 (8-11s) — MEDIUM SHOT on Mama Etim (LEFT) turning to Clarissa, beaming.
+SPEAKING, only Mama Etim: MAMA ETIM: "Clarissa, a man that prostrates this
+flat will not beat you. He has back problems already!" CLARISSA (RIGHT) —
+light fair-honey skin, dimples, an emerald Ankara peplum top and matching
+pencil skirt, Senegalese twists pinned up in a bun — laughs.
+SHOT 4 (11-15s) — EXTREME CLOSE-UP INSERT: a glass of water on the glass
+centre table — its surface begins to TREMBLE and ripple in rings by itself,
+though nobody touches the table. HARD CUT to Clarissa (RIGHT): her laugh
+fades; her palm presses flat on her chest. Nobody else noticed.
+AUDIO: laughter, a ceiling fan's soft whirr, then a faint high ring as the
+water ripples.
+Mood: pure family joy — and one glass of water that knows. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Third Mainland Bridge: the tyre explodes
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key morning sunlight, crisp vivid natural colour, steady camera (car
+rig, drone and tripod, smooth, no handheld shake), fast action editing,
+four angles with hard cuts. FLASHBACK, 2021.
+LOCATION: EXTERIOR — Third Mainland Bridge, Lagos, a bright Tuesday morning:
+the long concrete bridge over the glittering lagoon, fast traffic, the
+Lagos skyline in the distance, blue sky.
+SHOT 1 (0-4s) — INTERIOR CAR, MEDIUM SHOT through the windscreen: TUNDE
+BAKARE — early 30s, medium-brown skin, short twists, small moustache, a
+royal-blue polo shirt, a silver wristwatch — drives his silver Toyota
+Camry, laughing, the phone on speaker in a dashboard holder. CLARISSA
+(female V.O., audio-only, through the phone speaker): "Mummy called me three
+times this morning. She said you are her son now." Tunde's mouth stays
+closed and does not move during her line. Then, SPEAKING, only Tunde:
+TUNDE: "Tell her her son is coming for pounded yam on Sunday—"
+SHOT 2 (4-7s) — EXTERIOR LOW INSERT on the front tyre at speed — it EXPLODES
+in a burst of rubber.
+SHOT 3 (7-11s) — DRONE WIDE SHOT, smooth: the silver Camry swerves hard
+across the lane toward the concrete barrier and screeches to a stop inches
+from the edge, the lagoon far below; other cars brake and hoot.
+SHOT 4 (11-15s) — CLOSE-UP on Tunde gripping the wheel, shaking, then
+looking over the barrier. INSERT, high angle: the lagoon directly under the
+bridge lies perfectly still in a wide circle, smooth as glass, while all
+around it the water moves. CLARISSA (female V.O., audio-only, on the phone,
+panicking): "Tunde? TUNDE!" Tunde's mouth stays closed during her line.
+AUDIO: engine, radio chatter, the BANG, screeching tyres, horns, Clarissa's
+voice through the speaker.
+Mood: one second from death, the morning after "yes." Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The only shop burning on the line
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp vivid colour, steady camera (tripod, dolly and
+drone, no handheld shake), fast action editing, four angles with hard
+cuts. FLASHBACK, 2021.
+LOCATION: EXTERIOR — the shop row of Computer Village, Ikeja, Lagos, bright
+daytime, one week later: a long line of phone shops, every shop intact
+except TUNDEX PHONES & GADGETS, which is on fire; traders with buckets, a
+red fire truck pushing through the crowd.
+POSITIONS: TUNDE in the CENTRE, being held back; ALHAJI SULE on the RIGHT.
+SHOT 1 (0-3s) — DRONE WIDE SHOT, smooth: the whole busy street, and in the
+middle of the row, ONE shop pouring black smoke — every other shop around
+it untouched.
+SHOT 2 (3-8s) — MEDIUM ACTION SHOT: TUNDE BAKARE (CENTRE) — early 30s,
+medium-brown skin, short twists, small moustache, a plain grey t-shirt and
+jeans — tries to run into the flames; two traders grab his arms and hold
+him back. SPEAKING, only Tunde, screaming: TUNDE: "My shop! My goods!
+Everything is inside! Let me go!"
+SHOT 3 (8-11s) — CLOSE-UP INSERTS, two quick cuts: phone boxes melting on the
+glass shelves; the red-and-white "TUNDEX PHONES & GADGETS" sign cracking and
+dropping into the fire.
+SHOT 4 (11-15s) — MEDIUM CLOSE-UP: ALHAJI SULE (RIGHT) — Nigerian man, 60s,
+medium-brown skin, grey beard, white jalabiya and cap — holding Tunde's
+shoulder, staring up at the fire, then down the untouched row. SPEAKING,
+only Alhaji Sule: ALHAJI SULE: "Tunde, see. Only your shop. From this end
+to that end, only your own. Na wetin be this?" REACTION CLOSE-UP on Tunde
+(CENTRE): slowly stopping struggling.
+AUDIO: roaring fire, a fire-truck siren, shouting traders, splashing
+buckets.
+Mood: disaster that makes no sense. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Frozen
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key interior lighting, crisp clean colour, steady camera (tripod and
+slider, no handheld shake), fast editing, four angles with hard cuts.
+FLASHBACK, 2021.
+LOCATION: INTERIOR — a bright modern banking hall on Allen Avenue, Ikeja,
+Lagos, daytime: glass teller booths, white marble floor, blue-and-white
+branding, customers in a queue.
+POSITIONS: TUNDE on the LEFT of the counter; the BANK TELLER on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM TWO-SHOT through the glass: TUNDE BAKARE (LEFT) — early
+30s, medium-brown skin, short twists, small moustache, a white shirt and
+navy tie — at the counter; the BANK TELLER (RIGHT) — young Nigerian man,
+slim, medium-brown skin, neat haircut, blue bank uniform shirt — looks up
+from his screen, uncomfortable. SPEAKING, only the teller: BANK TELLER:
+"Sir, I'm sorry. There is a post-no-debit on the account. It's frozen."
+SHOT 2 (4-7s) — CLOSE-UP INSERT: the teller's computer screen, readable:
+"ACCOUNT STATUS: POST NO DEBIT — FROZEN. REASON: —".
+SHOT 3 (7-11s) — CLOSE-UP on Tunde (LEFT). SPEAKING, only Tunde: TUNDE:
+"Since when?" His phone buzzes. INSERT: an email on his screen, readable:
+"RE: CANCELLATION OF SUPPLY CONTRACT — We regret to inform you..." It
+buzzes again — a second email: "Contract terminated with immediate effect."
+SHOT 4 (11-15s) — MEDIUM SHOT from the side: Tunde sinks slowly onto a
+banking-hall chair and puts his face in both hands, the phone still
+buzzing in his lap. Customers in the queue glance at him.
+AUDIO: banking-hall hum, a number-calling chime, phone buzzing, twice.
+Mood: the walls closing in, one after another. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "I can't carry it."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key interior lighting (all lamps and white ceiling lights on), crisp
+clean colour, steady camera (tripod and slider, no handheld shake), fast
+editing, four angles with hard cuts. FLASHBACK, 2021.
+LOCATION: INTERIOR — the sitting room of Clarissa's bright, nicely furnished
+two-bedroom flat in Yaba, Lagos, evening: a grey sofa with mustard
+cushions, a white rug, framed prints, plants, bright white lights.
+POSITIONS: TUNDE seated on the sofa on the LEFT; CLARISSA kneeling on the rug
+on the RIGHT.
+SHOT 1 (0-5s) — MEDIUM TWO-SHOT: TUNDE BAKARE (LEFT) — thinner now, medium-
+brown skin, short twists grown out, stubble, a plain black t-shirt and
+jeans — sits on the edge of the sofa; CLARISSA (RIGHT) — light fair-honey
+skin, dimples, a soft sage-green lounge set, a satin scarf over her twists —
+kneels in front of him, holding both his hands. SPEAKING, only Tunde:
+TUNDE: "Four shops, Clarissa. My car is in the mechanic because I cannot
+pay for a tyre. I borrowed transport money to come here."
+SHOT 2 (5-7s) — CLOSE-UP INSERT: their hands — hers holding tight; his
+slowly, gently sliding out of her grip.
+SHOT 3 (7-12s) — CLOSE-UP on Tunde (LEFT), eyes wet. SPEAKING, only Tunde:
+TUNDE: "Money comes and goes. This one came and went and took the door with
+it. I don't know what is following you. But I can't carry it. I'm sorry."
+SHOT 4 (12-15s) — WIDE SHOT: Tunde stands and walks out; the door closes.
+Clarissa (RIGHT) stays kneeling on the rug, facing the empty sofa, one palm
+flat on her chest. SPEAKING, only Clarissa, a whisper: CLARISSA: "Tunde..."
+AUDIO: a ceiling fan, a car outside, the door clicking shut.
+Mood: love that couldn't survive the weight. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — Iya Tunde at the gate
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon sunlight, crisp vivid natural colour, steady camera
+(tripod and dolly, no handheld shake), fast editing, four angles with hard
+cuts. FLASHBACK, 2021.
+LOCATION: EXTERIOR — the black iron gate of Iya Tunde's comfortable cream-
+painted duplex, a quiet tree-lined street in Ogba, Lagos, bright afternoon;
+bougainvillea over the wall.
+POSITIONS: IYA TUNDE inside the gate on the LEFT; CLARISSA outside on the
+RIGHT.
+SHOT 1 (0-4s) — MEDIUM TWO-SHOT through the half-open gate: IYA TUNDE (LEFT)
+— Nigerian woman, 60s, stout, light-brown skin, a wine-red Ankara buba and
+wrapper, a matching tied headscarf, reading glasses on a beaded chain —
+blocks the gap with her body. CLARISSA (RIGHT) — light fair-honey skin,
+dimples, a pale-blue shirt dress, twists in a low ponytail — holds a
+carrier bag of Tunde's things. SPEAKING, only Iya Tunde: IYA TUNDE: "Don't
+enter. Put it down there."
+SHOT 2 (4-9s) — CLOSE-UP on Iya Tunde (LEFT), finger pointing. SPEAKING,
+only Iya Tunde: IYA TUNDE: "Since my son entered your mother's house —
+accident, fire, bank. Before he met you, he was a man. A woman that brings a
+river into your house has already decided you will drown."
+SHOT 3 (9-12s) — REACTION CLOSE-UP on Clarissa (RIGHT): tears spilling, her
+mouth open to answer, nothing coming out. SPEAKING, only Clarissa: CLARISSA:
+"Mummy, please—" The gate CLANGS shut in her face.
+SHOT 4 (12-15s) — CLOSE-UP INSERT: the carrier bag at her feet on the
+street — on top, the framed selfie from the shop counter, Tunde and
+Clarissa laughing.
+AUDIO: birds, a distant generator, the iron gate clanging, a padlock
+snapping shut.
+Mood: blamed for a curse she is also suffering. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — OBINNA: THE PERFECT SATURDAY (Clips 14-19 | 3:15-4:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — The only cook in this kitchen
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key sunlight, crisp vivid natural colour, steady camera (gimbal and
+slider, smooth, no handheld shake), fast upbeat editing, four angles with
+hard cuts. FLASHBACK, 2023.
+LOCATION: INTERIOR — Obinna's bright open-plan flat off Admiralty Way, Lekki
+Phase 1, Lagos, Saturday afternoon: floor-to-ceiling windows full of
+sunlight, a white marble kitchen island, a pot steaming on the hob, a
+Bluetooth speaker, a grey L-shaped sofa beyond.
+POSITIONS: OBINNA at the hob on the LEFT; CLARISSA sitting on the kitchen
+island on the RIGHT.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a big pot of party jollof bubbling, a
+wooden spoon lifting a steaming spoonful.
+SHOT 2 (3-7s) — MEDIUM SHOT: OBINNA OKEKE (LEFT) — early 30s, tall, athletic,
+medium-brown skin, low fade, neat full beard, a white linen shirt with
+sleeves rolled, beige chino shorts, a red apron printed "KISS THE CHEF" —
+dances badly to Afrobeats and holds the spoon out. SPEAKING, only Obinna:
+OBINNA: "Taste. Tell me I'm not the best cook in Lekki."
+SHOT 3 (7-11s) — CLOSE-UP on CLARISSA (RIGHT) — light fair-honey skin, deep
+dimples, gap-tooth smile, a coral off-shoulder sundress, a long sleek high
+ponytail, gold hoops — tasting from the spoon. SPEAKING, only Clarissa:
+CLARISSA: "The best cook in this kitchen." SPEAKING, only Obinna (LEFT):
+OBINNA: "I'm the ONLY cook in this kitchen!" CLARISSA: "Exactly." She
+laughs so hard she tips back.
+SHOT 4 (11-15s) — MEDIUM WIDE: Obinna lifts her off the island by the waist
+and spins her; they dance; he kisses her forehead. SPEAKING, only Obinna,
+soft: OBINNA: "This kind of Saturday. I want this one for the rest of my
+life."
+AUDIO: upbeat Afrobeats, sizzling pot, their laughter.
+Mood: the happiest she has ever been. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The plates fly
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key sunlight, crisp vivid colour, steady camera (tripod and slider, no
+handheld shake), fast action editing, four angles with hard cuts.
+FLASHBACK, 2023.
+LOCATION: INTERIOR — the dining area of Obinna's bright open-plan flat off
+Admiralty Way, Lekki Phase 1, Lagos, Saturday afternoon: a white oak dining
+table, glossy white floor tiles, floor-to-ceiling windows, a tall blue
+ceramic vase of white lilies on the table, and on the wall a large framed
+photo of Obinna and Clarissa laughing at Tarkwa Bay beach.
+POSITIONS: OBINNA seated on the LEFT; CLARISSA seated on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM TWO-SHOT: OBINNA OKEKE (LEFT) — tall, medium-brown
+skin, low fade, neat beard, white linen shirt, sleeves rolled — tells a
+story with his fork in the air; CLARISSA (RIGHT) — light fair-honey skin,
+dimples, coral off-shoulder sundress, sleek high ponytail, gold hoops — is
+laughing. Two plates of jollof, fried plantain and chicken between them.
+SHOT 2 (4-7s) — CLOSE-UP on Clarissa (RIGHT): mid-laugh she STOPS. Her face
+goes blank. Her palm presses flat on her chest. SPEAKING, only Obinna
+(LEFT), off her face: OBINNA: "Baby? What is it?"
+SHOT 3 (7-11s) — FAST ACTION, MEDIUM SHOT: Clarissa (RIGHT) stands and with
+one sweep of her arm sends BOTH plates flying off the table.
+SHOT 4 (11-15s) — LOW-ANGLE INSERT: the plates SHATTER on the white tiles,
+jollof rice and plantain scattering across the floor. Cut to Obinna (LEFT)
+jumping up, chair scraping back. SPEAKING, only Obinna: OBINNA:
+"Clarissa?!"
+AUDIO: the music still playing, then a CRASH of china.
+Mood: out of nowhere. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — The vase, the cushions, the phone
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key sunlight, crisp vivid colour, steady camera (tripod, slider and
+gimbal, smooth, no handheld shake), fast action editing, four angles with
+hard cuts. FLASHBACK, 2023.
+LOCATION: INTERIOR — Obinna's bright open-plan flat off Admiralty Way, Lekki
+Phase 1, Lagos, Saturday afternoon: white oak dining table, glossy white
+floor tiles now covered in jollof and broken china, a grey L-shaped sofa,
+floor-to-ceiling windows full of sunlight.
+POSITIONS: OBINNA backing away on the LEFT; CLARISSA on the RIGHT.
+SHOT 1 (0-3s) — MEDIUM SHOT: CLARISSA (RIGHT) — light fair-honey skin, eyes
+blazing, a coral off-shoulder sundress, sleek high ponytail swinging, gold
+hoops — seizes the tall blue ceramic vase of white lilies and SMASHES it on
+the floor. INSERT: blue shards, water and lilies exploding across the tiles.
+SHOT 2 (3-7s) — WIDE SHOT: she storms to the grey sofa and flips every
+cushion onto the floor, hurling them across the room.
+SHOT 3 (7-11s) — FAST ACTION: she snatches Obinna's phone from the table and
+HURLS it at the wall. INSERT: the phone screen cracking into a spider-web
+on impact and dropping to the floor.
+SHOT 4 (11-15s) — CLOSE-UP on OBINNA OKEKE (LEFT) — tall, medium-brown skin,
+neat beard, white linen shirt, a red "KISS THE CHEF" apron still on —
+hands up, terrified, backing away. SPEAKING, only Obinna: OBINNA: "What did
+I do? Tell me what I did!"
+AUDIO: smashing ceramic, cushions thudding, the phone cracking, Afrobeats
+still playing absurdly underneath.
+Mood: a storm in a sunlit room. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "IT'S OVER!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key sunlight, crisp vivid colour, steady camera (tripod and dolly, no
+handheld shake), fast action editing, four angles with hard cuts.
+FLASHBACK, 2023.
+LOCATION: INTERIOR — Obinna's bright open-plan flat off Admiralty Way, Lekki
+Phase 1, Lagos, Saturday afternoon: wreckage everywhere — broken plates,
+jollof, blue vase shards, lilies, cushions on the glossy white tiles;
+floor-to-ceiling windows; a large framed Tarkwa Bay beach photo of the
+couple on the wall.
+POSITIONS: OBINNA on the LEFT; CLARISSA on the RIGHT by the wall.
+SHOT 1 (0-4s) — MEDIUM SHOT: CLARISSA (RIGHT) — light fair-honey skin, coral
+off-shoulder sundress, sleek high ponytail, gold hoops — reaches up and
+TEARS the framed Tarkwa Bay photo off the wall.
+SHOT 2 (4-6s) — LOW INSERT: the frame smashing at her feet; broken glass over
+the two laughing faces in the photo.
+SHOT 3 (6-11s) — CLOSE-UP on Clarissa, screaming, a rage bigger than her own
+voice. SPEAKING, only Clarissa: CLARISSA: "IT'S OVER! Do you hear me? It is
+OVER!" REACTION CLOSE-UP on OBINNA OKEKE (LEFT) — medium-brown skin, neat
+beard, white linen shirt, red apron — frozen, mouth open, a wooden spoon
+still in his hand.
+SHOT 4 (11-15s) — WIDE SHOT: she grabs her handbag and her car key from the
+island and walks out; the front door SLAMS. Obinna stands alone in the
+middle of the wreckage of his perfect Saturday.
+AUDIO: glass shattering, her scream, the door slam, then only the
+Afrobeats song, still playing.
+Mood: she walks out forever. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "He didn't do ANYTHING."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon daylight, crisp clean colour, steady camera (car-mounted
+rig and tripod, no handheld shake), fast editing, four angles with hard
+cuts. FLASHBACK, 2023.
+LOCATION: INTERIOR CAR — the driver's seat of Clarissa's white Honda Civic,
+parked in the bright open-air car park of Obinna's apartment building off
+Admiralty Way, Lekki Phase 1, Lagos; sunlight through the windscreen, palm
+trees and white apartment blocks outside.
+SHOT 1 (0-4s) — MEDIUM SHOT through the windscreen: CLARISSA — light fair-
+honey skin, dimples gone, a coral off-shoulder sundress, her sleek high
+ponytail now half-loose, gold hoops — sits with the doors locked, shaking,
+staring at her own open hands. The rage is gone.
+SHOT 2 (4-8s) — CLOSE-UP on her face, crying. SPEAKING, only Clarissa: CLARISSA:
+"Why did I do that? What did he do? He didn't do anything... He didn't do
+ANYTHING."
+SHOT 3 (8-12s) — CLOSE-UP INSERT: her phone on the passenger seat, readable:
+"OBINNA ❤ — 14 missed calls", ringing again. Her thumb taps "Block this
+caller" — then "Block" to confirm.
+SHOT 4 (12-15s) — CLOSE-UP on Clarissa in the rear-view mirror, hand over
+her mouth, sobbing. THE WHISPER (male V.O., audio-only, a calm layered
+whisper): "She is mine." Clarissa's mouth stays closed and covered and does
+not move during the whisper.
+AUDIO: the phone ringing, then silence, then the whisper, then her sobs.
+Mood: she doesn't recognise her own hands. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — It happened again (montage)
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp vivid colour, steady camera (tripod and slider, no
+handheld shake), fast montage editing, four angles with hard cuts.
+FLASHBACK MONTAGE, 2023-2024.
+LOCATION: two locations — (A) the brightly lit living room of Kelechi's
+upscale flat in Ikeja GRA, Lagos, night, all lights on: a big TV, a cream
+sofa; (B) a bright private ward at Reddington Hospital, Victoria Island,
+Lagos, daytime: white walls, a large window, a hospital bed.
+SHOT 1 (0-4s) — LOCATION A, MEDIUM TWO-SHOT on the sofa: KELECHI (LEFT) —
+Nigerian man, early 30s, light-brown skin, short curly hair, glasses, a navy
+hoodie — laughs at a comedy on the TV, a bowl of popcorn between them.
+CLARISSA (RIGHT) — light fair-honey skin, dimples, a soft grey lounge set,
+a fluffy shoulder-length braid-out — suddenly flings the popcorn bowl
+across the room and hurls the remote at the TV. INSERT: popcorn raining
+over the rug.
+SHOT 2 (4-7s) — CLOSE-UP on Kelechi (LEFT). SPEAKING, only Kelechi:
+KELECHI: "Clarissa! It's a COMEDY!" Cut to Clarissa (RIGHT), grabbing her
+bag. SPEAKING, only Clarissa: CLARISSA: "It's over!"
+SHOT 3 (7-11s) — LOCATION B, MEDIUM SHOT: AYO — Nigerian man, early 30s,
+dark-brown skin, short beard, a hospital gown, his leg in a white cast
+raised on a sling, one arm in a sling — in the bed; CLARISSA at the foot of
+the bed — light fair-honey skin, a burgundy wrap dress, cornrows swept into
+a neat bun — holding a bouquet of pink roses. SPEAKING, only Ayo, tired:
+AYO: "My car. My job. Now my leg. Clarissa, I beg you in the name of God —
+don't come here again."
+SHOT 4 (11-15s) — CLOSE-UP INSERT: her hands laying the pink roses on the
+bedside table. Cut to her walking out of the ward, palm flat on her chest.
+AUDIO: TV laughter, popcorn scattering, then a hospital monitor's steady
+beep.
+Mood: again, and again, and again. Duration: 15 seconds.

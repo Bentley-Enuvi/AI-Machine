@@ -1,0 +1,94 @@
+WHO DID I MARRY? - CHARACTER LOCKS (CANON)
+Rule: once a reference sheet is APPROVED by the producer, the image in 04_CHARACTER_IMAGES
+overrides any text description below. Record approved file names here.
+
+SKIN ORDER (lightest -> darkest), revised 2026-12-07: Adrian (light golden-beige) < Nadine (rich caramel-brown)
+  < Micah (brown) < Simone (medium-dark brown) < Desmond / Pastor Gideon (dark / deep brown) < Bernice (deep dark)
+  NOTE: Bernice is Nadine's mother and much darker - fine, but keep it in mind when they share a frame.
+
+------------------------------------------------------------------
+CH-01  NADINE ADEYEMI (née Okafor)  - FEMALE LEAD
+------------------------------------------------------------------
+28 at wedding | 170 cm | Senior corporate brand consultant | financially independent
+LOOK (UPDATED 2026-12-07 to match approved sheet TRAILER_IMG01 - this image is now the authority):
+rich caramel-brown luminous skin, high cheekbones, defined arched brows, light hazel-green eyes,
+slim nose, full lips, long voluminous dark-brown curly hair worn loose, defined hourglass figure.
+Signature jewellery: small gold hoop earrings + fine gold chain necklace.
+Sheet wardrobe: ivory off-shoulder ruched midi dress, nude strappy heels.
+(Old text-only look - deep ebony skin, 4C bun, dark-brown eyes - is RETIRED. The CH-01A prompt
+below is the old one; do not use it - regenerate from the image instead.)
+GOOD: intelligent, ambitious, affectionate, romantic, loyal, loves cooking & a beautiful home.
+FLAWS: sharp tongue, shouts, interrupts, rolls eyes, insults, won't apologise when she feels
+justified, makes family decisions alone. NOT a calm innocent victim.
+VOICE: feminine medium-register Nigerian English; soft & playful in romance; fast, sharp, loud in fights;
+cracks and trembles in breakdowns.
+SIGNATURE: "I know I'm your wife, but I'm still a human being. Why is that so difficult for you to understand?"
+Reference sheets needed: CH-01A primary | 01B wedding | 01C pregnancy | 01D postpartum | 01E 3 yrs into marriage
+APPROVED IMAGES: 08_TRAILER\Images\TRAILER_IMG01_Nadine_CharacterSheet_v1.png (clean)
+                 08_TRAILER\Images\TRAILER_IMG01_Nadine_CharacterSheet_v2_described.png (with description panel)
+
+RETIRED PROMPT CH-01A (old ebony look - do not use):
+Generate exactly ONE premium Hollywood live-action photorealistic character development master sheet of Nadine Adeyemi, a uniquely beautiful 28-year-old Nigerian woman, exactly 170 cm tall. PHYSICAL IDENTITY: Exceptionally deep ebony-black African complexion with rich natural pigmentation, naturally luminous healthy skin, distinctive softly heart-shaped face, prominent sculpted cheekbones, slightly hooded almond-shaped dark-brown eyes, naturally broad elegant nose, refined nasal bridge, full lips with pronounced Cupid's bow, thick natural eyebrows and a subtle left-cheek dimple when smiling. Natural black African 4C hair styled into an elegant low textured bun. Graceful, feminine, moderately curvaceous physique with realistic human anatomy. Avoid generic AI-generated facial structures, exaggerated facial symmetry, artificial cosmetic enhancement, plastic skin and Eurocentric facial modifications. WARDROBE: Sophisticated ivory silk blouse, high-waisted espresso-brown tailored trousers, delicate gold earrings, understated gold wristwatch and elegant dark-brown heels. Generate six equal reference panels showing frontal full-body identity, three-quarter full-body identity, side profile, rear full-body identity, neutral close-up facial portrait and naturally smiling close-up portrait. SKIN PIGMENTATION LOCK: Her complexion must remain exceptionally dark ebony-black. Never transform her into a light-skinned, caramel, medium-brown or chocolate-brown woman. Preserve healthy skin luminosity without artificially lightening her natural pigmentation. Premium ARRI Alexa cinematic realism, visible natural skin pores, realistic hair texture, physically accurate clothing materials, neutral charcoal studio background and soft balanced lighting. STRICT OVERALL 16:9 ASPECT RATIO. Equal-sized panels. No cartoon or illustration styling.
+
+------------------------------------------------------------------
+CH-02  ADRIAN ADEYEMI  - MALE LEAD
+------------------------------------------------------------------
+33 at wedding | 187 cm | Real estate investment executive | wealthy
+LOOK: naturally light golden-beige African skin, elongated angular face, strong jaw, slightly deep-set
+brown eyes, prominent straight nose, thick naturally curled black hair with low taper, short trimmed
+beard fuller at chin, small natural GAP in LEFT eyebrow, broad shoulders, athletic (not bodybuilder).
+GOOD: hardworking, responsible, romantic, generous, protective, affectionate father.
+FLAWS: confuses respect with compliance, assumes chores are hers, insensitive, stubborn, defensive,
+withdraws affection, goes silent, makes extreme decisions when hurt (lockout).
+VOICE: deep baritone, educated Nigerian accent; warm/playful normally; controlled then hardening in
+conflict - CAN shout; deepest hurt shown through silence.
+SIGNATURE: "I work just as hard as you do, Nadine. Why do you speak as though you're the only person sacrificing anything in this marriage?"
+Reference sheets needed: CH-02A primary | 02B wedding | 02C mature husband & father
+APPROVED IMAGES: (none yet)
+
+PROMPT CH-02A:
+Generate exactly ONE premium Hollywood live-action photorealistic character development master sheet of Adrian Adeyemi, a uniquely handsome 33-year-old Nigerian real estate investment executive, exactly 187 cm tall. PHYSICAL IDENTITY: Naturally light golden-beige African complexion, elongated angular masculine face, strong defined jawline, slightly deep-set expressive warm-brown eyes, prominent straight nose, thick naturally curled black hair with a sophisticated low taper, neatly trimmed short black beard with slightly fuller chin growth and a subtle natural interruption in the left eyebrow. Broad shoulders, naturally athletic masculine physique, realistic human proportions, elegant upright posture and confident but approachable physical presence. Preserve distinctly African facial characteristics. Avoid generic AI male faces, exaggerated bodybuilder anatomy, artificial skin smoothing and excessive facial symmetry. WARDROBE: Premium midnight-blue tailored long-sleeved shirt, charcoal-grey trousers, understated luxury silver wristwatch and polished black leather loafers. Create six equal reference panels showing frontal full-body identity, three-quarter full-body identity, side profile, rear full-body identity, neutral close-up facial portrait and warm naturally smiling close-up portrait. PERMANENT IDENTITY LOCK: Maintain his naturally light African complexion, precise facial structure, eyebrow distinction, hairstyle, beard configuration and physical proportions. Premium ARRI Alexa cinematic realism, natural skin pores, physically accurate fabrics, neutral charcoal studio background and balanced photographic lighting. STRICT OVERALL 16:9 ASPECT RATIO. Equal-sized panels. No illustration or cartoon styling.
+
+------------------------------------------------------------------
+CH-03  MRS. BERNICE OKAFOR - Nadine's mother
+------------------------------------------------------------------
+58 | 165 cm | retired school administrator | deep-dark skin, mature rounded face, expressive eyes,
+commanding maternal presence. Ankara dresses, embroidered kaftans, headwraps, modest gold, sandals.
+Genuinely helpful around the house - NOT a villain mother-in-law. Flaw: treats daughter's home as her own.
+EP06 wardrobe: burgundy-and-gold Ankara dress.  APPROVED IMAGES: (none yet)
+
+------------------------------------------------------------------
+CH-04  PASTOR GIDEON AKINOLA - marriage counsellor
+------------------------------------------------------------------
+56 | 182 cm | deep-brown skin, mature rectangular face, salt-and-pepper hair, neat beard.
+Charcoal / navy / espresso blazers, open-collar shirts. Calm resonant voice, deliberate pauses,
+never sermons, never takes a gender's side by default.
+SIGNATURE: "Do you genuinely want to end your marriage, or do you want the marriage you currently have to change?"
+APPROVED IMAGES: (none yet)
+
+------------------------------------------------------------------
+CH-05  MICAH ELLIS ADEYEMI - their son
+------------------------------------------------------------------
+Newborn -> 2 yrs | brown skin, round cheeks, expressive dark-brown eyes, soft black curls, charming smile.
+Adrian chose Micah, Nadine chose Ellis -> both.
+Sheets: CH-05A newborn | 05B six months | 05C one year | 05D two years.  APPROVED IMAGES: (none yet)
+
+------------------------------------------------------------------
+CH-06  SIMONE EZE - Nadine's closest friend
+------------------------------------------------------------------
+30 | 168 cm | corporate lawyer | medium-dark brown skin, elongated oval face, shoulder-length natural twists.
+Does NOT automatically side with Nadine. Nadine stays at her apartment (ENV-07) during the lockout.
+SIGNATURE: "Being your friend doesn't mean I must agree with everything you do."  APPROVED IMAGES: (none yet)
+
+------------------------------------------------------------------
+CH-07  DESMOND COLE - Adrian's closest friend
+------------------------------------------------------------------
+36 | 184 cm | married financial consultant | dark-brown skin, broad face, shaved head, neat beard.
+Challenges Adrian when he's unreasonable.
+SIGNATURE: "You can have a legitimate complaint and still handle it like a completely unreasonable person."
+APPROVED IMAGES: (none yet)
+
+------------------------------------------------------------------
+CH-08  NADINE + ADRIAN comparative height & physique sheet (170 cm vs 187 cm)
+------------------------------------------------------------------
+APPROVED IMAGES: (none yet)

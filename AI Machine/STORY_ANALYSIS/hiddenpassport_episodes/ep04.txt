@@ -1,0 +1,553 @@
+================================================================================
+EPISODE 04 — "USA Travel Details"
+Runtime: 08:29 | Series: The Hidden Passport (Marvellous.Tv)
+================================================================================
+
+NOTE ON NAMES: Whisper's ASR again renders the fiancée's name inconsistently —
+"Kyra," "Kara" both appear this episode for the same woman referred to as
+KARA/KYRA in the story bible; this document uses KARA for consistency with
+Ep03's on-screen caption. The fiancé is addressed directly by name multiple
+times this episode ("David, you called the police on me," "David, you are
+such a wicked soul") confirming DAVID per the bible. Steven is named on-screen
+by the police ("Officer, my name is Steven") confirming STEVEN. A NEW
+character appears this episode: a man in what is visually an American
+apartment (New York skyline, Empire State Building through the window),
+addressed once as what sounds like "Sami" (near 5:16 — likely ASR mangling of
+"Sam," or possibly "Sammy") who is revealed to be a married, US-based man
+secretly plotting to bring Kara to America not as a partner but as unpaid
+domestic labor. This document refers to him as SAM (his exact name is not
+clearly enunciated/captioned; flagged as uncertain). His unnamed manfriend
+(orange polo shirt) is referred to as SAM'S FRIEND, and his wife (blonde,
+American) as SAM'S WIFE — neither is named on-screen.
+
+MAJOR CONTINUITY FLAG: This episode does NOT show or confirm whether Steven
+successfully overheard anything from David during the overnight stakeout
+planned at the end of Ep03. Instead it opens in the immediate aftermath of the
+stakeout's DISCOVERY — David has found Steven in his house/under his bed and
+called the police, and the episode's entire first act is the fallout from
+being caught, not the eavesdropping mission itself. Whether Steven learned any
+clue about the passport before being caught is never stated.
+
+## STORY PURPOSE
+Episode 4 pays off the Ep03 stakeout cliffhanger (Steven is caught, not
+successful) in a comedic register, then pivots hard into the episode's real
+purpose signaled by the title: revealing the actual "USA travel details"
+awaiting Kara if she gets to America — and it is a gut-punch reveal withheld
+from Kara herself. Intercut with the police-standoff comedy, the episode cuts
+to a parallel storyline in what is visually the United States, where a
+married man (Sam) is shown plotting, in explicit financial and logistical
+detail, to import Kara as unpaid live-in childcare/domestic labor for his
+three children — while lying to his American wife that Kara is his "sister,"
+and planning to confiscate her passport at the airport and threaten her with
+ICE deportation if she resists. The episode ends on dramatic irony: Kara,
+oblivious to all of this, delivers a determined solo monologue vowing to find
+her passport and blaming David, while the audience now knows the "opportunity"
+she is fighting for is a trap. This recontextualizes David's passport theft
+(established in the bible as retaliation for her secret plan to leave him) as
+possibly, unintentionally, protective — the central moral inversion of the
+season so far.
+
+## OPENING HOOK
+FIRST 3 SECONDS: Hard cut directly into a already-boiling confrontation on a
+house's front porch — David (white shirt) being accused by Kara (green
+patterned blouse) in front of two uniformed Nigerian police officers: "David
+you called the police on me, your own fiancée?" No context, no establishing
+shot of how this started.
+FIRST 5 SECONDS: A police officer immediately escalates by asking "You want us
+to arrest [him]?" and a third voice (a man claiming to be "just a carpenter...
+I came here to do my job") denies involvement — introducing a comic false
+lead/red herring before the real target is named.
+FIRST 10 SECONDS: The officer cuts through the confusion: "Then where is the
+young man?" and David answers "He's inside the house, I changed the lock,
+that's why she can[not] open the door" — confirming someone (unnamed as yet)
+is trapped inside David's house and David has taken active security measures
+against his own fiancée's family.
+FIRST 15-30 SECONDS: Kara turns on David — "David, you are such a wicked
+soul!" — and the scene explodes into a chaotic multi-way argument as police
+move to open the door, with a new voice already begging to use the toilet
+mid-arrest.
+HOOK TYPE: Cold open into consequence-before-cause, identical structural
+device to Ep03's hook but escalated — this time the police are already
+involved and an arrest is already in motion within the first 10 seconds. The
+viewer is denied every basic fact (why are police here, who called them, who
+is "the young man," what happened overnight) and must watch forward just to
+orient. The immediate presence of uniformed police raises stakes far higher
+than Ep03's toilet-hide, converting the family's earlier farce into apparent
+real legal jeopardy — a strong reason not to scroll away, since the viewer
+already invested in Steven's Ep03 plan now fears he may be about to face
+actual criminal consequences.
+
+---
+# SCENE 01 — Caught: Police at the Door
+TIME: 0:00–0:41 | LOCATION: Exterior porch/entryway of David's house
+CHARACTERS: David (white shirt), Kara (green blouse), two uniformed police
+officers, an unidentified man claiming to be a "carpenter," Steven (offscreen,
+inside)
+VISUAL ACTION: Kara grips David's arm pleading with him while officers stand
+between them; a bystander in work clothes (the "carpenter") is questioned and
+denies being the culprit; David gestures toward the house explaining he
+changed the lock.
+DIALOGUE (verbatim, overlapping/rapid): Kara: "David you called the police on
+me, your own fiancée? Officers don't mind what she's saying, she's the one—"
+Officer: "You want us to arrest?" Man: "Officer, I'm not the one. I'm just a
+carpenter. I came here to do my job." Officer: "Then where is the young man?"
+David: "He's inside the house, I changed the lock, that's why she can[not]
+open the door." Kara: "David, you are such a wicked soul!"
+INFORMATION REVEALED: Someone ("the young man") is inside David's house and
+police have been called; David proactively changed his door lock (implying he
+anticipated another break-in after Ep03's toilet incident), which blocked
+Kara's usual spare-key access.
+INFORMATION WITHHELD: Who called the police (Kara's line suggests David did,
+accusing him of calling police "on her"); how "the young man" (Steven) was
+discovered; whether he's been under the bed all night per the Ep03 plan; the
+"carpenter" character's relevance is never explained — appears to be a
+red-herring bystander, possibly at the house for unrelated work.
+EMOTIONAL BEAT: Escalating panic and accusation; Kara flips the frame to
+paint David as the aggressor ("wicked soul") rather than acknowledge the
+break-in.
+REALISM BEAT: The confused, overlapping dialogue and a random bystander
+being wrongly suspected mirrors the chaos of an actual doorstep police
+callout, where several people talk over each other.
+DISCUSSION TRIGGER: The "carpenter" non-sequitur is likely to generate "wait
+who is this guy" comments.
+RETENTION PURPOSE: Withholds the who/why long enough to force continued
+viewing; escalates Ep03's cliffhanger stakes immediately.
+TRANSITION: Officers move to open the door where Steven is being held/found.
+
+---
+# SCENE 02 — Steven's Toilet Stall Tactic
+TIME: 0:41–2:00 | LOCATION: Interior hallway/living room of David's house
+CHARACTERS: David, Kara, Steven (black hoodie, house sandals), two police
+officers
+VISUAL ACTION: Steven is presented to the group, doubled over, clutching his
+stomach, repeatedly gesturing at a toilet door; the group stands in David's
+living room (cream sofas visible, elegant décor matching the family's
+established affluence); Steven's performative distress escalates into
+comedic gas/flatulence jokes that visibly disgust the officers.
+DIALOGUE (key lines, verbatim): Steven, to officer: "Please, allow the police
+to—arrest me, but before you arrest me I need to use the toilet, please
+officer. Open the door and arrest me, officer... Please open the door! I'm
+suffocating! I don't want to [mess] my clothes! Please just open the door!"
+Officer, formally: "Young man, what is your name?" Steven: "Officer, my name
+is Steven." Officer: "Steven, how did you get [in] here?" Steven (evasive):
+"...into this house. Officer please I know what you want to do, you want to
+arrest me right? It's fine, just arrest me, but please—" Kara: "Please beg
+him to open the toilet, I want to use it." Officer (sternly): "Do you think
+we are joking here? We are asking you how you got into this house. Are you
+aware that this is an intrusion, an invasion of privacy, which is against the
+Constitution of the Federal Republic of Nigeria?" Steven, deflecting: "So you
+can call it anything you like... David please, let me have the key to your
+toilet. I am dying, please." Officer: "You are under arrest for invasion of
+privacy and intrusion." [comic beat — a smell/gas incident] Officer: "What
+did you just [fart] here—police officers, arrest him and take him to the
+station... he's releasing [gas] here, officer!" Steven: "I told you, I told
+you, I need to go to the toilet!" David (dismissively, to police): "He's not
+mad, he's just acting up so that you will not arrest him."
+INFORMATION REVEALED: Steven is confirmed by name to police; he is formally
+told he's under arrest for trespass/invasion of privacy; his stalling
+strategy (feigning toilet desperation, then releasing foul gas) is played as
+a deliberate ploy to avoid a real arrest, and it works — the physical
+comedy (smell) becomes the actual mechanism that breaks police resolve.
+INFORMATION WITHHELD: Whether Steven overheard anything useful from David
+overnight before being caught; how/when exactly he was discovered.
+EMOTIONAL BEAT: Broad slapstick comedy undercutting the earlier
+tension/legal jeopardy — the viewer's fear of "real consequences" is
+defused via absurdist gross-out humor.
+REALISM BEAT: The escalating specificity of Steven's discomfort ("I don't
+want to [mess] my clothes," "I'm suffocating") plus the officers' visibly
+disgusted reactions plays as broad Nollywood-style physical comedy rather
+than naturalism — a deliberate tonal register shift from Ep03's more
+grounded comedy.
+DISCUSSION TRIGGER: The gas-based stalling tactic as a "genius" escape plan
+is prime meme/comment bait ("Steven really used that as a strategy").
+RETENTION PURPOSE: Delivers the comedic payoff/release the viewer expects
+after Ep03's suspenseful stakeout setup, while still deferring the actual
+informational payoff (what, if anything, Steven learned).
+TRANSITION: Officer learns the family relationship and de-escalates.
+
+---
+# SCENE 03 — Officer Declines to Prosecute: "Family Matter"
+TIME: 2:00–2:10 | LOCATION: Same living room
+CHARACTERS: David, Kara, Steven, two officers
+VISUAL ACTION: The officer, visibly repulsed by the smell, backs away and
+addresses David directly, having just learned Kara is David's fiancée and
+Steven her brother.
+DIALOGUE (verbatim): Officer: "Please, David, he told us that the girl is
+your fiancée? Yes. And this young man here is her brother? Yes, officer.
+Please, David, this is a family issue, you can settle it in your family,
+please — I don't want to come and die here because of some gases coming out
+from somebody's tummy."
+INFORMATION REVEALED: Police formally decline to arrest or prosecute once
+the family relationship is established, framing it explicitly as a "family
+issue" rather than a crime — Steven walks away from the break-in with no
+legal consequence.
+INFORMATION WITHHELD: Whether David privately intends further retaliation.
+EMOTIONAL BEAT: Comic anticlimax — all the legal jeopardy built up across
+the scene evaporates for an absurd reason (bodily odor), not resolution or
+justice.
+REALISM BEAT: An officer explicitly refusing to get involved in a "family
+matter" reflects a real, commonly-referenced pattern in Nigerian domestic
+disputes where police defer to family mediation.
+DISCUSSION TRIGGER: The "family issue" excuse letting Steven off scot-free
+despite a clear break-in is likely to draw "he really got away with that"
+comments.
+RETENTION PURPOSE: Closes the police subplot cleanly so the episode can pivot
+fully to its real content.
+TRANSITION: David turns on Steven directly once police leave.
+
+---
+# SCENE 04 — David's Threat and Steven's Deflection
+TIME: 2:10–2:20 | LOCATION: Same living room, after police exit
+CHARACTERS: David, Steven
+VISUAL ACTION: David, arms crossed, confronts Steven now that police are gone;
+Steven continues the toilet bit even in private.
+DIALOGUE (verbatim): David: "You sneaked inside my house and lay down under
+my bed. Since the police don't want to arrest you, I'm taking this case to—"
+Steven: "You can take me to the Supreme Court, but please let me use your
+toilet."
+INFORMATION REVEALED: Confirms explicitly, in David's own words, that Steven
+did sneak in and hide under his bed exactly per the Ep03 plan — the stakeout
+was executed, but ends here with capture, not information-gathering shown
+on-screen.
+INFORMATION WITHHELD: Whether David plans further legal or personal action
+against Steven/Kara's family; the episode drops this thread without
+resolution.
+EMOTIONAL BEAT: David's controlled anger vs. Steven's absurdist refusal to
+engage seriously even under threat.
+REALISM BEAT: Comic persistence of the same joke (toilet) past the point of
+plausibility is a deliberate exaggerated-comedy beat, not naturalism.
+DISCUSSION TRIGGER: David's unfinished threat ("I'm taking this case to—")
+left dangling is a minor open loop.
+RETENTION PURPOSE: Closes the Ep03 cliffhanger definitively (mission failed,
+no clean escape) while raising a new dangling threat.
+TRANSITION: Hard cut — new scene, new location, Kara alone on a phone call.
+
+---
+# SCENE 05 — "Hello Babe": Kara's Confession of the Lost Passport
+TIME: 2:20–3:59 | LOCATION: A bedroom (different from the confrontation
+scene — twin/guest bed, patterned curtains, a black handbag on the bed)
+CHARACTERS: Kara only (on the phone; her interlocutor is heard but not seen)
+VISUAL ACTION: Kara sits on the edge of a bed in the same green blouse and
+black trousers, phone to her ear, visibly anxious, recounting a story while
+her caller reacts with mounting frustration.
+DIALOGUE (key lines, verbatim): Caller: "Hello babe." Kara: "Hello." Caller:
+"I hope you are getting ready for your departure." Kara: "Babe, I don't know
+what to do. I'm just confused. Something happened... I don't want you to
+think I'm careless... but something bad happened to me... [I lost my passport]
+and even my flight tickets." Caller: "What do you mean you lost your
+passport? Where? How?" Kara: "I went to book my flight tickets, so they
+required me to go to the airport. I went home, took the passport[s], and went
+to the airport. I booked the flight... and collected my ticket. I put the
+ticket inside the passport and put everything inside my bag. From there I
+went [back] to work. From work I went to my fiancé's house, David['s]. From
+there I went out to buy bananas for him, and later I went home. The next
+morning I started looking for the passport but I couldn't find it. It's been
+up to four days now and I still can't find it." Caller: "How can you be this
+careless? You took your passport containing [an] American visa approval and
+you were moving around with it everywhere — from the airport, to work, from
+work to somebody's house, from your fiancé's house back home — why didn't you
+go home and keep it safely before going anywhere else? ...[What] do you
+intend to do now? You know I was supposed to send this invitation to my
+sister. I said no, because of the love we share, because you're my girlfriend
+— I decided to send it to you, and now you're telling me you've lost your
+passport. No, no, no — please find that passport. You must find it. You must
+be coming to America. You will not miss this trip. By the 30th, I want to see
+you here in America." Kara: "I will try my best. I'm still looking for it.
+I'm even thinking of going to prayer houses to see if pastors can help me
+find it." Caller: "How will a pastor find a passport that you lost yourself?
+Go and find the passport, don't go and start looking for pastors." Kara:
+"Please babe, I will do that, don't worry." Caller: "Alright, please keep
+looking for it." Kara: "Okay babe." Both: "Bye-bye."
+INFORMATION REVEALED: MAJOR REVEAL — Kara has a second romantic relationship
+("babe," calls her "girlfriend") entirely separate from David, and this is
+the actual architect of her America trip: he obtained a US immigration
+"invitation" originally meant for his own sister, but redirected it to Kara
+instead "because of the love we share." He is furious/frustrated about the
+lost passport and explicitly demands she arrive in America "by the 30th."
+Kara herself confirms and re-walks the timeline of the day the passport
+vanished — consistent with the bible's implication that she genuinely does
+not know David has it, and consistent with a plausible window (her own
+account has the documents in her bag at David's house, which is when/where
+David most likely intercepted them, though this is inference, not stated
+on-screen).
+INFORMATION WITHHELD: The caller's identity/name (never stated in this
+scene); whether Kara knows this man is married (the audience learns he is,
+one scene later, but this scene gives no indication Kara knows).
+EMOTIONAL BEAT: Kara's guilt/anxiety and improvised deflection (the prayer
+house suggestion) versus the caller's controlling, transactional frustration
+— he cares about the deadline and the "opportunity," not her wellbeing.
+REALISM BEAT: The mundane, almost tedious blow-by-blow recounting of an
+ordinary day (airport, work, boyfriend's house, bananas, home) before the
+loss is discovered mirrors how people actually reconstruct a "where did I
+lose this" timeline — grounding a soap-opera reveal in believable domestic
+detail.
+DISCUSSION TRIGGER: The reveal that Kara has ANOTHER man calling her
+"girlfriend" while she's engaged to David is a bombshell likely to dominate
+comments — is she two-timing both men, or is her relationship with David
+already effectively over in her mind (per the bible's note that she planned
+to end the engagement once she landed)?
+RETENTION PURPOSE: This is the episode's central open-loop escalation —
+introduces an entirely new character/relationship thread the audience must
+now track, recontextualizing everything known about Kara's motives for
+travel.
+TRANSITION: Hard cut to a new, visually distinct location — a high-rise
+apartment overlooking a city skyline (New York, per the visible Empire State
+Building).
+
+---
+# SCENE 06 — Reveal: Sam's Real Plan for Kara
+TIME: 3:59–6:41 | LOCATION: A modern apartment living room in what is
+visually New York City (floor-to-ceiling windows, Empire State Building
+skyline visible, marble coffee table)
+CHARACTERS: SAM (blue Louis Vuitton-monogram polo shirt, gold watch — the
+"babe" from Scene 05, now confirmed as a distinct on-screen character) and
+SAM'S FRIEND (rust/orange polo shirt, also affluent), seated together on a
+couch; later joined by SAM'S WIFE (blonde, American, casual tank top)
+VISUAL ACTION: The two men sit close, in intense private conversation, Sam
+gesturing animatedly and pointing while explaining his plan; his friend
+reacts with escalating alarm and eventually anger, at one point leaning in
+for a hostile close-up confrontation. Later Sam's wife enters and stands over
+him, arms gesturing, questioning him about the woman he's bringing from
+Nigeria.
+DIALOGUE (key lines, verbatim, reconstructed from overlapping/cut audio):
+Friend/Sam (exact speaker attribution uncertain — ASR does not distinguish
+voices): "...to America, yes. You are married, you have children, you already
+have three kids with your wife. And your wife is an American." Sam: "...You
+won't understand. I have three children, so I went to employ a nanny who can
+help take care of them. Do you know how much a nanny can charge per hour
+here?" Friend: "So what are you saying — are you bringing your girlfriend
+here to become your maid?" Sam: "Of course. I'm bringing her to the house to
+come and help take care of my children." Friend: "I don't understand you —
+you want your girlfriend to stay under the same roof with your wife, while
+she takes care of your children and works like a maid? What kind of risk do
+you want to take?" Sam: "Look, I don't have anybody I trust that I can bring
+here. She's the only person I know and trust enough to bring from Nigeria.
+Once she comes, whether she likes it or not, she will do the work." Friend:
+"[Do you really] think that once she arrives in America she will simply
+accept to stay in your house and work for you? She may leave you and find
+somewhere else to stay." Sam: "That is if she ever sees that passport. Once
+she arrives, I will pick her up from the airport, then I'll tell her that I
+need her passport for clearance with immigration. She doesn't know anything
+about America — she will give me the passport. Once she gives it to me, she
+will not see it again. If she tries to prove that she's smart and refuses to
+[continue] the work, I will threaten to report her to ICE and tell her she
+could be deported back to Nigeria." Friend: "Sam[i], I think you're taking a
+very serious risk, and honestly, I don't think it's worth it." Sam: "Please,
+this is not a risk. This is the only way. How much am I earning? How will I
+keep paying somebody thousands of dollars to take care of my children? My
+wife's salary is about $4,000. My own is about $4,500. Together we're making
+around $8,500 — so from that money I will still be spending thousands on
+childcare. It's better I bring somebody from Nigeria [to] stay inside the
+house, eat our food, take care of the children, and I won't have to keep
+paying a huge nanny bill. I will save that money for myself." Friend: "But is
+your wife aware of this arrangement?" Sam: "No. I told my wife that Kara is
+my sister. So when she comes, I'll tell her to tell my wife that she's my
+sister. If she reveals the truth, I'll report her and she could be
+deported." Friend: "So how long do you intend to keep her working for you
+before you finally let her go?" Sam: "I don't have any time limit. Maybe when
+the children grow older I can have pity on her and let her go." Friend
+(furious, close-up): "...friendship. [She's already] married in Nigeria —
+you want to destroy her life by bringing her to America and turning her into
+your maid. I regret the three years I've spent being your friend, because I
+never knew this was who you truly are." Sam (unmoved): "Should I continue
+wasting thousands of dollars paying a nanny when I can bring somebody who
+will take care of my children for free? I beg, I don't need the friendship."
+[Sam's wife enters] Wife: "What is that? We have three children, we need
+someone who is hardworking. Please, are you sure the person you're bringing
+from Nigeria to come and take care of these kids is hardworking?" Sam: "...
+[she] carries water and carries firewood, I call her a powerhouse, she
+doesn't get tired when she's working, she's not lazy — brought up in my
+family, [she] can never be lazy, she's very strong." Wife: "Okay, I hope
+she's not lazy like you said, because if she's lazy, I'm sorry, we'll have to
+look for someone else." Sam: "Left to me, I would prefer that we employ
+someone here and pay her, [but] that would be too much expense for us. It's
+better I bring my sister from Nigeria to take care of my children — she will
+cook, she will sweep the house, she will just be our personal maid." Wife:
+"How comfortable is it for you, for your own blood sister, to become an
+ordinary maid for you? Are you okay with that?" Sam: "She's just coming up
+[in life], she's just laying the foundation of her life, so for now it's
+okay, don't worry about that. It's my family, I will handle it." Wife: "If
+you're okay with it, then it's good, I'm okay with it. All I know is the
+maid you're bringing from Nigeria must be hardworking, not lazy, and willing
+to learn and assimilate." Sam: "She's not lazy." Wife: "Good."
+INFORMATION REVEALED: A cascade of major reveals — (1) Sam, the man from
+Scene 05's phone call, is a married American resident with three children;
+(2) his "girlfriend" is Kara, whom the audience now confirms is also engaged
+to David in Nigeria ("she's already married in Nigeria" per the friend,
+loosely — presumably meaning engaged); (3) Sam's actual plan for bringing
+Kara to the US is to use her as free, unpaid, live-in childcare/domestic
+labor rather than as a romantic partner; (4) he plans to confiscate her
+passport at the airport under the pretext of "immigration clearance" and
+never return it; (5) he plans to coerce her compliance with the threat of
+reporting her to ICE for deportation; (6) he has lied to his American wife,
+telling her Kara is his "sister," and has coached Kara to maintain that same
+lie; (7) his stated motive is purely financial — avoiding nanny costs against
+a combined household income of $8,500/month; (8) his wife, believing the
+"sister" story, raises no moral objection to turning a "sister" into an
+unpaid maid, focusing only on whether she's "hardworking."
+INFORMATION WITHHELD: Sam's full name (rendered only as an unclear "Sami" on
+audio); how long Sam and Kara's relationship has existed or how it began;
+whether Kara has any awareness of Sam's marriage/children; whether the
+friend will do anything with his moral objection (report it, warn Kara,
+walk away) or simply drops the matter after being dismissed.
+EMOTIONAL BEAT: A tonal swerve from the episode's earlier slapstick into
+genuine moral horror — the friend's escalating disgust and eventual
+capitulation ("I don't need the friendship") versus Sam's cold, purely
+transactional calculus is played completely straight, no comedy.
+REALISM BEAT: The extremely specific, mundane financial arithmetic ($4,000 +
+$4,500 = $8,500, "thousands of dollars" on a nanny) makes Sam's scheme feel
+disturbingly plausible and calculated rather than cartoonish — this is
+written as a recognizable real-world exploitation pattern (undocumented/
+manipulated domestic labor via family-sponsorship visa fraud), not soap-opera
+villainy.
+DISCUSSION TRIGGER: This is by far the strongest discussion trigger in the
+episode — the reveal recasts Kara's entire "American dream" arc as a
+trafficking-adjacent trap, and will likely generate heavy debate about
+whether David's passport theft (from the established bible) was actually the
+more sympathetic act; also likely to generate real-world discussion about the
+"bring family as unpaid maid" pattern as something viewers recognize as a
+real diaspora phenomenon.
+RETENTION PURPOSE: Converts the entire series' central conflict (David vs.
+Kara over the passport) into dramatic irony for the audience — viewers now
+know something catastrophic that Kara does not, which is the single
+strongest possible hook for continued watching (will she find out in time?).
+TRANSITION: Hard cut back to Kara, alone, in the same bedroom as Scene 05.
+
+---
+# SCENE 07 — Kara's Closing Monologue: Determined and Unaware
+TIME: 6:41(effectively 7:50)–8:24 | LOCATION: Same bedroom as Scene 05 (twin
+bed, black handbag)
+CHARACTERS: Kara, alone
+VISUAL ACTION: Kara sits on the bed, phone in hand, visibly distressed but
+resolved, speaking aloud to herself/camera in a direct emotional address.
+DIALOGUE (verbatim): "I must find these passports. I must travel to America.
+I cannot allow this opportunity to slip away from me. David, if you are the
+one who took this passport from my bag, I will go the extra mile to make
+sure I find it. And if you are not the one who took it, then whoever took my
+passport, I must find that person. I have faith that I will find my passport.
+I believe I will find my passport. I will travel to America and become a
+great person. I will make my family proud. And I will [work] hard, save
+enough money, and come back to Nigeria to invest in my family and build
+something meaningful. I cannot give up now. I must find that passport. I must
+travel to America — somehow, I will find it."
+INFORMATION REVEALED: Kara, for the first time on-screen, explicitly voices
+suspicion that David may be the one who took her passport — the audience
+knows (per the bible) that this suspicion is correct, but Kara frames it as a
+hypothetical/conditional ("if you are the one"), not a certainty. She
+reaffirms her motive as self-improvement/family investment, in stark, tragic
+contrast to what the audience just learned awaits her.
+INFORMATION WITHHELD: Whether Kara ever learns the truth about Sam's plan;
+whether she will act on her suspicion of David; the episode ends without any
+confrontation or resolution.
+EMOTIONAL BEAT: The heaviest dramatic-irony beat of the episode — Kara's
+sincere, almost inspirational determination ("I will make my family proud")
+lands as tragic/horrifying to the audience given what was just revealed about
+Sam's real intentions, a deliberate juxtaposition.
+REALISM BEAT: A quiet, solo direct-address monologue of self-motivation is a
+recognizable, relatable coping mechanism (talking oneself into resolve after
+setbacks), grounding the melodrama in something emotionally true.
+DISCUSSION TRIGGER: "She has no idea what's waiting for her" is the obvious,
+almost unbearable comment hook this scene is built to trigger.
+RETENTION PURPOSE: Ends the episode on unresolved dramatic irony rather than
+plot resolution — the strongest possible engine for wanting the next episode
+immediately (will she find out about Sam before it's too late?).
+TRANSITION: End of episode (no title card; cuts to black/credits).
+
+================================================================================
+RETENTION MAP — EPISODE 04
+================================================================================
+0:00–0:41  Cold open into already-active police confrontation (curiosity gap,
+           escalated stakes vs. Ep03)
+0:41–2:00  Comic tension-release (Steven's toilet/gas stalling routine)
+           defuses the legal-jeopardy fear built in scene 1
+2:00–2:10  Anticlimactic resolution of the police subplot ("family matter")
+2:10–2:20  Minor unresolved threat planted (David's unfinished "I'm taking
+           this case to—")
+2:20–3:59  Major new open loop introduced — Kara's secret "babe"/second
+           relationship and the passport-loss confession
+3:59–6:41  Central dramatic-irony reveal — Sam's exploitative real plan,
+           delivered in two intercut confrontations (friend, then wife)
+6:41–8:24  Closing solo monologue — unresolved dramatic irony, Kara
+           determined and unaware, ends on pure narrative tension
+Pattern: unlike Ep03's escalating tension→release→tension rhythm, Episode 4
+uses a "resolve the old, open the new" structure — it closes out Ep03's
+cliffhanger relatively quickly and cheaply (comedy, then a shrug), then
+spends the bulk of its runtime opening a much larger, darker loop that has
+nothing to do with the immediate David/Kara standoff. Retention here is
+driven almost entirely by information asymmetry (audience knows something
+Kara doesn't) rather than suspense-about-discovery.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 04
+================================================================================
+1. STEVEN'S STAKEOUT OUTCOME — did he learn anything from David overnight
+   before being caught? Never stated; the mission's informational payoff is
+   entirely skipped over in favor of the capture/comedy aftermath.
+2. DAVID'S UNFINISHED THREAT — "I'm taking this case to—" (the Supreme Court,
+   per Steven's sarcastic reply, but David's actual intended action is cut
+   off and never revisited).
+3. SAM'S IDENTITY — his name is never clearly stated/captioned (heard only as
+   an unclear "Sami"); his relationship history with Kara (how long, how it
+   began, whether she knows he's married) is completely unaddressed.
+4. WILL KARA DISCOVER THE TRUTH ABOUT SAM — the episode's single largest open
+   loop; the entire audience-facing tension of the episode hinges on this.
+5. THE FRIEND'S NEXT MOVE — Sam's friend voices strong moral objection and is
+   dismissed ("I don't need the friendship") — will he warn Kara, intervene,
+   or does this thread simply end here?
+6. THE HIDDEN PASSPORT ITSELF — still not found on-screen; David's
+   possession of it is never directly confirmed to any other character this
+   episode (Kara only voices it as a suspicion in her closing monologue).
+7. "THE FAMILY SITUATION" IN AMERICA (from Ep03) — remains completely
+   unaddressed this episode; no further explanation of what crisis Kara's
+   trip was originally meant to fix for her family, and it's now further
+   complicated by the reveal that the "opportunity" itself is a trap.
+8. PAPA'S THREAT TO KARA (from Ep03: "anything that happens to my son, I will
+   hold you responsible") — Steven was caught and briefly threatened with
+   arrest but ultimately unharmed; whether this satisfies or escalates Papa's
+   warning is not addressed this episode.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 04
+================================================================================
+- Steven's toilet/gas stalling routine as a genuinely effective (if
+  disgusting) tactic to avoid arrest — broad, meme-friendly slapstick.
+- The random, unexplained "carpenter" bystander wrongly suspected by police
+  at the very start — a loose thread viewers are likely to flag.
+- The reveal that Kara has a second relationship ("babe") entirely separate
+  from her engagement to David — recontextualizes her motives and invites
+  "is she cheating on David or already done with him" debate.
+- The full reveal of Sam's exploitative plan (passport confiscation, ICE
+  threat, unpaid maid labor, lying to his wife) — the episode's strongest
+  and darkest discussion bait; likely to generate real-world comparisons to
+  actual diaspora exploitation patterns.
+- Sam's wife's reaction — she raises no objection to a "sister" becoming an
+  unpaid maid, only wanting assurance of her work ethic — a pointed,
+  uncomfortable character beat likely to draw its own commentary about
+  complicity/hypocrisy.
+- The dramatic irony of Kara's sincere, hopeful closing monologue landing
+  immediately after the audience learns what actually awaits her — "she has
+  no idea" is the obvious, highly shareable comment hook.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+Episode 4 leaves multiple threads open simultaneously rather than one clean
+cliffhanger: (1) Steven's fate/knowledge from the failed stakeout is
+unresolved and never paid off informationally; (2) David's cut-off threat
+against Steven/Kara's family is dangling; (3) the newly introduced Sam
+storyline — his passport-confiscation and ICE-blackmail plan — has not yet
+collided with Kara's own plotline; and (4) Kara remains fully unaware of what
+awaits her, ending the episode still determined to find her passport and
+travel, still suspecting David rather than knowing the truth about Sam. The
+most likely and highest-stakes direction for Episode 5 is some form of
+collision between these threads — either Kara learning the truth about Sam
+(from the friend, from a slip-up, or by her own discovery), a further
+escalation of David's countermeasures now that his lock change and the police
+call have raised the stakes, or continued dramatic-irony build as Kara gets
+closer to actually traveling without knowing what's waiting for her. Note for
+the companion bonus-episode agent ("Mission Under The Bed," which chronologically
+precedes this one): if that episode covers the stakeout itself, its ending
+should logically dovetail directly into this episode's Scene 01-04 (David
+discovering Steven, calling police, and the "family matter" resolution) —
+worth cross-checking for consistency once both documents exist.
+

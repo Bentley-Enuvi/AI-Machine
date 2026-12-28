@@ -1,0 +1,586 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 17 "WHAT THE HELMET WAS HIDING"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: BRIGHT, NETFLIX-STANDARD, STEADY CAMERA,
+4 ANGLES PER CLIP, FLASHBACK GRAMMAR, NO DEBO]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP17_What_The_Helmet_Was_Hiding.txt.
+  This file is the Grok production version only.
+- Grok does not remember earlier prompts. Every clip is fully self-
+  sufficient: every character's face, skin, build, full outfit, hair and the
+  named location are repeated in full every time, on purpose.
+- PICTURE RULE — NETFLIX-STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, clean professional lighting, crisp vivid natural
+  colour, high-key. Daytime scenes are bright daylight; night scenes are
+  brightly lit by the location's own white light sources (white LED tube
+  lights, white security bulbs, laptop screens). Never write a colour-grade
+  word that makes the picture orange, dark or soft. Chuka's room is poor
+  and small but BRIGHT and clean.
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld. Every STYLE line says "steady camera."
+- ANGLE RULE — every clip has at least three, usually four, shots written
+  SHOT 1 / SHOT 2 / SHOT 3 / SHOT 4 with timings and hard cuts. No slow
+  push-ins, no dead holds, no people just standing — something happens in
+  every shot.
+- INSERT RULE — cut to every important detail: the WorkHub tablet screen,
+  the tower directory photo, the "no record" email, the fake watch clasp,
+  the car-hire text, Chuka's text to Bella, the burnt jollof, the to-do list
+  taped inside the helmet, the BridgeFi dashboard, the WhatsApp voice note,
+  the car key and motorcycle key, the FINAL NOTICE, the café POS screen,
+  Precious's phone notes, the tip jar, Manny's silver ring. Every phone or
+  laptop screen insert must have its exact text sharp and readable.
+- REACTION RULE — cut to the listener's face. The person hearing the line
+  matters as much as the person saying it.
+- FLASHBACK GRAMMAR (Seventeenth Calibration C): when someone's past is
+  recalled, it is NEVER narrated. ENTER: a fast, smooth, steady zoom (1-2
+  seconds) into an extreme close-up of the rememberer's eyes, and we open
+  into the past. INSIDE: the past plays as acted scenes, people speaking to
+  each other, on location, in different outfits — no voice-over. EXIT: back
+  to the extreme close-up of the rememberer's present-day face, and the
+  camera ZOOMS OUT (the reverse move) to the present scene. Then the
+  listeners react OUT LOUD. This episode has two: Chuka (Clips 17-19) and
+  Segun Alade (Clips 24-25).
+- CRITICAL RULE — PHONE CALLS / VOICE NOTES: an unseen speaker is labeled
+  "(female V.O., audio-only)" or "(male V.O., audio-only)". The prompt
+  states that the visible character's mouth stays CLOSED and does not move
+  during those lines. (Funke's call, Clips 10-11; Mama Nkechi's voice note,
+  Clip 16.)
+- CRITICAL RULE — MORE THAN ONE PERSON ON SCREEN: every multi-person clip
+  has a POSITIONS line fixing each character LEFT to RIGHT. The position is
+  restated next to the name each time, and every spoken line is marked
+  "SPEAKING — only [name] ([position]), not [others]."
+- SKIN-TONE RULE (Seventeenth Calibration A): Bella is the lightest (very
+  light, fair); Precious is caramel. Fiona is the only dark-skinned woman in
+  the series and does not appear in this episode — so NO woman in this
+  episode is described as dark-skinned. Men keep their locked looks.
+- Generate IN ORDER, 1 through 28. Paste one "GROK PROMPT" block per
+  generation. Total runtime: 28 x 15s = 7:00.
+- If a face drifts, paste the MASTER CHARACTER SHEET once at the start of a
+  session to re-anchor Grok, then resume.
+
+================================================================================
+MASTER CHARACTER SHEET — EPISODE 17
+================================================================================
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest woman in the series), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage. Tell: jaw
+sets hard, chin lifts, before tears. VOICE: clear Lagos-Nigerian alto; her
+real laugh is a short, surprised, husky bark, cut off fast.
+  OUTFIT A (Scenes 1-2, WorkHub and her car, daytime): a tailored cobalt-
+  blue sleeveless knee-length sheath dress, a crisp white blazer draped
+  over her shoulders, gold hoop earrings, nude pointed-toe heels, a
+  structured tan leather handbag; hair in a sleek high ponytail.
+  OUTFIT B (Scenes 3-4, Chuka's room, night): a soft lemon-yellow off-
+  shoulder cotton top, white wide-leg linen trousers, flat white sandals,
+  small gold stud earrings; hair loose in natural waves — her most
+  unperformed look all season.
+
+TOBECHUKWU "TOBE" ADIGWE, late 30s — Nigerian man, tall (6'1"), gym-toned,
+rich deep-brown skin, a close-shaved fade with razor-sharp edges, a
+precisely groomed mustache-and-goatee. OUTFIT: a tailored navy designer-
+style blazer over a fitted white shirt open at the collar, monogrammed
+silver cufflinks, a big flashy "luxury" steel watch worn loose — its clasp
+is a cheap, generic metal fold-clasp — a thin gold chain at the collar, a
+signet ring, slim navy trousers, tan leather loafers with no socks,
+designer sunglasses parked on top of his head even indoors. Tell: right
+before a lie he gives his cufflink or watch a small satisfied adjustment,
+and his smile arrives half a beat before his eyes. Once exposed, the tell
+disappears: hands still, shoulders down. VOICE: smooth, polished "big-boy"
+Lagos baritone; once exposed, quieter, younger, plain.
+
+AMAKA, the WorkHub receptionist, mid-20s — Nigerian woman, slim, light-
+brown skin, neat cornrows gathered into a low bun, a teal WorkHub-branded
+polo shirt, a lanyard with an ID card, a tablet in her hand. Brisk,
+unimpressed, loud Lagos accent.
+
+CHUKA EZE, early 30s — Nigerian man, lean and wiry (the body of a man who
+rides a motorcycle ten hours a day, not a gym man), medium height, deep-
+brown skin slightly weathered by sun, a low, slightly uneven natural
+haircut he clearly cuts himself, a few days of rough stubble, rough
+calloused hands with faintly scarred knuckles. Wide, unguarded smile that
+reaches his eyes at once. Tells: wipes his palms on his thighs before he
+shows something he is proud of; fingers tap a quick typing rhythm on any
+surface when his mind goes to his app. VOICE: plain, unhurried Lagos-
+Nigerian tenor-baritone, dry humour, goes quiet and steady when serious.
+  OUTFIT (home, night): a faded grey round-neck t-shirt, dark jeans worn at
+  the knees, black rubber slippers, and over it a blue-and-white striped
+  cotton apron. A cracked-screen Android phone. An old laptop covered in
+  stickers, one corner cracked.
+  HIS HELMET: a scratched, several-years-old black full-face motorcycle
+  helmet with a single red stripe, visor up. Taped inside the shell: a
+  small laminated card of handwritten notes.
+  YOUNG CHUKA (flashback, three years ago): the same face, clean-shaven,
+  fresh neat low cut; a black "PAYLINK" logo t-shirt, a lanyard, dark
+  chinos, white sneakers.
+
+KOLA ADEWALE (flashback only), early 30s — Nigerian man, medium build,
+medium-brown skin, neat low cut, round black-framed glasses, a grey
+"PAYLINK" hoodie. Chuka's former co-founder.
+
+THE MOTORCYCLE DEALER (flashback only), 50s — Nigerian man, stocky, dark-
+brown skin, a white singlet under an open short-sleeve blue shirt, a
+faded baseball cap.
+
+FUNKE ADEBAYO — Bella's best friend. Heard ONLY as (female V.O., audio-
+only) through Bella's car speaker in this episode: loud, fast, theatrical
+Lagos accent.
+
+MAMA NKECHI — a market trader. Heard ONLY as (female V.O., audio-only) in a
+WhatsApp voice note: loud, joyful, pidgin.
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth CARAMEL skin, always full glam: bold wine-red lipstick, dramatic
+lashes, razor-sharp brows. Raised and worked in London; rich; never
+married, no children. Tell: fingers tick an invisible tally against her
+thumb before she insults; laugh a half-beat too loud; a put-on British
+accent that snaps back into hard Lagos when she's rattled. VOICE: loud,
+theatrical, total conviction.
+  PRESENT-DAY OUTFIT (Scene 5): a structured fuchsia skirt suit with gold
+  buttons, a sleek honey-brown bone-straight lace-front wig with a middle
+  part, gold hoop earrings, a stack of gold bangles, a white leather
+  designer handbag, nude pointed heels; her phone in a gold case.
+  FLASHBACK OUTFIT (months ago, same café): a tight red one-shoulder
+  bodycon dress, a platinum-blonde bob lace wig, oversized black
+  sunglasses, layered gold chains, black stilettos.
+
+TOSIN, the trainee cashier, about 20 — Nigerian girl, slim, light-brown
+skin, cornrows gathered in a low bun, a black café apron over a white
+t-shirt, a name tag reading "TOSIN — TRAINEE". Nervous, eager, soft voice.
+
+THE FLASHBACK CASHIER, about 20 — a different Nigerian girl, petite,
+light-brown skin, short curly natural hair under a black café cap, a black
+apron over a white t-shirt.
+
+SEGUN ALADE, ~45 — Nigerian man, billionaire chairman of the Alade Group,
+slim, dark-brown skin, a close grey-flecked beard, calm, unhurried, eyes
+that miss nothing. PRESENT DAY: a plain white kaftan, brown leather
+slippers, no jewelry at all. FLASHBACK DISGUISE: a faded blue checked
+shirt, frayed brown trousers, worn black rubber slippers, an old black
+nylon bag. VOICE: low, measured, never raised.
+
+EMMANUEL "MANNY" OKOYE, late 30s — Nigerian man, tall (6'1"), solid steady
+build, deep espresso-brown skin, low-cut natural hair with premature grey
+at the temples, a full well-groomed beard lightly greying at the chin, a
+plain silver band on his RIGHT hand. A widower and single father.
+OUTFIT: an open-collar pale-blue linen shirt with sleeves rolled to the
+forearm, dark tailored trousers, brown leather loafers, a simple leather-
+strap watch. Tell: he tilts his head and goes quiet for a full beat before
+saying something honest, and turns the silver ring with his thumb. VOICE:
+steady, unhurried baritone; never raises his voice.
+
+================================================================================
+RECURRING SETTINGS
+================================================================================
+WORKHUB, ADEOLA ODEKU STREET, VICTORIA ISLAND — a shared co-working space
+on the second floor of an office block: rows of identical white hot-desks
+with black mesh chairs, each desk with a small numbered plate (desk 14 has
+a plate reading "14"), a glass-walled meeting pod just big enough for two
+chairs and a round table, a coffee station, one exposed-brick wall, a
+teal WorkHub logo on the glass entry door, a white front desk. Freelancers
+in headphones working in the background. Bright white ceiling panels and
+big windows full of daylight. It is ordinary and busy — nothing like a
+glass-tower headquarters.
+
+BELLA'S CAR — a white Mercedes SUV parked on Adeola Odeku Street, Victoria
+Island, bright midday: cream leather seats, a large dashboard touchscreen
+showing the call, office blocks and palm trees through the windscreen.
+
+CHUKA'S COMPOUND AND ROOM, AJAH (off the Lekki-Epe Expressway) — a face-
+me-I-face-you compound: a narrow tiled corridor lined with numbered green
+doors, bright white security bulbs, a water drum, Chuka's old okada
+motorcycle parked in the corridor (patched paint, a cracked side mirror
+held on with tape). His room: a single rented room, whitewashed walls, a
+narrow single bed with a plain blue sheet pulled tight, a small white
+plastic table doubling as a desk with two plastic chairs, a two-burner gas
+cooker in one corner, a standing fan, a stack of handwritten notebooks, a
+nail by the door holding his helmet and a faded reflective vest. Lit
+BRIGHTLY by a white LED tube light on the ceiling. Poor, small, spotless,
+ordered — never squalid, never pitied.
+
+BEAN & BLOOM CAFÉ, AWOLOWO ROAD, IKOYI — a bright upscale café, midday: a
+long white marble counter, a card POS machine and a glass tip jar on it, a
+glass pastry case, big floor-to-ceiling windows full of daylight, hanging
+green plants, white walls, a short queue of customers. The glass entry
+door is on the right of the counter.
+
+AMBIENT SOUND BASELINE: WorkHub — keyboard clatter, low office chatter, a
+coffee grinder. Car — soft air-conditioning, muffled street traffic.
+Compound — a distant generator hum, a neighbour's radio, an okada passing
+outside, the hiss of the gas cooker. Café — the espresso machine, cups on
+saucers, low chatter, the door chime. A short, clean percussive sting on
+every hard cut into a flashback. No music under dialogue.
+
+================================================================================
+SCENE 1 — "HOT DESK FOURTEEN" (Clips 1-9 | 0:00-2:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Hot desk fourteen. His rent is two months late o."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (tripod, dolly or gimbal — no handheld shake), fast social-media
+editing, four distinct angles with hard cuts, no slow push-ins, no dead
+holds.
+LOCATION: INTERIOR — WorkHub, a shared co-working space on Adeola Odeku
+Street, Victoria Island, Lagos, bright late morning: a white front desk, a
+teal WorkHub logo on the glass entry door, rows of white hot-desks with
+black mesh chairs and small numbered plates, freelancers in headphones,
+bright white ceiling panels and big windows full of daylight.
+POSITIONS: AMAKA behind the front desk on the LEFT — BELLA in front of the
+desk on the RIGHT.
+SHOT 1 (0-3s) — MEDIUM CLOSE-UP on AMAKA (LEFT), the receptionist — a
+Nigerian woman in her mid-20s, slim, light-brown skin, neat cornrows in a
+low bun, a teal WorkHub polo shirt, a lanyard — scrolling a tablet without
+looking up. SPEAKING — only Amaka (LEFT), not Bella: AMAKA: "Tobe Adigwe?
+Hot desk fourteen. Tell him his desk rent is two months late o."
+SHOT 2 (3-6s) — INSERT, close on the tablet screen, text sharp and
+readable: "HOT DESK 14 — T. ADIGWE — MEMBERSHIP: BASIC — OUTSTANDING:
+₦180,000".
+SHOT 3 (6-11s) — CLOSE-UP on BELLA COLE (RIGHT) — 34, Nigerian woman,
+fuller hourglass build, very light fair skin, high cheekbones, large
+hazel-green eyes, long dark brown wavy hair with subtle balayage pulled
+into a sleek high ponytail; a tailored cobalt-blue sleeveless sheath
+dress, a crisp white blazer over her shoulders, gold hoop earrings — her
+jaw sets hard. She looks past the desk into the rows of hot-desks.
+SHOT 4 (11-15s) — WIDE SHOT from behind Bella: she walks into the room
+between the rows of desks, heels clicking, freelancers glancing up as she
+passes; a desk plate reading "14" visible at the far end.
+AUDIO: keyboard clatter, office chatter, heels on the floor.
+Mood: a stranger's throwaway sentence detonates a whole courtship.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "This is your company's headquarters?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast social-media editing, four angles with
+hard cuts, no slow push-ins, no dead holds.
+LOCATION: INTERIOR — WorkHub co-working space, Adeola Odeku Street,
+Victoria Island, bright late morning: rows of white hot-desks with black
+mesh chairs, a desk plate reading "14", a glass meeting pod behind,
+freelancers in headphones, bright white ceiling panels and daylight
+windows.
+POSITIONS: TOBE at desk 14 on the LEFT — BELLA arriving on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM SHOT on TOBECHUKWU "TOBE" ADIGWE (LEFT) — late
+30s, Nigerian man, tall, gym-toned, rich deep-brown skin, close-shaved
+razor-edged fade, groomed mustache-and-goatee; a tailored navy blazer
+hung on the back of his mesh chair, a fitted white shirt open at the
+collar, silver cufflinks, a big flashy steel watch, a thin gold chain,
+designer sunglasses on top of his head indoors — sitting at desk 14, phone
+to his ear, laptop open. SPEAKING — only Tobe (LEFT): TOBE: "No, no, bring
+the documents to my office in the tower, my PA will receive—"
+SHOT 2 (4-6s) — INSERT, close on his laptop screen: a glossy stock-photo
+website of a glass tower with the words "ADIGWE HOLDINGS — HEADQUARTERS".
+SHOT 3 (6-10s) — CLOSE-UP on Tobe (LEFT) turning in his chair — he sees
+her. His smile arrives half a beat before his eyes; his fingers give his
+cufflink a small adjustment. SPEAKING — only Tobe (LEFT), into the phone:
+TOBE: "I'll call you back."
+SHOT 4 (10-15s) — MEDIUM CLOSE-UP on BELLA COLE (RIGHT) — very light fair
+skin, hazel-green eyes, sleek high ponytail, cobalt-blue sheath dress,
+white blazer over her shoulders — gesturing once, flatly, at the rows of
+rented desks. SPEAKING — only Bella (RIGHT), not Tobe: BELLA: "This is
+your company's headquarters?"
+AUDIO: keyboard clatter, the click of the phone going down.
+Mood: the packaging meets the room it was hiding. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Which tower, Tobe?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — WorkHub co-working space, Adeola Odeku Street,
+Victoria Island, bright late morning, desk 14, rows of white hot-desks,
+freelancers in the background, big daylight windows.
+POSITIONS: TOBE on the LEFT (standing up from desk 14) — BELLA on the
+RIGHT.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on TOBE (LEFT) — tall, rich deep-brown
+skin, razor-edged fade, mustache-and-goatee, fitted white shirt, silver
+cufflinks, flashy steel watch, sunglasses on his head — standing, palms
+open, smooth. SPEAKING — only Tobe (LEFT), not Bella: TOBE: "Bella! Ah —
+no, this is just where I sometimes... my main office is in the tower on—"
+SHOT 2 (4-9s) — CLOSE-UP on BELLA (RIGHT) — very light fair skin, hazel-
+green eyes, sleek high ponytail, cobalt-blue sheath dress, white blazer —
+cutting in, calm and precise. SPEAKING — only Bella (RIGHT), not Tobe:
+BELLA: "Which tower, Tobe? I went there this morning. The security man
+laughed at me. He said, 'Madam, na the fifth woman be this.'"
+SHOT 3 (9-12s) — INSERT, close on Bella's phone held up between them:
+a photo of a marble tower-lobby directory board listing company names
+floor by floor — no "Adigwe Holdings" anywhere on it.
+SHOT 4 (12-15s) — CLOSE-UP on Tobe (LEFT): his eyes flick to the phone;
+the smile stays on his face a beat too long; his hand drifts toward his
+watch.
+AUDIO: office chatter dropping lower; a freelancer nearby pausing typing.
+Mood: every lie meeting a photograph. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "They have no record of you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — WorkHub co-working space, Adeola Odeku Street,
+Victoria Island, bright late morning, beside desk 14, white hot-desks,
+freelancers in headphones, daylight windows.
+POSITIONS: TOBE on the LEFT — BELLA on the RIGHT.
+SHOT 1 (0-5s) — CLOSE-UP on BELLA COLE (RIGHT) — very light fair skin,
+large hazel-green eyes, sleek high ponytail, cobalt-blue sheath dress,
+white blazer over her shoulders, gold hoops. SPEAKING — only Bella
+(RIGHT), not Tobe: BELLA: "And I called the business school you said you
+attended. They have no record of you."
+SHOT 2 (5-8s) — INSERT, close on Bella's phone screen, an email, text
+sharp and readable: "Dear Ms. Cole, we have no record of a Tobechukwu
+Adigwe in our alumni or graduate registers. Kind regards, Registry."
+SHOT 3 (8-11s) — INSERT, close on hands: Tobe's fingers reaching to adjust
+his flashy steel watch — Bella's hand catches his wrist and turns it
+over, revealing a cheap, generic metal fold-clasp on the underside.
+SHOT 4 (11-15s) — TWO-SHOT, side angle: Bella (RIGHT) still holding his
+wrist, looking him in the eye; Tobe (LEFT) frozen, no smile left.
+SPEAKING — only Bella (RIGHT), not Tobe, quiet: BELLA: "The watch that
+cost more than your first car."
+AUDIO: the office has gone quiet around them; one chair creaks.
+Mood: the evidence lands one piece after another. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The pod: "I don't have what I said I have."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins, no dead holds.
+LOCATION: INTERIOR — WorkHub co-working space, Adeola Odeku Street,
+Victoria Island, bright late morning: desk 14, then the small glass-walled
+meeting pod with two chairs and a round white table, freelancers visible
+through the glass.
+POSITIONS: TOBE on the LEFT — BELLA on the RIGHT (in both locations).
+SHOT 1 (0-3s) — REACTION MEDIUM SHOT: at the next hot-desk a young female
+freelancer lowers her headphones and stares; a young man behind her snorts
+into his hand.
+SHOT 2 (3-6s) — CLOSE-UP on TOBE (LEFT) — rich deep-brown skin, razor-
+edged fade, mustache-and-goatee, white shirt, cufflinks, sunglasses on his
+head — glancing at the watchers, voice dropped low. SPEAKING — only Tobe
+(LEFT), not Bella: TOBE: "Can we please talk inside the pod?"
+SHOT 3 (6-9s) — MEDIUM SHOT from inside the glass pod: Tobe (LEFT) and
+Bella (RIGHT — very light fair skin, sleek high ponytail, cobalt-blue
+sheath dress, white blazer) step in; the glass door clicks shut behind
+them. Tobe pulls the sunglasses off his head and puts them on the table.
+SHOT 4 (9-15s) — CLOSE-UP on Tobe (LEFT): his shoulders drop; his hands go
+still at his sides — the cufflink tell is gone. His voice comes out
+quieter, younger, plain. SPEAKING — only Tobe (LEFT), not Bella: TOBE:
+"Okay. Fine. I don't have what I said I have."
+AUDIO: the pod door clicking shut; the office noise muffled behind the
+glass.
+Mood: the performance switching off. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "Why?" / "I earn okay, Bella."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — the small glass-walled meeting pod inside WorkHub,
+Adeola Odeku Street, Victoria Island, bright late morning: a round white
+table, two chairs, Tobe's sunglasses lying on the table, freelancers at
+hot-desks visible through the glass walls.
+POSITIONS: TOBE on the LEFT — BELLA on the RIGHT.
+SHOT 1 (0-3s) — CLOSE-UP on BELLA COLE (RIGHT) — very light fair skin,
+hazel-green eyes, sleek high ponytail, cobalt-blue sheath dress, white
+blazer over her shoulders — arms unfolding, genuinely wanting the answer.
+SPEAKING — only Bella (RIGHT), not Tobe: BELLA: "Why?"
+SHOT 2 (3-10s) — MEDIUM CLOSE-UP on TOBE (LEFT) — late 30s, rich deep-
+brown skin, razor-edged fade, mustache-and-goatee, fitted white shirt open
+at the collar, thin gold chain — sitting down heavily in the pod chair,
+looking at his own hands. SPEAKING — only Tobe (LEFT), not Bella, plain
+and quiet: TOBE: "Because I earn okay, Bella. Okay. And okay doesn't get a
+woman like you to pick up the phone."
+SHOT 3 (10-12s) — INSERT, close on the table: Tobe's fingers unbuckling
+the flashy watch and sliding it off his wrist.
+SHOT 4 (12-15s) — REACTION CLOSE-UP on Bella (RIGHT): she swallows; her
+expression is not triumph — it is something closer to pity.
+AUDIO: muffled office outside the glass; the soft clack of the watch on
+the table.
+Mood: the truth, and it's smaller and sadder than the lie. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "I'd have time to become that person."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — the glass-walled meeting pod inside WorkHub, Adeola
+Odeku Street, Victoria Island, bright late morning, a round white table
+with a steel watch and sunglasses lying on it.
+POSITIONS: TOBE on the LEFT — BELLA on the RIGHT.
+SHOT 1 (0-5s) — CLOSE-UP on TOBE (LEFT) — rich deep-brown skin, razor-
+edged fade, mustache-and-goatee, white shirt, gold chain — looking up at
+her for the first time. SPEAKING — only Tobe (LEFT), not Bella: TOBE:
+"Women like you don't look twice at a man who has nothing different to
+offer. So I hired the car. I borrowed the watch story."
+SHOT 2 (5-7s) — INSERT, close on the table: the watch lying face-down, the
+cheap clasp facing up.
+SHOT 3 (7-12s) — MEDIUM CLOSE-UP on Tobe (LEFT), leaning forward, elbows
+on his knees. SPEAKING — only Tobe (LEFT), not Bella: TOBE: "I thought if
+I could just get in the door as somebody impressive, I'd have time to
+actually become that person before you found out."
+SHOT 4 (12-15s) — REACTION CLOSE-UP on BELLA (RIGHT) — very light fair
+skin, hazel-green eyes, sleek high ponytail, cobalt-blue dress, white
+blazer — her eyes wet, jaw set, chin lifting.
+AUDIO: muffled office, a phone ringing far away outside the pod.
+Mood: the season's whole deception mechanism, confessed plainly.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "A log in the river never becomes a crocodile."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — the glass-walled meeting pod inside WorkHub, Adeola
+Odeku Street, Victoria Island, bright late morning; through the glass,
+rows of white hot-desks and freelancers.
+POSITIONS: TOBE seated on the LEFT — BELLA standing on the RIGHT.
+SHOT 1 (0-5s) — MEDIUM CLOSE-UP on BELLA COLE (RIGHT) — very light fair
+skin, large hazel-green eyes, sleek high ponytail, cobalt-blue sheath
+dress, white blazer over her shoulders — tired and sad, not gloating.
+SPEAKING — only Bella (RIGHT), not Tobe: BELLA: "No matter how long a log
+stays in the river, it will never become a crocodile."
+SHOT 2 (5-7s) — REACTION CLOSE-UP on TOBE (LEFT) — rich deep-brown skin,
+razor-edged fade, mustache-and-goatee, white shirt — flinching as if
+slapped.
+SHOT 3 (7-12s) — CLOSE-UP on Bella (RIGHT), her hand on the pod door
+handle. SPEAKING — only Bella (RIGHT), not Tobe: BELLA: "You know the
+saddest part? I might have liked the man at hot desk fourteen. You never
+let me meet him."
+SHOT 4 (12-15s) — WIDE SHOT through the glass: Bella opens the pod door
+and walks away down the row of desks without looking back; Tobe stays
+seated; freelancers' heads turning to follow her.
+AUDIO: the pod door opening, office noise rushing back in, heels
+receding.
+Mood: a takedown with no victory in it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Oga Tobe! The rent!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key lighting, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins, no dead holds.
+LOCATION: INTERIOR — WorkHub co-working space, Adeola Odeku Street,
+Victoria Island, bright late morning: desk 14 with its number plate, rows
+of white hot-desks, the white front desk across the room, daylight
+windows.
+POSITIONS: TOBE at desk 14 on the LEFT — AMAKA at the front desk far on
+the RIGHT.
+SHOT 1 (0-4s) — MEDIUM SHOT: TOBE (LEFT) — late 30s, rich deep-brown
+skin, razor-edged fade, mustache-and-goatee, fitted white shirt, gold
+chain, navy blazer on the chair — walks back to desk 14 and sits. He does
+not follow her. He lays the flashy watch face-down on the desk.
+SHOT 2 (4-7s) — INSERT, close on his phone lighting up on the desk, a
+text message, sharp and readable: "SIR, BALANCE FOR THE CAR HIRE IS STILL
+₦35,000. PLS SEND TODAY. — Kunle Drivers".
+SHOT 3 (7-11s) — MEDIUM SHOT across the room on AMAKA (RIGHT) — slim,
+light-brown skin, cornrows in a low bun, teal WorkHub polo, lanyard —
+cupping one hand to her mouth. SPEAKING — only Amaka (RIGHT), not Tobe,
+loud: AMAKA: "Oga Tobe! The rent!"
+SHOT 4 (11-15s) — CLOSE-UP on Tobe (LEFT): two freelancers behind him
+laugh; he closes his eyes and presses his palms flat on the desk, a man
+with nowhere left to perform to.
+AUDIO: freelancers' laughter, keyboard clatter resuming.
+Mood: comic sting on top of a real humiliation. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "EVERYTHING THAT GLITTERS" (Clips 10-11 | 2:15-2:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Everything that glitters—" "—is on hire purchase."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key daylight, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — Bella's white Mercedes SUV parked on Adeola Odeku
+Street, Victoria Island, bright midday: cream leather seats, a large
+dashboard touchscreen, office blocks and palm trees through the sunlit
+windscreen.
+PHONE-CALL RULE: Funke is NEVER on screen — her lines are (female V.O.,
+audio-only) through the car speaker, and BELLA'S MOUTH STAYS CLOSED AND
+DOES NOT MOVE during every Funke line.
+SHOT 1 (0-3s) — MEDIUM SHOT through the passenger window: BELLA COLE — 34,
+Nigerian woman, very light fair skin, large hazel-green eyes, long dark
+brown wavy hair in a sleek high ponytail, cobalt-blue sheath dress, gold
+hoops — drops into the driver's seat, pulls the white blazer off her
+shoulders and throws it on the passenger seat.
+SHOT 2 (3-5s) — INSERT, close on the dashboard touchscreen: "CALLING...
+FUNKE 👑".
+SHOT 3 (5-10s) — CLOSE-UP on Bella, mouth CLOSED, listening. FUNKE
+(female V.O., audio-only, loud, fast Lagos accent — Bella's mouth does not
+move): "So? Is he Dangote or Dangote-look-alike?" Then Bella SPEAKS, only
+Bella: BELLA: "Hot desk fourteen, Funke." Bella's mouth CLOSES again.
+FUNKE (female V.O., audio-only — Bella's mouth closed): "Ehn?! Chai! So
+everything that glitters—"
+SHOT 4 (10-15s) — CLOSE-UP, reverse angle from the passenger side: Bella
+SPEAKS, only Bella, finishing it: BELLA: "—is on hire purchase." She
+bursts into her short husky laugh, head back against the seat — and the
+laugh cracks; her eyes fill, jaw sets, chin lifts.
+AUDIO: car air-conditioning, muffled traffic, Funke's laugh on the
+speaker.
+Mood: laughing so you don't cry. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Nineteen almost happened to me." / Chuka's text
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, Nollywood, sharp 4K
+detail, bright high-key daylight, crisp clean vivid natural colour, steady
+camera (no handheld shake), fast editing, four angles with hard cuts, no
+slow push-ins.
+LOCATION: INTERIOR — Bella's white Mercedes SUV parked on Adeola Odeku
+Street, Victoria Island, bright midday: cream leather seats, dashboard
+touchscreen showing an active call to "FUNKE 👑", sunlit windscreen.
+PHONE-CALL RULE: Funke is NEVER on screen — (female V.O., audio-only)
+through the car speaker; BELLA'S MOUTH STAYS CLOSED AND DOES NOT MOVE
+during every Funke line.
+SHOT 1 (0-4s) — CLOSE-UP on BELLA COLE — very light fair skin, wet hazel-
+green eyes, sleek high ponytail, cobalt-blue sheath dress, gold hoops.
+SPEAKING — only Bella: BELLA: "Nineteen almost happened to me, Funke. I
+was about to give that man number nineteen."
+SHOT 2 (4-8s) — CLOSE-UP, side angle, Bella's mouth CLOSED, listening.
+FUNKE (female V.O., audio-only — Bella's mouth does not move): "God forbid
+bad thing. It is better to stumble with your foot than with your tongue —
+you stumbled early. Thank God."
+SHOT 3 (8-11s) — INSERT, close on Bella's phone in its dashboard holder, a
+text arriving, sharp and readable: "CHUKA: Hope your day is better than my
+traffic. I'm cooking tonight. Don't laugh. 7pm? 📍Ajah".
+SHOT 4 (11-15s) — CLOSE-UP on Bella: a small involuntary smile breaks
+through the tears. FUNKE (female V.O., audio-only — Bella's mouth closed):
+"Who is making you smile like that? I can hear it." Then Bella SPEAKS,
+only Bella, trying not to grin: BELLA: "Nobody. The okada man."
+AUDIO: a text-message ping, car air-conditioning, Funke's delighted
+scream on the speaker.
+Mood: a door closing and a window opening in the same minute. Duration: 15
+seconds.
+
+[[CONTINUE_PART_2]]

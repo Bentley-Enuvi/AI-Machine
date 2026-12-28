@@ -1,0 +1,714 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 09 "SHARP MOUTH"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: PRECIOUS'S FLASHBACK, BRIGHT, STEADY,
+MULTI-ANGLE, NETFLIX-STANDARD]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP09_Sharp_Mouth.txt. This file is the
+  Grok production version only.
+- Grok does not remember earlier prompts. Every clip is fully self-
+  sufficient: every character's face, skin tone, build, full outfit, wig and
+  makeup, plus the named location and the look, are repeated in full every
+  time, on purpose. Paste ONE "GROK PROMPT" block per generation.
+- PICTURE RULE — NETFLIX-STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, clean professional lighting, rich natural
+  colour, high-key and crisp. Daytime is bright daylight; night is brightly
+  lit by the location's own white light sources. This file never asks for a
+  "warm", amber, grainy, dim, moody or candlelit look — do not add one.
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld, ever. Every clip has at least three, usually four, angles
+  written SHOT 1 / SHOT 2 / SHOT 3 / SHOT 4 with timings and hard cuts. No
+  slow push-ins, no dead holds, nobody just standing. Inserts on details
+  (hands, naira notes, phone screens with readable text, cards, rings,
+  broken glass, slippers). Cut to the VICTIM'S reaction as often as to
+  Precious — their hurt is what makes viewers angry.
+- SKIN-TONE RULE (fixed): BELLA very light fair (the lightest); CLARISSA
+  light fair-honey; PRECIOUS smooth caramel; FIONA very deep dark ebony —
+  the ONLY dark-skinned woman. No minor female character is dark-skinned.
+  Never describe any skin as "warm."
+- FLASHBACK RULE: Precious's story is never narrated. ENTER (Clip 1): a
+  fast, smooth, steady 1-second zoom into her eyes on the rooftop, a one-
+  frame bright white flash, and we are inside the past, where the people of
+  her past talk to each other on location. No voice-over over any
+  flashback. EXIT (Clip 26): from the gym mirror to an extreme close-up of
+  her present-day face on the rooftop, and the camera ZOOMS OUT to the four
+  women sitting on the floor.
+- PRECIOUS WEARS A DIFFERENT LACE WIG AND GLAM OUTFIT IN EVERY FLASHBACK
+  SCENE. Each clip states which one. Her face, caramel skin, build and full
+  glam makeup (bold wine-red lipstick, dramatic lashes, razor-sharp brows)
+  never change.
+- THE MONSTER FACE (Clips 21 and 24): exactly ONE SECOND, seen only from
+  the man's point of view, in bright normal lighting — no horror music
+  sting, no darkness, no flicker. It is instantly gone. Precious never sees
+  it and never reacts to it.
+- CRITICAL RULE — PHONE CALLS / UNSEEN VOICES: any unseen speaker is
+  labelled "(male V.O., audio-only)" / "(female V.O., audio-only)" and the
+  visible characters' mouths are stated to stay closed during those lines.
+  (Used in Clip 30 — the whisper in the lift.)
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN: every multi-person clip fixes
+  each character to a stated LEFT-to-RIGHT position, restated next to the
+  name each time, and every spoken line is marked SPEAKING with the other
+  visible characters ruled out. ON THE ROOFTOP the four women SIT ON THE
+  FLOOR (teak decking, backs against low wooden planters, shoes off) in a
+  loose semicircle, always LEFT to RIGHT: PRECIOUS — FIONA — BELLA —
+  CLARISSA. In the lift they stand in the same order.
+- Generate IN ORDER, 1 through 30. Total runtime: 30 x 15s = 7:30.
+- If a generation drifts (wrong face, wrong skin tone, wrong voice), paste
+  the MASTER CHARACTER SHEET once at the start of a session, then resume.
+
+================================================================================
+MASTER CHARACTER SHEET
+================================================================================
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth caramel skin, full glam in every scene (bold wine-red lipstick,
+dramatic lashes, razor-sharp brows), expensive lace-front wigs that change
+every scene. Tell: fingers tick an invisible tally against her thumb before
+a line about men; laugh a half-beat too loud and too late; chin lifted, eyes
+travelling down a person before she speaks. Voice: loud, theatrical, total
+conviction; a put-on British accent that slips into hard Lagos pidgin when
+she's angry. Lived almost all her life in London; rich; never married; no
+children.
+  FLASHBACK LOOKS (one per scene):
+  1. ARRIVAL (Clips 1-6): sleek jet-black bone-straight blunt bob lace wig,
+     centre part; long white designer trench coat over a black bodycon
+     dress; oversized black sunglasses; red-soled black stilettos; diamond
+     stud earrings.
+  2. BANANA ISLAND KITCHEN (Clips 7-8): voluminous copper-red curly lace
+     wig; white silk pyjama lounge set with ostrich-feather cuffs; gold
+     slide slippers; gold hoop earrings.
+  3. FEMI'S PARTY (Clips 9-11): waist-length jet-black straight lace wig
+     with gold hair cuffs; hot-pink sequined mini dress with feathered
+     sleeves; silver platform heels.
+  4. THE CAFÉ / SEGUN DISGUISED (Clips 12-15): platinum-blonde sleek high-
+     ponytail lace wig; blush-pink tweed skirt suit; pearl chain necklace;
+     cream quilted designer handbag; nude pointed heels.
+  5. THE EKO HOTEL GALA (Clips 16-19): voluminous jet-black side-swept
+     Hollywood-wave lace wig; gold sequined mermaid gown with a sheer floor-
+     length cape; chandelier diamond earrings.
+  6. THE SKY LOUNGE / DAYO (Clips 20-22): sleek dark-chocolate-brown
+     straight wig to mid-back with long curtain bangs; red satin corset top;
+     black leather mini skirt; gold chain belt; black strappy heels.
+  7. THE GYM / KUNLE / MIRROR (Clips 23-25): high jet-black kinky-curly
+     ponytail lace wig; white-and-gold designer athleisure set (cropped zip
+     jacket, high-waist leggings); diamond tennis bracelet; spotless white
+     designer trainers.
+  ROOFTOP LOOK (Clips 26-30, present day): emerald-green sequined bodycon
+     gown, gold stilettos (kicked off while seated), stack of gold bangles
+     that clink when she gestures, oversized sunglasses pushed up on her
+     head, long wavy burgundy lace-front wig.
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest of the four women), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage, loose and
+wind-blown. Rooftop outfit: oversized cream knit cardigan over a fitted
+white camisole, dark jeans, white sneakers (off while seated), thin gold
+bracelet. Tell: jaw sets hard, chin lifts, before tears. Voice: clear Lagos
+alto; short husky surprised laugh.
+
+CLARISSA ETIM, ~30 — Nigerian woman, soft curvy build, 5'4", light fair-
+honey skin, round open expressive face, deep dimples, small gap in her front
+teeth. Rooftop outfit: lilac satin button-down blouse, white wide-leg
+trousers, flat gold sandals (off while seated), medium-length knotless box
+braids pulled over one shoulder, small pearl studs. Tell: palm pressed flat
+against her chest. Voice: soft, slightly hesitant, a quick nervous laugh.
+
+FIONA BELLO, 36 — Nigerian woman, tall, statuesque, 5'9", very deep dark
+ebony skin, sculpted cheekbones, long neck, large almond eyes, full lips.
+Rooftop look (weird, not classy — a failed attempt to look lighter):
+foundation four shades too light, ashy-grey against her dark neck, ears and
+hands, a hard line at the jawline where it stops; chalky white powder under
+her eyes; brows drawn too thick and too high; glitter-blue eyeshadow; pale
+pink lipstick overlined in dark brown; a cheap long straight honey-blonde
+wig with a visible lace edge; a tight mustard-yellow midi dress with a
+clashing red belt, a leopard-print handbag, too many gold bangles and
+chains, nude block heels (off while seated). Tell: pulls the wig's hair
+over her cheek and turns her face from bright light; eyes to the floor;
+one-word answers. Voice: soft, careful, a defensive edge.
+
+FLASHBACK CHARACTERS:
+- MUSA — airport porter, Nigerian man, 50s, slim, medium-brown skin, grey
+  stubble, kind lined face; faded blue porter uniform with a reflective
+  yellow vest, ID badge "MMIA PORTER 114", worn black shoes.
+- SUNDAY — Precious's new driver, Nigerian man, 40s, stocky, dark-brown
+  skin, clean-shaven, gentle eyes; crisp white short-sleeve shirt, black
+  trousers, black peak cap.
+- ADAEZE — hotel receptionist, Nigerian woman, mid-20s, slim, light-brown
+  skin, neat low bun, small gold earrings; navy hotel uniform blazer over a
+  white blouse, gold name tag "ADAEZE — FRONT DESK".
+- IYA BOSE — Precious's housekeeper, Nigerian woman, 50s, plump, light-
+  brown skin, motherly face; crisp light-blue housekeeper dress, white
+  apron, grey-and-black hair under a neat white head tie.
+- FEMI ADEWALE — Nigerian man, 36, medium build, medium-brown skin, neat low
+  cut, clean-shaven, round kind face; light-blue linen shirt, beige chinos,
+  brown loafers, simple steel watch.
+- SEGUN ALADE — Nigerian man, ~45, slim, dark-brown skin, close grey-flecked
+  beard, calm and unhurried, very clean. DISGUISE: faded blue-and-white
+  checked shirt, frayed brown trousers, worn black rubber slippers, an old
+  faded blue nylon bag. GALA: perfectly tailored navy agbada with subtle
+  silver embroidery, matching navy fila cap, slim steel watch, no other
+  jewelry.
+- THE CAFÉ CASHIER — Nigerian woman, early 20s, petite, light-brown skin,
+  short twists; black café apron over a white T-shirt.
+- THE MC — Nigerian man, 40s, black tuxedo, bow tie, cordless microphone.
+- DAYO OGUNDIPE — Nigerian man, 38, tall, broad-shouldered, medium-brown
+  skin, neat full beard, low fade; black turtleneck under a grey blazer,
+  black trousers.
+- TOBI — Dayo's friend, Nigerian man, early 30s, slim, dark-brown skin,
+  short dreadlocks; white shirt, sleeves rolled.
+- THE LOUNGE WAITER — Nigerian man, early 20s, slim, black waistcoat
+  uniform, white shirt, black bow tie.
+- KUNLE ADEYINKA — Nigerian man, 34, muscular, medium-brown skin, shaved
+  head, neat moustache; fitted grey gym tank top, black joggers, white
+  trainers, black smartwatch, a white towel over one shoulder.
+- THE JUICE-BAR ATTENDANT — Nigerian woman, early 20s, light-brown skin,
+  braids in a neat bun; green gym staff polo shirt.
+- THE VOICE (Clip 30) — male, audio-only: a cold, low, close whisper. No
+  body, no face, nothing on screen.
+
+================================================================================
+RECURRING SETTING — THE ROOFTOP (Clips 1, 26-29)
+================================================================================
+The open rooftop terrace of a 30-storey tower in Victoria Island, Lagos,
+late night. Grey stone tiles and teak decking, a waist-high frameless glass
+safety railing along the edge, tall potted palms, low wooden planter boxes,
+a shuttered rooftop bar. The whole terrace is BRIGHTLY and crisply lit by
+white LED floodlights on tall poles and white light strips under the
+railing. All around: the glittering Lagos skyline, the lit cables of the
+Lekki-Ikoyi Link Bridge, Eko Atlantic towers, the lagoon reflecting city
+lights. The four women SIT ON THE FLOOR on the teak decking, backs against
+the low planters, shoes kicked off beside them, in a loose semicircle,
+LEFT to RIGHT: PRECIOUS — FIONA — BELLA — CLARISSA.
+AMBIENT SOUND: a steady rooftop breeze, distant Lagos traffic far below,
+the faint hum of the floodlights, Precious's bangles clinking.
+
+================================================================================
+SCENE 1 — "DON'T TOUCH IT WITH THOSE HANDS" (Clips 1-6 | 0:00-1:30)
+Murtala Muhammed Airport — car park — Range Rover — Ikoyi hotel. Flashback.
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Into her eyes / "Don't touch it with those hands."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean vivid natural colour, steady camera (tripod,
+dolly and gimbal only, no shaky handheld), fast social-media editing, four
+distinct camera angles with hard cuts, no slow push-ins, no dead holds.
+LOCATION: SHOT 1 — EXTERIOR, the brightly lit rooftop terrace of a 30-storey
+tower in Victoria Island, Lagos, late night, white LED floodlights, Lagos
+skyline behind. SHOTS 2-4 — INTERIOR, the bright international arrivals
+hall of Murtala Muhammed International Airport, Ikeja, Lagos, midday:
+polished grey floors, glass walls full of daylight, sliding arrival doors,
+luggage trolleys, travellers and waiting drivers.
+SHOT 1 (0-1.5s) — a FAST, smooth, steady 1-second zoom into an EXTREME
+CLOSE-UP of the eyes of PRECIOUS BALOGUN, 39, Nigerian woman, smooth caramel
+skin, dramatic lashes, razor-sharp brows, a long wavy burgundy lace wig
+edge at frame, under white rooftop floodlight — then a single bright white
+flash-frame.
+SHOT 2 (1.5-5s) — MEDIUM WIDE, dolly tracking backwards: the airport's
+sliding doors open and PRECIOUS strides out — statuesque, full-figured,
+5'7", smooth caramel skin, full glam (bold wine-red lipstick, dramatic
+lashes, razor-sharp brows), a sleek jet-black bone-straight blunt bob lace
+wig with a centre part, a long white designer trench coat over a black
+bodycon dress, oversized black sunglasses, red-soled black stilettos,
+diamond studs — pushing a trolley stacked with four matching monogrammed
+designer suitcases, chin up, walking like she owns the airport.
+SHOT 3 (5-9s) — CLOSE-UP INSERT: the weathered hand of MUSA, the porter —
+Nigerian man, 50s, slim, medium-brown skin, faded blue porter uniform,
+reflective yellow vest, badge "MMIA PORTER 114" readable — reaching for the
+top suitcase's handle; Precious's manicured hand SLAPS it away sharply.
+SHOT 4 (9-15s) — TWO-SHOT, side angle. POSITIONS: MUSA on the LEFT,
+PRECIOUS on the RIGHT. Musa pulls his hand back, startled, still polite.
+SPEAKING, only Precious (RIGHT), not Musa, in a crisp put-on British accent,
+lowering her sunglasses: PRECIOUS: "Don't touch it with those hands. Do you
+know what this bag costs? More than your whole village. Including the
+goats." Cut to Musa's (LEFT) face — stunned, hurt, blinking.
+AUDIO: a whoosh on the white flash; airport announcements, trolley wheels,
+the slap; her voice loud and clipped.
+Mood: instant cruelty, no context — the viewer is angry within ten seconds.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — The ₦200 on the tarmac
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid natural colour, steady camera (dolly,
+tripod, gimbal, no shaky handheld), fast editing, four camera angles with
+hard cuts, no slow push-ins.
+LOCATION: EXTERIOR — the bright arrivals car park outside Murtala Muhammed
+International Airport, Ikeja, Lagos, midday sun, clear blue sky, rows of
+parked cars, a white Range Rover waiting at the kerb.
+POSITIONS: MUSA on the LEFT, PRECIOUS on the RIGHT.
+SHOT 1 (0-4s) — WIDE SHOT: MUSA (LEFT) — Nigerian man, 50s, slim, medium-
+brown skin, grey stubble, faded blue porter uniform, reflective yellow vest,
+badge "MMIA PORTER 114" — pushes the heavy trolley of four monogrammed
+suitcases across the car park, carrying the cases carefully by their
+bottoms; PRECIOUS (RIGHT) — 39, statuesque, full-figured, smooth caramel
+skin, full glam (bold wine-red lipstick, dramatic lashes, razor-sharp
+brows), sleek jet-black bone-straight blunt bob lace wig, long white
+designer trench coat over a black bodycon dress, oversized black
+sunglasses, red-soled black stilettos — walks ahead, on her phone.
+SHOT 2 (4-7s) — CLOSE-UP INSERT: Precious's fingers pulling a single
+crumpled green-and-brown ₦200 note from a designer purse — and letting it
+DROP; the note flutters down and lands on the hot tarmac beside Musa's worn
+black shoes.
+SHOT 3 (7-11s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT), looking down at him
+over her sunglasses. SPEAKING, only Precious, not Musa: PRECIOUS: "Pick it.
+That's your salary for the week, abi?"
+SHOT 4 (11-15s) — LOW ANGLE on MUSA (LEFT): he bends, picks up the note,
+straightens slowly with quiet dignity. SPEAKING, only Musa, not Precious,
+gently: MUSA: "God bless you, ma." Hard cut to PRECIOUS (RIGHT), already
+turning away. SPEAKING, only Precious: PRECIOUS: "Bless yourself first. You
+need it more."
+AUDIO: car-park traffic, a distant plane taking off, the note's faint rustle.
+Mood: humiliation of a man who did nothing wrong — rage bait.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "The hand that carries load" / "MISS Balogun."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp vivid natural colour, steady camera (tripod,
+slider, gimbal, no shaky handheld), fast editing, four angles, hard cuts.
+LOCATION: EXTERIOR — the bright arrivals kerb of Murtala Muhammed
+International Airport, Ikeja, Lagos, midday sun, a gleaming white Range
+Rover parked at the kerb.
+POSITIONS: SUNDAY on the LEFT beside the car, PRECIOUS on the RIGHT; MUSA
+walks away in the background.
+SHOT 1 (0-3s) — CLOSE-UP on MUSA — Nigerian man, 50s, slim, medium-brown
+skin, grey stubble, faded blue porter uniform, reflective yellow vest —
+folding the ₦200 note into his breast pocket, eyes lowered. SPEAKING, only
+Musa, quietly to himself: MUSA: "The hand that carries load is still a
+hand." He turns and walks off.
+SHOT 2 (3-6s) — CLOSE-UP INSERT: a white printed card held in two hands,
+readable: "WELCOME HOME MADAM PRECIOUS".
+SHOT 3 (6-10s) — MEDIUM SHOT on SUNDAY (LEFT) — Nigerian man, 40s, stocky,
+dark-brown skin, clean-shaven, gentle eyes, crisp white short-sleeve shirt,
+black trousers, black peak cap — holding the card with a proud, welcoming
+smile.
+SHOT 4 (10-15s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT) — 39, smooth caramel
+skin, full glam (bold wine-red lipstick, dramatic lashes, razor-sharp
+brows), sleek jet-black bone-straight blunt bob lace wig, long white
+designer trench coat, black bodycon dress, sunglasses pushed down her nose —
+snatching the card, tearing it in half. SPEAKING, only Precious, not
+Sunday: PRECIOUS: "Madam? Do I look like I sell pepper in Mile 12? It is
+MISS Balogun." Cut on the two halves of the card dropping to the ground.
+AUDIO: traffic, a car horn, the tear of the card.
+Mood: dignity walking away; cruelty staying. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The wet wipe / "Not Oshodi standard."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (tripod, dolly,
+gimbal, no shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: EXTERIOR/INTERIOR — the open back door of a gleaming white Range
+Rover at the bright arrivals kerb of Murtala Muhammed International Airport,
+Ikeja, Lagos; white leather seats; midday sun.
+POSITIONS: SUNDAY on the LEFT holding the door, PRECIOUS on the RIGHT.
+SHOT 1 (0-3s) — MEDIUM SHOT: SUNDAY (LEFT) — Nigerian man, 40s, stocky,
+dark-brown skin, clean-shaven, crisp white short-sleeve shirt, black
+trousers, black peak cap — opens the back door with a small bow.
+SHOT 2 (3-7s) — CLOSE-UP INSERT: Precious's manicured hand pulling a wet
+wipe from a pack and dragging it slowly, pointedly, across the white
+leather seat.
+SHOT 3 (7-11s) — MEDIUM CLOSE-UP on PRECIOUS (RIGHT) — 39, statuesque,
+smooth caramel skin, full glam (bold wine-red lipstick, dramatic lashes,
+razor-sharp brows), sleek jet-black bone-straight blunt bob lace wig, long
+white designer trench coat, black bodycon dress, oversized black sunglasses
+on her head — holding up the wipe as if it were evidence. SPEAKING, only
+Precious, not Sunday: PRECIOUS: "Did you sit here with those trousers?
+London standard, Sunday. Not Oshodi standard."
+SHOT 4 (11-15s) — CLOSE-UP on SUNDAY (LEFT): his smile fading, his eyes
+dropping to his own trousers, embarrassed. He says nothing. Precious drops
+the used wipe at his feet and climbs in.
+AUDIO: traffic, the car door, the wipe hitting the ground.
+Mood: small, needless humiliation. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Your breath is louder than your engine."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight flooding the car interior, crisp clean vivid colour,
+steady camera (car-mounted rigs, tripod, no shaky handheld), fast editing,
+four camera angles, hard cuts.
+LOCATION: INTERIOR — the white Range Rover moving along the bright airport
+road from Murtala Muhammed Airport toward Ikoyi, Lagos, midday; white
+leather seats, bright sun through the windows, Lagos traffic and billboards
+passing outside.
+POSITIONS: SUNDAY in the front driver's seat, PRECIOUS in the back seat
+behind the passenger side.
+SHOT 1 (0-4s) — CLOSE-UP INSERT: the rear-view mirror, SUNDAY's gentle eyes
+in it — Nigerian man, 40s, dark-brown skin, black peak cap. Cut to MEDIUM
+SHOT from the passenger seat: Sunday driving, crisp white short-sleeve
+shirt. SPEAKING, only Sunday, not Precious, kindly: SUNDAY: "Welcome home,
+ma. Lagos has missed you."
+SHOT 2 (4-9s) — MEDIUM CLOSE-UP on PRECIOUS in the back seat — 39, smooth
+caramel skin, full glam (bold wine-red lipstick, dramatic lashes, razor-
+sharp brows), sleek jet-black bone-straight blunt bob lace wig, long white
+designer trench coat, black bodycon dress — not looking up from her phone.
+SPEAKING, only Precious, not Sunday: PRECIOUS: "Lagos missed my money.
+Drive. And don't talk — your breath is louder than your engine."
+SHOT 3 (9-12s) — CLOSE-UP INSERT: Sunday's hands tightening on the steering
+wheel, knuckles pressing.
+SHOT 4 (12-15s) — CLOSE-UP on the rear-view mirror again: Sunday's eyes
+drop away from it, hurt. His mouth stays closed. The bright road rolls on.
+AUDIO: engine, traffic, a danfo horn outside.
+Mood: a kind welcome crushed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The receptionist: "Did your mother go to school?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key interior lighting, crisp clean vivid colour, steady camera
+(tripod, slider, no shaky handheld), fast editing, four camera angles, hard
+cuts, no dead holds.
+LOCATION: INTERIOR — the bright front desk of a luxury boutique hotel on
+Bourdillon Road, Ikoyi, Lagos, afternoon: white marble counter, tall vases
+of white orchids, pale stone floor, big windows full of daylight.
+POSITIONS: ADAEZE behind the desk on the LEFT, PRECIOUS at the desk on the
+RIGHT.
+SHOT 1 (0-4s) — MEDIUM SHOT across the counter: ADAEZE (LEFT) — Nigerian
+woman, mid-20s, slim, light-brown skin, neat low bun, navy hotel blazer,
+gold name tag "ADAEZE — FRONT DESK" — smiling. SPEAKING, only Adaeze, not
+Precious: ADAEZE: "Good afternoon, ma. May I have your ID, please?"
+PRECIOUS (RIGHT) — 39, smooth caramel skin, full glam (bold wine-red
+lipstick, dramatic lashes, razor-sharp brows), sleek jet-black bone-straight
+blunt bob lace wig, long white designer trench coat — SPEAKING, only
+Precious: PRECIOUS: "ID? My face is my ID."
+SHOT 2 (4-6s) — CLOSE-UP INSERT: the desk monitor, readable: "LOADING...
+PLEASE WAIT." with a spinning wheel.
+SHOT 3 (6-11s) — CLOSE-UP on PRECIOUS (RIGHT), leaning in. SPEAKING, only
+Precious, not Adaeze: PRECIOUS: "Network. Nigeria and excuses — Siamese
+twins. Did your mother go to school? Because somebody in your family was
+supposed to."
+SHOT 4 (11-15s) — CLOSE-UP on ADAEZE (LEFT): her eyes filling with tears,
+lips pressed shut; INSERT: her trembling hand sliding a key card across the
+marble; Precious snatches it and walks off; Adaeze turns to the wall and
+wipes her eyes.
+AUDIO: a lobby piano far off, keyboard clicks, the key card on marble.
+Mood: a young woman crying at work over nothing — the audience wants to
+enter the screen. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "MY DOG IN LONDON ATE BETTER" (Clips 7-8 | 1:30-2:00)
+Banana Island duplex kitchen. Flashback.
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The jollof in the sink
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key morning daylight, crisp clean vivid natural colour, steady camera
+(dolly, tripod, slider, no shaky handheld), fast editing, four camera
+angles, hard cuts, no slow push-ins.
+LOCATION: INTERIOR — the gold-and-white open kitchen of Precious's lavish
+white duplex on Banana Island, Ikoyi, Lagos, bright morning: a huge white
+marble island with twelve gold chairs, gold fixtures, a steel sink, floor-
+to-ceiling windows onto the sparkling lagoon.
+POSITIONS: IYA BOSE on the LEFT, PRECIOUS on the RIGHT at the island.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a plate set down on white marble — glossy
+smoky party jollof rice, golden fried plantain, grilled chicken, steam
+rising.
+SHOT 2 (3-6s) — MEDIUM SHOT: IYA BOSE (LEFT) — Nigerian woman, 50s, plump,
+light-brown skin, motherly face, crisp light-blue housekeeper dress, white
+apron, grey-and-black hair under a neat white head tie — beaming with
+pride. SPEAKING, only Iya Bose, not Precious: IYA BOSE: "Ma, I made it the
+way my mother made it. Smoky, from the bottom of the pot."
+SHOT 3 (6-10s) — MEDIUM SHOT on PRECIOUS (RIGHT) — 39, statuesque, full-
+figured, smooth caramel skin, full glam (bold wine-red lipstick, dramatic
+lashes, razor-sharp brows), a voluminous copper-red curly lace wig, white
+silk pyjama lounge set with ostrich-feather cuffs, gold slide slippers,
+gold hoop earrings — takes one forkful, chews, walks to the sink and SPITS
+it out. INSERT: rice hitting the steel sink.
+SHOT 4 (10-15s) — CLOSE-UP on PRECIOUS (RIGHT), wiping her lips with a
+napkin. SPEAKING, only Precious, not Iya Bose: PRECIOUS: "This is what you
+call jollof? My dog in London ate better. And he was a small dog." Cut to
+IYA BOSE (LEFT): her smile collapsing, her hands folding into her apron.
+AUDIO: a spoon clinking, the spit, the lagoon breeze outside.
+Mood: pride destroyed with one forkful. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "You can buy a bed. You cannot buy sleep."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key morning daylight, crisp clean vivid colour, steady camera (tripod,
+dolly, no shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: INTERIOR — the gold-and-white kitchen of Precious's Banana Island
+duplex, Ikoyi, Lagos, bright morning: white marble island with twelve gold
+chairs, gold fixtures, a gold pedal bin, floor-to-ceiling lagoon windows.
+POSITIONS: IYA BOSE on the LEFT near the doorway, PRECIOUS on the RIGHT at
+the island.
+SHOT 1 (0-4s) — CLOSE-UP INSERT: Precious's manicured hand sliding the full
+plate of jollof, plantain and chicken straight into the gold pedal bin; the
+lid clangs.
+SHOT 2 (4-8s) — MEDIUM SHOT on IYA BOSE (LEFT) — Nigerian woman, 50s,
+plump, light-brown skin, light-blue housekeeper dress, white apron, white
+head tie — lifting the pot, stopping at the doorway, tired, not angry.
+SPEAKING, only Iya Bose, not Precious: IYA BOSE: "Ma. You can buy a bed.
+You cannot buy sleep."
+SHOT 3 (8-11s) — CLOSE-UP on PRECIOUS (RIGHT) — 39, smooth caramel skin,
+full glam (bold wine-red lipstick, dramatic lashes, razor-sharp brows),
+voluminous copper-red curly lace wig, white silk pyjama set with ostrich-
+feather cuffs, gold hoops — scrolling her phone, not even looking up.
+SPEAKING, only Precious, not Iya Bose: PRECIOUS: "And you can buy a Bible.
+You cannot buy manners. Go."
+SHOT 4 (11-15s) — WIDE SHOT, high angle: Iya Bose leaves; Precious sits
+alone at the enormous marble island eating a single strawberry. INSERT:
+eleven empty gold chairs in a row, gleaming in the bright light.
+AUDIO: the bin lid clang, the door closing, silence of a big empty house.
+Mood: wealth with nobody in it. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "A COROLLA IS NOT A CAR, IT'S AN APOLOGY" (Clips 9-11 | 2:00-2:45)
+A 40th birthday garden party, Lekki Phase 1. Flashback.
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Femi / "That is my hair budget."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key late-afternoon daylight, crisp clean vivid colour, steady camera
+(gimbal, dolly, tripod, no shaky handheld), fast editing, four camera
+angles, hard cuts.
+LOCATION: EXTERIOR — a relaxed 40th birthday garden party at a bright
+garden lounge in Lekki Phase 1, Lagos: green lawn, a white fairy-light
+canopy, a DJ table, a cake table with a big "HAPPY 40TH" topper, guests in
+casual Ankara shirts, jeans and flip-flops, bright afternoon sun.
+POSITIONS: FEMI on the LEFT, PRECIOUS on the RIGHT.
+SHOT 1 (0-3s) — WIDE SHOT: the relaxed party — and PRECIOUS, badly
+overdressed, standing alone by the cake table: 39, statuesque, smooth
+caramel skin, full glam (bold wine-red lipstick, dramatic lashes, razor-
+sharp brows), a waist-length jet-black straight lace wig with gold hair
+cuffs, a hot-pink sequined mini dress with feathered sleeves, silver
+platform heels.
+SHOT 2 (3-6s) — CLOSE-UP INSERT: two male hands offering a glass of red
+Chapman with ice, held with both hands in the Nigerian gesture of respect.
+SHOT 3 (6-10s) — MEDIUM SHOT on FEMI (LEFT) — Nigerian man, 36, medium
+build, medium-brown skin, neat low cut, round kind face, light-blue linen
+shirt, beige chinos, brown loafers, simple steel watch — smiling. SPEAKING,
+only Femi, not Precious: FEMI: "I'm Femi. I'm a senior accountant. About
+eight hundred thousand a month — comfortable. I'm building."
+SHOT 4 (10-15s) — CLOSE-UP on PRECIOUS (RIGHT), taking the glass without
+thanks, laughing a half-beat too loud. SPEAKING, only Precious, not Femi:
+PRECIOUS: "Eight hundred thousand? That is my hair budget. This wig alone
+has eaten two months of your life." She flicks the long black wig over her
+shoulder; the gold cuffs flash.
+AUDIO: Afrobeats from the DJ, party chatter, ice clinking.
+Mood: kindness met with contempt. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "A Corolla is not a car, it's an apology."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon daylight, crisp vivid colour, steady camera (gimbal,
+tripod, no shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: EXTERIOR — the bright 40th birthday garden party at a garden
+lounge in Lekki Phase 1, Lagos: green lawn, white fairy-light canopy, cake
+table, casually dressed guests; beyond the gate, a small car park with a
+clean silver 2015 Toyota Corolla beside a white Range Rover.
+POSITIONS: FEMI on the LEFT, PRECIOUS on the RIGHT; two guests in the
+background at the cake table.
+SHOT 1 (0-4s) — MEDIUM SHOT on FEMI (LEFT) — Nigerian man, 36, medium-brown
+skin, neat low cut, round kind face, light-blue linen shirt, beige chinos,
+steel watch — good-natured, pointing toward the gate. SPEAKING, only Femi,
+not Precious: FEMI: "And I drove here in my own car. 2015 Corolla. Paid
+for. No debt."
+SHOT 2 (4-6s) — INSERT: the clean silver Corolla parked beside the huge
+white Range Rover in the bright car park.
+SHOT 3 (6-11s) — CLOSE-UP on PRECIOUS (RIGHT) — 39, smooth caramel skin,
+full glam (bold wine-red lipstick, dramatic lashes, razor-sharp brows),
+waist-length jet-black straight lace wig with gold hair cuffs, hot-pink
+sequined mini dress with feathered sleeves — pitying smile. SPEAKING, only
+Precious, not Femi: PRECIOUS: "A Corolla. Femi — a Corolla is not a car,
+it's an apology. Park it next to my Range Rover and it will start asking
+for alms."
+SHOT 4 (11-15s) — QUICK REACTIONS: two guests at the cake table freeze
+mid-bite, eyes wide; cut to FEMI (LEFT), stung, his smile slowly going.
+AUDIO: the music seems to drop; a guest's "Ahn ahn!"
+Mood: a decent man insulted for being decent. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — The card in the Chapman / "I'll keep my name."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon daylight, crisp vivid colour, steady camera (tripod,
+slider, no shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: EXTERIOR — the bright 40th birthday garden party at a garden
+lounge in Lekki Phase 1, Lagos: green lawn, white fairy-light canopy,
+cake table, guests in casual clothes.
+POSITIONS: FEMI on the LEFT, PRECIOUS on the RIGHT.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: Femi's hand offering a white business
+card, readable: "FEMI ADEWALE, ACA — SENIOR ACCOUNTANT"; Precious's
+manicured fingers take it — and drop it straight into the glass of red
+Chapman in her other hand. The card sinks, ice cubes bobbing over it.
+SHOT 2 (3-8s) — MEDIUM CLOSE-UP on FEMI (LEFT) — Nigerian man, 36, medium-
+brown skin, round kind face, light-blue linen shirt, beige chinos — quiet,
+steady, setting his own glass down on the cake table. SPEAKING, only Femi,
+not Precious: FEMI: "A good name is better than riches, Precious. Keep
+your Range Rover. I'll keep my name." He walks away across the lawn.
+SHOT 3 (8-11s) — MEDIUM SHOT on PRECIOUS (RIGHT) — 39, smooth caramel skin,
+full glam (bold wine-red lipstick, dramatic lashes, razor-sharp brows),
+waist-length jet-black straight lace wig with gold hair cuffs, hot-pink
+sequined feathered mini dress, silver platform heels — rolling her eyes,
+pulling out her phone.
+SHOT 4 (11-15s) — CLOSE-UP INSERT: her phone screen — a notes app titled
+"REASONS MEN ARE WEAK", a long numbered list; her thumb types a new line,
+readable: "14. Corolla men with confidence."
+AUDIO: party music, her acrylic nails tapping the screen.
+Mood: he leaves with his dignity; she leaves with a list.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "YOUR ANCESTORS WERE CARRYING LOAD FOR MY ANCESTORS"
+(Clips 12-15 | 2:45-3:45) — Awolowo Road & Kofi & Cream café, Ikoyi.
+Flashback.
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The danfo / the man in rubber slippers
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key afternoon daylight, crisp clean vivid colour, steady camera
+(tripod, dolly, gimbal, no shaky handheld), fast editing, four camera
+angles, hard cuts.
+LOCATION: EXTERIOR then INTERIOR — Awolowo Road, Ikoyi, Lagos, bright
+weekday afternoon, busy pavement, then inside KOFI & CREAM, an upscale café
+on Awolowo Road: white marble counter, glass pastry case, pale wood, big
+bright windows.
+SHOT 1 (0-3s) — WIDE SHOT: a yellow danfo bus with black stripes lurches to
+the kerb on Awolowo Road; the conductor hangs out of the door, banging the
+side. SPEAKING, only the conductor (off to the side, not Segun): CONDUCTOR:
+"Obalende! Obalende!"
+SHOT 2 (3-7s) — MEDIUM SHOT: SEGUN ALADE steps down from the danfo —
+Nigerian man, ~45, slim, dark-brown skin, close grey-flecked beard, calm,
+very clean, in a faded blue-and-white checked shirt, frayed brown trousers,
+worn black rubber slippers, carrying an old faded blue nylon bag. INSERT:
+his hand dropping coins into the conductor's palm.
+SHOT 3 (7-11s) — INTERIOR, MEDIUM SHOT at the café counter: PRECIOUS — 39,
+statuesque, smooth caramel skin, full glam (bold wine-red lipstick,
+dramatic lashes, razor-sharp brows), a platinum-blonde sleek high-ponytail
+lace wig, blush-pink tweed skirt suit, pearl chain necklace, cream quilted
+designer handbag, nude pointed heels — tapping her card on the glass.
+POSITIONS: CASHIER behind the counter on the LEFT, PRECIOUS on the RIGHT.
+SPEAKING, only Precious, not the cashier: PRECIOUS: "Oat milk. Not soya.
+Oat. If you bring me cow's milk I will know, and your manager will know."
+SHOT 4 (11-15s) — CLOSE-UP on the CASHIER (LEFT) — Nigerian woman, early
+20s, petite, light-brown skin, short twists, black apron over a white
+T-shirt — nodding fast, frightened. Through the window behind, Segun walks
+in.
+AUDIO: danfo engine, conductor's shout, café espresso machine hiss.
+Mood: the set-up — the audience doesn't yet know who he is.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — Segun asks
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (tripod, slider,
+no shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: INTERIOR — KOFI & CREAM, an upscale café on Awolowo Road, Ikoyi,
+Lagos, bright afternoon: white marble counter, glass pastry case, pale
+wood, big windows full of daylight, a few well-dressed customers.
+POSITIONS: PRECIOUS on the LEFT, SEGUN on the RIGHT, at the counter.
+SHOT 1 (0-5s) — MEDIUM TWO-SHOT: SEGUN ALADE (RIGHT) — Nigerian man, ~45,
+slim, dark-brown skin, close grey-flecked beard, calm, faded blue-and-white
+checked shirt, frayed brown trousers, worn black rubber slippers, old faded
+blue nylon bag — standing a respectful step behind PRECIOUS (LEFT) — 39,
+smooth caramel skin, full glam (bold wine-red lipstick, dramatic lashes,
+razor-sharp brows), platinum-blonde sleek high-ponytail lace wig, blush-
+pink tweed skirt suit, pearl chain. SPEAKING, only Segun (RIGHT), not
+Precious, gently: SEGUN: "Good afternoon. Please, don't be offended. I've
+seen you here twice, and you are very beautiful."
+SHOT 2 (5-9s) — CLOSE-UP on SEGUN (RIGHT). SPEAKING, only Segun: SEGUN: "I
+would like to take you out one evening, if you'll allow me."
+SHOT 3 (9-13s) — RAPID INSERTS following Precious's eyes down his body:
+the worn black rubber slippers on the café floor; the frayed trouser hem;
+the faded blue nylon bag in his hand.
+SHOT 4 (13-15s) — CLOSE-UP on PRECIOUS (LEFT): one eyebrow rising slowly,
+a disbelieving smile spreading — the smile of someone about to perform.
+AUDIO: espresso machine, soft café chatter falling quiet.
+Mood: a polite, brave request — and the audience knows what's coming.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "Your ancestors were carrying load for my ancestors."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp vivid colour, steady camera (tripod, dolly, no
+shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: INTERIOR — KOFI & CREAM café on Awolowo Road, Ikoyi, Lagos,
+bright afternoon: white marble counter, glass pastry case, pale wood, big
+bright windows, customers at small tables.
+POSITIONS: PRECIOUS on the LEFT, SEGUN on the RIGHT; the CASHIER behind the
+counter in the background centre.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on PRECIOUS (LEFT) — 39, smooth caramel
+skin, full glam (bold wine-red lipstick, dramatic lashes, razor-sharp
+brows), platinum-blonde sleek high-ponytail lace wig, blush-pink tweed
+skirt suit, pearl chain necklace — turning to the room to perform.
+SPEAKING, only Precious, not Segun: PRECIOUS: "Take me out? With what?
+Danfo change? Look at your slippers. They have seen more of Lagos than
+LASTMA."
+SHOT 2 (4-6s) — QUICK REACTION: a customer at a table snorts into her cup;
+the CASHIER (centre) — early 20s, light-brown skin, short twists, black
+apron — covers her mouth.
+SHOT 3 (6-12s) — CLOSE-UP on PRECIOUS (LEFT), leaning in, voice rising,
+fingers ticking an invisible tally. SPEAKING, only Precious, not Segun:
+PRECIOUS: "Your father was poor. Your grandfather was poor. Your ancestors
+were carrying load for my ancestors — and your family has still not dropped
+it. Go home and tell them their great-grandson came to beg a Balogun for a
+date."
+SHOT 4 (12-15s) — CLOSE-UP on SEGUN (RIGHT) — ~45, slim, dark-brown skin,
+close grey-flecked beard, faded checked shirt — completely calm; a small,
+almost sad smile.
+AUDIO: the café has gone silent except for the espresso machine.
+Mood: the cruellest insult of the episode — rage bait at its peak.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The Mercedes she never sees
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key daylight, crisp clean vivid colour, steady camera (tripod, dolly,
+no shaky handheld), fast editing, four camera angles, hard cuts.
+LOCATION: INTERIOR and EXTERIOR — KOFI & CREAM café on Awolowo Road, Ikoyi,
+Lagos, bright afternoon, big windows looking onto the sunny pavement.
+POSITIONS: PRECIOUS on the LEFT, SEGUN on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM SHOT on SEGUN (RIGHT) — Nigerian man, ~45, slim,
+dark-brown skin, close grey-flecked beard, faded blue-and-white checked
+shirt, frayed brown trousers, worn black rubber slippers, faded blue nylon
+bag — a small nod. SPEAKING, only Segun, not Precious: SEGUN: "Thank you
+for your time, madam. Enjoy your oat milk." He turns and walks out.
+SHOT 2 (4-9s) — WIDE SHOT through the bright café window: Segun walking
+down Awolowo Road — a gleaming black Mercedes S-Class glides up beside him;
+a uniformed chauffeur in a black suit jumps out and opens the back door;
+Segun gets in without looking back.
+SHOT 3 (9-12s) — MEDIUM CLOSE-UP on PRECIOUS (LEFT) — 39, smooth caramel
+skin, full glam (bold wine-red lipstick, dramatic lashes, razor-sharp
+brows), platinum-blonde sleek high-ponytail lace wig, blush-pink tweed
+skirt suit, pearl chain — her back to the window, head down, typing on her
+phone, seeing nothing.
+SHOT 4 (12-15s) — CLOSE-UP INSERT: her phone notes app "REASONS MEN ARE
+WEAK"; she types, readable: "19. Poor men with confidence. AGAIN."
+AUDIO: the Mercedes door closing softly outside; her nails tapping.
+Mood: the audience knows; she doesn't. Duration: 15 seconds.
+
+[[CONTINUE_16]]

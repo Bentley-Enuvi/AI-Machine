@@ -1,0 +1,249 @@
+================================================================================
+EPISODE 15 — "THE RICH POOR MAN"
+Runtime: 08:48 | File: 19 - Episode 15 - The Rich Poor Man [27846540014957140].mp4
+================================================================================
+
+## STORY PURPOSE
+This episode delivers a fresh, self-contained instance of Osita's core scheme — stealing a client's luxury car through impersonation/deception to keep up the "Vincent" billionaire act for Vero — while structurally building toward a collision between his two worlds. It uses a flash-forward/flashback frame (open on the crisis, then "Few hours earlier" to show how it happened) to dramatize the theft of a politician's ("Honorable's") customized white Rolls-Royce from his trusting son David, intercuts it with the most fantastical lies yet told to Vero (a Kenyan presidential private jet, $10 billion invested in Kenya, sponsoring a Nigerian moon mission, bribing Super Eagles players to switch allegiance), and ends on a hard cliffhanger: Honorable is racing to the church where Osita has brought Vero, intending to publicly disgrace and arrest him. It also touches — confusingly — the Chief Amadi/roofing-materials subplot, but reattributes the debtor as "Celine's mother" rather than Vero's, a detail that does not cleanly match the story bible's account of Amadi supervising Vero's family home rebuild.
+
+## OPENING HOOK
+The episode opens mid-crisis, not with setup: a furious, agbada-clad "Honorable" is already shouting at Silas inside the workshop, flanked by silent armed soldiers/security. The first line of dialogue is an accusation ("What is the meaning of this nonsense?") with zero prior context — the viewer doesn't yet know what was stolen, from whom, or by whom, even though longtime viewers will immediately suspect Osita. The armed escort visible in the background raises the stakes (this isn't a casual client) and the immediate threat of jail ("I will make sure you go to jail") gives urgency. This withholds the "how" of the theft entirely, which is the explicit engine of the next several minutes (the tracker reveal, then the "Few hours earlier" reconstruction). A viewer hesitates to scroll because the scene poses a concrete, closed question (whose car, where is it, will Silas or Osita pay the price) that is answered only by continuing to watch.
+
+FIRST 3 SECONDS: Hard cut into Honorable already yelling at Silas in the showroom, no title card, no establishing shot — the confrontation is already at full volume.
+FIRST 5 SECONDS: Silas responds defensively ("why are you so angry"), signaling he's blindsided too — planting that Silas is not complicit, redirecting suspicion toward Osita off-screen.
+FIRST 10 SECONDS: Honorable escalates to a direct threat ("we will have some serious problems") before the audience even knows what happened — pure tension with withheld information.
+FIRST 15-30 SECONDS: The theft is explained in retrospect by Honorable himself — Osita went to his house, told his son David that "his father sent him" to collect the Rolls-Royce for maintenance, and drove off; the car is now missing from the workshop. This reframes the cold open: the viewer now knows a specific betrayal happened to an innocent child (David) and must watch to see consequences.
+HOOK TYPE: In-medias-res crisis cold open + retrospective exposition, transitioning into a "Few hours earlier" flashback frame (dramatic-irony structure) — the audience is made to re-watch the causal chain already knowing the outcome, which trades "what happens" suspense for "how bad will this get / will he get caught" suspense.
+
+---
+# SCENE 01 — "Whose Car Is This?" (Cold Open Confrontation)
+TIME: 00:00–01:34
+LOCATION: Silas Luxury Mechanic workshop showroom (branded signage visible: "SILAS LUXURY MECHANIC," polished floor, luxury cars in background)
+CHARACTERS: Silas (navy mechanic jumpsuit), "Honorable" (unnamed political/wealthy client in white embroidered agbada, gold watch), several silent armed soldiers/police escort standing guard behind him
+VISUAL ACTION: Honorable strides up close to Silas, jabbing a finger at him; Silas stands his ground, hands loose at sides, visibly caught off guard. The armed escort remains motionless in the background throughout, signaling Honorable's real-world power/danger.
+DIALOGUE (key lines): "Or, what is the meaning of this nonsense?" / "If you ask me that question again, we will have serious problems. Where is your boy Osita? ... I have not seen Osita today, he has not come to work." / "Osita came to my house this morning and collected my car from my son. He told my son that I sent him to bring the car here for maintenance. My son trusted him and handed over the keys to my customized white Rolls-Royce. That is the car Osita drove away with. I have looked around this workshop and I cannot see my car anywhere. Where is my car? Where is Osita?" / Silas: "Honorable, I am deeply sorry. I am honestly shocked by what you have just told me. I never sent Osita to your house to collect your car... he has not shown up at work today. I have no idea where he is." / Honorable: "I will hold you responsible. Whenever I bring my vehicles here I hand them to you, not to a sitter [apprentice]. If he has taken advantage of that trust to steal my customized Rolls-Royce, be ready for the consequences — I'll make sure you go to jail."
+INFORMATION REVEALED: Osita impersonated Silas's authority to a minor/young dependent (David) to steal a customized Rolls-Royce belonging to a powerful, armed client; Osita has vanished (unreachable by phone) and skipped work; Silas is legally/financially exposed for his apprentice's theft.
+INFORMATION WITHHELD: Where Osita and the car actually are; why Osita did this (financial desperation, revealed later); whether Silas will actually be jailed.
+EMOTIONAL BEAT: Fear and indignation (Silas), rage and menace (Honorable).
+REALISM BEAT: A client's genuine fury at having a family heirloom-grade vehicle stolen via a trusted-adult-to-child con, and Silas's real legal jeopardy for an employee's crime, ground the scene in believable stakes.
+DISCUSSION TRIGGER: Whether Silas deserves to go to jail for Osita's actions given he had no knowledge.
+RETENTION PURPOSE: Establishes an unresolved, high-stakes crisis in the first seconds with zero exposition, forcing the viewer to keep watching for the explanation.
+TRANSITION: Honorable proposes tracking the Rolls-Royce via its built-in tracker, using his phone.
+
+---
+# SCENE 02 — "The Tracker" (Reveal + Ultimatum)
+TIME: 01:35–02:09
+LOCATION: Same workshop
+CHARACTERS: Silas, Honorable
+VISUAL ACTION: Honorable checks a tracking app on his phone; reacts with shock at the result.
+DIALOGUE: "What is my Rolls-Royce doing inside the church? According to this tracker, my customized Rolls-Royce is at Jesus Is King Church, Guzape, Abuja. That place is very far from here. What is my car doing in a church?" Silas: "I honestly do not have an answer... the only thing I can suggest is I should follow you there immediately." Honorable: "Let us go to the church and find out." Silas (to himself/aside): "I promise you, today is Osita's last day in my workshop. Once we recover your car, I will sack him immediately." Honorable: "Whether you sack him or not is none of my business. What matters to me is getting my car back. Now, let us go."
+INFORMATION REVEALED: The stolen Rolls-Royce's exact real-time location — a mega-church far from the workshop — planting the destination for the episode's climax.
+INFORMATION WITHHELD: Why the car (and Osita) is at a church; what Osita is doing there (revealed via flashback to be escorting Vero to a donation event).
+EMOTIONAL BEAT: Confusion turning to grim resolve; Silas's anger curdling into a renewed vow to fire Osita (an empty threat by series pattern, per story bible — Silas has "vowed" things before).
+REALISM BEAT: GPS/tracker technology in a luxury car being the practical undoing of the scheme is a mundane, plausible detail.
+DISCUSSION TRIGGER: Will this finally be the time Osita is actually caught red-handed?
+RETENTION PURPOSE: Plants the specific location and countdown (they are now driving to intercept Osita) that the episode's final scene will pay off.
+TRANSITION: Hard cut to a black title card: "Few hours earlier."
+
+---
+# SCENE 03 — "Few Hours Earlier" — Osita's Home (Poverty Reveal)
+TIME: 02:11–02:52
+LOCATION: Osita's run-down single room — peeling walls, small box TV, plastic patio chairs, no visible luxury of any kind
+CHARACTERS: Osita alone (muscular, wearing a plain black tank top and shorts, glasses — a visibly humbler version of his "Vincent" persona)
+VISUAL ACTION: Osita paces and gestures to himself in obvious distress, contrasting sharply with the wealth he projects to his victims.
+DIALOGUE (internal monologue): "How do I move forward with my life now? Just look at where I am living. How long would this kind of life continue? My boss has already warned me that I will never deliver customers' cars again. That means my life is about to become very boring — the luxury cars were the only thing I used to impress and deceive. Without those cars, who would even look at me? To make matters worse, Oga Silas did not even pay my salary last month because he said he spent money helping me out of prison. Right now, I need money badly. I think I should call Vero — let me see whether I can brainwash her again and collect some money from her."
+INFORMATION REVEALED: Osita's real living conditions are extremely poor (direct visual confirmation of the "poor man" behind the "rich man" act, matching the episode's title); confirms the story bible's withheld-salary/prison-fine thread; explicitly states his intent and self-awareness — he calls his own manipulation "brainwashing."
+INFORMATION WITHHELD: none new; reinforces known continuity.
+EMOTIONAL BEAT: Naked desperation and self-loathing bravado.
+REALISM BEAT: The stark visual gap between this room and every mansion/luxury-car shot in the episode is the episode's most explicit "show don't tell" of the con's mechanics.
+DISCUSSION TRIGGER: The word "brainwash" — Osita's own conscious description of what he's doing to Vero — is a quotable, damning self-indictment likely to draw comment-section reactions.
+RETENTION PURPOSE: Re-centers the audience in dramatic irony — we now know the "why" behind the theft that opened the episode, and we know something Vero doesn't.
+TRANSITION: Osita picks up the phone and calls Vero.
+
+---
+# SCENE 04 — The Phone Call: Kenya, Ruto, and $10 Billion
+TIME: 02:53–03:52
+LOCATION: Intercut — Osita in his run-down room / Vero reclining on a couch in a marble-and-staircase mansion (the same mansion from the earlier bribed-guard plotline per story bible)
+CHARACTERS: Osita, Vero (white outfit, phone in hand, relaxed and delighted)
+VISUAL ACTION: Cross-cut coverage between Osita's poor room and Vero's opulent surroundings — the visual joke/irony is sustained the entire call.
+DIALOGUE: Vero: "Hello babe, what's going on? Your line has not been going through, and why are you calling me with a new number?" Osita: "Baby you don't understand — I had an emergency invitation from President William Ruto of Kenya. He personally arranged a private jet to pick me up from Nigeria... I just returned from Kenya after attending a special economic convention on boosting the Kenyan economy. I invested in real estate, education, and a number of other businesses — altogether I committed over US$10 billion into the Kenyan economy. The president was extremely happy with me." He pivots to the actual ask: "We have a launching program in our church today, please come and pick me up, I want us to attend together." Vero: "I am a little free today, maybe I'll come around." Osita: "Babe, please come with one of those luxury cars you normally drive — I really want us to arrive in style." Vero: "No problem, once I am ready, I will call you."
+INFORMATION REVEALED: Osita has escalated his lies to head-of-state-level fabrications; the actual ask (a ride to church in a luxury car) is far more mundane than the lie used to justify the delay in calling — establishing the "elaborate excuse for a small favor" comic pattern.
+INFORMATION WITHHELD: Vero has no idea Osita doesn't own any of the cars or wealth referenced.
+EMOTIONAL BEAT: Vero — delight and pride in her "billionaire" boyfriend; Osita — calculated performance masking the desperation from Scene 03.
+REALISM BEAT: The mundane motive underneath the outrageous lie (he just needs her to drive him somewhere) is a believable core to an unbelievable line of dialogue.
+DISCUSSION TRIGGER: How does Vero not question a "new number" story combined with such an extreme claim (a private jet from a sitting president)?
+RETENTION PURPOSE: Dramatic irony deepens — the audience now needs to see this lie collide with the stolen-car plotline already seeded in Scene 01/02.
+TRANSITION: Cut to Osita's internal monologue realizing he has no luxury car to actually deliver on the promise.
+
+---
+# SCENE 05 — The Plan to Steal a Car
+TIME: 03:53–04:16
+LOCATION: Osita's room
+CHARACTERS: Osita alone
+VISUAL ACTION: Osita flexes/postures while thinking, half comic, half predatory.
+DIALOGUE (monologue): "Now she wants me to come with a luxury car, but where will I get one? Oga Silas has already warned me never to deliver customers' cars again. What do I do? There are customers who know me very well because I normally deliver their vehicles after servicing. I will simply go to one of them, tell a convincing lie, collect the car, and drive away. Yes, that's exactly what I would do."
+INFORMATION REVEALED: Confirms this theft was premeditated and specifically designed to violate Silas's explicit prior warning (raising Osita's culpability and the coming confrontation's legitimacy).
+INFORMATION WITHHELD: Which customer, which car — resolved in the next scene.
+EMOTIONAL BEAT: Cold, casual criminal resolve — no hesitation or guilt.
+REALISM BEAT: The plan is presented as almost administrative — "go to one of them, tell a lie" — underlining how routine this has become for him.
+DISCUSSION TRIGGER: The premeditation here strips any residual sympathy — this isn't impulsive, it's methodical repeat offending.
+RETENTION PURPOSE: Sets up exactly how the crime from Scene 01 will unfold, building anticipatory tension (we know it will "work" because we saw the aftermath, but we want to see how).
+TRANSITION: Cut to Osita arriving at a client's home.
+
+---
+# SCENE 06 — Deceiving David
+TIME: 04:17–05:04
+LOCATION: exterior of a large private home/mansion driveway (hedges, a black G-Wagon and a Rolls-Royce visible)
+CHARACTERS: Osita (now dressed as "Vincent" — red patterned shirt, sunglasses, gold watch), David (Honorable's teenage son, red basketball jersey/shorts, headband, holding a basketball)
+VISUAL ACTION: Osita greets David warmly, feigns urgency and familiarity ("Uncle Osita").
+DIALOGUE: "Good afternoon." / "Afternoon, Uncle Osita." / "David, how are you today?" / "I am fine, sir." / "Is your father around?" / "No, he went out a few hours ago, he said he will be back in the evening." / "What about your mother and your other siblings?" / "My father went out with my mother, the two of them left together. As for my brothers and sisters, they are outside playing — I only came to take my basketball so I can join them." / Osita: "Okay, I will not waste your time because I'm in a hurry. Your father called me on the phone and asked me to come and take the Rolls-Royce to our workshop for maintenance. As soon as we finish servicing it, I will personally bring it back." / David: "Ok, Uncle Osita, you can take it." / Osita: "Thank you. Do you know where your father normally keeps the key?" [David hesitates about calling his father] Osita: "No, there is no need to call him, do not disturb him, he may be in an important meeting and I do not want you to distract him. Just check the table first — if for any reason you do not find the Rolls-Royce key there, you can bring me the G-Wagon key instead." David: "Okay uncle, sit down." Osita: "Thanks David, I'll be right back."
+INFORMATION REVEALED: The exact mechanism of the theft matches Honorable's account precisely (confirming Honorable's Scene 01 testimony was accurate, not exaggerated); Osita actively discourages David from calling his father to verify — a specific, deliberate suppression of the one action that would have exposed him; Osita had a backup plan (G-Wagon key) if the Rolls-Royce key wasn't available, showing contingency planning.
+INFORMATION WITHHELD: Whether David's parents will find out before Osita "returns" the car (never resolved in this episode).
+EMOTIONAL BEAT: David's innocent trust versus Osita's practiced ease at exploiting a minor.
+REALISM BEAT: An adult authority figure ("Uncle") discouraging a child from double-checking with a parent is a specifically manipulative, true-to-life social-engineering tactic.
+DISCUSSION TRIGGER: The choice to target a child specifically (rather than an adult who might ask more questions) is likely to draw viewer anger/outrage.
+RETENTION PURPOSE: Closes the causal loop opened in Scene 01 — viewers now have the full picture of the theft, satisfying the "how" question from the cold open while opening a new one ("will Vero find out these cars are stolen when Honorable catches up to them?").
+TRANSITION: Cut to Osita, now in the stolen white Rolls-Royce, arriving to pick up Vero.
+
+---
+# SCENE 07 — Picking Up Vero
+TIME: 05:05–05:40
+LOCATION: Mansion driveway, then car interior
+CHARACTERS: Osita, Vero
+VISUAL ACTION: Osita steps out of the stolen Rolls-Royce in front of the mansion; Vero comes out and gets in.
+DIALOGUE: Vero: "Babe, thank God you're here." Osita: "Yeah, just hop in, let's move."
+INFORMATION REVEALED: Visual confirmation that the stolen car is now being used to further deceive Vero.
+INFORMATION WITHHELD: n/a — pure dramatic irony payoff.
+EMOTIONAL BEAT: Vero's casual comfort/trust versus the audience's awareness that everything around her is stolen or fake.
+REALISM BEAT: none notable — pure wish-fulfillment luxury imagery (the Rolls-Royce, the mansion).
+DISCUSSION TRIGGER: none distinct.
+RETENTION PURPOSE: Visual proof that the stolen car and the con on Vero are now literally the same vehicle — heightens stakes for the coming church confrontation.
+TRANSITION: Cut to driving.
+
+---
+# SCENE 08 — The Drive: Moon Missions and Super Eagles
+TIME: 05:41–07:22
+LOCATION: Interior of the moving Rolls-Royce
+CHARACTERS: Osita, Vero
+VISUAL ACTION: Vero leans in engaged and impressed throughout; Osita drives while gesturing expansively as he talks.
+DIALOGUE: Vero: "Babe, have you succeeded in changing the dollar to naira?" Osita: "Not yet, you know I only just got back home — like I told you on the phone, I had a meeting with President William Ruto of Kenya, immediately I arrived he sent his private jet to bring me over. Since I returned to Nigeria I have not even had the opportunity to exchange the money." Vero: "I think you should try and change the money as soon as possible." Osita: "Of course — if we leave today's program early I might do it today, otherwise tomorrow. This week is already packed with important engagements... [I'm sponsoring] astronauts to participate in an international lunar mission. They are traveling to the moon and have official approval to mount a Nigerian flag on the moon. When they return I will sponsor another 5 Nigerians to travel back to the moon." Vero: "But what do you gain by sponsoring people to go to the moon? Is that not a waste of money?" Osita: "Vera, you would not understand how international investment works — this is about global recognition. When your name is associated with projects of that magnitude, governments and investors all over the world begin to take you seriously. It opens doors for international business partnerships and investments." Vero: "Wow, your life is all about investments." Osita: "Of course, without investment wealth cannot multiply. I am also planning to invest heavily in Nigerian football — I want to support the Super Eagles so every player receives first-class treatment. I had a meeting with [Samuel] Chukwueze, Noni Madueke, and Folarin Balogun — they agreed to start playing for Nigeria once I invested." Vero: "Wow, you really want to invest in the Super Eagles?" Osita: "Certainly — so I told the board, just to get the money, this day will make us millions, and they listened." Vero: "Wow, Sita, that's incredible, you must be so proud."
+INFORMATION REVEALED: The lies have scaled up to a genuinely absurd register (moon missions, poaching specific real professional footballers); Osita's aside that he told "the board" a line "just to get the money" reveals a second victim/target beyond Vero — implying there is a "board" (of some fabricated venture) he is also actively defrauding, a detail not previously mapped in the story bible.
+INFORMATION WITHHELD: Who "the board" actually is / whether this is a real organization Osita has infiltrated or a total fabrication told only to Vero.
+EMOTIONAL BEAT: Vero's escalating awe and pride; Osita's improvisational, performative confidence.
+REALISM BEAT: The mundane, real-world specificity (real footballer names, real Kenyan president, real geopolitical framing about "international recognition") makes the con's PR-speak logic feel almost coherent, which is part of what makes it disturbingly effective.
+DISCUSSION TRIGGER: The sheer scale-up of the lie (moon missions) versus previous episodes' lies is a natural "how much further can this go" comment magnet; the specific real footballer name-drops invite audience fact-checking/mockery.
+RETENTION PURPOSE: Serves as the episode's comedic-escalation set piece, sustaining engagement through absurdity while the countdown to Honorable's arrival ticks in the background (unstated but implied by the frame structure).
+TRANSITION: Hard cut away from the car to a different plotline — Chief Amadi.
+
+---
+# SCENE 09 — Chief Amadi's Ultimatum
+TIME: 07:23–08:03
+LOCATION: Exterior of a large, apparently newly built/still-under-construction house (ornate front door, columned porch)
+CHARACTERS: Chief Amadi (elder, red chieftaincy cap, coral beads, traditional black-and-gold attire — matches the "Amadi" figure from the story bible's home-demolition thread), an unnamed man in a dark green shirt (appears to be a contractor, agent, or intermediary)
+VISUAL ACTION: Amadi remains seated in a chair on the porch, visibly agitated, gesturing sharply while the other man stands over him, uneasy.
+DIALOGUE: Amadi: "[Name], I gave you those roofing materials out of the respect and trust I have for you. Where is my money?" Man: "Please be patient, I have been calling Celine's mother but she is not picking up, her line is not even going through." Amadi: "Please, I do not want excuses — take my business seriously. If they have not started using the materials, return everything to my shop." Man: "The engineer started roofing yesterday and some of the materials are already on top of the house." Amadi: "I am giving you from now until tomorrow to pay for my roofing materials — otherwise you will see the other side of me, Chief Amadi. Let me continue to respect you." Man (aside): "What is going on? I hope I have not entered a problem I cannot solve."
+INFORMATION REVEALED: A new/parallel financial subplot: a house is being roofed using materials fronted on credit by Chief Amadi, and the debtor's contact person cannot reach "Celine's mother" to collect payment — implying Celine's family, not Vero's, is tied to this specific construction debt.
+INFORMATION WITHHELD: Whether this house is the same ancestral-home rebuild from the story bible (previously linked to Vero's mother and supervised by an elder named Amadi) or a separate, new construction project; who the man in green actually is and his relationship to Osita's schemes.
+EMOTIONAL BEAT: Amadi's controlled but escalating anger; the debtor-agent's dawning dread.
+REALISM BEAT: A tradesman/supplier chasing payment with a firm but relationship-respecting ultimatum ("let me continue to respect you") is a grounded, culturally specific beat of small-business risk.
+DISCUSSION TRIGGER: This is the episode's most ambiguous continuity point — worth flagging explicitly rather than resolving: is this the same Chief Amadi and the same house-rebuild plot previously tied to Vero's mother, now reattributed to Celine's mother (possible writing inconsistency), or is this genuinely a second, parallel construction/debt plot the show is introducing (suggesting Osita's schemes, or their fallout, have spread to Celine's family too)? THIS EPISODE DOES NOT CLARIFY — flagged as a genuine continuity ambiguity, not smoothed over.
+RETENTION PURPOSE: A cutaway subplot that raises a new question (whose house, whose debt) without answering it, functioning as a secondary open loop alongside the main Honorable/church plotline.
+TRANSITION: Cut to the church interior.
+
+---
+# SCENE 10 — The Church Donation
+TIME: 08:05–08:28
+LOCATION: Interior of a large, modern megachurch (colorful stage lighting, LED wall, glass podium) — presumably the same "Jesus Is King Church, Guzape, Abuja" identified by the tracker in Scene 02
+CHARACTERS: A pastor/preacher at the podium, Osita and Vero seated together in the congregation, other congregants in background
+VISUAL ACTION: The pastor addresses the congregation from the pulpit; cut to Osita and Vero seated closely together, Vero leaning in to whisper.
+DIALOGUE: Pastor: "Church, as you all know, today is our special donation for the construction of our new branch in Lagos. If you feel led by the spirit to support this project, please come forward and let us know the amount you would like to contribute. May God richly bless you." [audience applauds] Vero (to Osita, smiling): "My boyfriend is rich — how much do you want me to donate?" Osita: "I don't know, just go." Vero: "Okay."
+INFORMATION REVEALED: Confirms Osita and Vero have physically arrived at the exact church location the tracker identified — the two plotlines (Honorable's pursuit and Osita/Vero's church visit) are now in the same physical space, priming the collision.
+INFORMATION WITHHELD: The actual donation amount, and whether Honorable arrives before or after it's given (never shown).
+EMOTIONAL BEAT: Vero's public pride in her "rich boyfriend" — about to be catastrophically undercut, per dramatic irony, by the pursuing Honorable.
+REALISM BEAT: A church congregational-giving/pledge drive is a mundane, recognizable Nigerian megachurch practice, grounding an otherwise high-melodrama episode.
+DISCUSSION TRIGGER: Vero performing wealth/status for the congregation via a donation funded by nothing real is a pointed, almost tragicomic detail likely to prompt viewer reactions about hubris right before a fall.
+RETENTION PURPOSE: Converges both plot threads (theft pursuit + church visit) at the same location just before the cut to Honorable's car, maximizing the cliffhanger's tension.
+TRANSITION: Hard cut to Honorable's car.
+
+---
+# SCENE 11 — The Cliffhanger: "He's Bitten Off More Than He Can Chew"
+TIME: 08:29–08:44
+LOCATION: Interior of Honorable's car, presumably en route to the church (driver only partially visible)
+CHARACTERS: Honorable, an unseen/unnamed driver
+VISUAL ACTION: Honorable, tense and impatient, urges the driver on; no reverse shot of the destination — episode ends before arrival.
+DIALOGUE: Honorable: "Driver, drive faster, I need to get to that church before Osita leaves. I'm going to disgrace him in front of everyone and have him arrested right there in the church. That boy has bitten off more than he can chew." Driver: "Sir, I'm speeding up now."
+INFORMATION REVEALED: Honorable's explicit stated intention (public disgrace + arrest, specifically in front of the congregation) — raises the stakes for Vero's public humiliation alongside Osita's.
+INFORMATION WITHHELD: Whether Honorable arrives in time; how Vero reacts when she learns the truth; the episode ends with the outcome completely unresolved.
+EMOTIONAL BEAT: Honorable's grim, focused fury.
+REALISM BEAT: none additional — pure suspense-mechanics scene.
+DISCUSSION TRIGGER: Direct, literal cliffhanger — "will Osita be caught" is left open at the exact moment of maximum tension.
+RETENTION PURPOSE: Textbook hard-stop cliffhanger engineered to compel watching the next episode; reinforced immediately afterward by an explicit on-screen engagement card.
+TRANSITION: Cut to black engagement card, then end.
+
+---
+# SCENE 12 — Outro Engagement Card
+TIME: ~08:45–08:48
+LOCATION: n/a (black background, text only)
+CHARACTERS: n/a
+VISUAL ACTION: Black screen with yellow/white text.
+TEXT: "Do You Want Osita To Escape This? / How Much Do You Think Osita Will Donate? / [arrow] / SHARE THIS VIDEO"
+INFORMATION REVEALED/WITHHELD: n/a — this is a direct meta-level audience address, not story content.
+EMOTIONAL BEAT: n/a.
+REALISM BEAT: n/a — explicitly breaks the fictional frame.
+DISCUSSION TRIGGER: This is a literal, engineered discussion trigger — the video directly asks two open questions to the viewer and instructs sharing, functioning as an explicit (not merely implicit) retention/virality mechanic.
+RETENTION PURPOSE: Converts the narrative cliffhanger into an explicit call-to-action, asking two specific questions (Will Osita escape? How much will he donate?) designed to generate comment engagement and shares while the narrative tension is still unresolved.
+TRANSITION: End of episode.
+
+================================================================================
+RETENTION MAP — EPISODE 15
+================================================================================
+00:00 — Cold open mid-crisis with zero context (withheld info: what was stolen, by whom)
+00:35 — Explicit threat of jail raises real stakes for Silas
+01:35 — Tracker reveal names the exact pursuit destination (a church) — mini-cliffhanger
+01:53 — Silas's (likely empty, per series pattern) vow to fire Osita
+02:11 — "Few hours earlier" reframe — dramatic-irony hook, viewer now hunts for the "how"
+02:53 — Osita's call to Vero begins — anticipation of a new invented lie
+03:53 — Osita explicitly plans a new theft — anticipatory tension ("will he get caught this time")
+04:17–05:04 — Deception of a child (David) with a near-miss (he almost calls his father) raises exposure risk
+05:41–07:22 — Escalating absurd lies (moon mission, Super Eagles bribery) sustain engagement through comic escalation and dramatic irony
+07:23 — Cutaway to Chief Amadi introduces an unresolved, ambiguous side-plot
+08:05 — Church scene converges both plotlines in the same physical space
+08:29 — Honorable's "I'm going to disgrace him... have him arrested" is a direct, unresolved cliffhanger
+08:45 — Outro card explicitly asks the audience two questions and demands a share, converting narrative tension into a literal engagement prompt
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 15
+================================================================================
+OPENED / UNRESOLVED BY END OF EPISODE:
+- Will Honorable reach the church in time to publicly expose and arrest Osita in front of Vero and the congregation? (central cliffhanger)
+- Will Vero learn, in the process, that the Rolls-Royce (and by extension the whole "Vincent" persona) is fraudulent?
+- Will Silas actually follow through on firing Osita this time, or is this another empty threat (per established series pattern)?
+- What happens to David and his family once Honorable/the parents discover how the car was really taken?
+- Who is "Celine's mother" in relation to Chief Amadi's roofing-materials debt, and is this house the same one from the earlier Vero-family-rebuild subplot or a new, separate construction? (genuine ambiguity, not resolved this episode)
+- What does Osita mean by "the board" he told a lie to "just to get the money" — implying a target/victim beyond Vero that hasn't been previously established?
+
+TOUCHED BUT NOT ADVANCED / DORMANT:
+- Celine's pregnancy and her earlier confrontation with Vero — not directly shown, only obliquely referenced via "Celine's mother."
+- The hit-squad/kidnapping cliffhanger (Vero paying to have Celine killed) — not mentioned at all in this episode.
+- The Chief (Ep01), Isabella/"Ma" (Ep05), Vero's rejected ex-boyfriend — all remain dormant.
+- The security guard/mansion-owner (Anita/Amanda) plot — not referenced; Vero is again shown in the mansion without any on-screen acknowledgment of the guard/ownership deception.
+
+NEW THIS EPISODE:
+- Honorable and his son David (new named/unnamed characters, a wealthy/politically connected client family).
+- The explicit theft-mechanism confirmed on-screen for the first time in forensic detail (impersonating a parent's phone call to a trusting minor).
+- Osita's self-aware "brainwash" framing of his manipulation of Vero (direct, quotable self-indictment).
+- The "board" that Osita separately lied to for money (unexplained, unresolved).
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 15
+================================================================================
+- Explicit built-in prompt: "Do You Want Osita To Escape This?" and "How Much Do You Think Osita Will Donate?" (literal on-screen audience address demanding comments/shares).
+- Moral outrage bait: Osita specifically targets a child (David) and coaches him not to call his father to verify — a deliberately manipulative beat likely to draw angry comments.
+- Escalation-of-absurdity bait: the moon-mission and Super Eagles-bribery lies are so extreme relative to earlier episodes that they invite mockery/disbelief commentary and speculation about "how much further can this go."
+- Dramatic-irony bait: Vero publicly declaring "my boyfriend is rich" and offering a donation at the exact moment her exposure is minutes away is engineered for "she has no idea what's coming" reactions.
+- Continuity-confusion bait (unintentional, but present): the "Celine's mother" reference re: the roofing-materials debt is likely to prompt viewers who track continuity to ask which family's house this actually is.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+Episode 15 ends on a hard, unresolved cliffhanger: Honorable's car is racing toward the exact church where Osita and Vero are seated in the congregation, with Honorable explicitly stating his intent to publicly disgrace and have Osita arrested. No arrival, confrontation, or reaction shot is shown. Given the story bible's note that two other episodes in this batch ("Truth About to Be Revealed" and "Biggest Secret Exposed") likely represent a major reveal/climax, this episode plausibly functions as direct narrative setup for that confrontation — the public church exposure primed here (Honorable catching Osita in the act, in front of Vero) is a strong candidate for triggering whichever "truth" or "biggest secret" those episodes deliver. This episode does not itself resolve or confirm that connection — it only opens the loop.

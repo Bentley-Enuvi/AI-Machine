@@ -1,0 +1,804 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 15 "THE OKADA MAN"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 15, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP15_The_Okada_Man.txt) is untouched and remains the source of truth for
+  story/dialogue/character. Nothing about the story, scene order, or dialogue
+  meaning has been changed here — only camera, lighting, sound, and physical-
+  description detail have been added on top of it.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- This episode introduces two brand-new recurring principals — CHUKA EZE and
+  TOBECHUKWU "TOBE" ADIGWE — for the first time. Their physical/voice
+  descriptions below are now CANONICAL: reuse this exact phrasing for both of
+  them in every future episode they appear in, the same way Bella's, Adrian's,
+  Mrs. Cole's, and Mr. Chidi Cole's descriptions were locked in Episode 1's
+  Master Character Sheet.
+- PRECIOUS BALOGUN and EMMANUEL "MANNY" OKOYE also appear (Manny voice-only in
+  this episode, over the phone). Neither has had a Grok clip pack built before
+  now (Episode 14, where they first meet on-screen, has not yet been built), so
+  their physical descriptions below are constructed fresh from the Story Bible
+  and the Episode 14 screenplay and are now likewise CANONICAL going forward.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 22. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 22 clips x 15 seconds = 5 minutes 30 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in casual scenes. Signature physical tell: when she is
+about to cry or get truly serious, her jaw sets hard first, chin lifting
+slightly, before the real feeling shows — she fights it visibly before she
+loses. VOICE: clear alto range, unmistakably Lagos-Nigerian English —
+rhythmic, quick consonants, rising pitch on rhetorical questions, dry and
+deadpan when she's deflecting (as she is throughout this episode's opening
+scene), can go warm and genuinely charmed just as quickly. When she laughs
+for real, it's a short, surprised, slightly husky bark, cut off fast, like
+she didn't mean to let it out.
+FOR THIS EPISODE — TWO NEW OUTFITS: (1) Outside her estate gate, ordinary
+Lagos morning: a fitted pastel-cotton or white top, high-waisted dark jeans,
+flat tan sandals, a small crossbody bag, sunglasses pushed up into her hair
+— casual-chic, unhurried, dressed for a normal errand-running morning, never
+sloppy. (2) At the rooftop lounge with Tobe, evening: an elegant fitted
+midi dress in a deep jewel tone (emerald green or wine-red), thin straps, a
+delicate gold pendant necklace, small gold hoop earrings, her hair loose and
+styled for evening, a light shawl or cropped blazer draped over one shoulder
+against the rooftop breeze, strappy nude heels.
+
+CHUKA EZE, early-to-mid 30s — NEW CHARACTER, FIRST APPEARANCE, CANONICAL
+DESCRIPTION. A Nigerian man of lean, wiry, hard-working build — the physique
+of someone who spends ten hours a day on a motorcycle, not a gym — medium
+height, deep-brown skin slightly weathered by sun and wind, a low, uneven
+natural haircut he clearly cuts himself, a few days of rough stubble rather
+than a groomed beard. His hands are rough, calloused, knuckles faintly
+scarred — a rider's hands. He wears a faded, sun-bleached reflective
+safety vest (an okada rider's vest, the lettering half worn away) over a
+plain, well-worn round-neck t-shirt (grey or faded orange), loose dark
+trousers or jeans visibly worn at the knees, rubber slippers or scuffed
+sneakers, a scratched, several-years-old motorcycle helmet tucked under one
+arm or hooked on the handlebar. His okada motorcycle is old but clearly
+cared for — patched paint, a cracked side mirror held on with tape, still
+running clean. A cheap, cracked-screen Android phone lives in his breast
+pocket — the only hint, easy to miss, of the life he lives after dark
+building his fintech app alone. CHUKA MUST READ AS GENUINELY WORKING-CLASS
+AND MODEST IN EVERY CLIP — this is a deliberate visual contrast to Tobe, and
+the season's entire "packaging vs. substance" thesis depends on his look
+never drifting toward wealthy or aspirational. Signature physical tell: when
+his mind drifts toward his app, his fingers unconsciously tap out a quick,
+rhythmic typing pattern against the fuel tank or handlebar grip, completely
+unrelated to riding — a small tell that something bigger is going on behind
+his eyes that nobody around him has caught onto yet. VOICE: warm, unhurried,
+quietly confident, playful and teasing without ever being pushy,
+Lagos-Nigerian working-class cadence, looser and more relaxed than Bella's
+polished alto — the voice of someone who can absorb a flat rejection and
+come back light instead of wounded. He laughs easily, an open, unguarded
+sound, never performed.
+
+TOBECHUKWU "TOBE" ADIGWE, late 30s — NEW CHARACTER, FIRST APPEARANCE,
+CANONICAL DESCRIPTION. A tall (roughly 6'1"), gym-toned Nigerian man who
+carries himself with rehearsed ease, rich deep-brown skin, a precise
+close-shaved fade with razor-sharp edges, a full mustache-and-goatee line
+groomed to the millimeter. He wears an impeccably tailored designer blazer
+(charcoal-grey or navy) over a fitted dress shirt open at the collar, no
+tie, cuffs finished with subtle monogrammed cufflinks, a large, deliberately
+eye-catching luxury watch worn slightly loose on his wrist, a thin gold
+chain just visible at the open collar, a signet ring on one hand, tailored
+dark trousers, polished Italian-leather loafers worn with no socks.
+Designer sunglasses sit parked on top of his head even after dark. He
+arrives everywhere by hired car, a driver holding the door for him — he is
+never seen driving himself. Every movement is calibrated to read as
+effortless wealth: unhurried, a habit of glancing around a room like he
+already owns whatever's in it, listening with total attentiveness (head
+tilted slightly, sustained eye contact) that makes whoever he's with feel
+like the only person in the room. Signature physical tell (his recognizable
+pre-lie gesture, per the season's rule that Tobe's every lie is preceded by
+the same tell): right before he says something exaggerated or untrue about
+himself, he gives his cufflink or watch a small, satisfied adjustment or
+glance — private, almost unconscious, the kind of detail a returning viewer
+should learn to catch a beat before the person across from him does. VOICE:
+smooth, warm baritone, unhurried and confident, polished Lagos-Nigerian
+English with a faint international, private-school inflection, generous and
+quick to laugh at other people's jokes, uses first names often and warmly,
+never raises his voice, never seems to be trying. TOBE SHOULD READ AS
+GENUINELY IMPRESSIVE ON SCREEN in this episode — the show wants the audience
+half in love with him too, and no visual tell should undercut that yet.
+
+PRECIOUS BALOGUN, 39 — CONSTRUCTED CANONICAL DESCRIPTION (first Grok
+appearance; built from the Story Bible and Episode 14's screenplay). A
+Nigerian woman of full, curvy build carried with restless, slightly too-much
+energy rather than Bella's polished calm, deep-brown skin, an elaborate
+braided updo or a high, structured hairstyle even for low-key, ordinary
+settings — a visual tell that she is chronically dressed for a bigger or
+different occasion than the one actually happening. Heavy, dramatic
+contouring and a bold lip that reads a shade too much for the room she's in,
+long stiletto acrylic nails that tap and gesture sharply when she talks,
+statement jewelry — large gold hoop earrings, layered gold chains — worn
+even alone at home. In this episode she is seated alone in her own living
+room, still fully done up in the makeup, jewelry, and styled hair from the
+rooftop proposal party hours earlier — she has not changed or wiped a single
+thing off, even alone, unwatched, at night — a quiet detail suggesting the
+performance never fully switches off. Signature physical tell: she purses
+her lips into a thin, flat line and gives a single slow blink right before
+she delivers a line she believes is simply "honest" but that lands as
+cutting — the audience's cue that a sharp line is coming a beat before she
+says it. VOICE: fast, clipped, quick to a scoff or a disapproving "hm"
+right before a cutting retort, Lagos-Nigerian accent delivered with total
+conviction even when what she's saying is unkind or self-serving. Signature
+verbal tic: an ongoing, half-serious mental or phone-notes tally of "reasons
+men are weak," referenced or visibly added to on screen; her catchphrase, "I
+don't do fake," delivered with complete sincerity. In this episode, for the
+first time all season, she has a beat with no immediate comeback at all —
+play that silence as genuinely rare and heavy for her.
+
+EMMANUEL "MANNY" OKOYE, late 30s to 40 — CONSTRUCTED CANONICAL DESCRIPTION
+(first Grok appearance; heard only, voice-over through the phone in this
+episode — full physical description given now for consistency in future
+episodes where he appears on screen). A Nigerian man of solid, average,
+unremarkable build — comfortable and grounded rather than gym-sculpted like
+Tobe or hard-worked like Chuka — warm deep-brown skin, short natural
+low-cut hair with a few visible flecks of grey at the temples, a neatly
+trimmed close beard. Kind eyes with faint permanent smile-lines at the
+corners, the face of someone a few years into being a widower and a single
+father. He dresses simply and neatly — a plain button-down shirt or polo,
+chinos, a modest, unremarkable watch — nothing performed, nothing rented.
+Signature physical/verbal tell: a brief, deliberate pause before he says
+anything honest or difficult — he never softens a hard truth with a laugh
+or a joke, he just states it plainly and lets the pause do the work. VOICE
+(heard only this episode, through the phone): calm, warm, unhurried
+baritone, speaks slowly and deliberately — a marked contrast to Precious's
+fast, clipped cadence — gentle but direct, never raises in volume even when
+saying something hard, Lagos-Nigerian accent, plain and unshowy.
+
+================================================================================
+RECURRING SETTING — OUTSIDE BELLA'S ESTATE GATE, LEKKI PHASE 1
+================================================================================
+The street-level gated entrance of Bella's residential estate/tower complex
+in Lekki Phase 1, Lagos, mid-morning. A manned gatehouse just visible at the
+edge of frame, ordinary unhurried Lagos street energy — other okada riders
+idling nearby waiting for fares, a roadside suya or recharge-card seller's
+umbrella just in frame, dusty warm daylight, the estate's tall perimeter
+wall behind. Visual grade: bright, slightly desaturated documentary-style
+daylight, unglamorous compared to the high-rise interior seen in earlier
+episodes — this is the ordinary street world outside Bella's wealth, not
+inside it.
+
+================================================================================
+RECURRING SETTING — ROOFTOP LOUNGE, VICTORIA ISLAND
+================================================================================
+An upscale open-air rooftop lounge in Victoria Island, Lagos, evening. Warm
+string lights strung overhead, low lounge furniture and polished dark-wood
+cocktail tables, a glass balustrade with the lit Lagos skyline and lagoon
+beyond, a live or DJ'd afrobeat-lounge music bed kept low, attentive
+uniformed waitstaff moving between tables, other well-dressed patrons
+softly out of focus in the background. Visual grade: glossy, aspirational,
+deliberately more polished and glamorous than the estate-gate scenes — the
+show wants this space, and Tobe within it, to look genuinely enviable.
+
+================================================================================
+RECURRING SETTING — PRECIOUS'S LIVING ROOM
+================================================================================
+An upscale apartment living room, night, lit by a single warm lamp rather
+than overheads. Nice matching furniture, a good-quality sofa, framed
+photographs of her two children visible on a side table or wall, a stray
+child's toy or small pair of shoes tucked by the door hinting at the
+co-parenting life just off-screen. Quiet, still, late — the specific hush
+of a home after the kids are elsewhere (with their father, Debo, this
+week) and the owner is alone with her own thoughts. Visual grade: warm but
+subdued, quieter than the rooftop lounge but every bit as genuinely
+comfortable as Bella's apartment — Precious is not economically
+struggling; this quietness is emotional, not financial.
+
+================================================================================
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos traffic hum and the idling engines of nearby
+okadas outside the estate gate; soft lounge music, glass clinks, and low
+ambient chatter at the rooftop lounge; near-total domestic quiet in
+Precious's living room — a wall clock, her own breathing, the small
+electronic tones of a phone call connecting — silence used deliberately
+there, not as an absence but as pressure.
+
+================================================================================
+SCENE 1 — "FOCUS ON YOUR BIKE" (Clips 1-5 | 0:00-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Please don't do this."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, bright warm mid-morning Lagos daylight,
+loose handheld camera with a lived-in, documentary energy, shallow depth of
+field, single continuous exterior location, comic register from the first
+frame.
+CAMERA (overall): opens already mid-argument — no establishing build-up, the
+camera drops the viewer straight into a conversation clearly already in
+progress, the way a scene starts when this exact exchange has happened many
+times before.
+BEAT 1 (0-5s): CAMERA: medium shot, slightly low angle, framing CHUKA EZE
+astride his idling okada. CHUKA EZE — early-to-mid 30s, lean wiry build,
+deep-brown weathered skin, low uneven self-cut hair, a few days of stubble,
+faded sun-bleached reflective safety vest over a worn round-neck t-shirt,
+rough calloused hands on the handlebar, an old but well-kept motorcycle with
+a taped cracked mirror, scratched helmet hooked on one arm — calls out,
+warm, unhurried, playful Lagos-Nigerian cadence: CHUKA: "Bella, can I take
+you to dinner?"
+BEAT 2 (5-10s): CAMERA: cut to a tracking shot alongside BELLA COLE, already
+several steps past him and not slowing. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+fitted pastel-cotton top, high-waisted dark jeans, flat tan sandals,
+sunglasses pushed up into her hair — tosses the line back over her shoulder
+without turning, dry and unbothered, clear Lagos-Nigerian alto: BELLA:
+"Please don't do this."
+BEAT 3 (10-15s): CAMERA: holds on Chuka's face in a medium close-up as he
+watches her keep walking, entirely unbothered by the rejection, a small,
+knowing smile already forming — the smile of someone who has heard this
+exact line before and isn't worried.
+Mood: breezy, familiar comic sparring — an argument both of them have
+clearly had many times, low stakes on the surface, warmth underneath.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Confuse customer service with courtship."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, bright warm mid-morning Lagos daylight,
+loose handheld camera, shallow depth of field, single continuous exterior
+location, comic register.
+CAMERA (overall): a light, quick shot-reverse-shot rhythm between the two of
+them, camera staying at a relaxed eye-level the whole clip — nothing
+dramatic, just two people bantering.
+BEAT 1 (0-5s): CAMERA: medium close-up on Chuka. CHUKA EZE — early-to-mid
+30s, lean wiry build, deep-brown weathered skin, low uneven self-cut hair,
+a few days of stubble, faded sun-bleached reflective safety vest over a worn
+t-shirt, straddling his idling okada — calls after her again, still light,
+genuinely curious rather than wounded: CHUKA: "Do what?"
+BEAT 2 (5-10s): CAMERA: cut to a medium shot on Bella, who half-turns this
+time, still walking backward a step or two. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light fair skin, long dark
+wavy hair loose past her shoulders, fitted pastel-cotton top, high-waisted
+jeans, sunglasses pushed up into her hair — answers flatly, deadpan, clear
+Lagos-Nigerian alto: BELLA: "Confuse customer service with courtship."
+BEAT 3 (10-15s): CAMERA: holds the medium shot on Bella a beat longer,
+letting her own deadpan land on her face before she turns back around to
+keep walking.
+Mood: dry, deadpan comic timing, Bella fully in control of the exchange.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "The entire extent of our relationship."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, bright warm mid-morning Lagos daylight,
+loose handheld camera, shallow depth of field, single continuous exterior
+location, comic register.
+CAMERA (overall): stays loose and handheld, drifting slightly closer on each
+line as the exchange sharpens.
+BEAT 1 (0-5s): CAMERA: medium close-up on Chuka, revving the okada's engine
+lightly, unbothered. CHUKA EZE — early-to-mid 30s, lean wiry build,
+deep-brown weathered skin, low uneven self-cut hair, stubble, faded
+reflective safety vest over a worn t-shirt, calloused hands on the
+handlebar — replies simply, warm and easy: CHUKA: "I don't."
+BEAT 2 (5-10s): CAMERA: cut to a medium shot on Bella, who has stopped and
+turned fully to face him now, one hand on her hip. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light fair skin, long dark
+wavy hair loose past her shoulders, fitted pastel-cotton top, high-waisted
+jeans — lays out her argument with brisk, matter-of-fact finality, clear
+Lagos-Nigerian alto: BELLA: "You carry me from my gate to the junction."
+BEAT 3 (10-15s): CAMERA: push in slightly to a medium close-up on Bella as
+she finishes the thought, deadpan and total: BELLA: "That is the entire
+extent of our relationship."
+Mood: comic finality, Bella drawing a hard, matter-of-fact line she clearly
+believes is unarguable. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "For now."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, bright warm mid-morning Lagos daylight,
+loose handheld camera, shallow depth of field, single continuous exterior
+location, comic register tipping toward something quieter.
+CAMERA (overall): a slow push-in on Chuka for his line, then a deliberate
+whip to follow Bella's own gaze as it drops from his face to his
+motorcycle — the camera doing her appraisal for her.
+BEAT 1 (0-5s): CAMERA: medium close-up, slow push-in on Chuka. CHUKA EZE —
+early-to-mid 30s, lean wiry build, deep-brown weathered skin, low uneven
+self-cut hair, stubble, faded reflective safety vest over a worn t-shirt —
+answers her with total, unbothered confidence, a small smile, warm
+Lagos-Nigerian cadence: CHUKA: "For now."
+BEAT 2 (5-10s): CAMERA: cut to a medium shot on Bella, who turns fully back
+to face him, studying his face for a long beat. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+past her shoulders, fitted pastel-cotton top, high-waisted jeans — stares
+at him, unreadable, arms crossing loosely.
+BEAT 3 (10-15s): CAMERA: whip-follow as her gaze drops from his face down to
+his motorcycle, taking it in — the taped mirror, the patched paint — then
+back up to his face, still unreadable.
+Mood: a small, quiet beat of genuine assessment breaking through the
+comedy, easy to miss but real. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Focus on your bike."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, bright warm mid-morning Lagos daylight,
+loose handheld camera, shallow depth of field, single continuous exterior
+location, comic register restored and closing the scene.
+CAMERA (overall): a static medium two-shot for her line, then a slow pull-
+back as she walks fully away and he's left alone with the bike — the
+pull-back itself is the scene's punctuation.
+BEAT 1 (0-5s): CAMERA: medium two-shot, both in frame, static. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+long dark wavy hair loose past her shoulders, fitted pastel-cotton top,
+high-waisted jeans — delivers the line flat and final, clear Lagos-Nigerian
+alto: BELLA: "Chuka. Focus on your bike."
+BEAT 2 (5-10s): CAMERA: holds the same static two-shot as she turns and
+walks away without waiting for a response, unhurried, certain she's won the
+exchange.
+BEAT 3 (10-15s): CAMERA: slow pull-back to a wider shot, isolating Chuka
+alone on his idling okada. CHUKA EZE — early-to-mid 30s, lean wiry build,
+deep-brown weathered skin, faded reflective safety vest over a worn
+t-shirt — laughs, easy and unguarded, and lets her go without another word,
+the same quiet restraint a different man once used to earn her trust,
+though nothing on screen names that yet.
+Mood: comic, warm, unresolved — restraint played as its own kind of quiet
+confidence. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "TOBE" (Clips 6-11 | 1:15-2:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Tobe arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, glossy evening lighting, warm string
+lights against a darkening sky, slow, smooth camera movement (a deliberate
+contrast to the loose handheld energy of Scene 1), shallow depth of field.
+INTERIOR/EXTERIOR — an upscale open-air rooftop lounge in Victoria Island,
+Lagos, evening, string lights overhead, the lit city skyline and lagoon
+visible beyond a glass balustrade, soft afrobeat-lounge music bed, other
+well-dressed patrons softly out of focus.
+CAMERA (overall): a slow, admiring push-in on Tobe's arrival, treating him
+the way the show wants the audience to see him — genuinely impressive.
+BEAT 1 (0-5s): CAMERA: wide shot, a hired car pulling up at the lounge
+entrance, a driver stepping out to hold the door open. TOBECHUKWU "TOBE"
+ADIGWE — late 30s, tall, gym-toned build, rich deep-brown skin, precise
+close-shaved fade, groomed mustache-and-goatee line — steps out in an
+impeccably tailored charcoal-grey blazer over an open-collar dress shirt, a
+large luxury watch on his wrist, designer sunglasses parked on his head.
+BEAT 2 (5-10s): CAMERA: slow push-in following him as he crosses the rooftop
+unhurried, nodding easily to a passing waiter by name, entirely at ease in
+the space.
+BEAT 3 (10-15s): CAMERA: arrives at a medium shot of BELLA COLE — 34-year-
+old Nigerian woman, fuller hourglass build, warm light fair skin, large
+expressive hazel-green eyes, long dark wavy hair loose and styled for
+evening, fitted emerald midi dress, thin gold necklace, small gold hoop
+earrings — already seated at their table, looking up as he approaches, a
+flicker of genuine appreciation crossing her face.
+Mood: glossy, aspirational, deliberately seductive — the show wants the
+audience half in love with him already. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Ordering without looking
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, glossy warm evening lighting, string
+lights, smooth camera movement, shallow depth of field. INTERIOR/EXTERIOR —
+same rooftop lounge, Victoria Island, continuous evening scene.
+CAMERA (overall): a smooth, unhurried medium shot favoring Tobe's ease,
+occasionally cutting to Bella's growing admiration.
+BEAT 1 (0-5s): CAMERA: medium shot on Tobe as he sits, glancing at the menu
+for barely a second before waving it off. TOBECHUKWU "TOBE" ADIGWE — late
+30s, tall, gym-toned build, rich deep-brown skin, precise fade, groomed
+goatee, tailored charcoal-grey blazer, large luxury watch, monogrammed
+cufflinks — orders for them both without checking a single price, smooth
+and casual, warm baritone: TOBE: "Bring the usual — tell Chef it's for me."
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on Bella, watching this
+unfold, visibly impressed. BELLA COLE — 34-year-old Nigerian woman, fuller
+hourglass build, warm light fair skin, long dark wavy hair styled for
+evening, fitted emerald midi dress — raises an eyebrow, a small, charmed
+smile forming.
+BEAT 3 (10-15s): CAMERA: cut back to Tobe, who name-drops a mutual
+acquaintance effortlessly, unhurried and warm: TOBE: "You know Yemi from the
+Eko Atlantic project? Good friend of mine." He says it lightly, already
+moving on, as if it costs him nothing at all.
+Mood: effortless, calibrated wealth on full display — nothing here reads as
+a red flag yet, by design. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — Easy rapport
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, glossy warm evening lighting, string
+lights, slow camera drift, shallow depth of field. INTERIOR/EXTERIOR — same
+rooftop lounge, Victoria Island, continuous evening scene.
+CAMERA (overall): a slow, romantic drift around the table, largely visual,
+minimal dialogue — the conversation itself is meant to feel effortless and
+easy, carried by chemistry rather than lines.
+BEAT 1 (0-5s): CAMERA: medium two-shot, slow drift, both at ease. TOBECHUKWU
+"TOBE" ADIGWE — late 30s, tall, gym-toned build, rich deep-brown skin,
+tailored blazer, luxury watch — listens to Bella with total, attentive
+focus, head tilted slightly, sustained eye contact, nodding at exactly the
+right moments.
+BEAT 2 (5-10s): CAMERA: continues drifting, framing Bella mid-sentence.
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm light
+fair skin, long dark wavy hair styled for evening, fitted emerald midi
+dress — gestures lightly as she talks, visibly relaxed and enjoying herself,
+more open than she's been all episode.
+BEAT 3 (10-15s): CAMERA: drift settles into a warm two-shot as Tobe laughs
+generously at something she's said — a full, warm, well-timed laugh — and
+Bella laughs too, the two of them genuinely at ease together.
+Mood: warm, easy, seductive rapport — chemistry the audience is meant to
+enjoy without suspicion. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "That's a smooth line."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, glossy warm evening lighting, string
+lights, slow camera push-in, shallow depth of field. INTERIOR/EXTERIOR —
+same rooftop lounge, Victoria Island, continuous evening scene.
+CAMERA (overall): a slow, intimate push-in on Tobe for his line, then a cut
+to a matching push-in on Bella for her reply — the two shots mirroring each
+other.
+BEAT 1 (0-5s): CAMERA: medium close-up, slow push-in on Tobe, his voice
+dropping slightly, sincere. TOBECHUKWU "TOBE" ADIGWE — late 30s, tall,
+gym-toned build, rich deep-brown skin, tailored blazer open at the collar,
+luxury watch — speaks warmly, unhurried baritone: TOBE: "I have to be
+honest, Bella — you're the first woman in a long time who's made me want to
+slow down and actually get to know someone."
+BEAT 2 (5-10s): CAMERA: cut to a matching push-in on Bella, her expression
+softening, guarded but genuinely charmed. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light fair skin, large expressive
+hazel-green eyes, long dark wavy hair styled for evening, fitted emerald
+midi dress — responds lightly, a small smile, clear Lagos-Nigerian alto:
+BELLA: "That's a smooth line."
+BEAT 3 (10-15s): CAMERA: holds the close-up on Bella a beat longer, her
+smile lingering, waiting for his response.
+Mood: charmed, guarded, the specific pleasure of being flattered by someone
+who's very good at it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "It's not a line if it's true."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, glossy warm evening lighting, string
+lights, gentle camera holding steady, shallow depth of field. INTERIOR/
+EXTERIOR — same rooftop lounge, Victoria Island, continuous evening scene.
+CAMERA (overall): static medium close-up on Tobe for his line, delivered
+with his signature pre-lie tell, then a warm cut to Bella's laugh.
+BEAT 1 (0-5s): CAMERA: medium close-up, static, on Tobe. TOBECHUKWU "TOBE"
+ADIGWE — late 30s, tall, gym-toned build, rich deep-brown skin, tailored
+blazer, monogrammed cufflinks — gives his cufflink a small, satisfied
+adjustment, a private, almost unconscious gesture, right before he answers,
+warm and unhurried: TOBE: "It's not a line if it's true."
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on Bella, who laughs — a
+short, genuine, surprised bark of a laugh — visibly charmed despite herself.
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm light
+fair skin, long dark wavy hair styled for evening, fitted emerald midi
+dress — shakes her head slightly as she laughs, looking at him with real
+warmth.
+BEAT 3 (10-15s): CAMERA: holds on both of them in a warm medium two-shot,
+the moment settling into easy, comfortable silence between them.
+Mood: warm, charmed, the audience deliberately invited to root for this.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — The bill
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood dramedy style, glossy warm evening lighting dimming
+slightly as the night settles, string lights, camera lingering deliberately
+on a small detail, shallow depth of field. INTERIOR/EXTERIOR — same rooftop
+lounge, Victoria Island, continuous evening scene.
+CAMERA (overall): the camera lingers on the bill exchange a beat longer than
+the moment strictly requires — a small, deliberate plant the show is
+setting down now for a payoff later.
+BEAT 1 (0-5s): CAMERA: medium shot as a waiter approaches with a small
+leather bill folder. TOBECHUKWU "TOBE" ADIGWE — late 30s, tall, gym-toned
+build, rich deep-brown skin, tailored blazer, luxury watch — signals for it
+without so much as glancing at the total, smooth and unbothered.
+BEAT 2 (5-10s): CAMERA: close-up on his hand as he pulls a sleek metal card
+from an inner jacket pocket and hands it to the waiter without checking the
+total, unhurried, a small, satisfied adjustment of his watch as he does it —
+his signature tell, easy to miss.
+BEAT 3 (10-15s): CAMERA: pull back to a medium two-shot, Bella watching this
+with open admiration, unaware of anything beneath the surface. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light fair skin,
+long dark wavy hair styled for evening, fitted emerald midi dress — smiles,
+entirely at ease, as the waiter withdraws with the card.
+Mood: smooth, glossy, entirely unremarkable on the surface — exactly as the
+show intends it to read for now. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "CALLING TO ARGUE HER CASE" (Clips 12-22 | 2:45-5:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The call connects
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — Precious's living
+room, night, a single warm lamp lit, framed photos of her two children
+visible nearby, otherwise quiet and still.
+CAMERA (overall): opens on a long held shot of her hesitating before the
+dial, then a small, quiet camera settle once the call connects — nothing
+flashy, this scene runs on stillness.
+BEAT 1 (0-5s): CAMERA: medium shot, static, on Precious alone. PRECIOUS
+BALOGUN — 39-year-old Nigerian woman, full curvy build, deep-brown skin,
+elaborate braided updo, heavy contouring and bold lip, statement gold
+jewelry, still fully done up from the rooftop proposal party hours earlier
+— sits alone on her sofa, staring at her phone for a long beat, then dials
+before she's fully decided to.
+BEAT 2 (5-10s): CAMERA: push in slightly to a medium close-up as the call
+connects. PRECIOUS (quieter than her usual register, clipped Lagos-
+Nigerian accent): "I've been thinking about what you said. At the rooftop."
+BEAT 3 (10-15s): CAMERA: holds the close-up on Precious as a male voice
+answers through the phone speaker. EMMANUEL "MANNY" OKOYE (V.O., heard only
+through the phone, calm, warm, unhurried baritone): "Okay." Precious's face
+tightens slightly at the plainness of the answer.
+Mood: quiet, hesitant, a call made before its own justification was fully
+worked out. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Decided something about my whole personality"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): static medium close-up, unmoving, letting Precious's own
+building defensiveness carry the shot.
+BEAT 1 (0-5s): CAMERA: medium close-up, static, on Precious. PRECIOUS
+BALOGUN — 39-year-old Nigerian woman, full curvy build, deep-brown skin,
+elaborate braided updo, heavy contouring, statement gold jewelry, still in
+her rooftop-party makeup and jewelry — leans forward slightly on the sofa,
+voice quickening, defensive already: PRECIOUS: "I don't think it was fair."
+BEAT 2 (5-10s): CAMERA: holds the same close-up, unmoving. PRECIOUS
+(continuing, faster): "You met me for one evening and decided something
+about my whole personality."
+BEAT 3 (10-15s): CAMERA: holds on her face as she waits for a response,
+jaw set, arms crossing loosely over herself.
+Mood: defensive, quick to fire back — her default mode, still fully intact
+here. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "That's different."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): stays on Precious's listening face for the entire clip —
+Manny is voice-only, so his line is carried by her reaction, not a cutaway.
+BEAT 1 (0-5s): CAMERA: medium close-up, static, on Precious listening.
+EMMANUEL "MANNY" OKOYE (V.O., heard only through the phone, calm, warm,
+unhurried baritone, a brief pause before he speaks): "I didn't decide
+anything about your personality."
+BEAT 2 (5-10s): CAMERA: holds the same close-up. MANNY (V.O., continuing,
+gentle, direct): "I noticed one thing you did, in one moment, and said it
+out loud."
+BEAT 3 (10-15s): CAMERA: holds on Precious's face as the final clause lands.
+MANNY (V.O.): "That's different." PRECIOUS BALOGUN — 39-year-old Nigerian
+woman, full curvy build, deep-brown skin, elaborate braided updo, still in
+her rooftop-party makeup and jewelry — her jaw tightens slightly, listening,
+no immediate reply.
+Mood: calm, plain honesty landing against her defensiveness — no raised
+voices on either end. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "It felt like more than that."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): a very slow, almost imperceptible push-in across the
+clip, medium close-up tightening toward close-up — the room narrowing
+around her the way the conversation is.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in just beginning. PRECIOUS
+BALOGUN — 39-year-old Nigerian woman, full curvy build, deep-brown skin,
+elaborate braided updo, statement gold jewelry, still in her rooftop-party
+makeup — shifts on the sofa, less certain than a moment ago.
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a close-up. PRECIOUS
+(quieter, clipped Lagos-Nigerian accent): "It felt like more than that."
+BEAT 3 (10-15s): CAMERA: holds the close-up, waiting on her face for a
+response from the other end of the line, her acrylic nails tapping once,
+sharply, against her own knee.
+Mood: the first small crack in her certainty, still trying to sound sure of
+herself. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "The first time somebody said it."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): static close-up throughout, letting Manny's plain,
+unhurried delivery do all the work while the camera simply watches Precious
+absorb it.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Precious listening. EMMANUEL
+"MANNY" OKOYE (V.O., heard only through the phone, gentle, not unkind,
+unhurried baritone): "Maybe it felt like more because it wasn't the first
+time somebody's noticed."
+BEAT 2 (5-10s): CAMERA: holds the same close-up. MANNY (V.O., finishing the
+thought, plain and calm): "Just the first time somebody said it."
+BEAT 3 (10-15s): CAMERA: holds tight on Precious's face as the line fully
+lands, her expression flickering — something real moving underneath the
+usual defenses for just a moment.
+Mood: the plain honesty of the line landing harder than anything said to
+her all season. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — The silence
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, camera
+holding completely still (the stillness itself is the effect here), shallow
+depth of field. INTERIOR — same Precious's living room, continuous night
+scene, near-total silence apart from breathing.
+CAMERA (overall): locked-off close-up for the entire clip, no movement at
+all — after five clips of quick verbal exchange, the stillness signals that
+something rare is happening.
+BEAT 1 (0-5s): CAMERA: close-up, locked-off, static. PRECIOUS BALOGUN —
+39-year-old Nigerian woman, full curvy build, deep-brown skin, elaborate
+braided updo, statement gold jewelry, still in her rooftop-party makeup —
+sits with the phone at her ear, saying nothing, her usual quick retort
+visibly absent.
+BEAT 2 (5-10s): CAMERA: same locked-off close-up, unmoving. Her mouth opens
+very slightly as if to speak, then closes again — no words come.
+BEAT 3 (10-15s): CAMERA: still the same static close-up, holding, letting
+the silence stretch to the very end of the clip. Her eyes drop briefly from
+middle distance, unreadable, before lifting again.
+Mood: a genuinely rare thing for this character — no immediate comeback at
+all, played completely straight, no comedy undercutting it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "A horrible thing to say"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): static close-up, holding on Precious as her defenses
+partially reassert themselves.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Precious. PRECIOUS BALOGUN —
+39-year-old Nigerian woman, full curvy build, deep-brown skin, elaborate
+braided updo, statement gold jewelry, still in her rooftop-party makeup —
+recovers her composure, though not fully, her voice quieter than her
+opening line.
+BEAT 2 (5-10s): CAMERA: holds the same close-up. PRECIOUS (quieter, clipped
+Lagos-Nigerian accent): "That's a horrible thing to say to someone."
+BEAT 3 (10-15s): CAMERA: holds on her face a beat longer, her signature
+tell flickering — lips pursing into a thin line, one slow blink — even as
+she says it, some of the usual conviction missing from her voice.
+Mood: defensiveness reasserting itself, but visibly thinner than before.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "I had to be honest"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): static close-up on Precious's listening face throughout,
+Manny's longest single line of the scene carried entirely by her reaction.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Precious listening. EMMANUEL
+"MANNY" OKOYE (V.O., heard only through the phone, calm, unhurried
+baritone): "I didn't say it to hurt you."
+BEAT 2 (5-10s): CAMERA: holds the same close-up. MANNY (V.O., continuing,
+gentle but direct): "I said it because I liked talking to you and wanted to
+keep talking to you, which meant I had to be honest—"
+BEAT 3 (10-15s): CAMERA: holds tight on Precious's face as the line
+finishes. MANNY (V.O., finishing): "—instead of just letting things fade
+out quietly like everyone else apparently has." Precious's expression is
+still, absorbing it, no retort ready.
+Mood: plain, unhurried honesty, the emotional center of the whole call.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "They just left."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, a long pause
+before the line, near-still handheld camera, shallow depth of field.
+INTERIOR — same Precious's living room, continuous night scene.
+CAMERA (overall): holds a long static close-up through the pause before her
+line, refusing to cut away or rush it.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Precious, a long pause, saying
+nothing yet. PRECIOUS BALOGUN — 39-year-old Nigerian woman, full curvy
+build, deep-brown skin, elaborate braided updo, statement gold jewelry,
+still in her rooftop-party makeup — stares ahead, phone still at her ear.
+BEAT 2 (5-10s): CAMERA: holds the same close-up as she finally speaks,
+quieter than before, something genuinely unguarded in it: PRECIOUS:
+"Everyone else didn't say anything."
+BEAT 3 (10-15s): CAMERA: holds tight on her face as she finishes the
+thought, flat and small: PRECIOUS: "They just left."
+Mood: quiet, unguarded, the closest this character has come all season to
+sounding simply hurt rather than sharp. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Didn't you?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light, quiet, near-
+still handheld camera, shallow depth of field. INTERIOR — same Precious's
+living room, continuous night scene.
+CAMERA (overall): static close-up on Precious for the entire clip, Manny's
+final question landing directly on her face with no cutaway to soften it.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Precious listening. EMMANUEL
+"MANNY" OKOYE (V.O., heard only through the phone, calm, unhurried
+baritone): "I noticed that pattern too."
+BEAT 2 (5-10s): CAMERA: holds the same close-up, letting a beat of silence
+pass before the question. MANNY (V.O., quieter, direct): "Didn't you?"
+BEAT 3 (10-15s): CAMERA: holds tight on Precious's face as the question
+lands and stays unanswered, her expression caught somewhere between
+defensiveness and genuine reckoning.
+Mood: the question the whole episode has been building toward, left to sit
+in silence rather than being answered. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The silence, and the end card
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm dim lamp light fading toward
+black, camera holding completely still, shallow depth of field narrowing
+further. INTERIOR — same Precious's living room, continuous night scene,
+no music, no resolution.
+CAMERA (overall): one continuous, slow push-in across the entire clip,
+close-up to extreme close-up, ending on a hard cut to black — the same
+device used to close Episode 1, now closing this one.
+BEAT 1 (0-5s): CAMERA: close-up, push-in just beginning. PRECIOUS BALOGUN —
+39-year-old Nigerian woman, full curvy build, deep-brown skin, elaborate
+braided updo, statement gold jewelry, still in her rooftop-party makeup —
+does not answer Manny's last question out loud, her face still, unreadable.
+BEAT 2 (5-10s): CAMERA: push-in continues, now a tight close-up on her eyes.
+She lowers the phone slightly from her ear without ending the call, her
+expression caught between defensiveness and something more honest, no
+dialogue.
+BEAT 3 (10-15s): CAMERA: push-in completes on an extreme close-up on her
+eyes, then a hard cut to black. On-screen text overlay fades in against the
+black at the very end: "Team Chuka or Team Tobe — comment now, before you
+know everything. We'll remind you what you said later."
+Mood: unresolved silence carrying the episode's real emotional weight,
+ending on a direct address to the viewer. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 15 GROK CLIP PACK — 22 CLIPS, 5:30 TOTAL RUNTIME
+================================================================================
+Chuka Eze's and Tobechukwu "Tobe" Adigwe's descriptions above are now
+CANONICAL for the remainder of the season — reuse this exact phrasing in
+every later episode's Master Character Sheet, the same way Episode 1 locked
+in Bella, Adrian, Mrs. Cole, and Mr. Chidi Cole. Precious Balogun's and
+Emmanuel "Manny" Okoye's descriptions above are likewise now canonical,
+constructed here in the absence of an Episode 14 Grok pack — carry them
+forward unchanged into Episode 14 (if a pack is later built for it) and all
+subsequent episodes.
+================================================================================

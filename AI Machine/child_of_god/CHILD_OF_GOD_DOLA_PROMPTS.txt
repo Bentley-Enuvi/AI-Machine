@@ -1,0 +1,472 @@
+================================================================================
+CHILD OF GOD — 5-MINUTE TRAILER
+DOLA VIDEO-GENERATION CLIP PACK — 20 x 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Each clip below is ONE straight paragraph you can copy-paste directly into
+  Dola. No labels, no shot-list jargon — just plain descriptive prose, the
+  way you'd actually type a prompt in.
+- Every paragraph is self-contained: character looks, wardrobe, setting,
+  lighting, sound and mood are written out in full each time, so nothing is
+  missing even if you generate the clips out of order or one at a time.
+- Generate in order, Clip 01 through Clip 20, for the full 5:00 trailer.
+- Dialogue is quoted inline exactly where it's spoken — that's the only
+  audio reference in this file. Full ElevenLabs voice direction is in the
+  separate file CHILD_OF_GOD_NARRATION.txt.
+- Continuity to keep straight: Elara has ordinary human ears in Clips 01-05,
+  and elegant pointed celestial ears from Clip 06 onward — including the
+  birth scenes (Clips 01, 02, 08), since the birth happens chronologically
+  AFTER her transformation. Azarel's true wings stay hidden until Clip 18.
+  Nothing in this story is drab or poor — the home, the coastal town, and
+  every interior are warm, elegant, and well-lit even during the storm.
+- INTENSITY NOTE: even the "quiet" or romantic clips (03-10) should never
+  read as flat or passive. Every clip carries an undercurrent of tension,
+  longing, or foreboding — a charge in the air, a held breath, a look that
+  lingers a beat too long. Nothing in this trailer should feel like
+  filler; every 15 seconds should pull the viewer forward.
+
+================================================================================
+CLIP 01 — "SOMETHING IS COMING" (0:00-0:15)
+================================================================================
+Cinematic, high-tension, warm-but-stormy naturalistic style, shallow depth of
+field. Interior of an elegant countryside home, a bedroom prepared for
+childbirth, a violent nighttime storm hammering the windows outside. Elara,
+24, long wavy brown hair soaked with sweat and clinging to her face,
+striking hazel-green eyes wide with pain, elegant pointed celestial ears
+visible through her wet hair, arches against the pillows in a bedroom
+prepared for childbirth, gasping, her whole body straining against
+something that feels far too powerful to be simply human labor. Azarel,
+extremely handsome, long dark wavy hair, golden-gray eyes, dressed in
+simple dark clothing, grips her hand with white-knuckled force, his calm
+mask cracking into naked fear. Lightning detonates through the curtains,
+the bedroom lights stutter and die and flare back, curtains whip and
+billow though the windows are sealed shut, and a glass of water on the
+nightstand rattles itself across the wood. The camera stays close and
+handheld, trembling with her, pushing relentlessly into Elara's face as
+thunder cracks like a gunshot and Azarel's terrified eyes fill the frame.
+Sound: violent rain, thunder that shakes the room, a flickering electrical
+snarl, Elara's ragged gasping breath, a low sub-bass heartbeat pounding
+under everything, growing faster. No graphic childbirth, no blood. Mood:
+suffocating dread — a body straining to bring something ancient and
+unstoppable into a world that was never built to hold it. Duration: 15
+seconds.
+
+================================================================================
+CLIP 02 — "THE BIRTH" (0:15-0:30)
+================================================================================
+Cinematic, hushed, reverent naturalistic style, shallow depth of field. Same
+countryside home bedroom, the instant after the storm — the room drops into
+a silence so total it feels louder than the thunder before it, soft golden
+lamplight flooding in where the blue-black storm light was. An unnamed
+midwife stands frozen at the foot of the bed, her hands trembling, her face
+drained of color, slowly lifting a newborn wrapped partly in cream fabric
+into the light: Deutros, a tiny celestial infant whose luminous ivory-gold
+skin seems to breathe with its own inner glow, a faint feather-like texture
+crowning his head, huge dark-gold eyes opening for the first time, tiny
+delicate wings unfurling instinctively at his back. Elara, 24, long wavy
+brown hair, hazel-green eyes, her elegant pointed celestial ears visible,
+lunges upright and reaches for him, desperate. Azarel, handsome, long dark
+hair, golden-gray eyes, dark clothing, stands rooted behind the midwife's
+shoulder, unable to move. The camera creeps in on the midwife's stricken
+face, drops to the glowing newborn, then whip-cuts to Elara's outstretched
+hand as she demands, raw and urgent: "Give me my baby." Sound: the storm
+vanishes instantly into ringing near-silence, one distant celestial tone
+hanging in the air, the newborn's first cry carrying an eerie chime-like
+undertone beneath it. Mood: dread detonating into pure, overwhelming awe.
+Duration: 15 seconds.
+
+================================================================================
+CLIP 03 — "BEFORE ALL OF THIS" (0:30-0:45)
+================================================================================
+On-screen title card (add in CapCut, not Dola): "FIVE MONTHS EARLIER."
+Cinematic, warm, sun-drenched, naturalistic romantic-drama style, soft lens
+flare, shallow depth of field. Exterior of a beautiful European-style
+coastal town blazing with warm daylight, whitewashed buildings, cobblestone
+streets, sunlight cutting sharp off the sea in the background. Elara, 24,
+long wavy brown hair catching the light, hazel-green eyes bright with
+laughter, soft warm oval face, completely normal, rounded human ears fully
+visible as the wind lifts her hair — no celestial features of any kind —
+moves through the street alive with easy, magnetic energy, laughing with
+two friends like she owns the sunlight. Across the street, half-hidden in a
+doorway's shadow, Azarel — extremely handsome, long dark wavy hair,
+golden-gray eyes, dressed in simple dark clothing — goes utterly still,
+watching her the way a man watches something he knows he shouldn't want.
+The camera tracks Elara in a warm, urgent handheld drift, punches into a
+close insert on her ordinary human ear — the canonical "before" — then
+snaps to a static hold on Azarel, caught staring, unable to look away.
+Sound: warm coastal town ambience, distant gulls, a soft acoustic pulse
+that quickens under Azarel's stare, easy laughter. Mood: golden nostalgia
+shot through with a current of fate closing in. Duration: 15 seconds.
+
+================================================================================
+CLIP 04 — "THE HIDDEN ANGEL" (0:45-1:00)
+================================================================================
+Cinematic, warm, electric romantic montage style, golden-hour light, shallow
+depth of field, restless handheld drift that never quite sits still. A
+tightly cut sequence in the same coastal town: Elara, 24, long wavy brown
+hair, hazel-green eyes, normal human ears, and Azarel, handsome, long dark
+hair, golden-gray eyes, dark simple clothing, lean into each other across a
+small coffee shop table, the air between them crackling with something
+neither will name; then walk close along a seaside path, shoulders nearly
+touching; then sit pressed together on stone steps at sunset, the light
+turning molten gold, both of them caught in a pull stronger than either
+expected. In a final charged beat, Azarel stands alone at night, staring up
+at the stars with a flicker of something dangerous behind his eyes, and
+says, quiet but weighted: "There are things about me you wouldn't believe."
+Cut hard back to Elara's face — warm, fearless, daring him — as she
+answers: "Try me." Sound: coffee shop murmur dissolving into ocean waves, a
+soft ambient romantic score that tightens with tension in the final beat,
+night wind. Mood: a romance accelerating toward something it can't take
+back. Duration: 15 seconds.
+
+================================================================================
+CLIP 05 — "FORBIDDEN LOVE" (1:00-1:15)
+================================================================================
+Cinematic, intimate, charged romantic style, shallow depth of field,
+moonlight cutting through sheer curtains. Interior, a softly lit bedroom at
+night, the air thick with anticipation. Elara, 24, long wavy brown hair,
+hazel-green eyes, still with completely normal human ears at the start of
+this scene — the last moment she will ever be fully human — pulls Azarel,
+handsome, long dark hair, golden-gray eyes, into an embrace, foreheads
+pressed together, hands gripping hands, both of them trembling on the edge
+of something neither can stop. It dissolves into a slow, consuming kiss and
+moonlight sweeping across the curtains, time folding forward without
+showing intimacy directly. Cut hard to the next morning: Elara stands alone
+at a mirror in cold, clear daylight, fingers freezing against her own ear,
+her expression collapsing from calm into raw uncertainty as something
+irreversible has already begun. Sound: soft intimate ambient tone swelling
+then cutting to near-silence under the moonlight, a subtle unsettling low
+tone slicing in at the very end. Do not show sexual activity — use hands,
+foreheads, curtains, moonlight, and a fade instead. Mood: aching, forbidden
+tenderness curdling instantly into dread. Duration: 15 seconds.
+
+================================================================================
+CLIP 06 — "HER EARS CHANGED" (1:15-1:30)
+================================================================================
+Cinematic, tense, cooling-toned naturalistic style that grows colder with
+each beat, shallow depth of field. Interior, the same bedroom, a mirror,
+several days compressed into one relentless clip. Elara, 24, long wavy
+brown hair, hazel-green eyes, grips the edge of the mirror; her ear is
+already visibly more elongated and pointed than her human baseline, and she
+touches it like it might burn her. In a fast, unsettling dissolve — day
+after day — she returns to the same mirror and finds the same horror
+worse each time, the point sharper, the shape less and less human, her
+breathing shorter with every cut. Azarel, handsome, long dark hair,
+golden-gray eyes, dark clothing, steps in behind her and freezes at the
+sight of her now fully transformed — elegant, long, pointed celestial ears,
+beautiful but undeniably not human — his alarm impossible to hide. Elara
+spins to face him, voice shaking: "What is happening to me?" Sound: a
+celestial hum building under a tightening string score that snaps to
+near-silence the instant Azarel's face changes. Mood: fear tightening into
+full-blown transformation. Duration: 15 seconds.
+
+================================================================================
+CLIP 07 — "THE TRUTH BEGINS" (1:30-1:45)
+================================================================================
+Cinematic, dramatic, warm interior light collapsing into cold, high-contrast
+shadow, shallow depth of field. Interior, the same home. Elara, 24, long
+wavy brown hair, hazel-green eyes, her elegant pointed celestial ears now
+fully visible, corners Azarel, handsome, long dark hair, golden-gray eyes,
+dark clothing, demanding the truth while he stands rigid, unreadable, a man
+holding back a flood. A cold celestial glow ignites across his eyes, and a
+massive shadow shaped unmistakably like folded wings rips across the wall
+behind him — only the shadow, never the wings themselves. Elara stumbles
+back, her hand flying to her stomach as the second, more impossible truth
+lands on her, and she breathes: "I'm pregnant." Azarel's composure shatters
+completely as he chokes out: "Elara...that cannot happen." Sound: a low
+celestial drone climbing steadily, slammed into total silence right before
+each line lands. Mood: two revelations colliding — one wonder, one dread.
+Duration: 15 seconds.
+
+================================================================================
+CLIP 08 — "BACK TO THE NIGHT" (1:45-2:00)
+================================================================================
+Cinematic, warm, aching, naturalistic domestic style, shallow depth of
+field, soft lamplight. Interior, the same countryside home bedroom from
+Clips 01-02, moments after the birth, the storm finally spent. Elara, 24,
+long wavy brown hair, hazel-green eyes, her elegant pointed celestial ears
+visible, holds her newborn — Deutros, luminous ivory-gold skin, huge
+dark-gold eyes, tiny delicate wings — pressed to her chest like she'll
+never let go; against all reason he wraps one small hand around her finger
+and holds on. Azarel, handsome, long dark hair, golden-gray eyes, dark
+clothing, closes the distance from the foot of the bed slowly, dread
+written across every line of his face even as love pulls him closer.
+Elara looks down at the baby, fierce and tender at once, and says: "Deutros.
+His name is Deutros." Azarel's voice drops, low and final: "Then no one can
+ever know he exists." Sound: a warm, swelling intimate score, the storm
+gone completely, a soft coo from the newborn cutting through the tension.
+Mood: overwhelming love shadowed by a fear that's only just begun. Duration:
+15 seconds.
+
+================================================================================
+CLIP 09 — "FIFTEEN YEARS IN DAYS" (2:00-2:15)
+================================================================================
+Cinematic, awe-driven, naturalistic-turning-celestial style, the light
+growing more blinding and luminous with each stage, shallow depth of field,
+a rapid-fire series of matched dissolves from the exact same camera angle so
+the transformation hits like one continuous, impossible event. Interior, one
+consistent room inside the countryside home. Deutros grows at a speed that
+should not exist across five compressed "days": Day One, the newborn
+celestial infant, ivory-gold skin, tiny wings folded tight; Day Two, already
+a young celestial child, larger, the same dark-gold eyes now sharper with
+awareness; Day Three, an older child whose wings have visibly grown; Day
+Four, an adolescent celestial form, wings unfurling larger and more
+defined, luminous patterns spreading across his skin; Day Five, a fully
+formed 15-year-old Deutros — white-gold, organic, armor-like skin lit with
+fine luminous lines, enormous luminous golden eyes, an innocent, gentle
+expression, and multiple magnificent feathered wings rising in tiers behind
+him, filling the room with light. Elara and Azarel stay close behind or
+beside him at every stage, barely aging themselves in these compressed
+days, their faces sliding from wonder toward a fear they can no longer hide.
+Sound: a choral swell rising relentlessly, cresting hard on the Day Five
+reveal. Add in CapCut (not Dola): text overlays reading "DAY ONE," "DAY
+TWO," "DAY THREE," "DAY FOUR," "DAY FIVE" timed to each dissolve. Mood: awe
+curdling into unease at a speed nothing should move at. Duration: 15
+seconds.
+
+================================================================================
+CLIP 10 — "THE BOY BEHIND THE WINDOW" (2:15-2:30)
+================================================================================
+Cinematic, quietly aching, warm interior light pressed against bright
+daylight through the window, shallow depth of field, camera holding
+painfully still before creeping toward the glass. Interior, the countryside
+home's sitting room, a large picture window facing the front yard and the
+road beyond. Deutros, now appearing 15 years old — white-gold armor-like
+celestial skin lit with luminous patterns, large golden eyes full of
+longing, multiple large feathered wings, an innocent, hungry curiosity —
+presses close to the window, watching children play outside, his fingers
+spreading flat against the cold glass like it's the only thing separating
+him from a life he'll never touch. Elara, 24, long wavy brown hair,
+hazel-green eyes, her elegant pointed celestial ears visible, stands behind
+him, her heart visibly breaking. Deutros asks, small and quiet: "Mama...why
+can't they see me?" Azarel, handsome, long dark hair, golden-gray eyes,
+dark clothing, steps into the room and says, low and grave, his eyes fixed
+on the sky rather than his son: "People are not what I'm afraid of." Sound:
+the muffled, taunting sound of outside play bleeding through the glass, a
+suffocating interior quiet, a low held tone under Azarel's line that never
+resolves. Mood: aching isolation with a threat looming just out of frame.
+Duration: 15 seconds.
+
+================================================================================
+CLIP 11 — "DEUTROS STEPS OUTSIDE" (2:30-2:45)
+================================================================================
+Cinematic, golden, breathless, naturalistic-turning-wondrous style, shallow
+depth of field opening into sharp outdoor clarity, camera beginning tight
+and secretive at the door before flaring open into a wide, exhilarated
+outdoor drift. Exterior, the countryside home's front yard and the road just
+beyond it, early morning. Deutros, appearing 15 years old, white-gold
+armor-like celestial skin lit with luminous patterns, large golden eyes,
+multiple large feathered wings, moves alone, holding his breath as he eases
+the front door open while his parents sleep, then steps out into full
+sunlight that ignites his skin and wings into blinding light. He tilts his
+face up, drunk on wonder — trees stirring in the wind, birds cutting across
+the sky, distant figures walking the road like a miracle he's never been
+allowed to see. Then, violently: screeching tires, a shattering crash from
+just off-frame, and the music is ripped away into dead silence. Sound: warm
+birdsong and a swelling score building toward euphoria, then a
+tire-screech and crash slamming down like a blow, cutting instantly to
+silence. Mood: pure wonder detonated by sudden horror. Duration: 15
+seconds.
+
+================================================================================
+CLIP 12 — "THE MIRACLE" (2:45-3:00)
+================================================================================
+Cinematic, urgent, tense naturalistic style, harsh unforgiving daylight,
+shallow depth of field on the central figures with the crowd blurring
+around them, camera handheld and shoving through the chaos before dropping
+into a still, reverent low angle the instant Deutros kneels. Exterior, a
+road just outside the countryside property, the raw aftermath of a car
+accident — a wrecked vehicle, scattered debris, no graphic injuries shown.
+A frightened crowd of bystanders presses around an unresponsive woman
+sprawled beside the car; someone checks for breath and shakes their head,
+grim. Deutros, appearing 15 years old, white-gold armor-like celestial
+skin, luminous patterns, large golden eyes, multiple feathered wings, walks
+straight through the crowd — people recoil and stare, unable to process
+what they're seeing — and drops to his knees beside her, holding a glowing
+hand just above her chest. Golden-white energy floods through her body;
+she gasps violently back to life, eyes snapping open. The crowd erupts,
+voices overlapping: "She's breathing!" "What is he?" Sound: unbearable
+near-silence, then a surging celestial chord as the energy pours through
+her, a collective gasp breaking on her first breath. Mood: miracle and raw
+disbelief colliding in real time. Duration: 15 seconds.
+
+================================================================================
+CLIP 13 — "CHILD OF GOD" (3:00-3:15)
+================================================================================
+Cinematic, frantic handheld crowd energy slamming into a still, cold frame
+on Elara at home, blinding chaotic daylight outside against sickly blue
+screen-light on Elara's face indoors. Continuing straight from the
+accident: phones swarm around Deutros — 15 years old, white-gold celestial
+skin, luminous patterns, large feathered wings — as the restored woman
+sobs, gripping his hand like she'll never let go. A fast, overwhelming
+montage tears through viral social-media clips, television anchors talking
+over each other, screens across the entire world locking onto his image,
+while the crowd's whisper rises and hardens into a chant: "Child of God."
+"The Child of God." Cut hard to Elara, 24, long wavy brown hair,
+hazel-green eyes, elegant pointed celestial ears, staring at the reports at
+home, frozen, terrified. Sound: overlapping phone-camera shutter clicks, a
+murmur swelling fast into a chant, a news-broadcast audio collage
+crashing underneath it all. Add in CapCut (not Dola): headline overlays —
+"MIRACLE CAUGHT ON CAMERA," "WHO IS THE BOY?," "CHILD OF GOD?" Mood: viral
+euphoria with real dread clawing up underneath it. Duration: 15 seconds.
+
+================================================================================
+CLIP 14 — "HEAVEN FINDS HIM" (3:15-3:30)
+================================================================================
+Cinematic, epic, blinding, high-contrast celestial style, cold white-gold
+light, overwhelming sense of scale, wide symmetrical framing punching into
+a violent push-in and then a hard cut to Earth's sky. An enormous celestial
+realm — vast, luminous architecture of light and cloud stretching beyond
+sight. The Commander, a towering celestial military leader with an
+ageless, merciless face, silver-white plated armor, and multiple wings held
+tight behind him like a closed blade, stares straight ahead as a vast host
+of near-identical armored celestial warriors stands rigid behind him in
+endless disciplined ranks. A supernatural vision slams into him, showing
+Deutros on Earth, and his expression hardens like stone in an instant; the
+thousands of warriors behind him snap to face the same direction as
+massive gates begin tearing open in the background. Cut hard to Earth's
+night sky, where the stars are being extinguished one by one, as the
+Commander speaks, deep and merciless: "Azarel's child lives. Prepare the
+host." Sound: a deep choir swelling to a wall of sound, a bass rumble that
+shakes the frame under the gates opening, a faint dying hiss as each star
+vanishes. Mood: cosmic dread on an unstoppable scale. Duration: 15 seconds.
+
+================================================================================
+CLIP 15 — "HEAVEN DESCENDS" (3:30-3:45)
+================================================================================
+Cinematic, epic, cold celestial white-gold light slicing through the night
+against warm, fragile ground-level lighting on the family, brutal scale
+contrast, a wide establishing shot of the sky tearing open crashing down to
+ground level. Exterior, night, over the countryside property. The clouds
+rip open across the entire sky as thousands of celestial beings descend in
+overwhelming formations, ordinary people everywhere frozen, staring
+upward in terror. On the ground, Deutros — 15 years old, white-gold
+celestial skin, luminous patterns, large feathered wings — stands locked
+between his parents: Elara, 24, long wavy brown hair, hazel-green eyes,
+elegant pointed celestial ears, and Azarel, handsome, long dark hair,
+golden-gray eyes, his true form still concealed but visibly straining
+against him. The Commander — towering, silver-white armored, multiple
+folded wings — lands before them with crushing authority and says, ice
+cold: "You knew the law." Elara steps forward, unflinching, and demands:
+"What law?" Sound: the choir cresting as the host descends, a violent rush
+of wind from thousands of wings, a sudden brutal hush for the dialogue.
+Mood: confrontation, overwhelming scale, real fear. Duration: 15 seconds.
+
+================================================================================
+CLIP 16 — "WHY DEUTROS CANNOT EXIST" (3:45-4:00)
+================================================================================
+Cinematic, epic, cold white-gold celestial light on the Commander slicing
+against warm, human light on Elara, shallow depth of field on the
+close-ups, tight, merciless shot-reverse-shot with one gutting flash-cut.
+Same standoff location as before, framing closing in tighter now, the
+celestial army still choking the sky behind. The Commander — towering,
+silver-white armored, ageless merciless face, multiple folded wings — faces
+Elara, 24, long wavy brown hair, hazel-green eyes, elegant pointed
+celestial ears, and pronounces, deep and unhurried, like a verdict already
+decided: "Celestial power was never meant to exist beside human free
+will." A brutal flash-cut shows Deutros — 15 years old, white-gold
+celestial skin, large feathered wings — standing gently beside the woman he
+saved, before slamming back to the standoff. The Commander finishes,
+absolute and final: "Before the next sunrise, the child must be taken."
+Sound: a low ominous drone crawling throughout, a single struck bell tone
+landing like a death knell on his final word. Mood: cold, merciless
+judgment. Duration: 15 seconds.
+
+================================================================================
+CLIP 17 — "HUMANITY SAYS NO" (4:00-4:15)
+================================================================================
+Cinematic, warm, defiant, grounded naturalistic style slamming against the
+cold celestial light behind the Commander, deep focus for the crowd shots,
+camera starting close and pulling back hard into a sweeping wide shot that
+reveals the sheer scale of the crowd. Exterior, the street near the
+standoff, flooding with ordinary people. The woman Deutros saved steps
+forward first, planting herself directly between him and the Commander,
+and says, raw, shaking, defiant: "He gave me back my life." Families,
+emergency workers, and soldiers surge in behind her, thousands filling the
+street, forming an unbroken human wall. The Commander — towering,
+silver-white armored — sweeps his gaze across them and commands, flat and
+absolute: "Move." Nobody moves. The camera holds, unwavering, on the crowd
+standing its ground while Deutros — 15 years old, white-gold celestial
+skin, large feathered wings — watches from behind them, stunned to his
+core. Sound: a rising crowd murmur building to a roar, dropping instantly
+to dead silence on "Move," a held heartbeat-tension tone stretching after.
+Mood: defiant hope against impossible odds. Duration: 15 seconds.
+
+================================================================================
+CLIP 18 — "THE WAR / DEUTROS' FINAL CHOICE" (4:15-4:30)
+================================================================================
+Cinematic, epic, violent, high-contrast battle style, celestial white-gold
+light tearing against darker, chaotic tones, fast slamming handheld through
+the battle before locking into a still symmetrical wide shot that ends in
+total whiteout. Exterior, the sky and street above the standoff explode
+into open war. Celestial energy rips across the sky, human aircraft scream
+upward to meet it, and Azarel — handsome, long dark hair, golden-gray eyes
+— finally reveals his true form, enormous dark feathered wings tearing
+open from his back, as chaos consumes everyone around him. Deutros — 15
+years old, white-gold celestial skin, luminous patterns, large feathered
+wings — spreads his wings wide and rises to a fixed point directly between
+both armies, making no aggressive move, refusing utterly to fight. The
+Commander — towering, silver-white armored — raises a blinding celestial
+force straight at him. Deutros looks toward Elara off-frame, calm in the
+eye of the storm, and says: "If someone must stop this...let it be me."
+Pure white-gold light detonates across the entire frame — no wound, no
+graphic impact shown. Sound: a full battle roar tearing through the air,
+slammed into total silence the instant the white light consumes the frame.
+Mood: devastating sacrifice, awe, and grief in the same breath. Duration:
+15 seconds.
+
+================================================================================
+CLIP 19 — "THE SON AND THE FATHER" (4:30-4:45)
+================================================================================
+Cinematic, somber, gutting, fading celestial light, cold desaturated tones,
+shallow depth of field on the mother and son, a slow devastating push into
+the close two-shot that only widens for the chains taking Azarel. Exterior,
+the same battlefield/standoff location the instant after the whiteout,
+light dying back to a dim aftermath glow. Deutros — 15 years old,
+white-gold celestial skin, large feathered wings — descends weightlessly
+into the arms of Elara, 24, long wavy brown hair, hazel-green eyes, elegant
+pointed celestial ears; his luminous wings dissolve into drifting motes of
+light, fading like a held breath. Azarel — handsome, long dark hair,
+golden-gray eyes, his true dark wings still visible from the battle — drops
+to his knees beside them, wrecked. Deutros breathes, barely audible:
+"Mama..." Elara crushes him closer, breaking: "I'm here." His eyes close,
+peaceful at last. Celestial chains rip into being around Azarel and a vast
+black abyss tears open beneath him, dragging him down and away as he
+screams: "ELARA!" Sound: a fading celestial chime dying into silence under
+the "Mama.../I'm here" exchange, a violent chain sound and rushing-abyss
+roar, Azarel's cry echoing away into nothing. Mood: pure heartbreak.
+Duration: 15 seconds.
+
+================================================================================
+CLIP 20 — "EVERYONE FORGETS" (4:45-5:00)
+================================================================================
+Cinematic, somber, cold void-blue tones for the fall, breaking into a warm
+overexposed white-gold wave across the city shots, ending in the fragile
+warm lamplight of Deutros' empty room. Opens on a vertiginous, sickening
+downward drift following Azarel — long dark hair, golden-gray eyes, bound
+in luminous celestial chains — as he falls endlessly through a vast
+bottomless supernatural abyss, shrinking to a point of light and then
+nothing. Cuts hard to Earth: a massive, gentle white-gold wave rolls across
+ordinary city streets; people stop mid-stride, blink, and simply continue
+walking, phone screens and news recordings going dead blank in the same
+instant, an entire world's memory erased without a sound. Final image:
+Elara, 24, long wavy brown hair, hazel-green eyes, elegant pointed
+celestial ears, stands utterly alone inside Deutros' empty room, one small
+glowing feather cupped in her hands, staring at it and then straight into
+camera, and whispers, breaking: "I remember you, Deutros." Sound: distant
+falling wind bleeding out into silence, a gentle but merciless memory-wipe
+chime sweeping across the city shots, dead silence before the final
+whispered line, then a hard cut to black. Mood: quiet, devastating,
+unbearable melancholy. Duration: 15 seconds.
+
+================================================================================
+END TITLE SEQUENCE (CapCut text only — no Dola clip needed)
+================================================================================
+BLACK SCREEN.
+"CHILD OF GOD"
+"HE WAS BORN BETWEEN TWO WORLDS."
+"HUMANITY CALLED HIM A MIRACLE."
+"HEAVEN CALLED HIM A MISTAKE."
+"HIS MOTHER CALLED HIM DEUTROS."

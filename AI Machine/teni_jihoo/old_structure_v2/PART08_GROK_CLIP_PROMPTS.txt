@@ -1,0 +1,865 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 08 "NOT HIS WORLD"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 08, built only for feeding Grok's video
+  generator. The screenplay file (PART08_Not_His_World.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 31. Total runtime: 31 clips x 15s = 7 minutes 45 seconds.
+- REFERENCE PHOTOS ARE CANONICAL (see 00_STORY_BIBLE.txt v2). Every physical
+  description below matches the bible exactly and supersedes any earlier
+  placeholder wording. NO PREGNANCY, NO ACCIDENT, NO MISCARRIAGE, NO MEDICAL
+  CRISIS ANYWHERE IN THIS FILE.
+- CRITICAL RULE 1 — WARDROBE: no repeated outfits for any wealthy character,
+  and none of the looks below repeat anything worn in Parts 01, 02, 03, 06,
+  07, or 09. Teniola's Founders' Hall gown is a brand-new couture look
+  invented for this part only. Choi Yuna and Hae-rin each get a new dark/
+  structured/gold-jewelry-register look distinct from every earlier outfit.
+  The one exception is Teniola's small Ikoyi-restaurant look and Hae-rin's
+  Founders' Hall gown continuing, unchanged, across two consecutive clips
+  within the SAME continuous scene — that is continuity, not a repeat.
+- CRITICAL RULE 2 — MULTI-PERSON SCENE ATTRIBUTION: any clip with two or more
+  named people fixes their positions using clock-face directions, restated in
+  full every clip it applies to, with explicit spacing (e.g. "a full arm's
+  length apart, both faces fully open to camera"). Every line is marked
+  "SPEAKING," explicitly ruling out the other characters in frame. Never leave
+  blocking implicit.
+- CRITICAL RULE 3 — CAMERA VARIETY: each clip's three beats use at least two
+  distinct camera setups (wide establishing, low-angle push-in,
+  over-the-shoulder reverse, high wide pull-back, tight reaction close-up) —
+  never one static angle held for all 15 seconds.
+- CRITICAL RULE 4 — every prompt closes with an explicit named mood and a
+  "Duration: 15 seconds" tag.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes with long natural
+lashes, full lips, extremely long honey-blonde/caramel box braids worn loose,
+parted center. Fully post-reveal, visibly couture in public. In Scene 1: a
+soft blush-pink silk pajama robe, braids loose over one shoulder, at-home and
+unguarded. In Scenes 2-4 (Founders' Hall): a new deep-garnet silk-velvet
+column gown with a structured stand collar, a wide cuff of Nigerian gold
+filigree at one wrist, gold hoop earrings, braids swept into a low twist —
+deliberately blending both of her heritages, not a repeat of any earlier
+gown. In Scene 5 (the restaurant): a simple deep-plum silk shirt-dress, braids
+worn loose, minimal jewelry, her most unguarded public look yet. Signature
+physical tell: under humiliation, heat visibly rises up her neck into her
+face, her breathing goes shallow, her free hand tightens around whatever
+she's holding. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, composed and steady when
+she holds her ground, fraying only under the ritual ambush in Scene 3.
+
+KANG JI-HOON, 31 — Korean-Nigerian man, tall, lean build, dark tousled hair
+worn slightly long and unstructured, striking light grey-blue eyes, sharp
+jaw, an intense, moody, magnetic presence. Almost exclusively fitted
+all-black. In Scene 1: a plain black cotton lounge shirt, sleeves pushed to
+the forearm, at home. In Scenes 2-4: a fitted black wool three-piece suit
+with a black mandarin-collar shirt, no tie. In Scene 5: a plain black
+crewneck sweater, sleeves pushed up, no jacket. Signature physical tell: his
+jaw tightens and his voice drops lower and more controlled in the seconds
+before he acts — in this part, entirely pre-planned rather than reactive.
+VOICE: low, measured, faintly accented Lagos English, warming only for
+Teniola, unhurried and deliberate throughout his Scene 4 speech.
+
+MADAM KANG, 70 — Ji-hoon's paternal grandmother, silver-white hair in an
+elegant short updo, a commanding but warm presence, 5'5". In Scene 1: a
+formal black-and-gold embroidered house robe, a small jade pendant. In
+Scenes 3-4 (Founders' Hall): a formal black-and-gold embroidered traditional
+robe with a deep-crimson sash, silver hair swept back. VOICE: sharp, dry,
+fiercely affectionate, carrying real steel underneath its warmth, hardening
+into open fury in Scene 3 without ever raising in volume.
+
+YOON HAE-RIN, 27 — Korean-Nigerian woman, tall (5'9"), long dark hair with
+soft face-framing bangs, sharp elegant features. In Scenes 2-4 (Founders'
+Hall) and the Scene 5 courtyard cutaway (same continuous night, permitted
+repeat): a fitted midnight-navy velvet gown with a high neckline, sapphire
+drop earrings — new, never repeated from any earlier appearance. Signature
+range: controlled superiority curdling into raw, unguarded jealousy by the
+end of this part. VOICE: cool, precise Lagos-accented English, cracking into
+real honesty only in the final courtyard beat.
+
+CHOI YUNA, 26 — Korean-Nigerian woman, dark hair worn loose and wavy, 5'7",
+favors fitted tweed or structured designer dresses in dark colors with gold
+jewelry. In Scenes 2-4 (Founders' Hall): a fitted dark-burgundy structured
+tweed dress with a thin gold chain-link belt and gold drop earrings — new,
+distinct from any charcoal-tweed-and-gold-hardware look worn elsewhere.
+Signature tell: a subtle, superior half-smile in near-permanent residence,
+and her fingers drift to touch her own gold chain belt or an earring a beat
+before she says something untrue. VOICE: bright, warm-sounding Lagos-accented
+English, capable of sounding completely sincere while lying.
+
+CHAIRMAN KANG, 60s — Ji-hoon's father, tall, silver-haired, stern, unhurried
+bearing. In Scene 4: a black tuxedo with a grey silk waistcoat. VOICE:
+measured, dry, precise Nigerian-accented English with a faint formal Korean
+cadence.
+
+MRS. KANG, 50s — Ji-hoon's mother, elegant dark hair in a neat updo, poised
+bearing. In Scene 4: a black tweed jacket with pearl buttons and a pearl
+necklace. VOICE: warm, measured Nigerian-accented English with a faint
+formal Korean cadence.
+
+HOST, 60s — an elderly Korean-Nigerian man, formal bearing, holding a
+leather-bound program. In Scene 3: a plain black tuxedo, no distinguishing
+color. VOICE: measured, ceremonial, careful.
+
+RECURRING SETTING — JI-HOON AND TENIOLA'S APARTMENT, EKO ATLANTIC: A
+sun-filled high-floor apartment, pale stone floors, a wall of glass over
+Five Cowries Creek, a small breakfast table. Visual grade: soft, warm morning
+light, unguarded and domestic.
+
+RECURRING SETTING — MADAM KANG'S PRIVATE SITTING ROOM: A warm, cluttered,
+deeply lived-in room, lacquered furniture, mismatched family photographs, a
+small lacquered box. Visual grade: warm amber lamplight, intimate and close.
+
+RECURRING SETTING — FOUNDERS' HALL ENTRANCE CORRIDOR, OLD IKOYI: A
+colonial-era mansion turned private clubhouse, dark mahogany paneling, oil
+portraits of five founding patriarchs, antique Korean lanterns strung beside
+carved Yoruba talking-drum motifs. Visual grade: deep wood tones, low warm
+gold light, old money rather than new.
+
+RECURRING SETTING — FOUNDERS' HALL REAR COURTYARD: An intimate stone
+courtyard strung with warm fairy lights, an iron frame holding five large
+paper lanterns painted with family crests. Visual grade: warm string-light
+glow against deep night shadow, intimate and hushed.
+
+RECURRING SETTING — FOUNDERS' HALL MAIN DINING ROOM: A long candlelit table,
+dark wood-paneled walls, portraits watching from above. Visual grade: warm
+candlelight, rich and formal.
+
+RECURRING SETTING — THE SMALL IKOYI RESTAURANT: A tiny eight-table
+restaurant, mismatched chairs, one slow ceiling fan, no valet, no
+photographers. Visual grade: warm, low, intimate lamp light, unpolished and
+real.
+
+AMBIENT SOUND BASELINE: at the apartment, quiet morning birdsong, the soft
+clink of a coffee pot; in Madam Kang's sitting room, near-total quiet but for
+the soft creak of lacquered wood and a teacup set down; at Founders' Hall's
+corridor, murmured old-money chatter, distant string instruments tuning; in
+the courtyard, a low ceremonial hush, fairy lights faintly humming, then a
+collective gasp and murmur; in the dining room, candle-flicker quiet, cutlery
+stilling as Ji-hoon stands; at the small restaurant, a slow ceiling fan, soft
+clinking of plates, distant unhurried street noise through an open window.
+
+================================================================================
+SCENE 1 — "THE PIN AND THE ENVELOPE" (Clips 1-6 | 0:00-1:30)
+================================================================================
+BLOCKING NOTE (Clips 1-3): TENIOLA seated at the breakfast table, camera-left.
+JI-HOON standing at the counter, camera-right, a full arm's length away, both
+faces open to camera. BLOCKING NOTE (Clips 4-6): MADAM KANG seated in a
+high-backed chair, 10 o'clock position. JI-HOON seated across from her, 4
+o'clock position, a full arm's length apart, both faces open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The envelope arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft warm morning-light style, handheld camera, shallow depth of
+field. INTERIOR — JI-HOON AND TENIOLA'S APARTMENT, EKO ATLANTIC, morning.
+BLOCKING (fixed, restate): TENIOLA seated at the breakfast table camera-left,
+JI-HOON standing at the counter camera-right, a full arm's length apart.
+CAMERA (overall): a wide domestic establishing shot narrowing to a close
+insert on the envelope.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA, fair light golden-honey skin, hazel-
+green eyes, long honey-blonde box braids loose over one shoulder, wearing a
+soft blush-pink silk pajama robe, reads her phone at the table. JI-HOON,
+tall, dark tousled hair damp, wearing a plain black cotton lounge shirt,
+sleeves pushed up, pours coffee at the counter.
+BEAT 2 (5-10s): CAMERA: close insert, a house staff member sets a thick cream
+envelope with a gold foil seal beside Teniola's cup and withdraws.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, curious,
+turning the envelope over): TENIOLA (in elite British RP accent): "'The Founders' Circle.' That's not a
+name I've heard you use before."
+Mood: quiet domestic ease about to be interrupted. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "An audit"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft warm morning-light style, handheld camera, shallow depth of
+field. INTERIOR — THE APARTMENT, continuous. BLOCKING (fixed, restate):
+TENIOLA at the breakfast table camera-left, JI-HOON at the counter
+camera-right, a full arm's length apart.
+CAMERA (overall): a medium two-shot, then a close push-in on Ji-hoon.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, level,
+choosing words carefully): JI-HOON: "It's older than Kang Group. Five
+families came to Lagos together three generations ago. Every wife who
+marries into one of them lights a lantern for it, the year she marries in."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, scanning
+the card): TENIOLA (in elite British RP accent): "So it's a wedding gift, three years late."
+BEAT 3 (10-15s): CAMERA: close push-in on Ji-hoon's face, something
+recalculating behind his eyes. JI-HOON (SPEAKING; only Ji-hoon speaks this
+line): JI-HOON: "It's an audit."
+Mood: an ordinary morning sliding toward a warning. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "I'm not asking you to sit through it undefended"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft warm morning-light style, handheld camera, shallow depth of
+field. INTERIOR — THE APARTMENT, continuous. BLOCKING (fixed, restate):
+TENIOLA at the table, JI-HOON crossing to crouch beside her chair, a close
+distance, both faces open to camera.
+CAMERA (overall): a close two-shot, low angle on Ji-hoon crouching.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, evenly):
+TENIOLA (in elite British RP accent): "And Hae-rin's family is one of the five." JI-HOON (SPEAKING; only
+Ji-hoon speaks this line, quiet): JI-HOON: "Yoon. Yes."
+BEAT 2 (5-10s): CAMERA: close on Teniola, her hand going still around her
+coffee cup, bracing rather than afraid. TENIOLA (SPEAKING; only Teniola
+speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent): "Then I already know what kind of night this is
+going to be."
+BEAT 3 (10-15s): CAMERA: low-angle close, Ji-hoon crouched by her chair.
+JI-HOON (SPEAKING; only Ji-hoon speaks this line, entirely serious): JI-HOON:
+"I'm not asking you to sit through it undefended. I need you to trust me on
+that, even before tonight starts making it hard to."
+Mood: quiet resolve forming before the storm. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "I want the pin"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber lamplight style, handheld camera, shallow depth of
+field. INTERIOR — MADAM KANG'S PRIVATE SITTING ROOM, the Kang family estate,
+Ikoyi, late morning, the same day. BLOCKING (fixed, restate): MADAM KANG
+seated in a high-backed chair at 10 o'clock, JI-HOON seated across from her
+at 4 o'clock, a full arm's length apart, both faces open to camera.
+CAMERA (overall): a wide establishing shot narrowing to a close two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot. MADAM KANG, 70, silver-white hair in a
+short updo, wearing a formal black-and-gold embroidered house robe, a small
+jade pendant, sits with tea. JI-HOON sits across from her, still in his black
+lounge shirt.
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line, not
+looking up from her tea): MADAM KANG: "You only visit me alone, without your
+wife, when you want something you're ashamed to ask for in front of her."
+BEAT 3 (10-15s): CAMERA: close on Ji-hoon. JI-HOON (SPEAKING; only Ji-hoon
+speaks this line, quiet): JI-HOON: "I want the pin."
+Mood: a grandmother who already knows exactly what's coming. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The wrong words, forty-eight years ago
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber lamplight style, handheld camera, shallow depth of
+field. INTERIOR — MADAM KANG'S SITTING ROOM, continuous. BLOCKING (fixed,
+restate): MADAM KANG at 10 o'clock, JI-HOON at 4 o'clock, a full arm's length
+apart.
+CAMERA (overall): a slow push-in on Madam Kang's face as memory surfaces.
+BEAT 1 (0-5s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+looking past him, somewhere further back than the room): MADAM KANG: "I was
+nobody's daughter that circle wanted, when I married your grandfather. I
+stood in that same hall, forty-eight years ago, and I was handed the wrong
+words to bless the lanterns with, on purpose."
+BEAT 2 (5-10s): CAMERA: close on her face, steel entering it. MADAM KANG
+(SPEAKING; only Madam Kang speaks this line): MADAM KANG: "Nobody corrected
+it for me. I corrected it myself, in front of all of them."
+BEAT 3 (10-15s): CAMERA: close on Ji-hoon, going very still. JI-HOON
+(SPEAKING; only Ji-hoon speaks this line, quiet): JI-HOON: "Then you already
+know what tonight is going to look like."
+Mood: an old wound, handed forward as a plan instead of a scar. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The lantern pin
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber lamplight style, handheld camera, shallow depth of
+field. INTERIOR — MADAM KANG'S SITTING ROOM, continuous. BLOCKING (fixed,
+restate): MADAM KANG rising and crossing to a small lacquered box, JI-HOON
+remaining seated at 4 o'clock, a full arm's length away, both faces open to
+camera.
+CAMERA (overall): a close insert on the pin, then a medium two-shot.
+BEAT 1 (0-5s): CAMERA: close insert, Madam Kang lifts a small antique gold
+lantern-shaped pin, worn smooth with age, from a lacquered box.
+BEAT 2 (5-10s): CAMERA: medium shot, she presses it into Ji-hoon's palm,
+closing his fingers over it herself. MADAM KANG (SPEAKING; only Madam Kang
+speaks this line): MADAM KANG: "Whatever happens in that courtyard tonight
+before you're ready to act, let it happen in full first. Let them see it.
+Then take it away from them completely."
+BEAT 3 (10-15s): CAMERA: close on Ji-hoon's closed fist around the pin, his
+face resolved.
+Mood: a plan being handed down alongside a family heirloom. Duration: 15
+seconds.
+
+================================================================================
+SCENE 2 — "FOUNDERS' HALL" (Clips 7-11 | 1:30-2:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA and JI-HOON enter
+from 6 o'clock. CHOI YUNA stands at 10 o'clock near the portrait corridor.
+YOON HAE-RIN stands at 2 o'clock, a full arm's length from Yuna. Each
+character a full arm's length apart from the others, all faces fully open to
+camera.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Arrival at Founders' Hall
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep-wood, low warm gold style, handheld camera, shallow depth of
+field. INTERIOR — FOUNDERS' HALL ENTRANCE CORRIDOR, Old Ikoyi, night.
+CAMERA (overall): a wide establishing shot of the corridor and portraits,
+tightening to a medium two-shot of the arriving couple.
+BEAT 1 (0-5s): CAMERA: wide shot, dark mahogany paneling, oil portraits of
+five founding patriarchs, antique Korean lanterns strung beside carved Yoruba
+talking-drum motifs on the ceiling beams.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA, fair light golden-honey skin,
+hazel-green eyes, long honey-blonde box braids swept into a low twist,
+wearing a new deep-garnet silk-velvet column gown with a structured stand
+collar, a wide cuff of Nigerian gold filigree, gold hoop earrings, walks in
+beside JI-HOON, tall, dark tousled hair, wearing a fitted black wool
+three-piece suit with a black mandarin-collar shirt, no tie, his hand steady
+at the small of her back.
+BEAT 3 (10-15s): CAMERA: wide shot, understated, generational wealth moving
+through the hall — no flash, no new money.
+Mood: a room that guards its door carefully, entered by two people dressed
+to belong to both of their worlds at once. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Money always does, eventually"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep-wood, low warm gold style, handheld camera, shallow depth of
+field. INTERIOR — FOUNDERS' HALL ENTRANCE CORRIDOR, continuous. BLOCKING
+(fixed, restate): CHOI YUNA at 10 o'clock, YOON HAE-RIN at 2 o'clock, a full
+arm's length apart, both faces open to camera.
+CAMERA (overall): a close two-shot near the portraits.
+BEAT 1 (0-5s): CAMERA: close, CHOI YUNA, 26, dark hair loose and wavy,
+wearing a fitted dark-burgundy structured tweed dress with a thin gold
+chain-link belt and gold drop earrings, touches her own gold chain belt,
+smiling, watching Teniola arrive. CHOI YUNA (SPEAKING; only Choi Yuna speaks
+this line): CHOI YUNA: "There she is. Dressed for us, this time, instead of
+against us."
+BEAT 2 (5-10s): CAMERA: close on YOON HAE-RIN, 27, long dark hair with soft
+face-framing bangs, wearing a fitted midnight-navy velvet gown with a high
+neckline, sapphire drop earrings, not quite smiling. HAE-RIN (SPEAKING; only
+Hae-rin speaks this line): HAE-RIN: "Give her credit. She learns fast."
+BEAT 3 (10-15s): HAE-RIN (SPEAKING; only Hae-rin continues this line): HAE-
+RIN: "Money always does, eventually."
+Mood: old-money contempt dressed as a compliment. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Which door"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep-wood, low warm gold style, handheld camera, shallow depth of
+field. INTERIOR — FOUNDERS' HALL ENTRANCE CORRIDOR, continuous. BLOCKING
+(fixed, restate): TENIOLA at 6 o'clock, CHOI YUNA approaching from 10
+o'clock, a full arm's length apart, both faces open to camera.
+CAMERA (overall): a close two-shot, an air-kiss greeting, then a push-in.
+BEAT 1 (0-5s): CAMERA: close, Choi Yuna air-kisses near each of Teniola's
+cheeks, all warmth. CHOI YUNA (SPEAKING; only Choi Yuna speaks this line,
+bright, performative): CHOI YUNA: "Teniola. What a lovely surprise, having
+you at one of ours."
+BEAT 2 (5-10s): CAMERA: push-in on Yuna, touching her earring, smiling. CHOI
+YUNA (SPEAKING; only Choi Yuna continues this line): CHOI YUNA: "Family
+wives arrive through the east door, forty minutes before the guest doors
+open. It's such a small thing. Nobody expects you to have grown up knowing
+it."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, composed, not rising to it.
+TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, even): TENIOLA (in elite British RP accent): "Nobody
+told me, no. I'm sure I'll survive the front door."
+Mood: cruelty delivered as helpful correction. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "You weren't raised for this life"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep-wood, low warm gold style, handheld camera, shallow depth of
+field. INTERIOR — FOUNDERS' HALL ENTRANCE CORRIDOR, continuous. BLOCKING
+(fixed, restate): TENIOLA at 6 o'clock, HAE-RIN stepping in from 2 o'clock, a
+full arm's length apart, both faces open to camera.
+CAMERA (overall): a slow push-in on Hae-rin, then a close reaction on
+Teniola.
+BEAT 1 (0-5s): CAMERA: push-in, HAE-RIN looking Teniola over slowly. HAE-RIN
+(SPEAKING; only Hae-rin speaks this line, unhurried): HAE-RIN: "A real Kang
+wife would have known to arrive forty minutes early, to help receive the
+elder families."
+BEAT 2 (5-10s): HAE-RIN (SPEAKING; only Hae-rin continues this line): HAE-
+RIN: "But then — you weren't raised for this life. You were only ever going
+to marry into it, on a Tuesday, in forty-nine minutes."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, steadying her breathing on
+purpose. TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet, steady):
+TENIOLA (in elite British RP accent): "I was raised for a great many things, Hae-rin. Just not,
+apparently, for this particular door. I'm told that's fixable."
+Mood: legitimacy snobbery landing, and being calmly refused. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Yuna."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep-wood, low warm gold style, handheld camera, shallow depth of
+field. INTERIOR — FOUNDERS' HALL ENTRANCE CORRIDOR, continuous. BLOCKING
+(fixed, restate): TENIOLA at 6 o'clock, CHOI YUNA at 10 o'clock, JI-HOON at 7
+o'clock beside Teniola, a full arm's length between each, all faces open to
+camera.
+CAMERA (overall): a close two-shot, then a wide shot as Ji-hoon steps in.
+BEAT 1 (0-5s): CHOI YUNA (SPEAKING; only Choi Yuna speaks this line, touching
+her gold chain belt again, cool laugh): CHOI YUNA: "Some things aren't
+taught. They're inherited. You cannot buy your way into three generations of
+belonging."
+BEAT 2 (5-10s): CAMERA: close on JI-HOON, low and final. JI-HOON (SPEAKING;
+only Ji-hoon speaks this line): JI-HOON: "Yuna." CHOI YUNA (SPEAKING; only
+Choi Yuna speaks this line, hands raised, all bright innocence): CHOI YUNA:
+"I'm only saying what everyone in this hall already thinks."
+BEAT 3 (10-15s): CAMERA: wide shot, Ji-hoon's hand finding Teniola's,
+deliberately, in full view of the corridor, before they move on.
+Mood: a warning given, and a claim made quietly before the larger one.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE FIVE LANTERNS" (Clips 12-18 | 2:45-4:30)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA stands at the iron
+lantern frame, 6 o'clock. JI-HOON at 5 o'clock, a few steps back among the
+gathered crowd. CHOI YUNA approaches from 9 o'clock. The HOST stands at 12
+o'clock beside the frame. MADAM KANG, when she arrives, enters from 3
+o'clock at a near-run. Each a full arm's length apart, all faces fully open
+to camera, roughly sixty guests visible at the wide edges of frame.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "This cycle, the house of Kang"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style against deep night shadow, handheld
+camera, shallow depth of field. EXTERIOR — FOUNDERS' HALL REAR COURTYARD,
+continuous. BLOCKING (fixed, restate): HOST at 12 o'clock beside the iron
+lantern frame, TENIOLA at 6 o'clock, JI-HOON at 5 o'clock among the crowd.
+CAMERA (overall): a wide establishing shot of the courtyard, tightening to
+the Host.
+BEAT 1 (0-5s): CAMERA: wide shot, an intimate stone courtyard strung with
+warm fairy lights, an iron frame holding five large unlit paper lanterns
+painted with family crests, roughly sixty guests gathered in a loose
+horseshoe.
+BEAT 2 (5-10s): CAMERA: medium shot, the HOST, an elderly man in a black
+tuxedo, reads formally from a leather program. HOST (SPEAKING; only the Host
+speaks this line): HOST: "Each family's newest wife lights her house's
+lantern and speaks the founding blessing. This cycle, that duty falls to the
+house of Kang."
+BEAT 3 (10-15s): CAMERA: wide shot, JI-HOON scanning the crowd, visibly not
+finding his grandmother among the faces.
+Mood: genuine tradition, about to be exploited. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — Yuna sees the gap
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style, handheld camera, shallow depth of field.
+EXTERIOR — THE COURTYARD, continuous. BLOCKING (fixed, restate): TENIOLA at 6
+o'clock, CHOI YUNA approaching from 9 o'clock, a full arm's length apart,
+both faces open to camera.
+CAMERA (overall): a tracking shot following Yuna's approach, then a close
+two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, CHOI YUNA, dark-burgundy structured tweed
+dress, gold chain-link belt, gold drop earrings, notices Madam Kang still
+delayed at the courtyard entrance and moves quickly toward Teniola.
+BEAT 2 (5-10s): CHOI YUNA (SPEAKING; only Choi Yuna speaks this line, warm,
+urgent, entirely convincing): CHOI YUNA: "Teniola — quickly, before they call
+you up — nobody's told you the words, have they? Let me help."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, grateful,
+unsuspecting, glancing toward Ji-hoon who is still scanning the crowd): TENI-
+OLA: "That's kind of you. Please."
+Mood: help arriving disguised as help, seconds before it's revealed as
+neither. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — The wrong words, whispered
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style, handheld camera, shallow depth of field.
+EXTERIOR — THE COURTYARD, continuous. BLOCKING (fixed, restate): TENIOLA at 6
+o'clock, CHOI YUNA at 9 o'clock, leaning in close, a tight but clearly
+visible distance, both faces open to camera.
+CAMERA (overall): a close two-shot, tight on the whispered exchange.
+BEAT 1 (0-5s): CAMERA: close, Choi Yuna leans in near Teniola's ear, murmur-
+ing quickly, too quiet for the wider crowd to catch.
+BEAT 2 (5-10s): CAMERA: extreme close insert, Yuna's fingers drifting to
+touch her own gold chain belt as she finishes speaking — her signature tell,
+firing exactly as she lies.
+BEAT 3 (10-15s): CAMERA: medium shot, the HOST at 12 o'clock, formal. HOST
+(SPEAKING; only the Host speaks this line): HOST: "Mrs. Kang. Whenever
+you're ready."
+Mood: the trap fully set, one breath before it springs. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — Lighting the lantern
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style, handheld camera holding steady, shallow
+depth of field. EXTERIOR — THE COURTYARD, continuous. BLOCKING (fixed, re-
+state): TENIOLA at the iron frame, 6 o'clock, facing the gathered crowd.
+CAMERA (overall): a slow push-in on the lantern catching light, then a wide
+shot of Teniola addressing the crowd.
+BEAT 1 (0-5s): CAMERA: close, TENIOLA lifts a lit taper offered by an
+attendant and touches it to the Kang family's lantern; it catches, glowing
+warm against the dark.
+BEAT 2 (5-10s): CAMERA: wide shot, Teniola turns to the crowd, composed,
+about to speak.
+BEAT 3 (10-15s): CAMERA: medium shot, TENIOLA speaks the phrase Yuna just
+taught her, clear and sincere, exactly as she was told to. (No specific
+foreign-language text is spoken on camera; her delivery reads as confident
+and formal.)
+Mood: sincerity walking directly into a trap. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Was that wrong?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style curdling colder, handheld camera, shallow
+depth of field. EXTERIOR — THE COURTYARD, continuous. BLOCKING (fixed,
+restate): TENIOLA at 6 o'clock, HOST at 12 o'clock, crowd visible at the wide
+edges of frame.
+CAMERA (overall): a wide shot of the crowd's reaction, then a close on
+Teniola's face.
+BEAT 1 (0-5s): CAMERA: wide shot, a sharp intake of breath moves through the
+older half of the crowd; an elderly woman near the front puts a hand to her
+own mouth; a younger guest laughs once, badly stifled.
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, the warmth draining from her face
+as she reads the room, heat rising up her neck into her cheeks. TENIOLA
+(SPEAKING; only Teniola speaks (elite British RP accent) this line, faltering): TENIOLA (in elite British RP accent): "I'm sorry —
+did I — was that wrong?"
+BEAT 3 (10-15s): CAMERA: close on the HOST, visibly uncomfortable, not
+meeting her eyes. HOST (SPEAKING; only the Host speaks this line): HOST:
+"That is... not the founding blessing, Mrs. Kang."
+Mood: real, public humiliation landing in full before any rescue arrives.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Madam Kang arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style, handheld camera moving with urgency,
+shallow depth of field. EXTERIOR — THE COURTYARD, continuous. BLOCKING
+(fixed, restate): TENIOLA at 6 o'clock, MADAM KANG entering from 3 o'clock at
+a near-run, a full arm's length distance closing between them.
+CAMERA (overall): a tracking shot following Madam Kang's entrance, then a
+close two-shot at the frame.
+BEAT 1 (0-5s): CAMERA: close on TENIOLA, breathing shallow, her free hand
+tightening around the extinguished taper still in her grip, searching the
+crowd for Ji-hoon.
+BEAT 2 (5-10s): CAMERA: wide shot, MADAM KANG, formal black-and-gold
+embroidered robe with a deep-crimson sash, arrives at a near-run, breathing
+hard, cutting across the courtyard. MADAM KANG (SPEAKING; only Madam Kang
+speaks this line, fury, not softened): MADAM KANG: "That is the household
+staff's blessing. Not the one a wife recites for a family she belongs to."
+BEAT 3 (10-15s): CAMERA: close two-shot, Madam Kang reaching Teniola's side,
+taking in her stricken face.
+Mood: rescue arriving loud, furious, and honest. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Which of you thought that was clever"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style, handheld camera, shallow depth of field.
+EXTERIOR — THE COURTYARD, continuous. BLOCKING (fixed, restate): MADAM KANG
+at 6 o'clock beside Teniola, CHOI YUNA visible at 9 o'clock among the crowd,
+a full arm's length apart, both faces open to camera.
+CAMERA (overall): a wide shot of the silent crowd, then a close push-in on
+Yuna.
+BEAT 1 (0-5s): MADAM KANG (SPEAKING; only Madam Kang speaks this line, to the
+crowd, precise and merciless): MADAM KANG: "Someone in this courtyard just
+taught this young woman to announce herself as staff, in her own husband's
+house, on the night she was meant to be welcomed into it."
+BEAT 2 (5-10s): CAMERA: close push-in, MADAM KANG's eyes finding CHOI YUNA.
+MADAM KANG (SPEAKING; only Madam Kang speaks this line): MADAM KANG: "I
+wonder which of you thought that was clever."
+BEAT 3 (10-15s): CAMERA: close on CHOI YUNA, her smile gone brittle, her
+hand still resting on her own gold chain belt, saying nothing at all.
+Mood: exposure without redemption — the room still doesn't know what to feel.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT HE CHOSE" (Clips 19-25 | 4:30-6:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): JI-HOON stands at the head
+of the table, 12 o'clock. TENIOLA seated beside his chair, 1 o'clock.
+CHAIRMAN KANG and MRS. KANG seated further down at 10 o'clock, a full arm's
+length apart from each other. MADAM KANG seated near Teniola at 2 o'clock.
+HAE-RIN and CHOI YUNA seated together further down the table at 8 o'clock, a
+full arm's length apart from everyone else. All faces fully open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The room goes quiet
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+INTERIOR — FOUNDERS' HALL MAIN DINING ROOM, continuous, moments later.
+CAMERA (overall): a wide establishing shot of the candlelit table, tightening
+to Ji-hoon rising.
+BEAT 1 (0-5s): CAMERA: wide shot, a long candlelit table, dark wood-paneled
+walls, roughly sixty guests seated but visibly unsettled, murmuring.
+CHAIRMAN KANG, tall, silver-haired, black tuxedo with a grey silk waistcoat,
+and MRS. KANG, elegant dark hair in a neat updo, a black tweed jacket with
+pearl buttons and a pearl necklace, sit near the head of the table.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA seated beside Ji-hoon's empty
+chair, her composure rebuilt, hands not quite steady in her lap.
+BEAT 3 (10-15s): CAMERA: wide shot, JI-HOON rises from his chair; the room
+stops talking before he says a word.
+Mood: a room bracing for what comes next. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Why it was possible at all"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera holding still, shallow depth
+of field. INTERIOR — THE DINING ROOM, continuous. BLOCKING (fixed, restate):
+JI-HOON standing at 12 o'clock, TENIOLA seated at 1 o'clock.
+CAMERA (overall): a close shot on Ji-hoon, calm and unhurried.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, calm,
+deliberate): JI-HOON: "Before dinner is served, I'd like a moment. Not to
+address what happened in the courtyard directly — my grandmother has already
+said everything that needed saying about that."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon continues this line): JI-
+HOON: "I want to talk about why it was possible at all."
+BEAT 3 (10-15s): CAMERA: wide shot, every face in the room turned toward
+him.
+Mood: a man speaking from a plan, not from anger. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "I came here to end it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+INTERIOR — THE DINING ROOM, continuous. BLOCKING (fixed, restate): JI-HOON at
+12 o'clock, TENIOLA at 1 o'clock, a full arm's length apart.
+CAMERA (overall): a slow push-in on Ji-hoon.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line): JI-HOON:
+"There is a story this circle tells itself about who becomes family and who
+only marries into a room."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon continues this line): JI-
+HOON: "I did not come here tonight to argue with that story. I came here to
+end it, as far as my own house is concerned."
+BEAT 3 (10-15s): CAMERA: wide shot, the table listening in total silence.
+Mood: quiet, total conviction. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "She mattered to me the day I chose her"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+INTERIOR — THE DINING ROOM, continuous. BLOCKING (fixed, restate): JI-HOON at
+12 o'clock, now turning to face TENIOLA directly at 1 o'clock, a close but
+clearly visible distance.
+CAMERA (overall): a close insert on the pin, then a two-shot.
+BEAT 1 (0-5s): CAMERA: close insert, Ji-hoon takes the small antique gold
+lantern pin from his jacket pocket.
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, voice
+softening but still pitched to carry): JI-HOON: "My wife did not spend three
+generations waiting for a registry's permission to matter to me. She
+mattered to me the day I chose her — in a courthouse, in forty-nine minutes,
+with no ceremony and no one's blessing asked for."
+BEAT 3 (10-15s): CAMERA: close two-shot, Ji-hoon taking Teniola's hand.
+Mood: a public claim, planned and unhurried. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — Pinning the lantern
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera holding steady, shallow
+depth of field. INTERIOR — THE DINING ROOM, continuous. BLOCKING (fixed,
+restate): JI-HOON at 12 o'clock, TENIOLA seated at 1 o'clock, a close but
+clearly visible distance, both faces open to camera.
+CAMERA (overall): a close, unhurried shot on the pinning.
+BEAT 1 (0-5s): CAMERA: close, Ji-hoon pins the small gold lantern to the
+strap of Teniola's deep-garnet gown himself, his fingers careful, deliberate.
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line): JI-HOON:
+"This belonged to my grandmother. She was handed the wrong words in this
+same courtyard forty-eight years ago. She corrected it herself, and then she
+spent the rest of her life making sure this family never got to forget it."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon continues this line, voice
+hardening only slightly): JI-HOON: "The only vote that was ever going to
+count on whether she belongs here was mine."
+Mood: an heirloom given as a declaration, not a gift. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The table's reaction
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+INTERIOR — THE DINING ROOM, continuous. BLOCKING (fixed, restate): CHAIRMAN
+KANG and MRS. KANG at 10 o'clock, MADAM KANG at 2 o'clock near Teniola, all a
+full arm's length apart, faces open to camera.
+CAMERA (overall): three quick reaction inserts across the table.
+BEAT 1 (0-5s): CAMERA: close insert, CHAIRMAN KANG setting down his water
+glass, giving a single, slow, unmistakable nod of approval.
+BEAT 2 (5-10s): CAMERA: close insert, MRS. KANG's hand finding her husband's
+forearm, her eyes bright.
+BEAT 3 (10-15s): CAMERA: close insert, MADAM KANG allowing herself a small,
+fierce, completely unguarded smile.
+Mood: quiet, generational vindication. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Before we left the apartment"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+INTERIOR — THE DINING ROOM, continuous. BLOCKING (fixed, restate): JI-HOON
+seated back down at 12 o'clock beside TENIOLA at 1 o'clock; HAE-RIN and CHOI
+YUNA visible further down the table at 8 o'clock, a full arm's length apart
+from each other.
+CAMERA (overall): a close two-shot, then a wide shot down the table.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet, only
+for him): TENIOLA (in elite British RP accent): "You already had this in your pocket. Before any of it
+happened."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, just as
+quiet, taking her hand under the table): JI-HOON: "I had it before we left
+the apartment this morning."
+BEAT 3 (10-15s): CAMERA: wide shot down the table, HAE-RIN sitting very
+still, wine untouched, watching them with an expression that has stopped
+being composed; CHOI YUNA beside her, silent, her hand no longer near her
+jewelry.
+Mood: private tenderness observed by the two people it wounds most. Duration:
+15 seconds.
+
+================================================================================
+SCENE 5 — "QUIET AGAIN" (Clips 26-31 | 6:15-7:45)
+================================================================================
+BLOCKING NOTE (Clips 26-28): TENIOLA and JI-HOON seated across a small table
+from each other, Teniola at camera-left, Ji-hoon at camera-right, a normal
+dinner-table distance, both faces open to camera. BLOCKING NOTE (Clips
+29-31): HAE-RIN stands at 6 o'clock beside the lit lanterns, CHOI YUNA joins
+her from 9 o'clock, a full arm's length apart, both faces open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — A small restaurant, days later
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low, unpolished lamplight style, handheld camera, shallow
+depth of field. INTERIOR — A SMALL IKOYI RESTAURANT, night, several days
+later. BLOCKING (fixed, restate): TENIOLA at camera-left, JI-HOON at
+camera-right, a normal dinner-table distance apart.
+CAMERA (overall): a wide establishing shot of the tiny restaurant, tightening
+to the two of them.
+BEAT 1 (0-5s): CAMERA: wide shot, a tiny eight-table restaurant, mismatched
+chairs, one slow ceiling fan, no valet, no photographers in sight.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA, long honey-blonde braids worn
+loose, wearing a simple deep-plum silk shirt-dress, minimal jewelry, and
+JI-HOON, plain black crewneck sweater, sleeves pushed up, no jacket, share
+one plate between them, laughing quietly.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, amused):
+TENIOLA (in elite British RP accent): "Your grandmother threatened to disown you, at breakfast, if you
+ever bring me somewhere with a red carpet again this month."
+Mood: the most unguarded either of them has looked in public since the Ball.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "She just likes watching me flinch"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low, unpolished lamplight style, handheld camera, shallow
+depth of field. INTERIOR — THE SMALL RESTAURANT, continuous. BLOCKING (fixed,
+restate): TENIOLA at camera-left, JI-HOON at camera-right.
+CAMERA (overall): a close two-shot across the small table.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, almost a
+real laugh, rare and unguarded): JI-HOON: "She said the same thing after the
+Ball. She's said it every month since we got married."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon continues this line): JI-
+HOON: "I don't think she means it. I think she just likes watching me
+flinch."
+BEAT 3 (10-15s): CAMERA: close on Teniola's phone lighting up on the table
+between them, her eyes flicking to it, a slight frown.
+Mood: warmth interrupted by the first flicker of the next storm. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "Merger"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low, unpolished lamplight style, handheld camera, shallow
+depth of field. INTERIOR — THE SMALL RESTAURANT, continuous. BLOCKING (fixed,
+restate): TENIOLA at camera-left, JI-HOON at camera-right.
+CAMERA (overall): a close insert on the phone screen, then a two-shot.
+BEAT 1 (0-5s): CAMERA: close insert, a business-gossip site's headline glow-
+ing on the phone screen: "KANG-ADENUGA UNION: IS THIS LAGOS'S BIGGEST SILENT
+MERGER?" beneath an old paparazzi photo of the two of them. TENIOLA
+(SPEAKING; only Teniola speaks (elite British RP accent) this line, quieter now): TENIOLA (in elite British RP accent): "It's
+started again. Different word this time. Not 'gold-digger.' 'Merger.'"
+BEAT 2 (5-10s): CAMERA: close on JI-HOON, taking the phone gently, turning it
+face-down without looking at it again. JI-HOON (SPEAKING; only Ji-hoon speaks
+this line, even): JI-HOON: "Let them print whatever keeps them employed."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small,
+tired, real smile): TENIOLA (in elite British RP accent): "You say that with a lot of confidence for a man
+who checks his phone eleven times an hour these days." JI-HOON (SPEAKING;
+only Ji-hoon speaks this line, taking her hand): JI-HOON: "Only for you.
+Never for them."
+Mood: quiet love bracing itself against a headline. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "That didn't go the way either of us thought"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style against deep night shadow, handheld
+camera, shallow depth of field. EXTERIOR — FOUNDERS' HALL REAR COURTYARD,
+several nights earlier, moments after Ji-hoon's speech. BLOCKING (fixed,
+restate): HAE-RIN at 6 o'clock beside the lit lanterns, CHOI YUNA joining
+from 9 o'clock, a full arm's length apart, both faces open to camera.
+CAMERA (overall): a wide establishing shot of the empty courtyard, tightening
+to a close two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, guests have drifted back outside for air;
+HAE-RIN, midnight-navy velvet gown, sapphire drop earrings, stands alone near
+the now-lit lanterns, her composure finally cracking now that no audience is
+watching.
+BEAT 2 (5-10s): CAMERA: medium shot, CHOI YUNA, dark-burgundy tweed dress,
+gold chain belt, joins her, no longer smug. CHOI YUNA (SPEAKING; only Choi
+Yuna speaks this line, carefully): CHOI YUNA: "That didn't go the way either
+of us thought it would."
+BEAT 3 (10-15s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, flat,
+staring at the lanterns): HAE-RIN: "No. It didn't."
+Mood: two schemers alone with the wreckage of a failed plan. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "He used to look at me like that"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style against deep night shadow, handheld
+camera, shallow depth of field. EXTERIOR — THE COURTYARD, continuous.
+BLOCKING (fixed, restate): HAE-RIN at 6 o'clock, CHOI YUNA at 9 o'clock, a
+full arm's length apart, both faces open to camera.
+CAMERA (overall): a close two-shot, still and quiet.
+BEAT 1 (0-5s): CHOI YUNA (SPEAKING; only Choi Yuna speaks this line, gently,
+an actual friend for once): CHOI YUNA: "You know this isn't really about a
+lantern rite, Hae-rin. Or a registry."
+BEAT 2 (5-10s): CAMERA: close on HAE-RIN, a long unsteady breath. HAE-RIN
+(SPEAKING; only Hae-rin speaks this line, and for the first time in the
+whole story, something almost like honesty): HAE-RIN: "He used to look at me
+like that. Once."
+BEAT 3 (10-15s): HAE-RIN (SPEAKING; only Hae-rin continues this line): HAE-
+RIN: "It's that he chose her the way he never once chose me, in three years
+of being engaged to me."
+Mood: raw personal jealousy finally surfacing under the old-money mask.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — "I intend to find hers"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light style against deep night shadow, handheld
+camera, shallow depth of field. EXTERIOR — THE COURTYARD, continuous.
+BLOCKING (fixed, restate): HAE-RIN at 6 o'clock, CHOI YUNA at 9 o'clock, a
+full arm's length apart, both faces open to camera.
+CAMERA (overall): a close shot on Hae-rin, then a wide pull-back on the
+burning lanterns.
+BEAT 1 (0-5s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, low, jaw
+tightening, nothing composed left in it): HAE-RIN: "We find something this
+family can't stand up in front of a dinner table and simply choose its way
+out of."
+BEAT 2 (5-10s): HAE-RIN (SPEAKING; only Hae-rin continues this line): HAE-
+RIN: "Everyone has one thing they can't survive being asked about in public.
+I intend to find hers."
+BEAT 3 (10-15s): CAMERA: wide pull-back, Hae-rin turning and walking back
+inside, leaving CHOI YUNA alone with the five lanterns still burning against
+the dark.
+Mood: a vow replacing a failed plan, closing the part on a quieter, more
+dangerous threat. Duration: 15 seconds.
+
+================================================================================
+END OF PART 08 GROK CLIP PACK — 31 CLIPS, 7:45 TOTAL RUNTIME
+================================================================================

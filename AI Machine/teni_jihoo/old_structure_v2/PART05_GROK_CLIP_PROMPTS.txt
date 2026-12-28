@@ -1,0 +1,817 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 05 "THE CONTRACT"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 05, built only for feeding Grok's video
+  generator. The screenplay file (PART05_The_Contract.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 31. Total runtime: 31 clips x 15s = 7 minutes 45 seconds.
+- CRITICAL RULE 1 — NO PREGNANCY, NO ACCIDENT, NO MEDICAL CONTENT ANYWHERE IN
+  THIS FILE. This has been fully and permanently removed from this
+  production; do not reintroduce it in any clip below.
+- CRITICAL RULE 2 — WARDROBE NEVER REPEATS: this part spans three weeks
+  across multiple scenes and days, so wardrobe changes at every new scene or
+  vignette — call this out explicitly at the top of each new clip. None of
+  the looks below repeat anything worn in Parts 01, 02, 03, 06, 07, or 09.
+  ONE DELIBERATE EXCEPTION: in Scene 2, Teniola is still wearing the same
+  rust-orange shirtdress from Part 04's final scene, because she has gone
+  straight to her parents' house the next morning without changing — this is
+  intentional visual storytelling (she hasn't been home yet), not a wardrobe
+  violation, and must be called out as such in that scene's clips.
+- CRITICAL RULE 3 — MULTI-PERSON BLOCKING: every clip with 2+ people uses
+  fixed clock positions, restated every clip, with explicit spacing (e.g. "a
+  full arm's length apart, both faces fully open to camera"). Never leave
+  blocking implicit.
+- CRITICAL RULE 4 — CAMERA VARIETY: each clip's three beats use at least two
+  distinct camera setups (wide establishing, low-angle push-in,
+  over-the-shoulder reverse, high wide pull-back, tight reaction close-up) —
+  never one static angle held for all 15 seconds.
+- CRITICAL RULE 5 — LARGE CAST, DISTINCT FACES: this part introduces MADAM
+  KANG for the first time in the entire production — her face, build, and
+  silver-white hair must stay sharply distinct from every other character in
+  every clip she appears in. Re-state full physical description every time a
+  character appears in a clip, exactly as written below.
+- REFERENCE PHOTOS (see 00_STORY_BIBLE.txt v2) are canonical for every
+  physical description below.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos; wardrobe changes
+scene to scene in this part — see each scene/clip for exactly what each
+person wears)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes, extremely long
+honey-blonde caramel box braids worn loose past her waist, parted center
+(varies by scene — see below). Signature physical tell: under scrutiny or
+high emotion, heat visibly rises up her neck into her face, her breathing
+goes shallow; when guarded, her voice goes dry and quick; when unguarded, it
+softens completely. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent.
+
+KANG JI-HOON, 31 — Korean-Nigerian man, tall, lean build, dark tousled hair
+worn slightly long and unstructured, striking light grey-blue eyes, sharp
+jaw. Wardrobe returns to his all-black signature this part (varies by scene
+— see below), after Part 04's one deliberate wedding-suit exception. Rarely
+smiles; intense, moody, magnetic presence. VOICE: low, unhurried, dry,
+cracking rarely and only in private.
+
+CHAIRMAN KANG, Ji-hoon's father, tall, silver-white hair, a stern, unhurried
+bearing. THIS PART: a navy cashmere cardigan over an open-collar white
+shirt, an at-home look. VOICE: clipped, controlled, the businessman waking
+up faster than the father.
+
+MRS. KANG, Ji-hoon's mother, elegant dark hair in a neat updo, a poised
+bearing. THIS PART: a soft blush silk blouse and tailored ivory trousers.
+VOICE: warm, perceptive, gentler than her husband's.
+
+MADAM KANG (GRANDMOTHER KANG), 70 — Ji-hoon's paternal grandmother,
+"Halmeoni," NEW CHARACTER, first appearance in this production. PHYSICAL:
+silver-white hair in an elegant short updo, 5'5", a commanding but warm
+presence, formidable and funny, fiercely loyal underneath a brisk exterior.
+FIRST-APPEARANCE WARDROBE (Scene 1, canonical): a floor-length black robe
+embroidered in gold thread at the collar and cuffs, a long strand of carved
+jade beads at her throat. VOICE: brisk, blunt, delighted by honesty, quick
+to laugh, quick to command a room twice her size.
+
+CHIEF GBADE ADENUGA, Teniola's father, tall (6'2"), commanding build, closely
+cropped greying hair, a neatly trimmed grey beard, dignified bearing. THIS
+PART: a cream embroidered traditional agbada with a red pocket square and a
+gold-and-red pendant. VOICE: deep, resonant, unhurried, quiets a room before
+he raises it.
+
+MRS. RONKE ADENUGA, Teniola's mother, elegant wavy dark-blonde-highlighted
+hair, warm expressive face. THIS PART: a beaded ivory-and-copper kaftan, no
+gele, hair in a simple low chignon. VOICE: warm, teasing, steel underneath
+when protective.
+
+RECURRING SETTING — THE KANG FAMILY ESTATE, BANANA ISLAND: a sunlit
+breakfast room overlooking the water, a private study, a long veranda, a
+private wing of bedrooms and a family sitting room. Visual grade: warm,
+old-money morning light; cooler, low lamplight at night.
+
+RECURRING SETTING — THE ADENUGA FAMILY MANSION, IKOYI: a sunlit morning
+room, formal but lived-in. Visual grade: warm midday light through tall
+windows.
+
+AMBIENT SOUND BASELINE: in the Kang breakfast room, birdsong through open
+windows, the clink of teacups, distant household staff; in the Adenuga
+morning room, quiet midday stillness, a ceiling fan's low hum; in the
+private study, the soft rustle of paper, a pen scratching; across the quiet
+care montage, ordinary house sounds — cutlery, rain on glass, a page
+turning, late-night silence.
+
+================================================================================
+SCENE 1 — "THE KANG FAMILY MEETS HER" (Clips 1-8 | 0:00-2:00)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): CHAIRMAN KANG seated at the
+head of the table at 12 o'clock. MRS. KANG seated at 11 o'clock, directly
+beside him. JI-HOON and TENIOLA stand together at 6 o'clock, a full arm's
+length from the table, shoulder to shoulder. MADAM KANG enters later from a
+hallway at 3 o'clock and crosses to stand directly in front of Teniola.
+Every figure a full arm's length or more from the next, faces open to
+camera.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The empty chair
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, tall windows over the water,
+handheld camera, shallow depth of field. INTERIOR — THE KANG FAMILY ESTATE
+BREAKFAST ROOM, Banana Island, morning, the day after the wedding.
+CAMERA (overall): a wide establishing shot of the room, tightening to a
+medium shot at the table.
+BEAT 1 (0-5s): CAMERA: wide shot, a long breakfast table, a pot of untouched
+tea, morning light off the water outside.
+BEAT 2 (5-10s): CAMERA: medium shot, CHAIRMAN KANG, tall, silver-white hair,
+stern bearing, wearing a navy cashmere cardigan over an open-collar white
+shirt, sits at the head of the table at 12 o'clock; MRS. KANG, elegant dark
+hair in a neat updo, a soft blush silk blouse and tailored ivory trousers,
+sits at 11 o'clock beside him, both visibly raw from yesterday's public
+humiliation.
+BEAT 3 (10-15s): CAMERA: close insert, a folded newspaper untouched at Mrs.
+Kang's elbow.
+Mood: a family still bruised from yesterday, not yet knowing today is about
+to be stranger. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "I got married yesterday"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): CHAIRMAN KANG at 12 o'clock, MRS. KANG at 11 o'clock, JI-HOON and
+TENIOLA entering at 6 o'clock.
+CAMERA (overall): a wide shot of them entering, tightening to a close insert
+on the certificate.
+BEAT 1 (0-5s): CAMERA: wide shot, KANG JI-HOON, tall, lean, dark tousled
+hair, light grey-blue eyes, wearing a black knit polo with sleeves pushed to
+the forearm, day-old stubble, enters with TENIOLA ADENUGA, fair light golden-honey skin, hazel-green eyes, long honey-blonde box braids loose
+past her waist, wearing a plain dusty-lavender cotton wrap dress, small gold
+studs at her ears.
+BEAT 2 (5-10s): CAMERA: close insert, JI-HOON setting a folded marriage
+certificate on the table.
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, no
+preamble): JI-HOON: "Good morning. I got married yesterday. A different
+wedding from the one you attended."
+Mood: a bomb delivered as calmly as a breakfast greeting. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "To spite Hae-rin"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): CHAIRMAN KANG at 12 o'clock, MRS. KANG at 11 o'clock, JI-HOON and
+TENIOLA at 6 o'clock.
+CAMERA (overall): a close two-shot on the parents, then a medium shot on
+Ji-hoon.
+BEAT 1 (0-5s): CAMERA: close on MRS. KANG, rising halfway, stricken. MRS.
+KANG (SPEAKING; only Mrs. Kang speaks this line): MRS. KANG: "Ji-hoon—"
+BEAT 2 (5-10s): CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this
+line, a controlled, disbelieving fury): CHAIRMAN KANG: "A stranger. You
+married a stranger. Within the hour. To spite Hae-rin."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, level):
+JI-HOON: "I married her because for once in my life I wanted to choose
+something before the day was over. Whether that was wise is a separate
+question."
+Mood: a father's fury meeting a son's exhausted honesty. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "My family is unremarkable"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): CHAIRMAN KANG at 12 o'clock reading the certificate, TENIOLA at 6
+o'clock.
+CAMERA (overall): a close insert on the certificate, then a close two-shot.
+BEAT 1 (0-5s): CAMERA: close insert, CHAIRMAN KANG reading the certificate,
+eyes moving across it twice, hunting for a name to attach a number to.
+CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this line, sharp):
+CHAIRMAN KANG: "Adenuga what. What is her family. What do they do."
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, even, unhurried. TENIOLA
+(SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent): "My family is
+unremarkable, sir. I'd rather you get to know me first, and them not at
+all, if it's all the same to you."
+BEAT 3 (10-15s): CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this
+line, slowly): CHAIRMAN KANG: "That is either the most refreshing thing a
+stranger has said to me in this house in ten years, or the most evasive."
+Mood: a hidden identity, protected in plain sight, for the first time in
+front of a new family. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Very brave, or very lost"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): MRS. KANG at 11 o'clock, TENIOLA at 6 o'clock.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small,
+dry smile): TENIOLA (in elite British RP accent): "It can be both, sir. Most true things are."
+BEAT 2 (5-10s): CAMERA: close on MRS. KANG, studying her son, the first
+genuine surprise on her own face not being alarm but something gentler.
+BEAT 3 (10-15s): MRS. KANG (SPEAKING; only Mrs. Kang speaks this line):
+MRS. KANG: "Whoever you are — you said yes to a total stranger, on the worst
+morning of his life, in a wedding suit that wasn't even his to keep. That is
+either very brave or very lost. I think, this early, I'd like to believe it
+was brave."
+Mood: a mother-in-law's first real assessment, gentler than expected.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Madam Kang arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): MADAM KANG entering from a hallway at 3 o'clock, CHAIRMAN KANG at
+12 o'clock.
+CAMERA (overall): a wide shot of her entrance, tightening to a medium shot.
+BEAT 1 (0-5s): CAMERA: wide shot, a brisk tapping footstep approaches down
+the hall — MADAM KANG, 70, silver-white hair in an elegant short updo, 5'5",
+a commanding but warm presence, wearing a floor-length black robe
+embroidered in gold thread at the collar and cuffs, a long strand of carved
+jade beads at her throat, sweeps in.
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line, to
+the room, before anyone can greet her): MADAM KANG: "I heard shouting at
+seven in the morning in a house that has never once shouted before
+breakfast in forty years, and I was told to wait until I had 'context.' I am
+seventy years old. I do not have time for context."
+BEAT 3 (10-15s): CAMERA: close insert, CHAIRMAN KANG, wearily. CHAIRMAN KANG
+(SPEAKING; only Chairman Kang speaks this line): CHAIRMAN KANG: "Halmeoni—"
+Mood: a formidable grandmother entering a crisis at full speed. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Do you love my grandson?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): MADAM KANG crossing to stand directly in front of TENIOLA at 6
+o'clock, a full arm's length apart, both faces open to camera.
+CAMERA (overall): a close two-shot, holding still.
+BEAT 1 (0-5s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+studying Teniola head to toe, frankly): MADAM KANG: "So. You are the one."
+TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent): "I suppose I am,
+ma'am. I don't actually know what I've been told is being said about me
+yet."
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line, a
+short, delighted bark of a laugh): MADAM KANG: "Good answer." (beat, sharper,
+testing): "Do you love my grandson?"
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, steady, unhurried, not looking to
+Ji-hoon for help. TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent):
+"No. Not yet. I met him eleven hours ago, on a bench, in the worst hour of
+both our weeks. I don't know him well enough to love him, and I don't have
+the energy today to perform that I do."
+Mood: an honest answer nobody in this room expected. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "I like you enormously already"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, old-money morning-light style, handheld camera, shallow
+depth of field. INTERIOR — THE BREAKFAST ROOM, continuous. BLOCKING (fixed,
+restate): MADAM KANG at 6 o'clock facing TENIOLA, JI-HOON at 5 o'clock
+beside Teniola, CHAIRMAN KANG at 12 o'clock.
+CAMERA (overall): a close shot on Madam Kang's laugh, then a wide shot of
+the whole table.
+BEAT 1 (0-5s): CAMERA: close on MADAM KANG, throwing her head back, laughing,
+once, loud and entirely genuine. MADAM KANG (SPEAKING; only Madam Kang
+speaks this line): MADAM KANG: "In eleven years, that girl who left
+yesterday told me I looked 'elegant' four hundred times and never once told
+me a single true thing. This one has known me eleven seconds and has
+already told me two."
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang continues, turning to
+Teniola, warm and unguarded): MADAM KANG: "I like you enormously already,
+child. Don't waste it by getting better at lying to me later." CAMERA: medium
+shot, JI-HOON silently pouring tea for Teniola.
+BEAT 3 (10-15s): CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this
+line, quieter now): CHAIRMAN KANG: "If that name means anything at all,
+Ji-hoon, this may yet be the best thing to happen to this family all week."
+JI-HOON (SPEAKING; only Ji-hoon speaks this line, flat): JI-HOON: "She is not
+a merger, Father."
+Mood: a grandmother's loyalty won in under a minute, permanently. Duration:
+15 seconds.
+
+================================================================================
+SCENE 2 — "THE ADENUGA FAMILY LEARNS HIS NAME" (Clips 9-13 | 2:00-3:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): CHIEF GBADE ADENUGA seated
+at 12 o'clock, MRS. RONKE ADENUGA seated at 11 o'clock beside him, TENIOLA
+standing at 6 o'clock, a full arm's length from them, facing them directly.
+WARDROBE NOTE FOR THIS SCENE: Teniola is still wearing the same plain
+rust-orange cotton shirtdress and low ponytail from Part 04's final scene —
+this is intentional continuity (she has come straight here without changing,
+having not yet been home), not a wardrobe repeat.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Say it again. Slowly."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm midday-light style, handheld camera, shallow depth of field.
+INTERIOR — THE ADENUGA FAMILY MANSION MORNING ROOM, Ikoyi, later that same
+morning.
+CAMERA (overall): a wide establishing shot, tightening to a medium shot on
+Teniola.
+BEAT 1 (0-5s): CAMERA: wide shot, CHIEF GBADE ADENUGA, tall (6'2"), commanding
+build, closely cropped greying hair, a neatly trimmed grey beard, wearing a
+cream embroidered agbada with a red pocket square and a gold-and-red
+pendant, sits at 12 o'clock; MRS. RONKE ADENUGA, elegant wavy dark-
+blonde-highlighted hair, a beaded ivory-and-copper kaftan, no gele, hair in a
+simple low chignon, sits at 11 o'clock.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA, still in the rust-orange
+shirtdress from the morning before, stands at 6 o'clock, having just told
+them everything.
+BEAT 3 (10-15s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this
+line, very still, very quiet, which is worse than shouting): CHIEF ADENUGA:
+"Say it again. Slowly."
+Mood: a father's controlled stillness, worse than any shout. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "The same morning you went to close a bank account"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm midday-light style, handheld camera, shallow depth of field.
+INTERIOR — THE MORNING ROOM, continuous. BLOCKING (fixed, restate): CHIEF
+ADENUGA at 12 o'clock, TENIOLA at 6 o'clock.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent):
+"I got married yesterday. To a man I met on a bench outside the Ikoyi
+registry, an hour before the ceremony. I didn't know his surname until the
+registrar read it aloud."
+BEAT 2 (5-10s): CAMERA: close on CHIEF ADENUGA, rising. CHIEF ADENUGA
+(SPEAKING; only Chief Adenuga speaks this line): CHIEF ADENUGA: "You married
+a man you met the same morning you went to close a bank account."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, steady,
+meeting him): TENIOLA (in elite British RP accent): "I didn't marry him because I wasn't thinking
+clearly, Daddy. I married him because for the first time in six years, no
+one else made the decision for me."
+Mood: a daughter reclaiming her own agency in front of her own father.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Does he know who you are?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm midday-light style, handheld camera, shallow depth of field.
+INTERIOR — THE MORNING ROOM, continuous. BLOCKING (fixed, restate): CHIEF
+ADENUGA at 12 o'clock, TENIOLA at 6 o'clock.
+CAMERA (overall): a close two-shot, quick reverse cutting.
+BEAT 1 (0-5s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this
+line, sharper now): CHIEF ADENUGA: "Does he know who you are?"
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent):
+"No. I asked him not to make anything of the name when the registrar read
+it. He didn't. Not one question."
+BEAT 3 (10-15s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this
+line): CHIEF ADENUGA: "And when he does find out properly?" TENIOLA
+(SPEAKING; only Teniola speaks (elite British RP accent) this line, quieter): TENIOLA (in elite British RP accent): "Then I suppose
+we'll find out what kind of man he actually is."
+Mood: a test neither father nor daughter can rush. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "Kang. Kang Group."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm midday-light style, handheld camera, shallow depth of field.
+INTERIOR — THE MORNING ROOM, continuous. BLOCKING (fixed, restate): MRS.
+RONKE ADENUGA at 11 o'clock, TENIOLA at 6 o'clock.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): MRS. ADENUGA (SPEAKING; only Mrs. Adenuga speaks this line,
+gently, practical): MRS. ADENUGA: "What is his family."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent):
+"Kang. Kang Group."
+BEAT 3 (10-15s): CAMERA: close on MRS. ADENUGA, eyebrows lifting slightly,
+recognition and relief. MRS. ADENUGA (SPEAKING; only Mrs. Adenuga speaks
+this line): MRS. ADENUGA: "That is not nothing, Gbade."
+Mood: a mother's quiet relief landing in a tense room. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Thank me if he turns out to deserve it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm midday-light style, handheld camera, shallow depth of field.
+INTERIOR — THE MORNING ROOM, continuous. BLOCKING (fixed, restate): CHIEF
+ADENUGA at 12 o'clock, TENIOLA at 6 o'clock.
+CAMERA (overall): a close two-shot, holding still.
+BEAT 1 (0-5s): CAMERA: close on CHIEF ADENUGA, sitting back down, some of
+the fight going out of him. CHIEF ADENUGA (SPEAKING; only Chief Adenuga
+speaks this line): CHIEF ADENUGA: "It is already signed. I cannot undo a
+government stamp with a phone call. But I will have this man's character
+looked into properly, quietly — and you will keep your own name to yourself
+a while longer."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, something
+almost like relief): TENIOLA (in elite British RP accent): "Thank you, Daddy."
+BEAT 3 (10-15s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this
+line): CHIEF ADENUGA: "Don't thank me yet. Thank me if he turns out to
+deserve it."
+Mood: a father's love disguised as caution. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE CONTRACT" (Clips 14-20 | 3:15-5:00)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): a low table in a private
+study. JI-HOON seated screen LEFT, TENIOLA seated screen RIGHT, a single
+printed document on the table between them, both faces open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "A no-fault dissolution"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — A PRIVATE STUDY, THE KANG RESIDENCE, afternoon, three days
+later.
+CAMERA (overall): a wide establishing shot, tightening to a two-shot at the
+table.
+BEAT 1 (0-5s): CAMERA: wide shot, JI-HOON, tall, lean, dark tousled hair,
+light grey-blue eyes, wearing a fitted black three-piece suit, no tie, seated
+screen left; TENIOLA, long honey-blonde box braids loose, wearing a plain
+powder-blue cotton blouse and cream wide-leg trousers, seated screen right, a
+printed document between them.
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, reading,
+clipped): JI-HOON: "One year, from the date of the certificate. At the end
+of the term, a no-fault dissolution, processed quietly."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, flat):
+TENIOLA (in elite British RP accent): "Efficient. Why a year, specifically?"
+Mood: a business meeting disguised as a marriage. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "My grandfather's founding charter"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — THE PRIVATE STUDY, continuous. BLOCKING (fixed, restate):
+JI-HOON screen left, TENIOLA screen right.
+CAMERA (overall): a slow push-in on Ji-hoon.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, setting the
+page down): JI-HOON: "My grandfather's founding charter for Kang Group names
+an unmarried heir ineligible to formally assume the Chairman's seat past his
+thirty-second birthday. I turn thirty-two in eleven months."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon continues): JI-HOON: "Two
+mornings ago reminded my own board, very publicly, that I am not, in fact,
+spoken for. A year gives me the runway to formally ascend without an
+emergency vote on my marital status."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, listening, absorbing it.
+Mood: the real, unromantic reason a contract exists at all. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "A succession clause"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — THE PRIVATE STUDY, continuous. BLOCKING (fixed, restate):
+JI-HOON screen left, TENIOLA screen right.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small,
+dry nod): TENIOLA (in elite British RP accent): "So I'm a succession clause."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, something
+almost like an apology in it): JI-HOON: "You're the fastest legal answer to
+a very old man's very old rule. I'd rather be honest about that than
+pretend it's romantic."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, almost
+approving): TENIOLA (in elite British RP accent): "That's the first entirely honest sentence anyone in
+your family has said to me since yesterday. Your grandmother excepted."
+Mood: two people choosing honesty over romance, and finding it oddly warmer.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Separate wings, separate schedules
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — THE PRIVATE STUDY, continuous. BLOCKING (fixed, restate):
+JI-HOON screen left, TENIOLA screen right.
+CAMERA (overall): a close two-shot, still.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line,
+continuing): JI-HOON: "Public appearances required at Kang family and Kang
+Group functions. Beyond that, our lives remain separate. Separate wing of
+the residence. Separate schedules."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small,
+dry nod): TENIOLA (in elite British RP accent): "Understood."
+BEAT 3 (10-15s): CAMERA: close insert on the document, Ji-hoon's finger
+moving down the page to the next clause.
+Mood: terms read like a business memo, nothing more. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "I don't need your money"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — THE PRIVATE STUDY, continuous. BLOCKING (fixed, restate):
+JI-HOON screen left, TENIOLA screen right.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line): JI-HOON:
+"A monthly allowance, for the duration of the marriage, commensurate with—"
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, cutting
+in, sharper than she means to): TENIOLA (in elite British RP accent): "I don't need your money."
+BEAT 3 (10-15s): CAMERA: close on JI-HOON, genuinely thrown, something
+softening into unexpected respect. JI-HOON (SPEAKING; only Ji-hoon speaks
+this line, quieter): JI-HOON: "Noted. I'll leave the clause in regardless.
+You can ignore it."
+Mood: pride mistaken for pride, and respected anyway. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Are you actually all right?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — THE PRIVATE STUDY, continuous. BLOCKING (fixed, restate):
+JI-HOON screen left, TENIOLA screen right.
+CAMERA (overall): a close two-shot, the clinical reading finally breaking.
+BEAT 1 (0-5s): CAMERA: close on JI-HOON, stopping mid-sentence, looking up
+properly for the first time. JI-HOON (SPEAKING; only Ji-hoon speaks this
+line, a real question, not part of the document): JI-HOON: "Are you actually
+all right? You said something, on the bench, about there being nothing left
+for anyone to take from you."
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, caught off guard, composure
+flickering. TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent): "I
+lost something recently that mattered to me for a long time. I'm not ready
+to talk about what, or who."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, a beat,
+he doesn't push): JI-HOON: "All right. I won't ask again until you bring it
+up yourself."
+Mood: the first crack in a purely businesslike arrangement. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "That wasn't in the template"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lit study style, handheld camera, shallow depth of
+field. INTERIOR — THE PRIVATE STUDY, continuous. BLOCKING (fixed, restate):
+JI-HOON screen left, TENIOLA screen right.
+CAMERA (overall): a close insert on the pen, then a close two-shot signing.
+BEAT 1 (0-5s): CAMERA: close insert, JI-HOON picking up a pen, adding a line
+to the bottom of the document by hand. JI-HOON (SPEAKING; only Ji-hoon
+speaks this line): JI-HOON: "If you need out of this sooner than a year,
+tell me. I won't make it difficult for you."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet):
+TENIOLA (in elite British RP accent): "That wasn't in the template." JI-HOON (SPEAKING; only Ji-hoon
+speaks this line, almost — almost — a smile): JI-HOON: "No. It wasn't."
+BEAT 3 (10-15s): CAMERA: close insert, both of them signing; faintly, down
+the hallway, MADAM KANG's voice (O.S., audio-only, distant) can be heard
+instructing a staff member — IMPORTANT: neither Ji-hoon nor Teniola's mouths
+move during this distant offscreen line, they simply react, faint amusement
+crossing both their faces.
+Mood: a handwritten kindness neither of them was required to give. Duration:
+15 seconds.
+
+================================================================================
+SCENE 4 — "QUIET CARE" (Clips 21-31 | 5:00-7:45)
+================================================================================
+Each clip below is its own vignette, a separate day within a three-week
+span. Wardrobe changes at every new vignette, as noted in each clip.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Jollof, made a particular way
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm morning-light style, handheld camera, shallow depth of field.
+INTERIOR — THE KANG RESIDENCE DINING ROOM, morning, over the following three
+weeks.
+WARDROBE THIS CLIP: TENIOLA wears a plain oatmeal cotton robe, hair loose;
+JI-HOON, passing through, wears a black cotton t-shirt and dark joggers.
+CAMERA (overall): a medium shot at the table, then a close insert on the
+bowl.
+BEAT 1 (0-5s): CAMERA: medium shot, TENIOLA seated at the long dining table,
+breakfast largely untouched, the strange new quiet of the house still
+unfamiliar to her body.
+BEAT 2 (5-10s): CAMERA: close insert, a house CHEF sets down a small,
+steaming bowl of jollof rice, made a particular way. TENIOLA (SPEAKING; only
+Teniola speaks (elite British RP accent) this line, surprised): TENIOLA (in elite British RP accent): "I didn't order this." CHEF
+(SPEAKING; only the chef speaks this line, already retreating): CHEF: "Oga
+Ji-hoon asked the kitchen to try a few things until one of them worked, ma."
+BEAT 3 (10-15s): CAMERA: wide shot, JI-HOON passing through the doorway with
+his own coffee, not stopping, not looking back, pretending not to have heard
+any of it.
+Mood: care delivered as if it were nobody's idea at all. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The driver who waits
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm evening-light style, handheld camera, shallow depth of field.
+INTERIOR — THE KANG RESIDENCE DINING ROOM, evening, one week in.
+WARDROBE THIS CLIP: TENIOLA wears a plain chambray shirt over dark jeans;
+JI-HOON wears a black button-down shirt, sleeves rolled, no tie.
+CAMERA (overall): a close two-shot over dinner.
+BEAT 1 (0-5s): CAMERA: medium shot, a private driver, previously assigned
+only to Ji-hoon's own schedule, waits outside Teniola's favorite Victoria
+Island coffee shop each morning without being asked twice (shown as a quick
+insert of the car waiting at the curb).
+BEAT 2 (5-10s): CAMERA: close two-shot, over dinner, TENIOLA raising it.
+TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line): TENIOLA (in elite British RP accent): "You've had your
+driver waiting outside my coffee shop every morning this week."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, not
+looking up from his plate): JI-HOON: "Scheduling. It's more efficient this
+way." TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, not quite believing
+him): TENIOLA (in elite British RP accent): "Of course it is."
+Mood: care disguised as logistics, and both of them knowing it. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The jacket in the rain
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, rain-soaked evening style, handheld camera, shallow depth of
+field. EXTERIOR — A KANG FOUNDATION SITE VISIT, under an awning, evening
+rain, two weeks in.
+WARDROBE THIS CLIP: TENIOLA wears a plain charcoal cotton sheath dress;
+JI-HOON wears a black suit, jacket currently coming off his own shoulders.
+CAMERA (overall): a wide shot of the downpour, then a close two-shot under
+the awning.
+BEAT 1 (0-5s): CAMERA: wide shot, sudden heavy Lagos rain outside a private
+event; TENIOLA waits under an awning for her car, arms crossed against the
+cold.
+BEAT 2 (5-10s): CAMERA: close insert, JI-HOON, black suit jacket already
+half off his own shoulders, drapes it over hers without a word, without
+meeting her eyes.
+BEAT 3 (10-15s): CAMERA: close on JI-HOON, looking resolutely out at the
+rain like he hasn't done anything at all.
+Mood: an unnamed kindness performed as if it were nothing. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The books with no note
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, low-lamplight style, handheld camera, shallow depth of
+field. INTERIOR — THE KANG RESIDENCE LIBRARY, then TENIOLA's bedroom
+nightstand, night, later that week.
+WARDROBE THIS CLIP: JI-HOON wears a black cotton henley, sleeves pushed up.
+CAMERA (overall): a close insert on the book, then a close insert on the
+nightstand.
+BEAT 1 (0-5s): CAMERA: close insert, JI-HOON passing the library, finding a
+novel left open, face down, on the arm of a chair — a name he doesn't
+recognize on the spine.
+BEAT 2 (5-10s): CAMERA: close insert, two days later, three more books by
+the same author appear on TENIOLA's nightstand, no note.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face, noticing them, saying
+nothing, a small, private warmth crossing her expression.
+Mood: care that refuses to sign its own name. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — 2 a.m., the far end of the couch
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic low, near-dark lamplight style, handheld camera, shallow depth of
+field. INTERIOR — THE KANG RESIDENCE FAMILY SITTING ROOM, near 2 a.m.,
+continuous week.
+WARDROBE THIS CLIP: TENIOLA wears a soft grey jersey pajama set; JI-HOON
+wears a black t-shirt and joggers.
+CAMERA (overall): a wide shot of the dark room, then a close two-shot on the
+couch.
+BEAT 1 (0-5s): CAMERA: wide shot, TENIOLA sitting up alone in the dark,
+knees drawn to her chest, an old, familiar restlessness on her face in the
+low light.
+BEAT 2 (5-10s): CAMERA: medium shot, JI-HOON, unable to sleep himself, finds
+her there and sits down at the far end of the same couch, a full couch-length
+apart, saying nothing.
+BEAT 3 (10-15s): CAMERA: close, slow push-in, TENIOLA eventually falling
+asleep sitting up, slowly, beside him; Ji-hoon stays exactly where he is,
+awake, watchful.
+Mood: presence offered without a single word, and accepted the same way.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — Madam Kang's tea
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm afternoon-light style, handheld camera, shallow depth of
+field. EXTERIOR — THE KANG RESIDENCE VERANDA, afternoon, week three.
+WARDROBE THIS CLIP: TENIOLA wears a plain blush-pink cotton wrap dress;
+MADAM KANG wears a cream silk hanbok-style blouse and a simple charcoal
+skirt, silver-white hair still in her signature short updo, a single jade
+bracelet — a lighter, more casual variation on her Scene 1 formal robes.
+CAMERA (overall): a wide establishing shot, tightening to a close two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, MADAM KANG, 70, commanding but warm
+presence, finds TENIOLA alone on the veranda and sits beside her without
+asking permission, pouring tea for them both.
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+matter-of-fact): MADAM KANG: "My husband built this entire company on a
+piece of paper nobody thought he'd honor either, you know. A contract is
+only ever as real as the two fools who signed it decide to make it,
+afterward, when nobody's forcing them to anymore."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, careful):
+TENIOLA (in elite British RP accent): "Is that supposed to be reassuring, ma'am?"
+Mood: an old woman's wisdom, delivered as gossip. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "Drink your tea"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm afternoon-light style, handheld camera, shallow depth of
+field. EXTERIOR — THE KANG RESIDENCE VERANDA, continuous. BLOCKING (fixed,
+restate): MADAM KANG and TENIOLA seated side by side, a full arm's length
+apart, both faces open to camera.
+CAMERA (overall): a close two-shot, holding still.
+BEAT 1 (0-5s): MADAM KANG (SPEAKING; only Madam Kang speaks this line, a
+dry, satisfied smile): MADAM KANG: "It's supposed to be true. I find those
+overlap more often than people expect."
+BEAT 2 (5-10s): CAMERA: close insert, Madam Kang patting Teniola's hand
+once, brisk again.
+BEAT 3 (10-15s): MADAM KANG (SPEAKING; only Madam Kang speaks this line):
+MADAM KANG: "Drink your tea. You are too thin, and I have already told the
+kitchen so twice this week."
+Mood: fierce, unconditional loyalty, disguised as bossiness. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — The photograph that lasts two seconds too long
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm event-lighting style, flashbulbs, handheld camera, shallow
+depth of field. INTERIOR — A KANG FAMILY CHARITY FUNCTION, evening, week
+three.
+WARDROBE THIS CLIP: TENIOLA wears a plain muted-teal cotton wrap dress;
+JI-HOON wears a black suit.
+CAMERA (overall): a wide shot of the event, tightening to a close insert on
+their joined hands.
+BEAT 1 (0-5s): CAMERA: wide shot, TENIOLA and JI-HOON photographed for the
+society pages, holding hands for the required three seconds, flashbulbs
+popping.
+BEAT 2 (5-10s): CAMERA: close insert, his hand stays around hers a full two
+seconds longer than the photograph needs.
+BEAT 3 (10-15s): CAMERA: close two-shot in the car afterward, neither of
+them mentioning it out loud, both of them having noticed.
+Mood: a gesture that outlasts its own excuse. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "(Wife)"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic low, near-dark lamplight style, handheld camera, shallow depth of
+field. INTERIOR — JI-HOON's PRIVATE STUDY, late night, week three.
+WARDROBE THIS CLIP: JI-HOON wears a black dress shirt, sleeves rolled, no
+tie, alone.
+CAMERA (overall): a close insert on the phone screen, held for the whole
+clip.
+BEAT 1 (0-5s): CAMERA: close insert, JI-HOON alone, looking at his phone —
+her contact saved under "Teniola Adenuga (Wife)."
+BEAT 2 (5-10s): CAMERA: close insert, he deletes the word "(Wife)," stares
+at the blank space where it was.
+BEAT 3 (10-15s): CAMERA: close insert, he retypes it, stares at it again,
+does not delete it a second time, sets the phone down, unsettled by his own
+hand.
+Mood: a private admission he isn't ready to say out loud yet. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — The gold-embossed invitation
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm morning-light style, handheld camera, shallow depth of field.
+INTERIOR — THE KANG RESIDENCE FRONT HALL, morning, three weeks to the day
+since the registry.
+WARDROBE THIS CLIP: TENIOLA wears a soft dove-grey knit sweater and jeans;
+JI-HOON wears a black cashmere sweater.
+CAMERA (overall): a close insert on the envelope, then a medium two-shot.
+BEAT 1 (0-5s): CAMERA: close insert, a gold-embossed invitation arriving by
+courier, addressed to "MR. AND MRS. KANG": THE LAGOS HEART FOUNDATION
+requests the pleasure of their company at its Twelfth Annual Gala.
+BEAT 2 (5-10s): CAMERA: medium two-shot, JI-HOON reading it over TENIOLA's
+shoulder in the front hall. JI-HOON (SPEAKING; only Ji-hoon speaks this
+line, mild): JI-HOON: "My father's office already RSVP'd for both of us
+before I saw this. A married Kang heir attending his first public function
+as one is good for the share price, apparently."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, dry):
+TENIOLA (in elite British RP accent): "Of course it is. Should I wear something forgettable again?"
+Mood: an ordinary domestic moment about to become a hinge point neither of
+them can see yet. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — "I only notice you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm morning-light style, handheld camera holding still, shallow
+depth of field. INTERIOR — THE KANG RESIDENCE FRONT HALL, continuous,
+closing the part.
+CAMERA (overall): a close two-shot, then a slow pull-back to a wide shot.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, a beat,
+studying her, not quite a smile, close to one): JI-HOON: "Wear whatever you
+like. I've stopped noticing what you're wearing lately anyway. I only
+notice you."
+BEAT 2 (5-10s): CAMERA: close on both of them, something passing between
+them, brief and unnamed, before the ordinary business of the morning closes
+back over it.
+BEAT 3 (10-15s): CAMERA: slow pull-back to a wide shot, both of them
+standing in the front hall, invitation still in her hand, three weeks into a
+marriage that is still, on paper, only a one-year contract.
+Mood: quiet care finally almost naming itself, one sentence away from the
+truth. Duration: 15 seconds.
+
+================================================================================
+END OF PART 05 GROK CLIP PACK — 31 CLIPS, 7:45 TOTAL RUNTIME
+================================================================================

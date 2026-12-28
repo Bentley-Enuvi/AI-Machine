@@ -1,0 +1,575 @@
+================================================================================
+DISCUSSION & ENGAGEMENT TRIGGERS — CROSS-SERIES PATTERN ANALYSIS
+Source material: "Osita and His Girlfriend" (24 episodes) + "The Hidden Passport"
+(20 episodes), both Marvellous.Tv. Synthesized from the per-episode "DISCUSSION
+TRIGGERS" sections, inline scene-level trigger notes, "CONNECTION TO NEXT
+EPISODE" sections, and on-screen text-card transcriptions in
+01_OSITA_COMPLETE_SCRIPT.txt and 02_HIDDEN_PASSPORT_COMPLETE_SCRIPT.txt.
+Purpose: feed a "Future Idea Generator" for designing new stories with strong,
+genuinely divisive discussion triggers — so this document is precise about
+MECHANISM, not just which moments were "dramatic."
+================================================================================
+
+
+================================================================================
+SECTION 1 — CATALOG OF TRIGGERS BY TYPE
+================================================================================
+
+Every trigger found across both series falls into one of ten recurring
+mechanisms. Types are ordered roughly by frequency of appearance.
+
+--------------------------------------------------------------------------------
+TYPE A — DRAMATIC IRONY THE AUDIENCE CAN SEE BUT THE CHARACTER CANNOT
+--------------------------------------------------------------------------------
+The single most common trigger type in both shows. The audience is handed
+information a character doesn't have, and the "discussion" is really the
+pleasure/dread of anticipating the gap closing.
+
+- Osita Ep01, Scene 07: Vero boasts to her manager, "My man is world class, a
+  young billionaire... I'm not working because I need the salary" minutes
+  after the audience watched Osita get stripped down to a mechanic's apprentice
+  by the Chief. REACTION: "she has no idea," screenshot/quote bait. DISAGREE:
+  low — almost no one defends the lie itself; disagreement is more about who's
+  more foolish/culpable (see Type B). DELAYED: yes, explicitly — the episode
+  ends on the boast, unresolved, carried into Ep02.
+- Osita Ep07: Amanda asks Vero, "Can you confidently tell me how this man made
+  his money?" — posed directly to a Vero who (and audience) both know the
+  honest answer is "he can't." DELAYED across an entire arc — Amanda's warning
+  is never actually confirmed to Vero on-screen in any subsequent episode; the
+  loop simply goes dormant (see Section 3).
+- Osita Ep16: Vero's jealousy of Celine inadvertently protects the fraud that
+  will eventually destroy her — the discussion trigger here is literally
+  "is this dramatic irony intentional or just convenient plot mechanics,"
+  i.e., audience awareness of the story's own machinery becomes the trigger.
+- Hidden Passport Ep12: Mama and Steven credit "Pastor John's prayer" for
+  David returning the passport, when the audience already knows it was David's
+  own moral choice — a clean, low-stakes irony gap engineered for "if only
+  they knew" comments.
+- Hidden Passport Ep11: the pastor prophesies Kyra's wealth and happiness in
+  America in the same episode the audience has watched her nearly run over
+  and told she'll work five years unpaid.
+
+--------------------------------------------------------------------------------
+TYPE B — HYPOCRISY EXPOSED / THE ACCUSER IS GUILTY OF THE SAME THING
+--------------------------------------------------------------------------------
+This is the type most likely to generate GENUINE two-sided argument (see
+Section 4), because it removes the easy "villain vs. victim" reading and
+forces viewers to weigh degrees of guilt rather than presence/absence of guilt.
+
+- Osita Ep01, Scene 03: Osita accuses Vero of an unexplained income source
+  ("heaven will expose it") in the same conversation where he is caught lying
+  about a Range Rover pickup. TRIGGER: "Who's really lying more here? Is he a
+  hypocrite for accusing her when he's doing the same thing?" DELAYED: yes,
+  carried forward as the single strongest hook into Ep02.
+- Osita Ep02, Scene 01: Vero mocks Osita for driving a keke while herself
+  contributing nothing financially; he counters that his "feed the household"
+  labor is honest even if his billionaire persona is fake. TRIGGER: is Vero's
+  refusal legitimate self-preservation or classism; is Osita's defense
+  sympathetic or undercut by his own lie. Answer not delayed — the show plays
+  both sides straight in the same scene without adjudicating.
+- Osita Ep09: Vero fabricates a harassment/assault claim against a security
+  guard to Osita, based on a real but much milder kitchen argument the
+  audience just watched — no character ever calls out the discrepancy.
+- Osita Ep13: Vero backs Osita's classist insult of a forex operator
+  ("maybe he doesn't have the financial capacity") — likely to draw criticism
+  of her specifically, complicating any reading of her as purely a victim.
+
+--------------------------------------------------------------------------------
+TYPE C — MORALLY AMBIGUOUS DECISION WITH NO CLEAR RIGHT ANSWER
+--------------------------------------------------------------------------------
+The type most explicitly engineered as a poll question (see Section 2), where
+BOTH the "yes" and "no" position are defensible using different, legitimate
+value systems (loyalty vs. autonomy, mercy vs. accountability, honesty vs.
+self-preservation).
+
+- Hidden Passport Ep01: Should David give Kaira back her passport and ticket
+  after learning she planned to leave without telling him? MORAL QUESTION:
+  does betrayal justify obstruction/control? Never resolved at episode's end;
+  the eventual answer (yes, unconditionally — Ep07) comes six episodes later.
+- Hidden Passport Ep03b: "Do You Support David For Involving The Police?" over
+  Steven's break-in/eavesdropping plan — proportionality-of-response question
+  (private reckoning vs. law enforcement against a future brother-in-law).
+- Hidden Passport Ep15: Should Angela donate a kidney to the woman who slept
+  with her husband? The scene is explicitly built ("engineered to split
+  audience sympathy" per the source analysis) so that refusing reads as
+  righteous AND as "evil for evil," the exact inversion of David's earlier
+  choice to return the passport unconditionally.
+- Osita Ep05: Osita's "it's a sign of respect" excuse for introducing Isabella
+  under a false pretext to two women — genuine disagreement about where
+  hospitality-flattery ends and deception begins, though the show tips its
+  hand via Isabella's blistering rebuttal (a "not fully open" case — see
+  Section 4).
+- Osita Ep15: "Whether Silas deserves to go to jail for Osita's actions given
+  he had no knowledge" — an employer/apprentice liability question with no
+  in-story resolution offered.
+
+--------------------------------------------------------------------------------
+TYPE D — VICTIM IS COMPLICIT IN THEIR OWN DOWNFALL
+--------------------------------------------------------------------------------
+- Osita Ep12: Vero resigns a real, stable job and convinces her mother to
+  demolish the family's ancestral roof, based entirely on unverified promises.
+  TRIGGER explicitly designed for "please don't do this" comments and
+  real-life scam-victim comparisons.
+- Osita Ep04: The mechanic-phone-call scene lets the audience watch, in real
+  time, that the "CEO" reassuring Vero is a mechanic mid-repair — is Vero
+  willfully blind, genuinely deceived, or complicit?
+- Hidden Passport Ep08/Ep12: Kaira leaves David (who gave her a kidney) for
+  Sammy's promise of America, and Sammy's plan mirrors the exact
+  passport-confiscation control move David was earlier accused of — a
+  structural echo the source analysis flags as "is this the show's thesis
+  that every man controls her via documents, or coincidence?"
+- Osita Ep17: Vero, having lost her job, her home, and facing exposure as a
+  fraud's enabler, decides to crawl back to "Vincent" and beg forgiveness —
+  raising the question of whether her arc earns sympathy or frustration.
+
+--------------------------------------------------------------------------------
+TYPE E — CON ARTIST / VILLAIN GETS AWAY WITH IT (fully or provisionally)
+--------------------------------------------------------------------------------
+- Osita finale (Ep20): Osita is legally convicted (75 years, ₦2.1B
+  restitution) in a courtroom scene, but the episode then cuts to him
+  triumphantly marrying Amanda in an uncontested wedding, with no scene of
+  exposure or comeuppance ever staged for that relationship. The central
+  deception (Amanda not knowing she's marrying a convicted fraudster under a
+  false name) is allowed to complete, unexposed. This is the single largest
+  "gets away with it" moment in either series specifically because it isn't
+  resolved even by the finale — it holds two incompatible endings (convicted
+  felon / triumphant groom) simultaneously and lets the audience reconcile it.
+- Osita Ep17: the church he defrauded of ~900 million Naira never catches him
+  on-screen within the analyzed run; the thread simply goes dormant.
+- Hidden Passport Ep17 (last available episode): Sammy's abuse of Kaira is
+  never punished directly on-screen; his marriage collapses (karmic, but
+  indirect) rather than any direct confrontation of consequence.
+
+--------------------------------------------------------------------------------
+TYPE F — SAVAGE CLAPBACK / QUOTABLE INSULT MOMENT
+--------------------------------------------------------------------------------
+These generate high engagement (comments quoting/repeating the line) but
+LOW genuine disagreement — virtually everyone agrees the line is either
+delicious or appalling; the "debate," if any, is about tone rather than
+substance.
+- Osita Ep09: security guard's deadpan "get angry, resign, and leave" to
+  Vero's threats.
+- Osita Ep13: Osita's closing line, "I will brainwash another girl with fish
+  brain... because they don't want to have sense" — deliberately contemptuous,
+  built to generate outrage replies about the show's treatment of its female
+  characters.
+- Hidden Passport Ep13a: "Kyra, that dog is more important than you in this
+  house" (repeated twice) — instantly quotable cruelty.
+- Hidden Passport Ep12: Papa's "why did he not pray for his own family?" as a
+  quotable takedown of prosperity-gospel logic.
+- Osita Ep10 (Extra): "There is no sister in the jungle, there is no friend in
+  the jungle" — proverb-style, ripe for repetition.
+
+--------------------------------------------------------------------------------
+TYPE G — REAL-WORLD SOCIAL COMMENTARY / RECOGNITION BAIT
+--------------------------------------------------------------------------------
+Triggers that work not because of plot stakes but because they map directly
+onto a real, named social phenomenon the audience has personal experience
+with or opinions about.
+- Osita Ep01: the Chief's tirade about bleaching cream and hairstyles — real,
+  specific commentary on skin-bleaching and vanity spending among young
+  Nigerian men, versus a "you don't understand image-as-investment" counter.
+- Osita Ep11/Ep14/Ep18-Extra: the advance-fee "bank account upgrade" scam
+  mechanism is realistic enough that viewers are expected to comment
+  recognizing/warning about the real-world fraud pattern.
+- Osita Ep01, Scene 04 (family-pressure theme) / Hidden Passport Ep01: the
+  family's commodification of a daughter/partner for collective financial
+  gain — explicitly tied by the source analysis to "japa"
+  (emigration)-pressure dynamics in real Nigerian families.
+- Hidden Passport Ep04/Ep08/Ep09: Sam's exploitative "bring my sister to work
+  as a maid" plan, and his wife's calm complicity — flagged as the darkest,
+  most realistic bait in the whole series, inviting real-world diaspora-labor
+  comparisons.
+- Hidden Passport Ep11/Ep12/Ep13b: the "Pastor John" prosperity-gospel-fraud
+  subplot — built specifically to provoke real-world outrage/recognition
+  about predatory prophets extracting money from desperate families.
+
+--------------------------------------------------------------------------------
+TYPE H — PURE CURIOSITY / MYSTERY BAIT (NO MORAL CONTENT)
+--------------------------------------------------------------------------------
+Generates comment volume through speculation, not disagreement — the weakest
+form of "discussion" because there is nothing to argue, only to guess.
+- Osita Ep03: the CV-wrapped-in-suya cliffhanger — "who is this, how does this
+  connect" — explicitly noted in the source analysis as curiosity/speculation
+  rather than moral debate.
+- Osita Ep05: the unexplained market-vendor refusal ("what does the sign
+  say?") — a classic dangling mystery with the answer fully withheld.
+- Hidden Passport Ep02: "the identity of the unnamed young man who leads the
+  house-search plan" — pure who-is-this bait.
+- Hidden Passport Ep03: the wordless insert of the fiancé smiling with a
+  passport-like booklet — a visual plant designed to spark "he has it!"
+  speculation rather than a moral argument.
+- Osita Ep11 (Extra): "who is really the target in the 'delete her
+  completely' hitman scene" — mystery, not moral debate.
+
+--------------------------------------------------------------------------------
+TYPE I — ESCALATING ABSURDITY / DISBELIEF BAIT
+--------------------------------------------------------------------------------
+Comedic rather than divisive — the "debate," where one exists, is "how much
+further can this go," not a genuine values clash.
+- Osita Ep11: Osita claims to have invented the technology behind Tesla and
+  sold it to Elon Musk for $10 billion.
+- Osita Ep13: a Real Madrid takeover bid, an approved Mbappé transfer,
+  Vinicius Jr as "errand boy," a Mourinho negotiation — real footballer/club
+  names dropped into fantasy claims, "almost guaranteed" to generate
+  football-fan comments regardless of plot investment.
+- Osita Ep15: a Kenyan presidential private jet, $10 billion invested in
+  Kenya, sponsoring a Nigerian moon mission, bribing Super Eagles players.
+- Osita Ep19 (prison "boss" scene): hijacking a presidential jet to
+  Casablanca, a $17M Niger Delta oil sale to Brazilians.
+These are flagged in the source material as "meme-able" rather than
+discussion-worthy in the moral sense — useful to note as a DISTINCT category
+from Type C, because absurdity generates laughs/shares, not disagreement.
+
+--------------------------------------------------------------------------------
+TYPE J — ENGINEERED "PICK-A-SIDE" SYMPATHY SPLIT
+--------------------------------------------------------------------------------
+Distinct from Type C in that these are staged as live arguments IN SCENE
+(both positions voiced by characters in the same beat) rather than posed as
+an abstract dilemma.
+- Osita Ep02, Scene 01 (the keke fight): Vero's refusal to be seen in a
+  tricycle vs. Osita's "I feed this household" — "likely to split viewers
+  into 'team Vero' and 'team Osita' camps immediately."
+- Osita Ep03 (the car roast): Vero's escalating insults about the age of
+  Vincent's car — "some viewers will call her a shallow gold-digger, others
+  will defend her honesty about being lied to repeatedly."
+- Osita Ep06: Vero publicly fires a security guard over a minor slight —
+  "she's cruel and entitled" vs. "she doesn't know the full situation, and
+  the guard did fail to help with heavy bags."
+
+--------------------------------------------------------------------------------
+TYPE K — PROPORTIONALITY-OF-CONSEQUENCE QUESTION
+--------------------------------------------------------------------------------
+- Osita Ep10 (Extra): was arrest a proportionate consequence for the laundry
+  proprietor's secret re-renting scheme, given the actual harm (a suit rented
+  for 5,000 naira)?
+- Osita Ep15: does Silas deserve jail for his apprentice's unauthorized theft?
+- Hidden Passport Ep03b: is involving the police a proportionate response to
+  a future brother-in-law's break-in/eavesdropping attempt, or a serious
+  overreach?
+- Hidden Passport Ep16: was Papa right to entrap a beloved community pastor,
+  or is testing a religious figure itself a moral violation regardless of
+  outcome?
+
+
+================================================================================
+SECTION 2 — EXPLICIT ON-SCREEN ENGAGEMENT DEVICES (TEXT CARDS, POLLS, ASIDES)
+================================================================================
+
+Both series routinely close an episode with a literal on-screen text card
+posing a question, and/or a spoken-to-camera aside ("let me know in the
+comments"). These are a DIFFERENT MECHANISM from the organic in-story
+triggers cataloged in Section 1 — they are authored directly TO the audience
+rather than emerging from character behavior, and they cluster into three
+distinct sub-types with very different discussion value:
+
+--------------------------------------------------------------------------------
+2.1 — FULL CATALOG OF VERBATIM TEXT CARDS FOUND
+--------------------------------------------------------------------------------
+OSITA AND HIS GIRLFRIEND:
+- Ep04: "Do you support the way Vincent is trying to throw Vero out of his
+  house?"
+- Ep06: "WILL U PITY VERO WHEN THE TRUTH IS OUT?" + "THE TRUTH IS ABOUT TO BE
+  UNVEILED"
+- Ep09 (Extra): "Who is in more trouble now? Osita or the laundry man? Predict
+  the next episode in one sentence."
+- Ep09 (numbered): "Do You Want Osita Out Of Prison? Share This Video"
+- Ep11: "Do You Pray To Have An In-Law Like Osita?"
+- Ep12: "Do You Blame Him For Removing The Roof?" + "Have you ever met someone
+  who lived a fake rich life like Osita? Share your experience."
+- Ep15: "Do You Want Osita To Escape This?" + "How Much Do You Think Osita
+  Will Donate?"
+- Ep17: "Should Vincent Forgive And Accept Vero Back? SHARE THIS VIDEO"
+- Ep18: "Do You Think Vero Will Get Back Her Job?" + "SHARE THIS VIDEO" +
+  spoken aside, "...let me know in the comments..."
+- Ep20 (finale): "Did you pity For Vero And Celine At The End?" + "Rate This
+  Movie From 1-10" + "SHARE THIS MOVIE"
+
+THE HIDDEN PASSPORT:
+- Ep01: "Should David give Kaira back her passport and ticket?"
+- Ep03b: "Do You Support David For Involving The Police?"
+No further explicit text-card polls were found in Episodes 04-17 of Hidden
+Passport — that series relies far more heavily on organic (Type A-K) triggers
+and unresolved cliffhangers than on authored end-cards; Osita leans much more
+heavily on the literal poll mechanic, using one in roughly half its episodes.
+
+--------------------------------------------------------------------------------
+2.2 — THREE SUB-TYPES OF TEXT-CARD QUESTION, AND WHICH ONES ARE ACTUALLY OPEN
+--------------------------------------------------------------------------------
+(a) GENUINELY OPEN MORAL POLLS — the story has NOT yet supplied its own
+    verdict, and reasonable viewers land on different sides:
+    - "Should David give Kaira back her passport and ticket?" (HP Ep01) — the
+      story doesn't resolve this for 6 more episodes (Ep07).
+    - "Do you support the way Vincent is trying to throw Vero out of his
+      house?" (Osita Ep04) — never adjudicated on-screen.
+    - "Do You Support David For Involving The Police?" (HP Ep03b) — a real
+      proportionality question the show does not settle.
+    - "Should Vincent Forgive And Accept Vero Back?" (Osita Ep17) — genuinely
+      unresolved: forgiveness never shown granted or refused.
+    - "Do You Want Osita Out Of Prison?" (Osita Ep09) — genuinely divisive
+      because it asks for sympathy toward an active repeat-offender.
+    These are the STRONGEST of the explicit devices because they function
+    exactly like Type C organic triggers — they just make the question
+    literal instead of implicit.
+
+(b) RHETORICAL / "OBVIOUSLY-ANSWERED" PROMPTS — phrased as a question but
+    functionally a punchline or a moral already delivered by the story;
+    almost no one actually disagrees:
+    - "Do You Pray To Have An In-Law Like Osita?" (Osita Ep11) — clearly
+      rhetorical; nobody is arguing "yes."
+    - "Did you pity For Vero And Celine At The End?" (Osita finale) — paired
+      with a voiceover that has ALREADY told the audience how to feel
+      ("remove men like Osita... remove women like Vero and Celine"),
+      so the card is validating a verdict the show just stated outright,
+      not opening one.
+    - "WILL U PITY VERO WHEN THE TRUTH IS OUT?" (Osita Ep06) — the audience
+      already knows the answer is coming and roughly what shape it takes;
+      this is anticipation-bait dressed as a question, not a real toss-up.
+    These generate shares/comments through AGREEMENT and quoting, not through
+    disagreement — useful for virality, not for "hot debate" the way (a) is.
+
+(c) PLOT-PREDICTION PROMPTS — not moral at all, just asking viewers to guess
+    what happens next:
+    - "Do You Think Vero Will Get Back Her Job?" (Osita Ep18)
+    - "How Much Do You Think Osita Will Donate?" (Osita Ep15)
+    - "Predict the next episode in one sentence" (Osita Ep09 Extra)
+    - "Rate This Movie From 1-10" (Osita finale)
+    These drive comment VOLUME (everyone can answer) but not disagreement —
+    they're closer to a guestbook prompt than a debate starter.
+
+--------------------------------------------------------------------------------
+2.3 — HOW EXPLICIT DEVICES DIFFER FROM ORGANIC TRIGGERS (KEY FINDING)
+--------------------------------------------------------------------------------
+The on-screen cards are written to be broad, simple, and screenshot-able —
+short enough to read in two seconds, phrased as yes/no or a single guess.
+The organic in-scene triggers (Section 1) carry all of the actual NUANCE:
+mutual hypocrisy, cultural specificity, real-world recognition, competing
+legitimate values. In practice the text cards mostly SUMMARIZE OR RE-POINT AT
+a trigger the scene work already built (e.g., Osita Ep17's poll about
+forgiveness only lands because the preceding scenes already made Vero's
+homelessness and humiliation vivid) — they rarely introduce new
+discussion-worthy content on their own. A text card with no scene-level setup
+behind it (e.g., a bare "Rate This Movie 1-10") generates numbers, not
+argument. The strongest episodes pair a Type C/Type B organic trigger with a
+matching explicit card that simply asks the question the scene already
+provoked — the card is a delivery mechanism, not the source of the
+disagreement itself.
+
+
+================================================================================
+SECTION 3 — THE DELAYED-ANSWER PATTERN (CONCRETE CHAINS)
+================================================================================
+
+Both shows repeatedly open a moral or factual question and then deliberately
+withhold the answer for multiple episodes — sometimes permanently. This is
+distinct from a simple cliffhanger (a plot event left mid-action); it is
+specifically a QUESTION planted in dialogue or juxtaposition that the show
+consciously declines to answer at the point of maximum audience interest.
+
+--------------------------------------------------------------------------------
+3.1 — CHAINS THAT EVENTUALLY PAY OFF
+--------------------------------------------------------------------------------
+- OSITA — "Will the roof money ever materialize?": opened Ep12 (Vero
+  convinces her mother to demolish the ancestral roof on the promise of
+  200M+ Naira) → restated/deepened Ep14 (same con run on Celine's family) →
+  ANSWERED Ep18 (Extra): the money was never real — it was
+  counterfeit/movie-prop cash, and Vero's mother is arrested trying to
+  exchange it. Total delay: 6 episodes.
+- OSITA — "Is Vero's benefactor lying about being a billionaire?" (i.e., is
+  "Vincent" actually rich): opened Ep01 Scene 02 (luxury car, UK-shares claim)
+  → PARTLY ANSWERED same episode, Scene 04-05 (revealed as a rented car,
+  apprentice wage) — one of the few loops closed within a single episode,
+  used deliberately to convert a comedic premise into a moral standoff before
+  the audience has time to speculate further.
+- HIDDEN PASSPORT — "Should/will David return the passport?": opened Ep01 as
+  an explicit poll → escalates through concealment (Ep01-03) into attempted
+  destruction (Ep05, "I will destroy it in peace") → ANSWERED Ep07: David
+  hands it back unconditionally, no explanation shown for the reversal.
+  Total delay: 7 episodes, and the reversal itself is left causally
+  unexplained — the ANSWER arrives but the WHY does not, extending discussion
+  rather than closing it.
+- HIDDEN PASSPORT — "Why is Sammy doing this to Kyra?": the exploitation
+  itself opens Ep04/08 (passport confiscation, unpaid maid labor) → the
+  MOTIVE is withheld until Ep12's "fire for fire" confession monologue
+  (revenge for being dumped while broke years earlier). Total delay: ~8
+  episodes of pure "why" before the show ever explains itself.
+- HIDDEN PASSPORT — "Who actually engineered Kyra's downfall?": Kyra's
+  criminal jeopardy/deportation crisis unfolds across Ep14-16 with the cause
+  withheld → Ep16 reveals her own brother Steven paid a native doctor to
+  spiritually manipulate her into committing the crime, specifically so she'd
+  be deported and re-extractable for money — retroactively recasting every
+  earlier "family is oblivious" trigger (Ep09) as "family is the villain."
+
+--------------------------------------------------------------------------------
+3.2 — CHAINS THAT NEVER PAY OFF WITHIN THE AVAILABLE EPISODES
+--------------------------------------------------------------------------------
+- OSITA — "What is Vero's real, unexplained income source?" (the Range Rover
+  Velar / VIP Uber mystery): opened Ep01 Scene 03, explicitly flagged as "the
+  single strongest hook for Episode 2" — never actually resolved across the
+  24 analyzed episodes. This is a genuine dangling loop, not merely a slow
+  one.
+- OSITA — "Does Vero ever learn Amanda's warning was correct?": Amanda's Ep07
+  line ("the man you're proudly talking about today may not even be who he
+  claims to be") is never confirmed or referenced again in any subsequent
+  Osita episode covered.
+- OSITA — the central deception at the heart of the finale (does Amanda ever
+  learn Osita is a convicted fraudster under a false name) is explicitly
+  never shown — the series ends with this the single largest unresolved
+  question in either show.
+- HIDDEN PASSPORT — Kyra's second-kidney medical crisis (opened Ep14-15) and
+  the identity of the woman in David's "surprise engagement" (opened Ep17,
+  the last available episode) are both left open at the point the source
+  material's coverage ends — genuinely unresolved rather than intentionally
+  "delayed to a known future payoff."
+
+--------------------------------------------------------------------------------
+3.3 — A DISTINCT SUB-CASE: UNRESOLVED CONTINUITY VS. DELIBERATE DELAY
+--------------------------------------------------------------------------------
+Not every open loop in the corpus is a deliberate technique — some are
+apparent production/writing inconsistencies (e.g., Osita's Ep03-06 confusion
+over whether "Vincent" and "Osita" are one man or two separate suitors; Hidden
+Passport's repeated renaming of the same character as Kyra/Kaira/Kara/Cara;
+the "two Mothers" confusion in HP Ep05). These generate real audience
+speculation/comments too ("is this the same character?") but the source
+analysis is careful to flag them AS ambiguity rather than as engineered
+suspense — worth keeping distinct in a Future Idea Generator: unintentional
+confusion can accidentally produce engagement, but it is not a reliable or
+repeatable design technique, and it risks reading as sloppy rather than
+suspenseful if a viewer concludes it's a mistake rather than a choice.
+
+
+================================================================================
+SECTION 4 — WHAT MAKES A TRIGGER STRONG (GENUINE DISAGREEMENT) VS. WEAK
+================================================================================
+
+--------------------------------------------------------------------------------
+4.1 — THE FIVE CONDITIONS FOR A STRONG (GENUINELY DIVISIVE) TRIGGER
+--------------------------------------------------------------------------------
+Cross-referencing every trigger the source material explicitly rates as
+"split," "likely to divide," or "genuinely arguable both ways" against the
+ones rated "no real disagreement," five conditions recur:
+
+1. BOTH SIDES MUST DEFEND A LEGITIMATE VALUE, NOT JUST A CHARACTER.
+   Strong: Osita Ep02's keke fight — one side defends dignity/self-image,
+   the other defends honest labor and provider-pride. Both are real values.
+   Weak: Osita Ep19's opening (three men robbing a sleeping homeless woman) —
+   there is no legitimate value on the thieves' side; it's "villain did a bad
+   thing," full stop.
+
+2. THE ACCUSER MUST HAVE THEIR OWN HIDDEN FAULT (Type B, hypocrisy).
+   This is the single most reliable strength-multiplier in the whole corpus.
+   Ep01 Scene 03 ("who's really lying more here?") is rated as converting "a
+   comedic embarrassment premise into a genuine moral standoff" specifically
+   because NEITHER party is clean. A trigger where one party is simply
+   wronged and the other simply wrongs them (e.g., Sammy confiscating Kyra's
+   passport the moment she arrives, Ep08) reads as exploitation, not debate —
+   note the source material calls that one "the episode's strongest and
+   darkest discussion bait" for OUTRAGE, not disagreement; people don't split
+   into camps defending Sammy.
+
+3. THE SHOW MUST WITHHOLD ITS OWN VERDICT, NOT STATE IT.
+   Compare Osita Ep05 (Isabella's blistering rebuttal to Osita's "sign of
+   respect" excuse "largely settles the show's own verdict on it" — flagged
+   as an example where the answer is NOT delayed, and correspondingly the
+   source material describes the disagreement potential as diluted/"most
+   viewers side with Isabella") against Osita Ep02 (the keke fight, where
+   "the show doesn't resolve this itself" and is explicitly rated as
+   splitting viewers into two camps "immediately"). The finale voiceover
+   telling the audience directly to "remove men like Osita... remove women
+   like Vero and Celine" is the clearest case of a show foreclosing debate by
+   stating its own moral outright rather than dramatizing a scene the
+   audience must judge for itself.
+
+4. IT MUST BE GROUNDED IN SOMETHING THE VIEWER CAN MAP ONTO REAL EXPERIENCE.
+   The strongest recurring triggers are the ones tied to a real, nameable
+   social pattern viewers have opinions about independent of this specific
+   plot: skin-bleaching vanity spending (Osita Ep01), diaspora
+  labor-exploitation ("bring my sister to work as a maid," HP Ep04),
+  prosperity-gospel fraud (HP Ep11-13b), family financial pressure/"japa"
+  dynamics (HP Ep01, Osita Ep01). Pure-fantasy escalation (moon missions,
+  Tesla/Elon Musk, Real Madrid takeovers — Type I) generates laughs and
+  quotes but not debate, because there's no real position to argue from.
+
+5. THE ANSWER SHOULD BE DELAYED OR PERMANENTLY WITHHELD, NOT IMMEDIATELY
+   RESOLVED WITHIN THE SAME SCENE.
+   Every trigger explicitly marked "answer not delayed" in the source
+   material (Osita Ep01's "Chief's tirade," Osita Ep03's "car roast," Osita
+   Ep05's Isabella scene) is also marked with LOWER disagreement potential
+   than the ones marked "deliberately left open" or "carried forward." Delay
+   is not just a retention mechanic — it appears to be what keeps a genuinely
+   two-sided question from collapsing into a single verdict, because viewers
+   never get to see which side the narrative itself ultimately favors.
+
+--------------------------------------------------------------------------------
+4.2 — CATALOG: CONFIRMED-STRONG TRIGGERS (two legitimate sides, real debate)
+--------------------------------------------------------------------------------
+- Osita Ep01 Scene 03 — "Who's really lying more here?" (mutual hypocrisy,
+  delayed, no verdict given)
+- Osita Ep02 Scene 01 — the keke fight (two legitimate values, no verdict)
+- Osita Ep03 — "is brutal honesty about disappointment ever justified?" (car
+  roast — though partially undercut by being resolved within-scene, still
+  rated as generating an active "comment war")
+- Osita Ep11 — Vero (not Celine) ordered the hit — "who is the real villain of
+  the show?" (recontextualizes an entire cast, no verdict given)
+- Osita Ep12 — quitting a real job on unverified promises (maps to real
+  scam-victim experience; delayed across 6 episodes)
+- Hidden Passport Ep01/Ep03b — the two explicit passport/police-involvement
+  polls (real proportionality questions, genuinely delayed)
+- Hidden Passport Ep12 — Sammy's "fire for fire" confession (legitimate,
+  if disturbing, grievance stated outright; complicates Kyra from pure victim
+  to partly-responsible party)
+- Hidden Passport Ep15 — Angela's refusal to donate a kidney (explicitly
+  "engineered to split audience sympathy," mirrors and inverts an earlier
+  moral choice)
+
+--------------------------------------------------------------------------------
+4.3 — CATALOG: CONFIRMED-WEAK TRIGGERS ("villain did a bad thing, boo")
+--------------------------------------------------------------------------------
+- Osita Ep19 — robbing a sleeping homeless woman (no legitimate opposing
+  value; pure outrage)
+- Osita Ep04 — the new woman's deliberate pregnancy plan to trap Osita (source
+  material itself notes: "presented as unambiguously calculating, unlike
+  Vero's more ambiguous CV-scandal guilt")
+- Hidden Passport Ep04/08 — Sam's passport-confiscation/ICE-blackmail/unpaid-
+  maid plan (rated "darkest discussion bait" for outrage/recognition, not
+  disagreement — nobody argues Sam's side)
+- Any Type H (pure mystery: CV-in-suya, market-vendor sign, masked rider) —
+  generates speculation comments but zero moral disagreement by design
+- Any Type I (escalating absurdity: Mbappé/Real Madrid, Tesla/Elon Musk, moon
+  missions) — generates disbelief/comedy comments, not argument
+- Osita finale's closing poll ("did you pity Vero and Celine") — weak AS A
+  DEBATE STARTER specifically because the preceding voiceover already handed
+  the audience its answer; it functions as agreement-harvesting, not
+  discussion
+
+
+================================================================================
+SECTION 5 — SUMMARY OF MECHANISM (FOR THE FUTURE IDEA GENERATOR)
+================================================================================
+
+1. The engine of "discussion," in both series, is almost never the event
+   itself — it's a WITHHELD VERDICT layered on top of an event where a
+   character (often the one voicing outrage) is ALSO compromised. Shock alone
+   (a robbery, an absurd wealth claim) reliably produces comments, but only
+   produces DISAGREEMENT when it's paired with (a) two legitimate values in
+   tension, (b) mutual/hidden guilt on both sides of the conflict, and (c) the
+   narrative's own refusal to hand down a verdict.
+
+2. Explicit on-screen polls are a DISTRIBUTION mechanism, not a content
+   mechanism — they work best when they simply make literal a question the
+   preceding scenes already built (Osita Ep17's forgiveness poll after several
+   episodes of Vero's fall) and read as hollow prompts when they arrive
+   without that setup (bare "Rate This Movie 1-10" cards).
+
+3. Delay is structural, not cosmetic: nearly every trigger explicitly marked
+   "not delayed" in the source analysis is also marked as generating less
+   disagreement than its delayed counterparts. Answering a moral question
+   within the same scene tends to convert a debate into a verdict.
+
+4. Real-world specificity (a named scam pattern, a named social anxiety) does
+   more work than raw stakes-escalation. The moon-mission and Mbappé-transfer
+   lies are the most extreme claims in either series, yet the source material
+   repeatedly flags them as "meme-able" rather than "discussion-worthy" —
+   they're too disconnected from lived experience to argue about, whereas a
+   forex-rate haggling scene or a diaspora-maid-labor arrangement gives
+   viewers something to argue FROM.

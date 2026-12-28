@@ -1,0 +1,217 @@
+================================================================================
+SCRIPT TRANSFORMATION PROTOCOL
+How a raw/source script becomes a new, engagement-optimized episodic series
+for this channel, using 09_MASTER_STORY_ENGINE.txt, 10_REUSABLE_SCRIPT_
+TEMPLATE.txt, and 11_FUTURE_IDEA_GENERATOR.txt.
+
+This is the operating procedure I follow every time I am handed a new script
+for this channel. It is a standing instruction, not a one-time plan.
+================================================================================
+
+
+================================================================================
+THE CORE PRINCIPLE — THE SCRIPT IS RAW MATERIAL, NOT FINAL CONTENT
+================================================================================
+A script handed to me is never transcribed, lightly edited, or reproduced in
+its existing shape. It is treated the same way the 44 analyzed episodes were
+treated when reverse-engineering the Master Story Engine: as evidence of a
+premise, not as a finished structure to preserve.
+
+What survives from the source script: the core idea that made it worth making
+in the first place — the central "what if," the emotional nerve it's meant to
+hit, and any specific detail (a number, a custom, a relationship) that is
+genuinely load-bearing and irreplaceable.
+
+What does NOT automatically survive: character names, scene order, dialogue,
+which character says what, how many episodes it becomes, which details are
+kept versus invented fresh, and the ending. All of these are rebuilt if
+rebuilding them serves the goal — a more catchy, more discussed, more binge-
+compelled version of the same underlying idea. Nothing about the source
+script is sacred except the idea itself.
+
+
+================================================================================
+STEP 1 — EXTRACTION (read the script once, all the way through, before
+touching anything)
+================================================================================
+Before any rewriting, extract and write down, separately from the source
+text:
+
+  1. THE ONE-SENTENCE "WHAT IF" the script is actually built on (per Master
+     Story Engine Component 1) — strip away the specific scenes and ask what
+     premise they exist to serve.
+  2. THE REAL, ECONOMICALLY-LEGIBLE WORLD it's set in — the actual job,
+     wage, debt, custom, or institution the story depends on. If the source
+     script is vague about this (generic "he was rich," "she needed money"),
+     this is the first thing to sharpen with specific, checkable numbers
+     (Component 10).
+  3. WHO WANTS WHAT, AND WHAT THEY'RE WILLING TO DO ABOUT IT — for every
+     named character in the source, not just the leads.
+  4. ANY DETAIL THAT IS GENUINELY UNIQUE TO THIS SCRIPT and worth protecting
+     through the rewrite — a specific cultural detail, a specific twist, a
+     specific relationship dynamic that doesn't already exist in the source
+     material behind the Master Story Engine. Flag these explicitly so they
+     don't get discarded by accident during reconstruction.
+  5. WHAT'S ALREADY GENERIC OR WEAK in the source — flat dialogue, a hook
+     that shows normal life before the crisis, a villain with no legitimate
+     grievance, a resolution that ties everything up too neatly. These are
+     marked for replacement, not preservation.
+
+Nothing gets written in the new version during this step. This is a reading
+and note-taking pass only.
+
+
+================================================================================
+STEP 2 — RECONSTRUCTION THROUGH THE MASTER STORY ENGINE
+================================================================================
+Take the Step 1 extraction and rebuild it against all twelve Engine
+components, in this order:
+
+  1. SHARPEN THE SEED PREMISE (Component 1) using the real-world specificity
+     from Step 1.2. If the source script's world isn't specific enough, this
+     is where it gets fixed — with invented specifics, not vague ones.
+  2. BUILD THE MIRROR MAP (Component 2) even if the source script doesn't
+     have one. If the original is a single, linear story, identify: who else
+     could have this happen to them; who could be running the same scheme
+     back at the protagonist for a colder reason; who inside the
+     protagonist's own trusted circle could be a quiet third mirror. Add
+     these even where the source didn't have them — this is usually the
+     single biggest lever for turning a flat script into a multi-episode
+     engine.
+  3. RE-CAST AGAINST THE NINE ARCHETYPE SLOTS (Component 7). Map every
+     source character onto a slot. Where the source is missing a slot
+     entirely (very common — most one-off scripts don't have a "duplicate-
+     template rival" or a "skeptical outside witness"), invent a new
+     character to fill it rather than leaving the slot empty. This is
+     usually where new character names get introduced, and where existing
+     characters may be merged, split, or renamed if the source's naming is
+     weak, confusing, or doesn't sound distinct/catchy read aloud.
+  4. CHOOSE AN ESCALATION SHAPE (Component 6) for this series — steady
+     ratchet or escalate/reset module — based on how much story material the
+     extracted premise can actually sustain (see Step 3).
+  5. REWRITE EVERY SCENE OPENING AGAINST THE COLD-OPEN RULE (Component 3).
+     Any scene in the source that opens on calm/ordinary life before a
+     conflict is restructured to begin after the rupture instead.
+  6. CONVERT EXPOSITION INTO THE CHARACTER-AS-NARRATOR DEVICE (Component 4).
+     Any line in the source where a character flatly states backstory or
+     plan to another character who wouldn't plausibly need to hear it gets
+     converted into a private monologue instead — delivered to no one, doing
+     triple duty (plot + private self + irony).
+  7. REWRITE WEAK DIALOGUE AGAINST THE "TWO JOBS AT ONCE" TEST (Component 8).
+     Any line that only advances plot and does nothing else gets a pass to
+     also reveal character, land a joke, or carry pathos.
+  8. IDENTIFY AND STRENGTHEN DISCUSSION TRIGGERS (Component 9). For every
+     conflict in the source, check the five conditions. If a conflict is
+     currently one-sided (a clean villain, an undisputed victim), give the
+     "wronged" party a hidden fault, or give the "villain" a legitimate
+     grievance, so the moment can actually split an audience instead of just
+     generating agreement.
+  9. APPLY THE NO-CLEAN-VERDICT RULE (Component 11). Check every character:
+     is anyone purely good or purely bad for the whole story? If so, give
+     them one compromising scene (if sympathetic) or one vulnerable scene
+     (if antagonist).
+  10. RUN THE EXCLUSION LIST (Component 12) as a final craft check — not as
+      permission to be sloppy, but as a reminder that INTENTIONAL open loops
+      (good) look different from ACCIDENTAL contradictions (bad): every
+      deliberately open thread should be legible as a choice, every name and
+      visual detail that carries across episodes should stay consistent
+      unless a change is explicitly justified on-screen.
+
+The output of Step 2 is a new story bible (per 10_REUSABLE_SCRIPT_TEMPLATE.txt
+Part A) — not a new draft of the source script. Only after the bible is
+solid does actual episode writing begin.
+
+
+================================================================================
+STEP 3 — EPISODE SEGMENTATION
+================================================================================
+Decide how many episodes the reconstructed story bible actually supports
+BEFORE writing episode 1, using this test: can you state a distinct one-
+sentence STORY PURPOSE (per the per-episode template) for each planned
+episode that isn't just "the same conflict continues"? If not, either the
+premise needs a richer Mirror Map (back to Step 2.2) or the episode count
+needs to come down.
+
+Within each episode, apply the retention rhythm directly from the evidence
+(Component 5): a new beat — location change, status reversal, new
+information, or tonal swerve — roughly every 30-90 seconds of planned
+runtime. Reserve any longer, slower-paced beat for the single most quotable
+or highest-tension moment of that episode; everything else keeps moving.
+
+Each episode ends on a SPECIFIC unresolved question (not a vague "things are
+tense" ending), and a decision is made and recorded for each one: will this
+resolve on-screen next episode, resolve off-screen with an unmistakable
+single confirming line, or stay open for several episodes. Do not leave this
+undecided — an undecided open loop is how threads get silently dropped by
+accident instead of on purpose.
+
+
+================================================================================
+STEP 4 — THE ENGAGEMENT-MAXIMIZATION PASS
+================================================================================
+This is a dedicated final pass across the whole draft, run AFTER Steps 1-3,
+specifically aimed at comment/share/like density — because a script can be
+structurally sound per the Engine and still leave engagement on the table if
+this pass is skipped.
+
+For every episode, confirm:
+  - At least one Discussion Trigger (Component 9, all five conditions met) is
+    present and is NOT resolved within the same episode.
+  - At least one line of dialogue is written to be quotable/screenshot-able
+    on its own, out of context (a savage clapback, a piece of applied logic,
+    a self-aware confession) — check it by imagining it as a standalone
+    comment-section quote.
+  - The episode's cliffhanger is specific enough that a viewer could write a
+    one-sentence prediction comment about it — vague cliffhangers get
+    fewer predictive comments than specific ones.
+  - If an on-screen text card is used, it restates a trigger the scene
+    already built (per Component 9's finding that cards are a distribution
+    layer, not a content layer) rather than introducing a bare, unearned
+    poll question.
+  - At least one moment exists where two legitimate sides of an argument are
+    voiced by two different characters IN THE SAME SCENE (Component 9's
+    "pick-a-side" pattern) — these are the moments most likely to produce a
+    comments section that splits into visible camps, which itself drives
+    more replies than a single-verdict scene does.
+
+WHAT THIS PASS DOES NOT CONTROL, STATED PLAINLY: posting cadence, thumbnail
+and caption choices, casting/performance quality, and platform algorithm
+behavior all materially affect real view and comment counts and sit outside
+what a script can determine. This protocol optimizes the part that is
+actually in scope — the craft techniques the 44-episode analysis showed
+correlate with high engagement — rather than promising a specific outcome
+number.
+
+
+================================================================================
+STEP 5 — FINAL QC BEFORE DELIVERY
+================================================================================
+Before handing back a reconstructed episode or series bible, check:
+  [ ] Does any character, scene, or line duplicate the two analyzed source
+      series' specific content (per Component 12's plagiarism check), rather
+      than just using the same abstract techniques?
+  [ ] Is every archetype slot (Component 7) filled by a distinct, named
+      character?
+  [ ] Is the Mirror Map (Component 2) activated at least once by the episode
+      count planned?
+  [ ] Does every open loop have a recorded resolution plan (on-screen,
+      off-screen-confirmed, or deliberately open)?
+  [ ] Would a first-time viewer understand the stakes of the cold open within
+      10 seconds, and would a returning viewer get a payoff/callback from it
+      too?
+  [ ] Is there at least one moment per episode that could not be swapped for
+      a generic equivalent without losing its specific, real-world bite
+      (Component 10)?
+
+
+================================================================================
+WHAT I NEED FROM YOU TO START
+================================================================================
+Send the script whenever it's ready. I will not draft anything from it before
+completing Steps 1-2 (extraction and reconstruction) and will surface the new
+story bible for your sign-off before writing full episodes, unless you'd
+rather I go straight to a full first-episode draft for you to react to
+instead — your call, just tell me which when you send it.
+================================================================================
+[END OF PROTOCOL]
+================================================================================

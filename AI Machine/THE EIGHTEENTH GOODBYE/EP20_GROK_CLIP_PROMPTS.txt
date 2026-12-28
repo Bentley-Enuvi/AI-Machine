@@ -1,0 +1,979 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 20 (SERIES FINALE) "THE NINETEENTH MAN"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 20, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP20_The_Nineteenth_Man_FINALE.txt) is untouched and remains the source of
+  truth for story/dialogue/character. This file translates that screenplay
+  into the clip format — it does not change the story, scene order, or
+  dialogue meaning.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room twenty-seven clips later. This is the
+  season finale and features nearly the entire cast, so the repetition
+  matters here more than in any other episode — character consistency is
+  everything in this one.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 28. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 28 clips x 15 seconds = 7 minutes 0 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- TONE GUIDANCE SPECIFIC TO THIS EPISODE: Scene 1 (the proposal) should be
+  played warm, glamorous, and fully sincere — no irony, no undercutting.
+  Scene 2 (the kitchen reunion) should be intimate and warm throughout, but
+  Precious's final line (Clips 20-21) must be allowed to land uncushioned —
+  no camera move that rushes to comfort her, no group hug staged over it.
+  Scene 3 (the nineteenth-man chase) should be light, silly, and joyful with
+  no held-back energy. Scene 4 (the final image) should be held a beat
+  longer than feels comfortable, camera completely static, no music swell
+  implied in the sound design — the ambiguity is the point, and no clip in
+  this pack should visually resolve it.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights. For SCENE 1 (the proposal, believing it a company dinner) she
+wears a fitted, floor-length wine-red satin evening gown with thin straps,
+her hair loose in soft waves past her shoulders, a delicate gold necklace,
+minimal makeup save a bold red lip, nude strappy heels — elegant but not
+bridal. For SCENES 2 and 3 (one year later, at Clarissa and Dozie's wedding
+reception) she wears a fitted emerald-green lace aso-ebi-style dress with
+three-quarter sleeves, a delicate gold necklace and gold hoop earrings, her
+hair pulled into an elegant low bun with soft face-framing tendrils, and now
+visibly wears her engagement ring — a solitaire diamond — on her left hand.
+Her hands are expressive — she gestures when she talks, goes still when
+moved. Signature physical tell: when she is about to cry, her jaw sets hard
+first, chin lifting slightly, before the tears actually come. VOICE: clear
+alto range, unmistakably Lagos-Nigerian English — rhythmic, quick
+consonants, rising pitch on delight or disbelief. When she laughs for real,
+it's a short, surprised, slightly husky bark.
+
+CHUKA EZE, mid-30s — A Nigerian man, lean-athletic build (retained from his
+years riding an okada before his software career), deep-brown skin, short
+natural low-cut hair, a closely trimmed light beard, warm steady dark-brown
+eyes, calloused hands that still carry the memory of gripping handlebars.
+Unshowy and understated even now that BridgeFi has made him successful — for
+SCENE 1 (the proposal) he wears a simple, well-tailored navy blazer over a
+crisp white dress shirt open at the collar, no tie, dark trousers — elegant
+but visibly modest, a deliberate contrast with performed wealth. For SCENES
+2 and 3 (the wedding reception) he wears a matching charcoal wedding-guest
+suit, no tie, understated. Signature physical tell: he goes very still and
+holds direct, unwavering eye contact right before he says something he
+means completely — no fidgeting, no performance. VOICE: warm, steady
+baritone, unhurried Lagos-Nigerian accent, quietly confident, never needing
+volume to hold a room; when he teases, his voice drops into a playful, low
+rumble.
+
+FIONA BELLO, 36 — A tall, statuesque Nigerian woman, deep-brown skin, sharp
+high cheekbones, almond-shaped eyes carrying a permanent trace of
+watchfulness, hair worn in an elegant low chignon. For the wedding reception
+she wears a fitted burgundy aso-ebi gown with gold trim, a statement gold
+necklace, small gold hoop earrings. Signature physical tell: an unconscious
+hand rising to touch her own throat lightly whenever the subject of "what
+really happened" to her comes up — a residue of the season's spirit-husband
+mythology. VOICE: cool, cultured Lagos-Nigerian accent, controlled and
+measured cadence, only a faint tremor entering it when the supernatural
+subject arises — she has learned to sound at peace even when she isn't
+fully certain she is.
+
+CLARISSA ETIM, ~31 — Warm deep-brown skin, a soft, expressive, open face
+that shows every emotion the instant she feels it, natural coily hair. On
+her wedding day she wears it in a glossy, elaborately styled updo full of
+soft baby's-breath flowers, a fitted white lace wedding gown with a
+sweetheart neckline and long sheer sleeves, a delicate veil pushed back,
+pearl drop earrings. Signature physical tell: an old nervous habit — one
+hand rising toward her own cheek or hairline as if to touch a flaw that
+isn't there anymore, then catching herself and lowering it, a visible relic
+of her old mirror-tic. VOICE: soft-spoken, quick to laugh, Lagos-Nigerian
+accent with a light, self-mocking lilt, cracking easily into happy tears
+today.
+
+DOZIE, mid-to-late 30s — Clarissa's groom. Steady, warm build, deep-brown
+skin, short low-cut haircut, a close-trimmed beard, an easy, dependable
+smile, calm unhurried movements. Wears a sharply tailored cream-and-gold
+aso-oke agbada with a matching cap for the wedding, a simple gold
+wristwatch. Signature physical tell: he keeps one hand at the small of
+Clarissa's back or laced through her fingers whenever they're in frame
+together. VOICE: warm, even baritone, easy Lagos-Nigerian accent, speaks
+rarely but always looks directly at whoever he's addressing.
+
+PRECIOUS BALOGUN, 39 — A full-figured, statuesque Nigerian woman, deep-brown
+skin, a long, elaborately styled honey-blonde-highlighted weave worn down
+past her shoulders, bold, precisely drawn makeup — sharp winged eyeliner
+and a dark lip that reads as slightly too formal for whatever room she's
+in — sharp acrylic nails in a bright color. Chronically, visibly out of
+place: for the intimate kitchen scene she is dressed as though for the
+reception's dance floor rather than a quiet family moment — a fitted,
+heavily sequined cocktail dress that catches the light too aggressively for
+the room, tall stilettos she keeps shifting her weight against on the
+kitchen tile. Signature physical tell: a quick, appraising once-over
+glance — eyes flicking up and down before she speaks — that visibly
+precedes every one of her cutting lines, and a habit of crossing her arms
+tightly a half-second after she's said something she immediately
+half-regrets. VOICE: brash, quick, Lagos-Nigerian accent with clipped,
+jabbing rhythm, a loud bark of a laugh that lands a half-beat too late or
+too loud for the room — but underneath it, in her rarer quieter register
+(heard fully only in this episode), a flatness that sounds like someone
+finally hearing herself. IMPORTANT CALIBRATION NOTE: Precious's arc ends
+deliberately unresolved, per the story bible's explicit "no clean verdict"
+rule — do not visually soften, resolve, or give her a falsely tidy happy
+ending. Her final scene should read as genuine, partial, uncushioned
+honesty, not triumph.
+
+EMMANUEL "MANNY" OKOYE, mid-40s — A widowed single father. Solid, steady
+build, deep-brown skin, close-cropped hair visibly greying at the temples, a
+calm, unhurried face that rarely changes expression, plain but well-kept
+clothing — for the wedding reception, a simple navy suit with no tie, no
+ostentation anywhere on him. Signature physical tell: he listens with his
+whole body still, hands loosely clasped, and only speaks once he's certain
+of what he means to say — the opposite of Precious's quick reflexive jabs.
+VOICE: even, low, unhurried Lagos-Nigerian accent, no theatrics, a voice
+that has never once needed to raise itself to be believed.
+
+MR. CHIDI COLE — Bella's father, dignified and composed, early-to-mid 60s, a
+full, well-groomed grey beard, deep-brown skin. For the wedding reception he
+wears an elaborate traditional navy-and-gold aso-oke agbada with a matching
+cap, a large coral bead necklace, and carries a polished wooden cane with a
+silver handle — the bearing of a respected elder. Sits very still, hands
+folded or resting flat, eyes down more than on the people around him. VOICE:
+low, slow, economical — the silences between his sentences are where the
+actual information lives. A faint, almost imperceptible catch in his throat
+is the only sign of the guilt he still carries.
+
+AUNTY CHIOMA COLE, late 60s — Mr. Chidi Cole's older sister. Deep-brown
+skin, stern, composed features with deep-set watchful eyes, hair covered in
+a formal but subdued dark wine-colored gele (elaborately folded but in a
+cooler, less celebratory color than a warmer gold — a deliberate visual
+note of remove from the family's joy), a matching wine-and-gold lace
+traditional outfit, a single heavy antique gold ring worn prominently (a
+quiet, recurring visual nod to the inheritance dispute at the root of her
+resentment), minimal other jewelry. Rigid, upright posture; hands folded
+tightly in her lap rather than warm or busy. Signature physical tell: she
+watches rooms rather than joins them — her eyes track a celebration from
+its edges, rarely landing on any one face for long. VOICE: clipped, formal,
+restrained Lagos-Nigerian accent, rarely rising in volume, giving away
+almost nothing. IMPORTANT CALIBRATION NOTE: she is present at the wedding
+but must not be visually forgiven or confronted in this episode — no
+reconciling smile, no embrace, no dialogue resolving her status. The final
+image of her must stay genuinely ambiguous.
+
+================================================================================
+RECURRING SETTING — THE PROPOSAL VENUE
+================================================================================
+A tasteful private event space in Lagos, rented for the evening — a
+mid-sized hall with warm exposed filament string lights crisscrossing
+overhead, round tables dressed with white linen and low floral
+centerpieces, a large projection screen at the front of the room, a small
+stage area, a parquet dance floor left empty at first. Visual grade: warm,
+intimate golden-amber lighting, the room dimmed low for the screen
+presentation, then warming back up as the room celebrates — glamorous and
+romantic rather than corporate, even though Bella believes she has arrived
+for a routine company dinner.
+
+================================================================================
+RECURRING SETTING — THE WEDDING RECEPTION / FAMILY HOME (ONE YEAR LATER)
+================================================================================
+A large, elegant family home in Lagos hosting Clarissa and Dozie's wedding
+reception — string lights and hanging chandeliers threaded through an
+open-air, marquee-covered courtyard, round tables dressed in white and
+gold, a full catering spread, uniformed waitstaff moving through the crowd
+with trays, a live band audible playing warm highlife/afrobeat covers. The
+kitchen, where the four women retreat for a quiet moment, is warm and
+domestic, slightly separate from the noise — pale cabinetry, warm pendant
+lighting, the reception's chatter and music heard through the wall/doorway
+rather than seen, deliberately mirroring the quieter, private register of
+their long-ago waterside conversation earlier in the season. Visual grade:
+warm golden-hour light bleeding into a string-lit evening, richly
+saturated, a genuine, wealthy-family-scale celebration atmosphere
+throughout.
+
+================================================================================
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it)
+================================================================================
+SCENE 1: hushed, anticipatory quiet inside the event space, faint distant
+Lagos traffic outside, then a swelling chorus of gasps, laughter, and
+applause once the room reacts to the proposal. SCENES 2-4: a live band
+playing warm highlife/afrobeat covers and the murmur of a full wedding
+reception audible throughout — muffled and slightly distant inside the
+kitchen, sharper and closer out at the reception tables — the clink of
+cutlery and glasses, catering staff moving through the crowd. In Scene 4,
+the reception noise recedes to a low, distant murmur and no music swell is
+implied at all — silence is the deliberate tool in the episode's final
+image, not an absence to be filled.
+
+================================================================================
+SCENE 1 — "THE PROPOSAL" (Clips 1-12 | 0:00-3:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — A company dinner, she thinks
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm intimate golden-amber
+lighting, slow reveal camera movement, shallow depth of field, cold open
+with no build-up — the audience is dropped mid-arrival.
+CAMERA (overall): a slow tracking shot following Bella from behind/side as
+she enters, the room's low light and hidden crowd only gradually revealed —
+the camera knows what she doesn't.
+BEAT 1 (0-5s): CAMERA: medium tracking shot from slightly behind, following
+her entrance. INTERIOR — a tasteful private event space in Lagos rented for
+the evening: warm exposed filament string lights crisscrossing overhead,
+round tables dressed in white linen with low floral centerpieces, the room
+unusually dim, a large blank projection screen visible at the front. BELLA
+COLE, 34-year-old Nigerian woman — fuller, curvier hourglass build, roughly
+5'6", warm light fair skin, high cheekbones, large expressive hazel-green
+eyes, long dark brown softly wavy hair loose past her shoulders — walks in
+wearing a fitted, floor-length wine-red satin evening gown with thin
+straps, a delicate gold necklace, nude strappy heels, glancing around with
+mild, unsuspecting curiosity, expecting a routine company dinner.
+BEAT 2 (5-10s): CAMERA: continues the tracking move, drifting past her to
+reveal what she can't yet see — dozens of guests seated in the dark at the
+edges of the room, silent, waiting. She doesn't notice them yet, checking
+her phone, adjusting her earring, entirely unaware.
+BEAT 3 (10-15s): CAMERA: settles into a wide static shot as the lights
+begin to dim further around her, isolating her in a single soft spotlight.
+Bella stops walking, brow furrowing slightly at the sudden dark, a flicker
+of confusion crossing her face — no dialogue yet, just her breath audible
+in the hush.
+Mood: quiet dramatic irony — the audience already suspects, Bella still
+doesn't. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — The screen wakes up
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm amber spotlight on Bella
+contrasted against a cool blue glow now lighting up the screen, static wide
+shot, shallow depth of field.
+CAMERA (overall): locked-off wide shot holding both Bella and the screen in
+frame together, letting her reaction and the footage read simultaneously.
+BEAT 1 (0-5s): CAMERA: wide static shot. INTERIOR — the private event
+space, dim, string lights dimmed low, the large projection screen at the
+front of the room flickering to life. BELLA COLE — fuller hourglass build,
+warm light fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair loose, wine-red satin evening gown — stands alone in
+her soft spotlight, watching the screen come alive, her expression shifting
+from confusion to cautious recognition.
+BEAT 2 (5-10s): CAMERA: cuts briefly to the screen itself in close-up —
+grainy, warm, home-video-style footage: a shaky handheld clip of a battered
+yellow tricycle keke rattling down a dusty Lagos junction at dusk, ordinary
+and unglamorous, clearly filmed on a phone, not a produced highlight reel.
+BEAT 3 (10-15s): CAMERA: cuts back to the wide shot of Bella watching, her
+hand rising slowly to her own mouth as she recognizes the footage, eyes
+beginning to shine with unshed tears, still no dialogue.
+Mood: quiet, tender recognition dawning before the audience is told what it
+means. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — Asleep on the couch
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm amber spotlight on Bella,
+cool blue glow from the screen, static wide shot easing into a close-up on
+the screen content, shallow depth of field.
+CAMERA (overall): alternating close-ups between the screen's photographs
+and Bella's face, building an emotional call-and-response rhythm.
+BEAT 1 (0-5s): CAMERA: close-up on the screen. A photograph fills it: Bella
+asleep on a worn couch at odd late-night hours, mouth slightly open,
+utterly unglamorous and unposed, while in the background of the same frame
+a younger, more tired-looking Chuka is visibly hunched over a laptop,
+coding.
+BEAT 2 (5-10s): CAMERA: cuts to a photograph of an early, ugly,
+barely-functional BridgeFi app interface on a phone screen — clunky
+buttons, a crude logo — filling the screen, unmistakably a first draft of
+something that would later succeed.
+BEAT 3 (10-15s): CAMERA: cuts back to a medium close-up on Bella's face,
+tears now openly falling, a small disbelieving laugh escaping her, one hand
+pressed to her chest. On-screen text fades in beneath the photographs: "SHE
+SAW A FUTURE IN ME WHEN MY PRESENT DIDN'T LOOK IMPRESSIVE."
+Mood: earned, unguarded tenderness — the spectacle allowed to be completely
+sincere. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — Chuka walks toward her
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, the room's lights warming back up
+from cool screen-glow to a rich golden-amber as the video ends, slow
+forward-tracking camera, shallow depth of field.
+CAMERA (overall): a slow, steady dolly-in following Chuka's walk toward
+Bella, the room opening up around them as the lights rise.
+BEAT 1 (0-5s): CAMERA: wide shot, the screen fading to black behind, string
+lights overhead warming back up. CHUKA EZE, mid-30s Nigerian man —
+lean-athletic build, deep-brown skin, short natural low-cut hair, a closely
+trimmed light beard, warm steady dark-brown eyes — steps out from the
+crowd's edge wearing a simple, well-tailored navy blazer over a crisp white
+open-collar shirt, no tie, dark trousers, and begins walking toward Bella
+with quiet, unhurried purpose.
+BEAT 2 (5-10s): CAMERA: continues the slow dolly-in, now revealing the
+front row of seated guests as he passes them. FIONA BELLO, 36, tall
+statuesque build, deep-brown skin, sharp cheekbones, hair in an elegant low
+chignon, fitted burgundy aso-ebi gown, and CLARISSA ETIM, warm deep-brown
+skin, soft expressive face, natural coily hair styled elegantly, are seated
+together, both already crying, hands clasped.
+BEAT 3 (10-15s): CAMERA: dolly-in continues, now passing PRECIOUS BALOGUN,
+39, full-figured build, deep-brown skin, long honey-blonde-highlighted
+weave, bold sharp makeup, a heavily sequined cocktail dress catching the
+light too aggressively for the room — also visibly crying, dabbing beneath
+her eyes carefully so as not to smear her makeup, her usual sharp composure
+entirely gone.
+Mood: warm anticipation building steadily toward the moment itself.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Even greeting me like an inconvenience"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden-amber lighting, camera
+arriving at a close two-shot, shallow depth of field.
+CAMERA (overall): the dolly-in from the previous clip completes here,
+settling into a steady medium two-shot of Chuka and Bella face to face,
+camera now holding still to let the dialogue land without distraction.
+BEAT 1 (0-5s): CAMERA: medium two-shot, static. CHUKA EZE — lean-athletic
+build, deep-brown skin, short natural hair, trimmed light beard, navy
+blazer over white open-collar shirt — stops directly in front of BELLA
+COLE — fuller hourglass build, warm light fair skin, long dark wavy hair,
+wine-red satin gown — and begins speaking, voice warm and steady, unhurried
+Lagos-Nigerian baritone: CHUKA: "Before you, I already knew what it felt
+like to lose almost everything."
+BEAT 2 (5-10s): CAMERA: holds the same medium two-shot, unmoving. He
+continues, a small, warm, self-deprecating smile breaking through: CHUKA:
+"Then I met a woman who treated even greeting me like an inconvenience." A
+ripple of laughter through tears is audible from the seated guests around
+them.
+BEAT 3 (10-15s): CAMERA: pushes in slightly to a tighter two-shot as Bella
+laughs despite herself, wiping at her eyes, shaking her head, unable to
+argue with the description, her breath catching between the laugh and the
+tears.
+Mood: warm, funny, disarming — real laughter breaking through real
+emotion. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "The woman underneath the strength"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden-amber lighting, slow
+push-in, shallow depth of field.
+CAMERA (overall): a single continuous slow push-in across the whole clip,
+arriving at a tight close-up exactly as the emotional core of the line
+lands.
+BEAT 1 (0-5s): CAMERA: medium two-shot, push-in just beginning. CHUKA EZE —
+lean-athletic build, deep-brown skin, short natural hair, trimmed light
+beard, navy blazer over white open-collar shirt — grows more serious,
+holding direct eye contact without wavering (his signature stillness right
+before he means something completely): CHUKA: "You didn't rescue me,
+Bella."
+BEAT 2 (5-10s): CAMERA: push-in continues, now a closer two-shot. CHUKA
+(voice steady, unhurried): "You reminded me why I shouldn't give up."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up on Chuka's
+face as the line completes, then a matching tight close-up on Bella's
+stunned, glistening eyes. CHUKA: "And somewhere in the middle of all of it,
+I fell in love with the woman underneath the strength — not the strength
+itself." Bella's chin lifts slightly, jaw setting the way it does right
+before she loses composure — her signature pre-cry tell.
+Mood: sincere, unguarded, romantic — no irony permitted here. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — He kneels
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden-amber lighting
+brightening slightly as if the room itself is holding its breath, camera
+dropping low with him, shallow depth of field.
+CAMERA (overall): camera drops smoothly from eye-level to a low angle as
+Chuka kneels, keeping both his upturned face and Bella's reaction in frame.
+BEAT 1 (0-5s): CAMERA: medium shot at eye level, beginning to lower. CHUKA
+EZE — lean-athletic build, deep-brown skin, short natural hair, trimmed
+light beard, navy blazer, white open-collar shirt — reaches into his
+jacket pocket and produces a small ring box, his hand steady.
+BEAT 2 (5-10s): CAMERA: continues lowering to a low-angle medium shot as he
+drops to one knee before her, the ring box opening to reveal a solitaire
+diamond ring catching the string-light glow.
+BEAT 3 (10-15s): CAMERA: holds the low angle, static, framing his upturned
+face and her stunned one together. CHUKA (steady, clear, no tremor in his
+voice): "Bella Cole. Will you marry me?" Total hush falls over the room,
+even the murmur of guests gone silent.
+Mood: the spectacle's peak — warm, glamorous, fully earned, unironic.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "I didn't hear you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden-amber lighting, tight
+close-up, shallow depth of field.
+CAMERA (overall): close-up alternating quickly between both faces,
+handheld-feeling but controlled, riding the comic beat of the "I didn't
+hear you" tease.
+BEAT 1 (0-5s): CAMERA: tight close-up on Bella. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes brimming with tears, long dark wavy hair, wine-red satin
+gown — opens her mouth, visibly overwhelmed, and can barely get the word
+out, voice thin and cracked: BELLA (barely audible): "Yes."
+BEAT 2 (5-10s): CAMERA: cuts to a tight close-up on Chuka, still kneeling,
+a grin spreading across his face as he leans in slightly, teasing: CHUKA
+(grinning): "I didn't hear you."
+BEAT 3 (10-15s): CAMERA: cuts back to Bella, camera pushing in fast on the
+shout. She laughs through her tears and shouts, full-volume, joyful: BELLA:
+"YES!" The gathered guests erupt into cheers and applause around them,
+audible swelling underneath her voice.
+Mood: joyful release, the tension breaking into pure celebration.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The ring
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden-amber lighting,
+close-up on hands easing into a wide celebratory shot, shallow depth of
+field.
+CAMERA (overall): begins tight on the ring going onto her finger, then
+pulls back and widens to include the cheering room — the visual scale
+expanding to match the emotional release.
+BEAT 1 (0-5s): CAMERA: extreme close-up on Chuka's hand sliding the
+solitaire diamond ring onto Bella's finger, both hands trembling slightly
+with emotion.
+BEAT 2 (5-10s): CAMERA: pulling back to a medium two-shot as Chuka rises to
+his feet and pulls Bella into an embrace, the room's applause and cheering
+swelling audibly around them.
+BEAT 3 (10-15s): CAMERA: continues widening to a wide shot of the whole
+room celebrating. PRECIOUS BALOGUN — full-figured build, deep-brown skin,
+long honey-blonde weave, bold sharp makeup, sequined cocktail dress — rises
+to her feet among the crowd and shouts, loud enough to carry over the whole
+room, voice brash and thick with tears: PRECIOUS (shouting, tearful):
+"Please hold him well! We suffered for this testimony!"
+Mood: big, communal, joyfully theatrical. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The room dissolves into laughter
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden-amber lighting, wide
+static shot, deep focus (more of the room legible), shallow depth of field
+softening only the very back of frame.
+CAMERA (overall): wide static shot holding the whole celebrating room in
+frame, letting the ensemble reaction breathe without cutting.
+BEAT 1 (0-5s): CAMERA: wide static shot of the full room. The gathered
+guests dissolve into laughter at Precious's line, FIONA BELLO — tall
+statuesque build, deep-brown skin, elegant low chignon, burgundy aso-ebi
+gown — and CLARISSA ETIM — warm deep-brown skin, soft expressive face,
+elegantly styled natural hair — both laughing and crying at once, embracing
+each other.
+BEAT 2 (5-10s): CAMERA: same wide static shot, unmoving. BELLA COLE —
+fuller hourglass build, warm light fair skin, wine-red satin gown, new ring
+catching the light on her raised hand — is passed from embrace to embrace,
+laughing, radiant, overwhelmed.
+BEAT 3 (10-15s): CAMERA: still the same wide shot, holding to the end of
+the clip. CHUKA EZE — lean-athletic build, deep-brown skin, navy blazer —
+stands slightly apart in the middle of it all, watching her being
+celebrated, his own composed stillness finally breaking into a wide,
+unguarded grin.
+Mood: full, unfiltered communal joy — the spectacle allowed to land
+completely. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "One year later"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, the warm amber of the proposal
+room slowly dissolving into a different warm gold — late-afternoon exterior
+light — as the on-screen transition text appears, slow dissolve, shallow
+depth of field.
+CAMERA (overall): a slow cross-dissolve from the proposal room's wide shot
+into an establishing exterior shot of a new location, timed to the
+on-screen text.
+BEAT 1 (0-5s): CAMERA: wide shot, the proposal-room celebration still
+visible, beginning to dissolve. On-screen text fades in, simple white
+lettering against the warm frame: "ONE YEAR LATER."
+BEAT 2 (5-10s): CAMERA: the dissolve completes into a new wide
+establishing shot — EXTERIOR/ESTABLISHING, a large, elegant family home in
+Lagos at golden-hour dusk, string lights and hanging chandeliers threaded
+through an open-air marquee-covered courtyard visible beyond the gate, cars
+parked along the drive, the unmistakable buzz of a wedding reception in
+full swing.
+BEAT 3 (10-15s): CAMERA: slow push-in toward the house's lit windows and
+open doors, the sound of a live band playing a warm highlife cover
+swelling audibly, guests in aso-ebi finery visible crossing the courtyard
+in the middle distance.
+Mood: a warm, celebratory time-jump, establishing a whole new joyful world
+one year on. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — Into the kitchen
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-drama style, warm golden pendant lighting
+indoors contrasting with the string-lit courtyard glimpsed through a
+doorway, handheld camera drift, shallow depth of field.
+CAMERA (overall): follows through the house from the reception noise into
+the quieter kitchen, the sound design doing as much of the transition as
+the picture.
+BEAT 1 (0-5s): CAMERA: handheld, moving through a hallway, the wedding
+reception's band and chatter loud and close. Wide shots of a full catering
+spread, uniformed waitstaff carrying trays, guests in aso-ebi dancing,
+glimpsed in passing through open doors.
+BEAT 2 (5-10s): CAMERA: continues moving, the sound of the reception
+beginning to muffle as it turns a corner into a warm, domestic kitchen —
+pale cabinetry, warm pendant lighting, the reception's noise now heard
+through the wall rather than seen directly.
+BEAT 3 (10-15s): CAMERA: settles into a medium shot as the four women enter
+the kitchen one after another, seeking a quiet moment away from the crowd —
+the same instinct that once sent them to the waterside. No dialogue yet,
+just breath, tired smiles, the reception's music now a distant, warm hum
+behind the door.
+Mood: a deliberate echo of the earlier waterside quiet, now inside a
+celebration instead of a crisis. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE KITCHEN" (Clips 13-21 | 3:00-5:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Do you remember that night?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting, the
+wedding reception's live band and chatter audible but muffled through the
+wall, handheld camera drift, shallow depth of field.
+CAMERA (overall): a loose, warm medium shot circling gently between the
+four women as they settle into the kitchen, favoring whoever speaks.
+BEAT 1 (0-5s): CAMERA: medium shot. CLARISSA ETIM — warm deep-brown skin,
+soft open expressive face, natural coily hair in an elaborate wedding updo
+with baby's-breath flowers, fitted white lace wedding gown with sweetheart
+neckline and sheer sleeves, veil pushed back, pearl drop earrings — leans
+against the counter, catching her breath from the dance floor, and asks,
+voice soft and a little breathless: CLARISSA: "Do you remember that
+night?"
+BEAT 2 (5-10s): CAMERA: whip-leaning cut to PRECIOUS BALOGUN — full-figured
+build, deep-brown skin, long honey-blonde-highlighted weave, bold sharp
+winged-eyeliner makeup, a heavily sequined cocktail dress noticeably too
+dressy for the quiet kitchen, tall stilettos — groaning theatrically, one
+hand covering her face: PRECIOUS (groaning): "Please don't remind me."
+BEAT 3 (10-15s): CAMERA: cuts to FIONA BELLO — tall statuesque build,
+deep-brown skin, sharp cheekbones, hair in an elegant low chignon, fitted
+burgundy aso-ebi gown with gold trim, a gold necklace — shaking her head
+slowly, a rueful smile: FIONA: "We looked terrible."
+Mood: warm, rueful nostalgia among old friends. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "I was finished"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, handheld camera drift, shallow
+depth of field.
+CAMERA (overall): continues the loose circling coverage, still favoring
+whoever speaks, gentle and unhurried.
+BEAT 1 (0-5s): CAMERA: medium close-up on BELLA COLE — fuller hourglass
+build, warm light fair skin, high cheekbones, large expressive hazel-green
+eyes, long dark wavy hair pulled into an elegant low bun, fitted
+emerald-green lace aso-ebi dress with three-quarter sleeves, a gold
+necklace, her new engagement ring visible on her hand — exhaling, a small,
+honest laugh at herself: BELLA: "I was finished."
+BEAT 2 (5-10s): CAMERA: cuts to CLARISSA ETIM — warm deep-brown skin, soft
+expressive face, elaborate wedding updo with baby's-breath flowers, white
+lace wedding gown, veil pushed back — her eyes visibly watering already,
+laughing at the same time: CLARISSA (eyes watering): "We all were."
+BEAT 3 (10-15s): CAMERA: pulls back to a medium group shot holding all four
+women together, a beat of shared, warm silence following the line, nobody
+rushing to fill it, tired smiles all around.
+Mood: warm, tired, honest — old wounds remembered without reopening them.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The hands
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, camera slowing to near-stillness
+for this clip, shallow depth of field.
+CAMERA (overall): a slow, deliberate camera settling into stillness —
+mirroring the silence in the room, the movement earlier in the scene
+giving way to quiet ritual.
+BEAT 1 (0-5s): CAMERA: medium group shot, static, a beat of silence held.
+All four women stand near each other, nobody speaking, the reception's
+music a distant warm hum behind the door.
+BEAT 2 (5-10s): CAMERA: slow push-in to a close-up on hands. FIONA BELLO —
+tall statuesque build, deep-brown skin, elegant low chignon, burgundy
+aso-ebi gown — reaches out her hand, wordless. BELLA COLE — fuller
+hourglass build, warm light fair skin, emerald-green aso-ebi dress — takes
+it without hesitation.
+BEAT 3 (10-15s): CAMERA: close-up continues on the hands. CLARISSA ETIM —
+warm deep-brown skin, white lace wedding gown, veil pushed back — completes
+the chain, her hand joining theirs, the three-way link now formed, all
+watching the fourth woman.
+Mood: quiet, ritual, tender — the wordless build toward a fuller circle.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — Precious completes the circle
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, camera holding still, shallow
+depth of field.
+CAMERA (overall): a static close-up held on Precious's hesitation before
+widening just enough to show the completed circle — the pause itself is
+the point, not rushed past.
+BEAT 1 (0-5s): CAMERA: close-up on PRECIOUS BALOGUN — full-figured build,
+deep-brown skin, long honey-blonde weave, bold sharp makeup, sequined
+cocktail dress — standing apart from the linked hands, her usual quick
+composure faltering, visibly hesitating, arms not yet reaching out.
+BEAT 2 (5-10s): CAMERA: holds the same close-up, unmoving, letting the
+half-second of hesitation read fully — her eyes flicking to the three
+joined hands, something unguarded crossing her face.
+BEAT 3 (10-15s): CAMERA: widens slightly to a medium shot as she reaches
+out and takes both remaining hands, completing the circle exactly as they
+once did during the prayer week — no dialogue, just the four women
+standing linked, eyes closed for a moment together.
+Mood: quiet, earned tenderness — even Precious's hardest edge softening,
+briefly, without a word. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Eliot's ring
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, handheld camera drift resuming
+gently, shallow depth of field.
+CAMERA (overall): resumes a gentle handheld coverage as the conversation
+resumes, medium close-ups favoring the speaker.
+BEAT 1 (0-5s): CAMERA: medium close-up on BELLA COLE — fuller hourglass
+build, warm light fair skin, high cheekbones, large expressive hazel-green
+eyes, emerald-green aso-ebi dress, engagement ring visible — hands still
+linked, a small, reflective smile: BELLA: "Do you know the funny thing? I
+thought Eliot's ring — the one that wasn't mine — was going to be the
+worst thing that ever happened to me."
+BEAT 2 (5-10s): CAMERA: cuts to PRECIOUS BALOGUN — full-figured build,
+deep-brown skin, honey-blonde weave, sequined dress — tilting her head,
+genuinely curious, her earlier hesitation gone: PRECIOUS: "And?"
+BEAT 3 (10-15s): CAMERA: cuts back to Bella, camera holding steady on her
+face. BELLA (quiet, certain): "I think sometimes what we call rejection is
+just a chapter we don't understand yet."
+Mood: reflective, warm, hard-won wisdom spoken plainly. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Sometimes the problem isn't a spirit"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, camera holding still on Fiona,
+shallow depth of field.
+CAMERA (overall): a static close-up on Fiona throughout, deliberately not
+cutting away — her ambiguity deserves an unbroken frame.
+BEAT 1 (0-5s): CAMERA: close-up, static. FIONA BELLO — tall statuesque
+build, deep-brown skin, sharp cheekbones, elegant low chignon, burgundy
+aso-ebi gown, gold necklace — speaks quietly, her hand rising unconsciously
+to touch her own throat (her signature tell), voice calm: FIONA (quietly):
+"And sometimes the problem isn't a spirit."
+BEAT 2 (5-10s): CAMERA: holds the same close-up, unmoving. A beat of
+stillness. The other three women's eyes turn toward her, visible at the
+edge of frame, waiting.
+BEAT 3 (10-15s): CAMERA: still static, holding on Fiona's face as she
+continues, her composure never fully cracking but a faint tremor entering
+her controlled voice: FIONA: "Sometimes it actually is."
+Mood: quiet, genuinely ambiguous — the show declining to resolve its own
+mythology. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "I've made peace with not knowing"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, camera holding still, shallow
+depth of field.
+CAMERA (overall): continues the static close-up on Fiona from the previous
+clip without a cut, letting the thought finish in the same unbroken frame.
+BEAT 1 (0-5s): CAMERA: close-up, static, unchanged from the previous clip.
+FIONA BELLO — tall statuesque build, deep-brown skin, elegant low chignon,
+burgundy aso-ebi gown — continues, voice steady but quieter: FIONA: "I
+still don't know which mine was."
+BEAT 2 (5-10s): CAMERA: holds the same close-up. FIONA (a small, genuine,
+unforced smile): "I've made peace with not knowing."
+BEAT 3 (10-15s): CAMERA: pulls back to a medium group shot, the other
+three women's faces visible — respectful, unresolved silence, nobody
+offering her a tidier answer than the one she gave herself.
+Mood: peace that isn't the same thing as an answer — deliberately left
+open. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — Precious's line
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, camera holding very still,
+shallow depth of field.
+CAMERA (overall): a static close-up held on Precious, deliberately not
+cutting away or softening the frame — this line is meant to land
+uncushioned.
+BEAT 1 (0-5s): CAMERA: close-up, static. A beat of silence passes after
+Fiona's line. PRECIOUS BALOGUN — full-figured build, deep-brown skin, long
+honey-blonde-highlighted weave, bold sharp winged-eyeliner makeup, sequined
+cocktail dress — draws a slow breath, her usual quick composure entirely
+gone, something rawer visible underneath.
+BEAT 2 (5-10s): CAMERA: holds the same static close-up, unmoving. She
+begins to speak, voice flatter and more honest than her usual brashness, no
+punchline rhythm to it this time: PRECIOUS: "And sometimes the problem is
+you—"
+BEAT 3 (10-15s): CAMERA: still the same static close-up, camera
+deliberately not pushing in or pulling back, no softening move of any
+kind. PRECIOUS (finishing, plain, unguarded): "—and you spend six years
+arguing about it before you finally hear yourself."
+Mood: raw, unresolved honesty — no comic rescue, no swelling music
+implied, the camera simply holding still and watching it land. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Uncushioned
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden pendant lighting,
+muffled reception noise through the wall, camera remaining static, shallow
+depth of field.
+CAMERA (overall): continues holding the same still frame from the previous
+clip, widening only slightly to include Clarissa's hand — the show
+refusing to cut away from Precious's moment or dress it up.
+BEAT 1 (0-5s): CAMERA: static medium close-up, holding on PRECIOUS
+BALOGUN — full-figured build, deep-brown skin, honey-blonde weave, sequined
+dress — her sentence finished, her face still, not seeking sympathy, not
+performing regret either — just quiet.
+BEAT 2 (5-10s): CAMERA: holds the same frame, unmoving. CLARISSA ETIM —
+warm deep-brown skin, white lace wedding gown, veil pushed back — squeezes
+Precious's hand once, a small, simple gesture. That's all — nobody rushes
+in with reassuring words, no group hug, no dialogue answering her.
+BEAT 3 (10-15s): CAMERA: still static, holding the silence to the very end
+of the clip. The four women simply stand there together, the reception's
+music still murmuring warmly behind the wall, three vindications and one
+honest, unfinished admission sitting side by side without a narrator or a
+group response smoothing the difference into a single lesson.
+Mood: deliberately unequal, deliberately unresolved — the season's central
+asymmetry allowed to simply sit there. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE NINETEENTH MAN" (Clips 22-26 | 5:15-6:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The shout from the next room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-comedy style, warm string-lit courtyard glow
+spilling into the kitchen doorway, live band and chatter now louder and
+closer, handheld camera drift, shallow depth of field.
+CAMERA (overall): an energetic whip-pan from the kitchen toward the
+doorway on the shout, then back — comic timing carried partly by the
+camera's own reaction.
+BEAT 1 (0-5s): CAMERA: medium group shot on the four women in the kitchen,
+their quiet moment just settling. A loud voice calls from the next room,
+cutting through: CHUKA EZE (O.S., calling): "Ladies! Are we eating today or
+holding another conference?"
+BEAT 2 (5-10s): CAMERA: whip-pan toward the doorway, then back to BELLA
+COLE — fuller hourglass build, warm light fair skin, high cheekbones, long
+dark wavy hair in an elegant low bun, emerald-green aso-ebi dress,
+engagement ring visible — calling back, grinning, voice bright and
+teasing: BELLA (calling back): "Your food is there!"
+BEAT 3 (10-15s): CAMERA: pulls back to a wide shot of the kitchen, all four
+women dissolving into laughter at the exchange, the tension of the
+previous clips visibly releasing. Bella turns to head toward the
+reception, the others following.
+Mood: light, warm, comic — the tonal register lifting fully back into
+celebration. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "What?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-comedy style, warm string-lit reception
+courtyard, live band and chatter audible close and clear now, handheld
+camera drift, shallow depth of field.
+CAMERA (overall): follows Bella out into the reception and settles into a
+warm medium two-shot at the table, holding steady to let the small, charged
+beat of "a moment too long" register.
+BEAT 1 (0-5s): CAMERA: medium shot, following. EXTERIOR/marquee-covered
+courtyard — string lights and hanging chandeliers overhead, round tables
+dressed in white and gold, a live band audible playing a warm highlife
+cover in the background, waitstaff moving with trays. BELLA COLE — fuller
+hourglass build, warm light fair skin, emerald-green aso-ebi dress,
+engagement ring visible — walks toward a table where CHUKA EZE —
+lean-athletic build, deep-brown skin, short natural hair, trimmed light
+beard, matching charcoal wedding-guest suit — waits, pulling out her chair
+for her.
+BEAT 2 (5-10s): CAMERA: settles into a medium two-shot as she sits, then
+pauses, looking up at him for a beat longer than the moment calls for, a
+slow, private smile building.
+BEAT 3 (10-15s): CAMERA: holds the two-shot, static. CHUKA (noticing,
+half-laughing): "What?" Bella says nothing yet, just keeps smiling at him,
+letting the anticipation build.
+Mood: warm, flirtatious, private — a small moment of pure ease between
+them. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "Number nineteen"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-comedy style, warm string-lit reception
+courtyard, live band audible, handheld camera drift, shallow depth of
+field.
+CAMERA (overall): a playful push-in on Bella delivering the line, then a
+quick cut to Chuka's reaction — classic comic rhythm.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, emerald-green aso-ebi dress — leans in toward
+him, grinning mischievously: BELLA (leaning in, grinning): "You know you
+were relationship number nineteen?"
+BEAT 2 (5-10s): CAMERA: quick cut to a close-up on CHUKA EZE —
+lean-athletic build, deep-brown skin, trimmed light beard, charcoal suit —
+his eyes widening in mock or genuine surprise: CHUKA (eyes widening):
+"Nineteen?"
+BEAT 3 (10-15s): CAMERA: cuts back to Bella, camera catching her full
+reaction. She bursts out laughing, unable to hold it in any longer, the
+sound bright and unrestrained.
+Mood: light, joyful, playful teasing between two people fully at ease.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "We need to discuss this"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-comedy style, warm string-lit reception
+courtyard, live band audible, handheld camera drift, shallow depth of
+field.
+CAMERA (overall): a loose two-shot letting the comic beat play out
+naturally, camera drifting slightly with their movement as Chuka rises.
+BEAT 1 (0-5s): CAMERA: medium two-shot. CHUKA EZE — lean-athletic build,
+deep-brown skin, trimmed light beard, charcoal suit — points at BELLA
+COLE — fuller hourglass build, warm light fair skin, emerald-green aso-ebi
+dress — mock-offended, rising slightly from his chair: CHUKA
+(mock-offended, pointing): "We need to discuss this."
+BEAT 2 (5-10s): CAMERA: widens slightly as Bella stands quickly, still
+laughing, backing away from the table with a playful, challenging look.
+BEAT 3 (10-15s): CAMERA: follows the beginning of her retreat, Chuka rising
+fully to his feet, both of them grinning, the surrounding guests at nearby
+tables starting to notice and smile at the commotion building.
+Mood: playful, building anticipation for the chase. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — The chase
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romance-comedy style, warm string-lit reception
+courtyard, live band swelling louder, energetic handheld camera following
+the movement, shallow depth of field.
+CAMERA (overall): a lively, mobile handheld shot circling the table with
+them, matching their energy, then pulling back to a wide shot for the
+room's full reaction.
+BEAT 1 (0-5s): CAMERA: handheld, following closely. BELLA COLE — fuller
+hourglass build, warm light fair skin, emerald-green aso-ebi dress,
+engagement ring flashing in the string-light glow — laughing, runs a
+quick, giddy lap around the reception table.
+BEAT 2 (5-10s): CAMERA: continues following, now circling with both of
+them. CHUKA EZE — lean-athletic build, deep-brown skin, charcoal suit —
+chases her around the table, both of them laughing, weaving between
+chairs, guests at nearby tables laughing and pointing.
+BEAT 3 (10-15s): CAMERA: pulls back to a wide shot of the whole courtyard
+reception, the entire room dissolving into laughter and applause at the
+sight, the live band's music swelling warmly underneath, string lights
+glowing overhead.
+Mood: pure, unguarded joy — the exact image the season has been building
+toward. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE UNRESOLVED SEAT" (Clips 27-28 | 6:30-7:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — A quieter corner
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm string lights now distant
+and softly out of focus, the reception's noise receding to a low, distant
+murmur, camera locked off entirely static, deep, deliberate stillness,
+shallow depth of field on the two figures, the background softly blurred.
+CAMERA (overall): a single locked-off wide shot for the whole clip — no
+movement, no cutting, deliberately the stillest camera in the entire
+episode, reserved for its most ambiguous beat.
+BEAT 1 (0-5s): CAMERA: wide static shot, unmoving. A quieter corner of the
+reception, away from the dance floor and the band. AUNTY CHIOMA COLE, late
+60s — deep-brown skin, stern composed features, deep-set watchful eyes, a
+formal dark wine-colored gele elaborately folded, a matching wine-and-gold
+lace traditional outfit, a single heavy antique gold ring worn prominently,
+rigid upright posture, hands folded tightly in her lap — sits alone,
+watching the celebration from its edge, not joining it.
+BEAT 2 (5-10s): CAMERA: same locked-off wide shot, no movement whatsoever.
+MR. CHIDI COLE — Bella's father, dignified and composed, early-to-mid 60s,
+full well-groomed grey beard, deep-brown skin, an elaborate traditional
+navy-and-gold aso-oke agbada with a matching cap, a large coral bead
+necklace, a polished wooden cane with a silver handle — approaches slowly
+from the edge of frame and sits down beside her without a word.
+BEAT 3 (10-15s): CAMERA: still the exact same locked-off wide shot,
+holding, no music swell implied in the sound design — only the distant,
+muffled reception noise continuing behind them. Neither of them speaks or
+looks at the other; both simply sit, side by side, facing the celebration
+they are not fully part of.
+Mood: still, unresolved, deliberately uncomfortable in its stillness — no
+narrator, no resolution offered. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — Held a beat longer
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, the same locked-off wide shot
+continuing unbroken from the previous clip, warm distant string lights
+softly out of focus, the reception's noise very faint now, no score, no
+swell.
+CAMERA (overall): the identical static wide shot continued without a
+single cut from Clip 27, held a beat longer than feels entirely
+comfortable, exactly as the source material specifies — then a slow fade
+to black.
+BEAT 1 (0-5s): CAMERA: the same unbroken locked-off wide shot. AUNTY CHIOMA
+COLE — deep-brown skin, stern composed features, dark wine-colored gele,
+wine-and-gold lace outfit, hands folded tightly — and MR. CHIDI COLE — full
+grey beard, navy-and-gold aso-oke agbada, coral bead necklace, cane resting
+against his leg — remain seated side by side, still not speaking, still not
+looking at each other.
+BEAT 2 (5-10s): CAMERA: camera does not move, does not cut, does not push
+in — the stillness itself held past the point of comfort, the audience
+given no visual cue for how to feel about the two of them sitting there
+together.
+BEAT 3 (10-15s): CAMERA: the wide shot begins a slow, even fade to black,
+no music swell, no dialogue. Once the frame is fully black, on-screen text
+fades in, plain white lettering: "Three women got their answer. One got a
+mirror instead. Which ending did YOU need to see? RATE this season 1-10
+and tell us in the comments."
+Mood: genuinely ambiguous, held deliberately past comfort — the season's
+last, unresolved image, ending on a direct address to the viewer.
+Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 20 GROK CLIP PACK — 28 CLIPS, 7:00 TOTAL RUNTIME
+END OF SEASON ONE
+================================================================================
+This is the final Grok clip pack of the season. Generate Clips 1-28 in
+order; if a generation drifts on any recurring face, voice, or setting,
+paste the MASTER CHARACTER SHEET once to re-anchor Grok before resuming.
+Scene 4 (Clips 27-28) is deliberately the stillest, quietest pair of clips
+in the whole season — resist the urge to add movement, music, or a
+resolving glance that the screenplay does not call for; the ambiguity of
+Aunty Chioma and Mr. Chidi Cole's final silence is the point, not a gap to
+be filled.
+================================================================================

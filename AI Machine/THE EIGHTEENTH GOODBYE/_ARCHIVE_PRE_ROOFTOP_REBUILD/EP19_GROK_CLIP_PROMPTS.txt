@@ -1,0 +1,1014 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 19 "THE CALL"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 19, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP19_The_Call.txt) is untouched and remains the source of truth for
+  story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room twenty clips later.
+- This episode carries THREE separate payoffs, each with its own tonal
+  register, and each register gets its own distinct camera/lighting
+  treatment on purpose: SCENE 1 (jubilant, handheld, warm, fast) — SCENE 2
+  (heavy, unresolved, still, cooler and more desaturated) — SCENE 3 (quiet,
+  honest, unfinished, intimate low-key candlelight). Do not let one scene's
+  visual energy bleed into another.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 28. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 28 clips x 15 seconds = 7 minutes 0 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- Aunty Chioma, Chuka, Precious, and Manny have NOT yet had a Grok clip pack
+  built in an earlier episode (none exists yet for EP11/EP14/EP15/EP17/EP18 at
+  time of writing) — their appearances below are newly constructed from the
+  Story Bible's characterization and are now the CANONICAL descriptions for
+  these four characters going forward. Reuse this exact phrasing in any later
+  episode's Grok pack featuring them.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home she wears a soft, visibly expensive oversized terracotta
+ribbed knit lounge top and matching soft jogger shorts — loungewear, not
+budget wear. At the office or in more composed scenes she wears a fitted
+cream or beige knee-length dress with three-quarter sleeves and a thin belt
+at the waist, small diamond stud earrings, a delicate bracelet, nude
+pointed-toe heels. Her hands are expressive — she gestures when arguing,
+goes still when devastated. Signature physical tell: when she is about to
+cry, her jaw sets hard first, chin lifting slightly, before the tears
+actually come — she fights it visibly before she loses. VOICE: clear alto
+range, unmistakably Lagos-Nigerian English — rhythmic, quick consonants,
+rising pitch on rhetorical questions, can go from a rapid-fire, almost
+musical scold straight into a cracked, quiet whisper inside the same
+breath. When she laughs for real (not performed), it's a short, surprised,
+slightly husky bark, cut off fast, like she didn't mean to let it out. In
+THIS episode she carries the full range across three registers: unfiltered
+joy in Scene 1, contained, guarded stillness in Scene 2 (she does not
+scream, does not cry on camera, holds herself carefully together), and does
+not appear again in Scene 3.
+
+CHUKA EZE, early-30s — A Nigerian man of lean, wiry-athletic build earned
+from years of physical riding work, roughly 5'10", deep-brown skin, a
+low, neat natural fade haircut, no beard or at most a faint shadow of
+stubble, warm, alert brown eyes with a rare, wide, transformative smile
+that changes his entire face when it appears — he does not smile easily or
+often, which is why it lands hard when he does. His hands are rough and
+callused across the palms and knuckles (years of gripping motorcycle
+handlebars), fingernails kept short and clean despite the manual work. For
+most of the season he dresses modestly and without flash — a plain, well-
+worn fitted t-shirt (grey, faded navy, or olive) tucked or half-tucked into
+straightforward dark jeans, simple lace-up boots or worn sneakers, a thin,
+inexpensive analog wristwatch that he clearly takes care of, his motorcycle
+helmet (scuffed, matte black, a long crack mended with tape near the visor
+hinge) always nearby or carried under one arm — a visual he never quite
+sheds even after the money arrives, a deliberate contrast to Tobe's rented
+polish. Signature physical tell: he goes very still and quiet right before
+saying something that matters to him, jaw working once, and only speaks
+once he's sure of the words — the opposite of a performer. VOICE: warm
+tenor, unhurried cadence even under excitement or panic, Lagos-Nigerian
+accent with the natural cadences of someone who worked his way up rather
+than one polished by private schooling, occasionally dropping into Igbo
+for a single emphatic word or phrase under real emotion, a laugh that
+starts low in the chest before it breaks upward and out.
+
+MR. CHIDI COLE — Bella's father, dignified and composed, early-to-mid 60s,
+a full, well-groomed grey beard, deep-brown skin. For formal or "chief-at-
+home" scenes he wears an elaborate traditional navy-and-gold aso-oke
+agbada with a matching cap, a large coral bead necklace, and carries a
+polished wooden cane with a silver handle — the bearing of a respected
+elder, not a background father. For ordinary family-dinner scenes he wears
+a crisp, visibly expensive tailored traditional shirt in fine fabric,
+buttoned to the collar, a gold wristwatch at his cuff — never plain or
+downscale. Sits very still, hands folded or resting flat on the table (or
+on his cane), eyes down more than on the people talking. VOICE: low, slow,
+economical — he uses roughly a third as many words as anyone else in the
+room, and the silences between his sentences are where the actual
+information lives. A faint, almost imperceptible catch in his throat is
+the only sign of the guilt he's carrying. In THIS episode he wears the
+formal navy-and-gold agbada with the cane, because he himself called this
+sit-down and presides over it as head of the family — the gravity of the
+occasion demands the full, dignified look, even though it is a private
+room, not a public one.
+
+AUNTY CHIOMA COLE, late 60s to early 70s — Mr. Chidi Cole's older sister.
+A tall, angular Nigerian woman, deep-brown skin gone slightly ashen with
+age, sharp high cheekbones, a thin, pressed-tight mouth that rarely
+softens, deep-set eyes that habitually look away or down rather than meet
+another person's gaze — a lifelong habit, not new to this scene. Her hair
+is fully covered, always, in a plain, tightly wound dark headscarf (no
+elaborate gele, no festive folding — deliberately somber and severe). She
+wears a well-tailored but visibly muted iro-and-buba (wrapper-and-blouse)
+set in a dark, heavy-quality fabric — deep charcoal-grey, aubergine, or
+oxblood, never a bright or celebratory color — with minimal jewelry: a
+single plain gold wedding band, no necklace, no earrings, in deliberate
+contrast to Mrs. Cole's abundant gold. Her hands stay clasped tightly
+together in her lap or gripping each other, knuckles pale, rather than
+gesturing. Signature physical tell: she smooths the fabric of her wrapper
+flat across her knees, once, sharply, whenever she is about to say
+something she has rehearsed alone for years. VOICE: controlled, clipped,
+each word placed deliberately rather than spoken freely, a faint tremor
+she visibly suppresses beneath a flat, practiced evenness — the voice of
+someone reciting a private justification she has run through in her own
+head a thousand times before ever saying it out loud. Lagos-Nigerian
+accent, older-generation cadence, formal even now.
+
+PRECIOUS BALOGUN, 39 — A Nigerian woman of a statuesque, full-figured
+build, roughly 5'7", rich deep-brown skin, sharp high cheekbones, thick,
+expressive brows most often set in a skeptical arch, sleek waist-length
+braids or a glossy bob-length wig worn impeccably styled. Her signature
+makeup is bold and deliberate regardless of occasion — a dramatic winged
+black eyeliner and a deep-red or berry-toned lipstick applied whether she
+is at a christening or alone in her car. She wears statement jewelry that
+consistently reads as slightly too much for the room — oversized gold
+hoop earrings, a layered gold necklace stack, several rings — and tends to
+arrive dressed a register too formal or too glamorous for whatever the
+actual occasion calls for, a visible, repeated tell of being chronically
+out of place. Her manicured nails are long and often tap sharply against a
+table or glass when she is holding back a retort. Signature physical tell:
+when she is being genuinely sincere rather than performing, her hands go
+still, the tapping stops, and her whole posture drops half an inch, the
+performance visibly leaving her body. VOICE: sharp, quick, confident,
+Lagos-Nigerian accent with a cutting, rhythmic delivery built for one-
+liners — but in THIS episode, when the sincerity is real, the cadence
+slows down noticeably, the customary edge sanding itself off word by word,
+replaced by something quieter and more exposed than her usual register.
+
+EMMANUEL "MANNY" OKOYE, mid-40s — A widowed single father. A solid,
+broad-shouldered build carried with unhurried calm rather than performed
+strength, deep-brown skin, close-cropped hair greying visibly at the
+temples, a short, neatly kept full beard likewise salt-and-pepper at the
+chin. His eyes are kind but tired, faint smile lines at their corners from
+a life that has already asked a lot of him. He dresses simply and well —
+a crisp, solid-color button-down shirt (navy or white) worn open at the
+collar with sleeves rolled to the forearm, no tie, no jewelry beyond a
+plain wristwatch — nothing performed, nothing rented. Signature physical
+tell: he waits a full, visible beat before responding to anything
+difficult, often resting his chin lightly on a loosely closed fist while
+listening, never rushing to fill a silence the way everyone around
+Precious usually does. VOICE: low, even, unhurried, Lagos-Nigerian accent
+with almost no rise or fall even under emotional weight — he has never
+once, in this relationship, raised his voice, and that steadiness is
+itself the entire point of his character. He states hard truths gently and
+plainly, the same tone for praise as for correction.
+
+RECURRING SETTING — BELLA'S APARTMENT (LIVING ROOM): The same beautiful,
+spacious, clearly expensive apartment in a high-rise tower in Lekki Phase
+1, Lagos, established since Episode 1 — floor-to-ceiling windows with a
+skyline or lagoon view, polished marble or wide-plank engineered hardwood
+floors, a plush designer area rug, sleek modern furniture (a low glass-and-
+brass coffee table, a deep tufted sofa in warm neutral fabric, a curated
+set of fresh flowers), tasteful art on the walls, warm recessed lighting
+supplementing daylight through gauzy curtains. Visual grade for this
+episode's Scene 1: bright, warm, slightly heightened daylight, handheld
+camera with real, fast, alive energy — the opposite register from the
+apartment's usual quiet dread scenes, on purpose, because this is the
+episode's one unfiltered good-news beat.
+
+RECURRING SETTING — CHUKA'S ROOM: A small, sparsely furnished single
+rented room in a modest, working-class Lagos neighborhood — narrow bed
+with a plain cover, a plastic monobloc chair, a rickety wooden desk
+holding a battered, sticker-covered laptop and a tangle of charging
+cables, his scuffed matte-black motorcycle helmet resting on the floor by
+the door, peeling paint visible on one wall, a small standing fan
+oscillating in the corner. Lighting: a single bare bulb or a flat
+fluorescent tube overhead, giving a cooler, flatter, slightly greenish-
+white light — a deliberate visual contrast to the warm gold of Bella's
+apartment and to Tobe's glossy, rented settings elsewhere in the season;
+this room is unglamorous but not squalid, the visible proof of eight
+months of real, unglamorous work. Ambient sound: a small generator or fan
+hum, the occasional distant two-stroke motorcycle engine passing outside
+the window, no birdsong, no marble-floor quiet — a rawer, cheaper
+soundscape entirely.
+
+RECURRING SETTING — THE COLE FAMILY COMPOUND, PRIVATE SITTING ROOM, IKOYI:
+A quieter, more intimate room within the same grand old-money Ikoyi estate
+as the family's formal dining room, but distinct from it — a private
+family parlor, not a room for guests. Deep, wingback leather armchairs in
+oxblood or dark green, a mahogany side table, built-in bookshelves lined
+with leather-bound volumes and a scattering of framed formal family
+portraits, heavy brocade drapes drawn most of the way across the windows
+even in daytime, muting the light to a hushed, cooler dimness, a
+grandfather clock ticking audibly somewhere in the room, gleaming dark
+hardwood floors underfoot, no crystal, no chandelier, no catered spread —
+this room is for private, uncomfortable family business, and both the set
+dressing and the visual grade should read as still wealthy (fine leather,
+real mahogany, original art) but noticeably more subdued, cooler, and more
+desaturated than the golden, glamorous dining-room scenes established
+earlier in the season. Ambient sound: near-total hush, the grandfather
+clock's tick, the faint rustle of heavy drapery, distant muffled birdsong
+from the garden outside, filtered almost to nothing through the thick
+glass and drapes.
+
+RECURRING SETTING — THE QUIET RESTAURANT: An intimate, upscale Lagos
+restaurant, a private corner booth or table set slightly apart from the
+rest of the room, dark polished wood and warm brass fixtures, a single low
+candle or shaded warm-bulb lamp on the table between them, white linen,
+two half-finished plates and glasses of wine pushed slightly aside — this
+is a conversation, not a meal being eaten. Lighting: low-key, warm,
+intimate, most of the room falling into soft shadow so the two faces at
+the table are what the light finds first, shallow depth of field isolating
+them from the rest of the restaurant. Ambient sound: hushed murmur of
+other diners kept low and distant, the faint clink of cutlery from tables
+out of frame, soft, unobtrusive instrumental Afrobeat-inflected jazz
+underneath everything, no laughter or loud voices intruding — the
+soundscape itself is built for two people trying to actually hear each
+other.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos traffic hum, softened indoors; the apartment
+scenes trade their usual near-total quiet for genuine noise and movement
+in Scene 1 only (footsteps, laughter, a dropped phone, a door); Chuka's
+room carries a rawer, cheaper soundscape (fan hum, distant engines); the
+Cole compound's private sitting room is hushed almost to silence, a
+ticking clock standing in for the dining room's usual clink of china; the
+restaurant carries a low, warm, deliberately intimate soundscape built
+around two voices. Silence is used as a deliberate tool in Scenes 2 and 3
+— it is not an absence, it is the point.
+
+================================================================================
+SCENE 1 — "THE CALL" (Clips 1-8 | 0:00-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Babe. Sit down."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, fast, alive
+handheld camera energy (a clear tonal shift from this apartment's usual
+quiet-dread scenes), shallow depth of field, intercutting between two
+locations within the same clip.
+CAMERA (overall): quick, energetic handheld drift throughout, faster and
+livelier than this apartment has looked in any earlier episode — this is
+the season's one unfiltered good-news beat and the camera should feel it.
+BEAT 1 (0-5s): INTERIOR — Bella's beautiful, spacious, clearly expensive
+high-rise apartment in Lekki Phase 1, Lagos, living room, bright midday
+light through gauzy curtains, a plush designer area rug, a low glass-and-
+brass coffee table. BELLA COLE, a 34-year-old Nigerian woman — fuller
+hourglass build, warm light, fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose past her shoulders, wearing a
+soft, visibly expensive oversized terracotta ribbed knit lounge top and matching soft
+jogger shorts — curls up on the sofa, phone buzzing in her hand, and
+answers it lightly, casually, expecting nothing unusual.
+BEAT 2 (5-10s): CUT TO — INTERIOR, CHUKA'S ROOM: a small, sparsely
+furnished rented room in a modest Lagos neighborhood, a narrow bed, a
+rickety desk with a battered laptop, his scuffed matte-black motorcycle
+helmet on the floor by the door, a single bare bulb giving flat, cooler
+light. CHUKA EZE, early-30s, lean wiry-athletic build, deep-brown skin,
+low neat natural fade, callused hands, wearing a plain faded-navy fitted
+t-shirt and dark jeans, is standing, gripping the phone, his voice audibly
+shaking, warm tenor, Lagos-Nigerian accent: CHUKA (voice shaking): "Babe.
+Sit down."
+BEAT 3 (10-15s): CUT BACK — Bella, already sitting but going rigid, sitting
+up straighter, alarm flooding her face, clear Lagos-Nigerian alto: BELLA:
+"You're scaring me." Tight medium close-up on her face, camera holding.
+Mood: an ordinary lazy afternoon interrupted by a voice that doesn't sound
+like itself — dread that could tip either way. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Not all. Enough."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, handheld
+camera drift, shallow depth of field, intercutting between two locations.
+CAMERA (overall): tightening steadily from medium to close-up across the
+clip on both sides of the call, mirroring the tension climbing before the
+release.
+BEAT 1 (0-5s): INTERIOR, CHUKA'S ROOM — same small rented room, single bare
+bulb, cooler flat light, his helmet by the door. CHUKA EZE, early-30s,
+lean wiry-athletic build, deep-brown skin, low neat natural fade, plain
+faded-navy t-shirt, dark jeans, phone gripped hard, standing perfectly
+still the way he does right before something matters — steadies his
+voice, warm tenor, Lagos-Nigerian accent: CHUKA: "We got the investment.
+The investors I told you about."
+BEAT 2 (5-10s): CUT TO — INTERIOR, Bella's apartment living room, bright
+midday light, plush designer rug. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+soft oversized terracotta ribbed knit lounge top — goes completely still, phone
+pressed hard to her ear, voice barely above a whisper: BELLA (frozen):
+"All of them?"
+BEAT 3 (10-15s): CUT BACK — Chuka, and for the first time in the call his
+face breaks — a short, disbelieving laugh escaping him, the rare wide
+smile that transforms his whole face beginning to show: CHUKA (laughing):
+"Not all. Enough." Medium close-up, holding on his laugh.
+Mood: the dread from Clip 1 cracking open into something unbearably good —
+held one beat longer before it fully lands. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "How much, Chuka?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, handheld
+camera drift, shallow depth of field, intercutting between two locations.
+CAMERA (overall): quick cuts building urgency, then a held, silent close-up
+to let the number itself land without any camera movement at all.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, bright midday
+light. BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build,
+warm light, fair skin, high cheekbones, long dark wavy hair loose past her
+shoulders, soft oversized terracotta ribbed knit lounge top — leans forward off the
+sofa, urgent, both hands on the phone now: BELLA: "How much, Chuka?"
+BEAT 2 (5-10s): CUT TO — INTERIOR, Chuka's room, same small rented room,
+flat bulb light. CHUKA EZE — early-30s, lean wiry-athletic build, deep-
+brown skin, low neat natural fade, plain faded-navy t-shirt — pauses,
+steadying himself once more, then answers, warm tenor, Lagos-Nigerian
+accent, each word deliberate: CHUKA: "Eighty-five million naira. Two of
+the four investors said yes."
+BEAT 3 (10-15s): CUT BACK — Bella, utterly frozen, phone still at her ear,
+mouth opening slightly with no sound coming out yet, eyes wide. Camera
+holds motionless on an extreme close-up of her face, no cuts, letting the
+number sit in total silence for the last few seconds of the clip.
+Mood: the number landing like a physical blow of pure disbelief, one beat
+of total silence before the explosion. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The scream
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, a sudden
+handheld jolt of energy timed to the scream, shallow depth of field,
+intercutting between two locations.
+CAMERA (overall): a sharp jolt of handheld shake exactly on Bella's scream,
+mirrored a beat later by an equally chaotic whip on Chuka's side — the
+camera itself loses composure with them.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+long dark wavy hair loose past her shoulders, soft oversized terracotta
+ribbed knit lounge top — erupts, a full-throated, joyous scream, phone nearly slipping
+from her grip, both hands flying to her own face.
+BEAT 2 (5-10s): CUT TO — INTERIOR, Chuka's room, same small rented room.
+CHUKA EZE — early-30s, lean wiry-athletic build, deep-brown skin, low neat
+natural fade, plain faded-navy t-shirt — screams back through the phone,
+laughing and shouting at once, pacing two tight steps in the small room,
+one hand raking through his own hair in disbelief.
+BEAT 3 (10-15s): CUT BACK — Bella, already rising off the sofa, phone
+still clutched, beginning to move, unable to stay still, laughter and
+disbelief tangled together on her face.
+Mood: full, loud, unfiltered joy — the mirror image of Episode 1's scream
+of grief, deliberately as big and theatrical in the opposite direction.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Jumping around the living room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, fast,
+loose, joyful handheld camera following the movement rather than leading
+it, shallow depth of field, intercutting between two locations.
+CAMERA (overall): handheld camera tracking Bella's movement around the
+room, energetic and slightly chaotic on purpose — matching a body that
+can't stay in one place.
+BEAT 1 (0-5s): INTERIOR — Bella's apartment living room, bright midday
+light, plush designer rug. BELLA COLE — 34-year-old Nigerian woman, fuller
+hourglass build, warm light, fair skin, long dark wavy hair now coming
+loose from its earlier neatness, soft oversized terracotta ribbed knit lounge top — is
+already jumping and dancing around the living room, phone still somehow in
+her hand, laughing, before Chuka has even finished his sentence on the
+other end.
+BEAT 2 (5-10s): CUT TO — INTERIOR, Chuka's room, small rented room. CHUKA
+EZE — early-30s, lean wiry-athletic build, deep-brown skin, low neat
+natural fade, plain faded-navy t-shirt — laughing hard, unable to sit,
+knocks a stack of papers off his rickety desk without noticing, still
+shouting happily into the phone.
+BEAT 3 (10-15s): CUT BACK — Bella, breathless now, sinking down onto the
+edge of the sofa, phone pressed back to her ear, shouting into it, half-
+laughing, half-crying with joy: BELLA (shouting, disbelieving joy):
+"Chuka! CHUKA!"
+Mood: pure, physical, unrestrained celebration — big and messy on purpose.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The knock at the door
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, handheld
+camera settling briefly then jolting again with the knock, shallow depth
+of field. INTERIOR — Bella's apartment, continuous scene.
+CAMERA (overall): a brief held stillness catching her breath, broken by a
+sudden startled whip toward the door — comic-joyful timing, not tension.
+BEAT 1 (0-5s): CAMERA: medium shot, catching stillness. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+long dark wavy hair loose and slightly mussed now, soft oversized terracotta
+ribbed knit lounge top — sits on the sofa, phone finally lowered, chest still
+heaving from laughing, staring at the wall in stunned, grinning happiness.
+BEAT 2 (5-10s): CAMERA: whip toward the front door as a loud, urgent
+pounding knock hits it. Bella startles upright, eyes widening further,
+already half-laughing at the timing of it.
+BEAT 3 (10-15s): CAMERA: follows her quickly to the door as she pulls it
+open. CHUKA EZE — early-30s, lean wiry-athletic build, deep-brown skin,
+low neat natural fade, wearing the same plain faded-navy t-shirt and dark
+jeans, his scuffed matte-black motorcycle helmet tucked under one arm —
+stands in the doorway completely out of breath, grinning the rare, wide
+smile that transforms his whole face: CHUKA (breathless, grinning): "I ran
+every red light."
+Mood: joyful chaos arriving in person — the phone call's energy now made
+physical. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The reunion
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright warm daylight, handheld
+camera moving with the embrace, a small joyful spin captured mid-motion,
+shallow depth of field. INTERIOR — Bella's apartment entryway and living
+room, continuous scene.
+CAMERA (overall): handheld camera circling with the physical spin, energy
+matching the two bodies in motion, then settling as they settle.
+BEAT 1 (0-5s): CAMERA: medium shot at the doorway. BELLA COLE — 34-year-
+old Nigerian woman, fuller hourglass build, warm light, fair skin, long
+dark wavy hair loose and mussed, soft oversized terracotta ribbed knit lounge top —
+stares at Chuka for half a second in disbelief, then launches herself into
+him.
+BEAT 2 (5-10s): CAMERA: circling with the motion. CHUKA EZE — early-30s,
+lean wiry-athletic build, deep-brown skin, low neat natural fade, plain
+faded-navy t-shirt, helmet now dropped by the door — catches her, lifts
+her briefly off the ground, spins her once, both of them laughing loudly,
+his helmet clattering forgotten to the floor.
+BEAT 3 (10-15s): CAMERA: settling to a close two-shot as the spin slows.
+Foreheads pressed together, both still breathless and laughing: CHUKA
+(breathless): "You rode?" BELLA (laughing): "I flew."
+Mood: physical, unrestrained joy settling into something tender.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "You already did."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm daylight beginning to soften
+toward the end of the clip (a lighting cue signaling the scene's close),
+camera slowly widening out across the clip, shallow depth of field.
+INTERIOR — Bella's apartment living room, continuous scene.
+CAMERA (overall): starts on a close two-shot and steadily pulls back to a
+wide shot by the end — marking this as the scene's closing beat, the
+opposite move from the escalating handheld chaos of the previous four
+clips.
+BEAT 1 (0-5s): CAMERA: close two-shot. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, long dark wavy hair
+loose and mussed, soft oversized terracotta ribbed knit lounge top — holds Chuka's
+face in both hands, quieter now, softer. CHUKA EZE — early-30s, lean
+wiry-athletic build, deep-brown skin, low neat natural fade, plain faded-
+navy t-shirt — meets her eyes, voice warm tenor, Lagos-Nigerian accent,
+quiet now: CHUKA: "I told you I'd pay you back more than this."
+BEAT 2 (5-10s): CAMERA: pulling back to a medium shot. BELLA (soft,
+overcome): "You already did." A beat of stillness between them, both
+smiling through visible emotion.
+BEAT 3 (10-15s): CAMERA: continues widening to a full wide shot of the
+apartment around them, the sound of their soft laughter continuing over
+the image as the warm light begins to shift, bridging out toward the next
+scene's very different, cooler tone.
+Mood: joy settling into something quietly earned — the bridge into the
+episode's heavier second scene. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "AUNTY CHIOMA" (Clips 9-18 | 2:00-4:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Tell her."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler, more desaturated light
+than the golden dining-room scenes, hushed and still, minimal camera
+movement, deeper focus. INTERIOR — the Cole family compound's private
+sitting room, Ikoyi, Lagos: deep wingback leather armchairs, a mahogany
+side table, bookshelves lined with leather-bound volumes and framed formal
+family portraits, heavy brocade drapes drawn most of the way across the
+windows, muting the daylight to a hushed dimness, a grandfather clock
+ticking audibly, gleaming dark hardwood floors — a wealthy but subdued,
+private room, nothing like the dining room's golden glamour.
+CAMERA (overall): opens on a slow wide establishing shot of the room, then
+settles into a still, near-static coverage for the whole scene — no
+handheld energy at all here, a deliberate contrast to Scene 1.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair now
+neatly pulled back, wearing a fitted cream knee-length dress with three-
+quarter sleeves and a thin belt at the waist, small diamond stud earrings
+— sits stiffly in one of the leather armchairs. MR. CHIDI COLE, Bella's
+father, dignified and composed, early-to-mid 60s, full well-groomed grey
+beard, wearing the elaborate traditional navy-and-gold aso-oke agbada with
+matching cap, a large coral bead necklace, one hand resting on his
+polished wooden cane — stands near his sister.
+BEAT 2 (5-10s): CAMERA: slow push toward Mr. Chidi Cole. He speaks, low,
+slow, economical, Lagos-Nigerian accent, a faint catch in his throat: MR.
+CHIDI COLE: "Chioma. Tell her."
+BEAT 3 (10-15s): CAMERA: reframes to include AUNTY CHIOMA COLE, late 60s
+to early 70s, tall and angular, deep-brown skin, sharp high cheekbones,
+deep-set eyes looking away, hair fully covered in a plain dark headscarf,
+wearing a well-tailored dark charcoal-grey iro-and-buba set, a single
+plain gold wedding band her only jewelry, hands clasped tightly in her
+lap. MR. CHIDI COLE (continuing, low): "She deserves to hear it from you,
+not from me repeating it secondhand." Aunty Chioma remains stiff, not
+looking at either of them.
+Mood: the room holding its breath before an old wound is finally opened.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "The land in Nkwo."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): a slow, single push-in on Aunty Chioma across the whole
+clip, close enough to catch every suppressed tremor in her controlled
+voice.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. AUNTY CHIOMA
+COLE — late 60s to early 70s, tall and angular, deep-brown skin, sharp
+high cheekbones, deep-set eyes averted, plain dark headscarf, dark
+charcoal-grey iro-and-buba, hands clasped tightly — smooths the fabric of
+her wrapper flat across her knees once, sharply, and begins, voice
+controlled and clipped, Lagos-Nigerian accent: AUNTY CHIOMA (stiff, not
+looking at either of them): "It was about the land in Nkwo."
+BEAT 2 (5-10s): CAMERA: push-in continuing. AUNTY CHIOMA: "Our father left
+it in a way I felt was unfair — to your father, not to me."
+BEAT 3 (10-15s): CAMERA: cut briefly to BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, long dark wavy hair
+neatly pulled back, fitted cream knee-length dress — watching closely,
+utterly still, giving nothing away yet.
+Mood: an old grievance surfacing in careful, rehearsed language.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Things about his line"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): close and static on Aunty Chioma throughout, no
+movement, letting the confession's discomfort sit in an unmoving frame.
+BEAT 1 (0-5s): CAMERA: close-up, static. AUNTY CHIOMA COLE — late 60s to
+early 70s, tall and angular, deep-brown skin, sharp high cheekbones, deep-
+set eyes averted, plain dark headscarf, dark charcoal-grey iro-and-buba,
+hands clasped tightly — continues, voice controlled: AUNTY CHIOMA: "I said
+things, in anger, at a family meeting."
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. AUNTY CHIOMA (voice
+tightening further): "Things about his line never prospering the way mine
+would."
+BEAT 3 (10-15s): CAMERA: still the same close-up. Her clasped hands
+tighten visibly, knuckles paling further, a brief falter crossing her
+face before she composes it again. No further dialogue this beat.
+Mood: the ugliness of the old words landing even in the retelling.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "What my anger might cost"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): holding on Aunty Chioma in an unbroken close-up for the
+full clip, the stillness itself building dread toward the silence at the
+end.
+BEAT 1 (0-5s): CAMERA: close-up, static. AUNTY CHIOMA COLE — late 60s to
+early 70s, tall and angular, deep-brown skin, sharp high cheekbones, plain
+dark headscarf, dark charcoal-grey iro-and-buba — continues, voice
+quieter now: AUNTY CHIOMA: "I don't remember every word."
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. AUNTY CHIOMA: "I remember
+being angry, and I remember not caring, at the time—"
+BEAT 3 (10-15s): CAMERA: holding, no cut. AUNTY CHIOMA (voice dropping to
+almost nothing): "—what my anger might cost." A heavy silence falls over
+the whole room immediately after, nobody moving.
+Mood: the confession landing in full, the room gone completely still.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "You cursed me before I was even born."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): holds on Bella through the silence, then a slow, quiet
+cut to Aunty Chioma exactly as the line lands on her — no music, no
+movement, just the cut itself doing the work.
+BEAT 1 (0-5s): CAMERA: close-up on Bella, static, letting the silence
+stretch. BELLA COLE, 34-year-old Nigerian woman, fuller hourglass build,
+warm light, fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair neatly pulled back, fitted cream knee-length dress —
+processes what she's just heard, utterly still, jaw tightening slowly.
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. Bella speaks, flat and
+quiet, no theatrics, clear Lagos-Nigerian alto: BELLA (quiet, flat): "You
+cursed me before I was even born."
+BEAT 3 (10-15s): CAMERA: slow cut to AUNTY CHIOMA COLE — late 60s to early
+70s, tall and angular, deep-brown skin, plain dark headscarf, dark
+charcoal-grey iro-and-buba — finally lifting her eyes to look directly at
+Bella for the first time in the scene, caught, no rehearsed defense ready
+for this particular sentence.
+Mood: the emotional pivot point of the scene — quiet devastation, not a
+shout. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "I don't know if what I said did anything at all."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): a single held close-up on Aunty Chioma for the entire
+clip, finally looking at Bella instead of away — the held eye contact
+itself is the visual event.
+BEAT 1 (0-5s): CAMERA: close-up, static, holding the eye contact. AUNTY
+CHIOMA COLE — late 60s to early 70s, tall and angular, deep-brown skin,
+sharp high cheekbones, deep-set eyes now finally meeting Bella's, plain
+dark headscarf, dark charcoal-grey iro-and-buba — speaks, voice
+controlled but with a faint tremor breaking through: AUNTY CHIOMA
+(finally looking at her): "I don't know if what I said did anything at
+all."
+BEAT 2 (5-10s): CAMERA: same held close-up. AUNTY CHIOMA: "I've told
+myself for years that it didn't — that this is just talk, that God
+doesn't listen to anger said in a moment."
+BEAT 3 (10-15s): CAMERA: still holding. Bella's reaction glimpsed at the
+edge of frame, unreadable, watching without interrupting.
+Mood: a rehearsed self-forgiveness cracking slightly under the weight of
+finally saying it aloud. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "Admitting what I actually said"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): holds on Aunty Chioma through her final line, then pulls
+back to a wide, still shot of the whole room for the silence that follows
+— the size of the frame doing the emotional work.
+BEAT 1 (0-5s): CAMERA: close-up, static. AUNTY CHIOMA COLE — late 60s to
+early 70s, tall and angular, deep-brown skin, plain dark headscarf, dark
+charcoal-grey iro-and-buba — continues, voice quieter, more exposed: AUNTY
+CHIOMA: "But I also never told anyone to stop believing it might have,"
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. AUNTY CHIOMA: "because
+admitting it might have meant admitting what I actually said."
+BEAT 3 (10-15s): CAMERA: hard cut to a wide, static shot of the whole
+sitting room — all three figures visible, nobody moving, nobody speaking,
+the grandfather clock's tick the only sound. Long silence held to the end
+of the clip.
+Mood: the confession complete, the room left in unresolved, heavy quiet.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "I don't know what to do with this."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): slow, patient close-up on Bella throughout, no movement,
+letting her contained, deliberately unresolved reaction fill the whole
+clip.
+BEAT 1 (0-5s): CAMERA: close-up, static. BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+long dark wavy hair neatly pulled back, fitted cream knee-length dress —
+sits with the confession, visibly working through it, not forgiving on the
+spot.
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. She doesn't raise her
+voice either — contained, quiet, the opposite of her usual expressive
+register, her hands still in her lap rather than gesturing.
+BEAT 3 (10-15s): CAMERA: holding. Bella speaks, quietly, clear Lagos-
+Nigerian alto with none of its usual rhythmic energy: BELLA (quietly): "I
+don't know what to do with this."
+Mood: a deliberately unresolved, contained reaction — no catharsis
+offered. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Not today." / The silent apology
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light, hushed
+stillness, near-static camera, shallow depth of field. INTERIOR — same
+Cole compound private sitting room, continuous scene.
+CAMERA (overall): a slow cut from Aunty Chioma to Mr. Chidi Cole, letting
+his silence — his only real contribution to the entire scene — carry its
+own close-up.
+BEAT 1 (0-5s): CAMERA: close-up on Aunty Chioma. AUNTY CHIOMA COLE — late
+60s to early 70s, tall and angular, deep-brown skin, plain dark headscarf,
+dark charcoal-grey iro-and-buba — says, quietly, voice controlled: AUNTY
+CHIOMA: "You don't have to do anything with it today."
+BEAT 2 (5-10s): CAMERA: slow cut to MR. CHIDI COLE, dignified and
+composed, early-to-mid 60s, full well-groomed grey beard, elaborate
+traditional navy-and-gold aso-oke agbada, matching cap, coral bead
+necklace, hand resting on his cane — who has said nothing throughout the
+whole scene, his expression heavy, guilty, eyes finally lifting from where
+they'd been fixed on the floor.
+BEAT 3 (10-15s): CAMERA: holding on his face as his eyes finally meet
+Bella's — an apology delivered entirely without words, the faint
+imperceptible catch in his throat visible even in silence.
+Mood: guilt that has never been spoken finally showing itself, silently.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — Letting it be enough for now
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler desaturated light slowly
+warming very slightly toward the end of the clip (a lighting cue signaling
+the scene's close), slow camera pull-back, shallow depth of field.
+INTERIOR — same Cole compound private sitting room, continuous scene,
+transitioning toward evening.
+CAMERA (overall): pulls back steadily from a close two-shot to a wide
+three-shot across the whole clip, letting the audience watch all three
+faces settle into the same unresolved silence together.
+BEAT 1 (0-5s): CAMERA: close two-shot on Bella and her father. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+long dark wavy hair neatly pulled back, fitted cream knee-length dress —
+holds her father's gaze a moment longer, something in her posture
+loosening very slightly, not forgiveness, just acknowledgment.
+BEAT 2 (5-10s): CAMERA: widening to a medium three-shot. She gives the
+smallest nod, letting his silent apology be enough for now, without
+saying so out loud. AUNTY CHIOMA COLE, tall and angular, deep-brown skin,
+plain dark headscarf, dark charcoal-grey iro-and-buba, remains seated,
+hands still clasped, watching the exchange between father and daughter
+without inserting herself into it.
+BEAT 3 (10-15s): CAMERA: completes the pull-back to a full wide, static
+shot of the room, all three seated in the same unresolved quiet as the
+light begins to shift warmer, bridging toward evening and the next scene.
+Mood: an ending with no catharsis, only a held, uneasy truce. Duration:
+15 seconds.
+
+================================================================================
+SCENE 3 — "NOT FIXED, BETTER" (Clips 19-28 | 4:30-7:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Let me finish."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight, intimate
+and still, shallow depth of field isolating two faces from a soft-focus
+background. INTERIOR — an intimate, upscale Lagos restaurant, a private
+corner booth, dark polished wood and warm brass fixtures, a single low
+candle on white linen, evening.
+CAMERA (overall): a slow, patient two-shot across the table for the whole
+clip, static, letting the quiet, deliberate pace of the conversation set
+this scene's entirely different rhythm from the previous two.
+BEAT 1 (0-5s): CAMERA: wide establishing shot of the corner booth, warm
+candlelight, the rest of the restaurant soft and out of focus behind them.
+PRECIOUS BALOGUN, 39, statuesque full-figured build, rich deep-brown skin,
+sharp high cheekbones, sleek waist-length braids, dramatic winged
+eyeliner, deep-red lipstick, oversized gold hoop earrings, dressed a
+register more formal than the quiet restaurant calls for, sits across from
+EMMANUEL "MANNY" OKOYE, mid-40s, solid broad-shouldered build, deep-brown
+skin, close-cropped hair greying at the temples, short neat salt-and-
+pepper beard, simple navy button-down open at the collar.
+BEAT 2 (5-10s): CAMERA: settles into a medium two-shot. Precious speaks
+first, her usual sharp cadence noticeably slowed down, more exposed than
+her customary register, clear Lagos-Nigerian accent: PRECIOUS: "I want to
+say something, and I need you to let me finish before you respond."
+BEAT 3 (10-15s): CAMERA: holding the same two-shot. Manny, voice low,
+even, unhurried, Lagos-Nigerian accent with almost no rise or fall, waits
+a visible beat before answering: MANNY: "Okay."
+Mood: quiet, deliberate, unhurried — the opposite register from both
+earlier scenes, an honest conversation two people are choosing to have
+carefully. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "You were right."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): a slow, single push-in on Precious across the whole
+clip, close enough to catch her usual performance visibly leaving her
+posture.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. PRECIOUS
+BALOGUN, 39, statuesque full-figured build, rich deep-brown skin, sharp
+high cheekbones, sleek waist-length braids, dramatic winged eyeliner,
+deep-red lipstick — steadies herself, hands going still in her lap, no
+tapping, no performance. PRECIOUS: "You were right. That night at the
+rooftop."
+BEAT 2 (5-10s): CAMERA: push-in continuing. PRECIOUS: "I've spent six
+years telling myself the truth was a weapon I was allowed to use however I
+wanted,"
+BEAT 3 (10-15s): CAMERA: push-in arriving at a close-up. Her voice slows
+further, more exposed: PRECIOUS: "and calling it honesty so I never had to
+call it what it actually was."
+Mood: real, quiet self-examination replacing her usual sharp deflection.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Which is?" / "Cruelty, sometimes."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): a true reverse-angle two-shot, cutting cleanly between
+matched close-ups on each face, static, letting the question and answer
+land without any camera movement at all.
+BEAT 1 (0-5s): CAMERA: close-up on Manny. EMMANUEL "MANNY" OKOYE, mid-40s,
+solid broad-shouldered build, deep-brown skin, close-cropped greying
+hair, short neat salt-and-pepper beard, simple navy button-down — asks
+gently, voice low and even, no judgment in it: MANNY: "Which is?"
+BEAT 2 (5-10s): CAMERA: cut to a matching close-up on Precious. PRECIOUS
+BALOGUN, 39, statuesque full-figured build, rich deep-brown skin, sharp
+high cheekbones, sleek waist-length braids, dramatic winged eyeliner,
+deep-red lipstick — answers, quiet, honest, none of her usual edge:
+PRECIOUS: "Cruelty, sometimes."
+BEAT 3 (10-15s): CAMERA: holding the same close-up. PRECIOUS (quieter
+still): "Not always. But sometimes."
+Mood: the hardest word she's ever said about herself, said plainly, no
+deflection. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "It was them, not me."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): a slow, unbroken close-up on Precious for the entire
+clip, the growing difficulty of what she's saying visible in real time,
+no cuts.
+BEAT 1 (0-5s): CAMERA: close-up, static. PRECIOUS BALOGUN, 39, statuesque
+full-figured build, rich deep-brown skin, sharp high cheekbones, sleek
+waist-length braids, dramatic winged eyeliner, deep-red lipstick —
+continues, voice unsteady now: PRECIOUS: "And I let it cost me Debo, and
+the family we could have built with him,"
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. PRECIOUS: "and I let it
+cost me every man after him,"
+BEAT 3 (10-15s): CAMERA: holding. PRECIOUS (voice nearly breaking):
+"and I told myself each time it was them, not me."
+Mood: the season's most honest sentence from her, delivered plainly, no
+performance left in it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The hand
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field, camera holding motionless.
+INTERIOR — same quiet restaurant corner booth, continuous scene, near-
+total silence apart from ambient restaurant murmur.
+CAMERA (overall): a single static wide-to-medium shot capturing the table
+between them, no cuts, letting the physical gesture do the emotional work
+in real time.
+BEAT 1 (0-5s): CAMERA: static medium shot of the table. Silence falls
+after Precious's admission, neither of them speaking. EMMANUEL "MANNY"
+OKOYE, mid-40s, solid broad-shouldered build, deep-brown skin, close-
+cropped greying hair, short neat salt-and-pepper beard, simple navy
+button-down — watches her, unhurried, no rush to fill the silence.
+BEAT 2 (5-10s): CAMERA: same static shot. Manny reaches slowly across the
+table and takes her hand in his — a plain, steady gesture, not a rushed
+reassurance, no words yet.
+BEAT 3 (10-15s): CAMERA: slow push to a close-up on their joined hands and
+both faces just above them. PRECIOUS BALOGUN, 39, statuesque full-figured
+build, rich deep-brown skin, dramatic winged eyeliner, deep-red lipstick —
+looks down at their joined hands, something in her posture settling,
+quiet.
+Mood: a small, deliberate act of care that doesn't rush to fix anything.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "I'm not going to tell you that you're fixed."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): a held close-up on Manny for the whole clip, no
+movement, his even, unhurried delivery given room to land exactly as
+plainly as it's meant to.
+BEAT 1 (0-5s): CAMERA: close-up, static. EMMANUEL "MANNY" OKOYE, mid-40s,
+solid broad-shouldered build, deep-brown skin, close-cropped greying
+hair, short neat salt-and-pepper beard, simple navy button-down, resting
+his chin lightly on a loosely closed fist — speaks, voice low, even,
+Lagos-Nigerian accent, no rise or fall: MANNY: "I'm not going to tell you
+that you're fixed."
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. MANNY (plain, gentle):
+"You're not."
+BEAT 3 (10-15s): CAMERA: holding. MANNY: "I still think you'll say
+something sharp to me in six months that you'll regret."
+Mood: honesty delivered without cruelty — the exact quality that first
+cracked Precious open. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Probably sooner than six months."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): close-up on Precious throughout, static, catching the
+first genuinely unguarded laugh she's had all season.
+BEAT 1 (0-5s): CAMERA: close-up, static. PRECIOUS BALOGUN, 39, statuesque
+full-figured build, rich deep-brown skin, sharp high cheekbones, sleek
+waist-length braids, dramatic winged eyeliner, deep-red lipstick — a real,
+rueful laugh breaks through, unguarded, nothing performed about it.
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. PRECIOUS (laughing,
+rueful): "Probably sooner than six months."
+BEAT 3 (10-15s): CAMERA: cut to Manny's face softening, an almost-smile
+breaking through his usual steady calm despite the seriousness of the
+moment. EMMANUEL "MANNY" OKOYE, mid-40s, solid broad-shouldered build,
+deep-brown skin, close-cropped greying hair, salt-and-pepper beard —
+watches her laugh, warmth showing plainly.
+Mood: real laughter cutting cleanly through the weight of the confession.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "That's not nothing."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): a single held close-up on Manny across the whole clip,
+unbroken, letting his validation land as plainly and quietly as everything
+else he's said.
+BEAT 1 (0-5s): CAMERA: close-up, static. EMMANUEL "MANNY" OKOYE, mid-40s,
+solid broad-shouldered build, deep-brown skin, close-cropped greying
+hair, short neat salt-and-pepper beard, simple navy button-down — voice
+low, even, Lagos-Nigerian accent: MANNY: "But you caught it this time."
+BEAT 2 (5-10s): CAMERA: same close-up, unmoving. MANNY: "Out loud, to my
+face, before I had to say anything."
+BEAT 3 (10-15s): CAMERA: holding. MANNY (quiet, plain): "That's not
+nothing."
+Mood: quiet, earned acknowledgment — real progress named without
+overstating it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "It's not everything either."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight,
+intimate and still, shallow depth of field. INTERIOR — same quiet
+restaurant corner booth, continuous scene.
+CAMERA (overall): a slow reverse-angle exchange between two static close-
+ups, ending on a held two-shot for the silence that follows — deliberately
+unresolved, not a fairy-tale close.
+BEAT 1 (0-5s): CAMERA: close-up on Precious. PRECIOUS BALOGUN, 39,
+statuesque full-figured build, rich deep-brown skin, dramatic winged
+eyeliner, deep-red lipstick, hand still resting in Manny's — quiet, sober
+now: PRECIOUS: "It's not everything either."
+BEAT 2 (5-10s): CAMERA: cut to a matching close-up on Manny. EMMANUEL
+"MANNY" OKOYE, mid-40s, solid broad-shouldered build, deep-brown skin,
+close-cropped greying hair, salt-and-pepper beard — agrees simply, no
+argument in it: MANNY: "No."
+BEAT 3 (10-15s): CAMERA: pulls back to a held two-shot of both of them at
+the table. MANNY (quiet): "It's not." Neither looks away; an honest,
+unfinished thing sits visibly between them.
+Mood: honest and incomplete on purpose — the deliberate opposite of a
+tidy resolution. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — Three tables
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low-key warm candlelight easing
+into a slow montage of the episode's three distinct visual registers,
+static holds giving way to a hard cut to black. INTERIOR — same quiet
+restaurant corner booth, then a rapid intercut across all three of the
+episode's locations, then black.
+CAMERA (overall): a held two-shot for the first beat, then three quick,
+static, flash-cut inserts (one per earlier location), then a hard cut to
+black for the on-screen text card — no camera movement inside any of the
+inserts, only the cut itself carries the montage's energy.
+BEAT 1 (0-5s): CAMERA: static two-shot, holding. PRECIOUS BALOGUN, 39,
+statuesque full-figured build, dramatic winged eyeliner, deep-red
+lipstick, and EMMANUEL "MANNY" OKOYE, mid-40s, solid broad-shouldered
+build, close-cropped greying hair, salt-and-pepper beard, sit together in
+the low restaurant candlelight, hands still loosely joined on the table,
+neither speaking, the ambient restaurant murmur continuing softly under
+the silence.
+BEAT 2 (5-10s): CAMERA: three quick static flash-cuts in sequence: first,
+BELLA COLE and CHUKA EZE in Bella's bright, warm-lit apartment living
+room, mid-laugh, visibly triumphant; second, MR. CHIDI COLE, AUNTY CHIOMA
+COLE, and BELLA COLE seated in the cool, hushed private sitting room of
+the Cole compound, still and unresolved; third, back to Precious and
+Manny at the restaurant table, quiet and honest.
+BEAT 3 (10-15s): CAMERA: hard cut to black. On-screen text overlay fades
+in against the black at the very end: "Should Bella forgive Aunty Chioma?
+Be honest. COMMENT yes or no."
+Mood: three separate emotional truths held side by side — triumphant,
+unresolved, and honest — with no single one allowed to overwrite the
+others. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 19 GROK CLIP PACK — 28 CLIPS, 7:00 TOTAL RUNTIME
+================================================================================
+Next: apply this same clip-pack format, at this same depth, to the
+remaining episodes (2-18, 20) not yet converted, reusing Aunty Chioma's,
+Chuka's, Precious's, and Manny's canonical appearances established in this
+file wherever they recur.
+================================================================================

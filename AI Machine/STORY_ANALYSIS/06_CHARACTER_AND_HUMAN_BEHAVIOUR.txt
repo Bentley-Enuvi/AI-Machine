@@ -1,0 +1,622 @@
+================================================================================
+CHARACTER AND HUMAN BEHAVIOUR — CROSS-SERIES PATTERN ANALYSIS
+Source material: "Osita and His Girlfriend" (24 episodes, Marvellous.Tv) and
+"The Hidden Passport" (20 episodes, Marvellous.Tv), as reconstructed in
+01_OSITA_COMPLETE_SCRIPT.txt and 02_HIDDEN_PASSPORT_COMPLETE_SCRIPT.txt.
+Purpose: to identify, with named evidence, how these AI-generated short dramas
+make characters read as human rather than generic — for use in a Master Story
+Engine teaching believable character behaviour.
+================================================================================
+
+
+================================================================================
+SECTION 1 — CATALOG OF SPECIFIC HUMAN-IMPERFECTION MOMENTS
+================================================================================
+Organized by behavioural category. Each entry: character + episode + what they
+did + why it reads as believable rather than robotic.
+
+--------------------------------------------------------------------------
+1.1 TALKING TO THEMSELVES / REHEARSING BEFORE A CRISIS ARRIVES
+--------------------------------------------------------------------------
+- Osita, walking to the laundromat (Osita Ep01), rehearses his apology to the
+  proprietor before he's even in the building: "I hope this launderer won't be
+  offended... please don't let me offend this man, he's the reason I've been
+  getting all these fine clothes." WHY IT WORKS: nobody narrates their own
+  anxiety this specifically unless they've had to manage this exact crisis
+  before — it shows (rather than states) that he's a practiced liar under
+  pressure, without a single line of exposition.
+- Osita, alone at a rough wooden table eating garri (Osita Ep10), admits to
+  himself: "If I wasn't lying about my life, they would never even look at
+  me... The only reason I have them is because of my lies." This is delivered
+  with no audience in-story — pure private self-knowledge — immediately before
+  he performs the same lie at greater scale (a Trump/White House/"Osita Air"
+  story) on the phone. The self-aware confession followed immediately by the
+  same behavior anyway is the tell of an addiction, not a plan.
+- Kyra/Kaira, alone in a bedroom, prays aloud at nearly every low point across
+  the season (Hidden Passport Ep10, Ep15): "What have I done to myself?...
+  God, please help your daughter." The specific self-blame ("what have I done
+  to MYSELF") rather than only blaming her captors is what keeps her from
+  reading as a pure victim archetype.
+- David rehearses his own plan out loud while alone with the evidence (Hidden
+  Passport Ep01): "I will pretend I didn't take anything from her bag... I
+  want to see how she's going to look for these documents." Planning a
+  deception step-by-step, aloud, to no one, is exactly how a real person
+  talks themselves into a bad decision — not a villain monologue, a nervous
+  rehearsal.
+
+--------------------------------------------------------------------------
+1.2 OVERREACTING
+--------------------------------------------------------------------------
+- Vero pours an entire bucket of water over "Vincent's" head as her opening
+  move in a breakup, then declares it final within the same eight seconds
+  (Osita Ep06). The show gives no build-up scene for this specific blowup —
+  it trusts that an already-established relationship under strain would
+  produce exactly this kind of disproportionate, cathartic act.
+- Vero threatens to physically slap a mansion security guard over being
+  denied fridge access and the Rolls-Royce key (Osita Ep07, Ep08), each time
+  escalating a minor service dispute into a full status war ("I am Vero, the
+  fiancé of the boss... connected to presidents and world leaders").
+- Steven declares "I want to go and fight David now" (Hidden Passport Ep07b)
+  based purely on a hunch ("my mind tells me David is with the passports"),
+  with zero evidence — a hot-headed overreaction the show immediately
+  undercuts by having Kaira reveal she already solved it quietly.
+
+--------------------------------------------------------------------------
+1.3 MISUNDERSTANDING / DELIBERATE MISDIRECTION
+--------------------------------------------------------------------------
+- David, fielding Kyra's phone call about the missing passport, deliberately
+  misunderstands "did you take anything from my bag" as being about the
+  nylon bag of bananas rather than the documents (Hidden Passport Ep02): "Of
+  course I took something from your bag — the bananas... You have enough
+  nylon bags at home." This is comic misdirection used as a weapon — he
+  understands exactly what she means and stalls by being deliberately, almost
+  smugly literal.
+- Vero misreads Osita's "call diversion" excuse and the "5 billion" his boss
+  overheard as evidence of Vincent's success rather than a red flag (Osita
+  Ep02) — she is not stupid, she is motivated to misread anything that
+  confirms what she wants to believe.
+
+--------------------------------------------------------------------------
+1.4 BECOMING SUSPICIOUS (WITHOUT PROOF)
+--------------------------------------------------------------------------
+- The workshop Boss, overhearing Osita's "billion" business-speak on a call,
+  never accepts the "call diversion" excuse: "I know your voice. It was your
+  voice I heard, and what you were saying didn't make any sense" (Osita
+  Ep02). He can't prove anything, doesn't pursue it further that scene, but
+  the suspicion visibly lingers — exactly how real workplace distrust
+  accumulates without a single confrontation resolving it.
+- Mama (Hidden Passport Ep02) immediately suspects Papa the moment she hears
+  the passport is missing ("if they disappeared here at home, then your
+  father could be responsible... he has never supported your journey"), a
+  suspicion built entirely on motive, not evidence — a believable, unfair
+  first assumption a spouse makes under stress.
+
+--------------------------------------------------------------------------
+1.5 GOSSIPING / SPREADING (OR WITHHOLDING) INFORMATION
+--------------------------------------------------------------------------
+- Amanda tells Vero directly, to her face, "the man you're proudly talking
+  about today may not even be who he claims to be" (Osita Ep07) — a friend
+  using secondhand suspicion as an intervention, not proof.
+- The suya vendor references an unspecified past incident involving "that
+  pepper... one girl came here making trouble" (Osita Ep10) without
+  elaborating — the show lets a piece of reputational gossip exist as
+  texture without ever resolving it, exactly like real neighborhood rumor.
+
+--------------------------------------------------------------------------
+1.6 LYING BADLY (TRANSPARENT, PANICKED, OR INCONSISTENT)
+--------------------------------------------------------------------------
+- Steven and Kaira invent a "snake" attack to explain a ransacked bedroom
+  (Hidden Passport Ep03) with zero supporting evidence (no stick, no snake),
+  then when pressed, Kaira switches to a SECOND, unrelated lie about lost
+  exam/travel results minutes later (Ep03, Scene 05) — two contradictory
+  lies told within the same conversation is a specific, human tell of
+  panic-improvisation, not careful deception.
+- Osita's fictional wealth figures drift and escalate without internal
+  consistency across a single episode: "2.5 billion" naira, misheard by his
+  boss as "5 billion," then "$6 billion" for a training fund (Osita Ep02) —
+  the analysis flags this explicitly as a realistic tell of a liar losing
+  track of his own story.
+- Vero's own colleague-facing statement flatly contradicts what the audience
+  watched thirty seconds earlier (Osita Ep02, Scene 01 vs Scene 07): a keke
+  confrontation becomes, in her retelling to her manager, "my man is world
+  class, a young billionaire" — the lie isn't airtight, it's aspirational.
+
+--------------------------------------------------------------------------
+1.7 LYING WELL (SPECIFIC ENOUGH TO BE CREDIBLE, VAGUE ENOUGH TO SURVIVE)
+--------------------------------------------------------------------------
+- Osita's on-the-spot excuse for the CV/suya scandal — "I had over 2,000
+  applications in my office; there wasn't enough space, so I asked my
+  gateman to keep the hard copies temporarily... I don't know how they ended
+  up with a Suya seller" (Osita Ep04) — is specific enough to sound
+  procedural (a number, a named scapegoat) and vague enough to be
+  unfalsifiable. The analysis notes this fabricated "gateman" excuse directly
+  foreshadows the REAL gateman/guard bribery scheme he runs a scene later —
+  his lies are built from his own actual playbook, not invented from nothing.
+- The security-guard bribery cover story ("I lease this house out to VIP
+  clients... the security officer was brought by them, I didn't employ him
+  personally," Osita Ep08) survives a direct challenge because it supplies a
+  plausible-sounding business rationale (reputation, trust, an infinite
+  regress of firing/rehiring staff) rather than a flat denial.
+
+--------------------------------------------------------------------------
+1.8 HIDING THINGS
+--------------------------------------------------------------------------
+- David hides Kaira's passport and visa the moment he finds them, then feigns
+  sleep so she won't suspect he touched her bag (Hidden Passport Ep01) — an
+  entire episode's engine built from one small, human act of concealment
+  under hurt.
+- Osita hides his real address, real job, and real poverty from Vero across
+  the entire run, changing wardrobe and cover stories scene-to-scene (visibly
+  dramatized via literal costume changes — mechanic coveralls to "Vincent"
+  silk shirts and back, Osita Ep02 Scene 04, Ep08 Scene 05).
+- Sami hides an existing wife and three children from Kaira/Kyra until she
+  is already in America (Hidden Passport Ep04), then coaches her to call
+  herself his "sister" to maintain the concealment in front of his wife
+  Angela.
+
+--------------------------------------------------------------------------
+1.9 JEALOUSY
+--------------------------------------------------------------------------
+- Celine's monologues (Osita Ep03, Ep05) move from mild scheming ("I'll make
+  sure he finds out the truth... I'll secure my future with him") to an
+  explicit betrayal of her friendship: "Vero, I'm sorry — you're not the only
+  one who likes good things... Osita is gone. He is mine." The show lets her
+  jealousy escalate in concrete, stated stages rather than appearing fully
+  formed.
+- The unnamed second woman at "6-Starz Height Estate" (Osita Ep04) plants
+  doubt about Vero's fidelity specifically to clear the field for herself,
+  then immediately abandons her own "I'll find out myself first" promise the
+  moment it's convenient — jealousy overriding her own stated principles in
+  real time.
+
+--------------------------------------------------------------------------
+1.10 GREED
+--------------------------------------------------------------------------
+- Steven (Hidden Passport Ep07b) borrows 3 million naira from a friend under
+  the pretense of starting a "business," then spends it plus another
+  1-million-naira "investment" from that same friend on an installment-plan
+  car, betting the whole amount on his sister's unconfirmed future American
+  income — greed compounding into genuine financial recklessness with a real
+  named cost (4 million naira).
+- The family "money song" taunting Papa (Hidden Passport Ep10/11 material):
+  "Very soon, money will start flowing... when the dollar starts coming,
+  don't come begging" — a specific, performed act of greedy anticipation the
+  audience already knows is founded on nothing (Kaira/Kyra is, at that exact
+  narrative moment, an unpaid maid with a confiscated passport).
+
+--------------------------------------------------------------------------
+1.11 FEAR / FRIGHT
+--------------------------------------------------------------------------
+- Osita begging the estate guard not to expose that he doesn't own the
+  mansion ("she must never know that I don't own this house... the moment
+  she finds out she will disrespect me," Osita Ep08) reduces him, within the
+  same episode as his confident phone-persona, to literally kneeling and
+  pleading — fear collapsing the performance the instant the audience isn't
+  the intended mark.
+- Steven's fear under the bed and later locked inside David's house (Hidden
+  Passport Ep03b) escalates from bravado ("I am ready to sacrifice whatever
+  it takes") to genuine panic ("This is serious! I will die here before she
+  comes back!") — fear is shown physically (a bathroom emergency) rather than
+  only stated.
+
+--------------------------------------------------------------------------
+1.12 EMBARRASSMENT
+--------------------------------------------------------------------------
+- Vero's snap-lie to a colleague ("Oh, he's just my delivery guy," Osita
+  Ep01) is delivered "with a smile that doesn't reach her eyes" per the
+  analysis — an instantly improvised social cover under public pressure, not
+  a planned lie.
+- The Malvis Technology manager's "I told you so" speech (Osita Ep19) quotes
+  Vero's own past boasts back to her word for word before refusing to rehire
+  her — a specific, itemized embarrassment (two-month notice, an insulted
+  salary) rather than generic comeuppance.
+
+--------------------------------------------------------------------------
+1.13 MAKING FOOLISH DECISIONS
+--------------------------------------------------------------------------
+- Kaira leaves her handbag — containing her passport and approved US visa —
+  unattended at David's house while she steps out to buy him bananas (Hidden
+  Passport Ep01-02), the single decision the entire season's plot depends on.
+  Her own mother calls this out directly: "You are a big fool" (Ep02).
+- Celine's decision to terminate her pregnancy rather than keep proof of her
+  affair with Osita (Osita Ep20) directly costs her her womb — a foolish,
+  panicked choice with an escalating real consequence, not a clean off-screen
+  resolution.
+- Vero telling her real workplace manager and colleagues to submit CVs to a
+  company that does not exist (Osita Ep02, Ep04) is a foolish decision made
+  from genuine generosity ("I simply want to see all of you grow") that
+  nonetheless nearly costs her her job and reputation when the CVs surface as
+  suya wrapping paper.
+
+--------------------------------------------------------------------------
+1.14 DEFENDING THEMSELVES
+--------------------------------------------------------------------------
+- Osita's rebuttal to Vero's keke-shame ("this same keke you keep insulting
+  is what feeds this household... you don't contribute anything financially,"
+  Osita Ep02) is a genuine, sympathetic self-defense that exists independent
+  of his con — he is telling the truth about honest labor while also lying
+  about his identity, in the same breath.
+- The estate security guard's defense of himself against Osita's second bribe
+  attempt ("I am not interested. I don't need your money," Osita Ep08) reads
+  as a real person's breaking point once humiliation, not money, becomes the
+  issue.
+
+--------------------------------------------------------------------------
+1.15 BLAMING OTHERS
+--------------------------------------------------------------------------
+- Kyra, hospitalized and desperate, blames her own family for her situation
+  even while grieving them: "Sometimes I blame my mother and I blame my lazy
+  brother, Stephen. The two of them supported me when I wanted to make this
+  journey" (Hidden Passport Ep15) — blame and love coexisting in the same
+  breath.
+- Steven blames Kaira for "sacrificing" him to the family's American ambition
+  ("Kyra, thank you for sacrificing your brother," Hidden Passport Ep03b's
+  companion material) even though he volunteered for the spy mission himself
+  — a believable refusal to own a decision once it goes badly.
+
+--------------------------------------------------------------------------
+1.16 TRYING TO IMPRESS SOMEBODY
+--------------------------------------------------------------------------
+- Osita's escalating name-drops — Prime Ministers of Spain and Argentina, the
+  Crown Prince of Dubai, a real footballer, Donald Trump, "Osita Air" with
+  five aircraft (Osita Ep06, Ep10, Ep11) — read as a compulsive need to
+  impress that keeps outrunning what any single lie needs to accomplish.
+- Vero repeating Osita's own fabricated credentials back to a security guard
+  as her personal armor ("I am Vero, the fiancé of the boss... connected to
+  presidents and world leaders," Osita Ep08) shows a person who has fully
+  absorbed someone else's borrowed status and now uses it to impress/
+  intimidate people below her.
+
+--------------------------------------------------------------------------
+1.17 REACTING BEFORE UNDERSTANDING A SITUATION
+--------------------------------------------------------------------------
+- David's very first move on finding the passport is to hide it and set a
+  trap rather than ask Kaira directly what it means (Hidden Passport Ep01) —
+  the entire season's conflict exists because a hurt person reacted
+  (concealment, surveillance) before seeking understanding (a conversation).
+- Steven's declaration that he wants to "fight David" (Hidden Passport Ep07b)
+  is a reaction to a hunch, formed before any confirmation — later revealed
+  to be moot because Kaira already quietly resolved it.
+
+
+================================================================================
+SECTION 2 — CHARACTER ARCHETYPES ACROSS BOTH SERIES
+================================================================================
+The two series were produced/analyzed independently, yet converge on nearly
+identical functional roles — evidence that this genre runs on a small, stable
+archetype set rather than bespoke characterization.
+
+--------------------------------------------------------------------------
+2.1 THE SCHEMER / CON-ARTIST PROTAGONIST
+--------------------------------------------------------------------------
+Osita/"Vincent" (Osita and His Girlfriend) and Sami (The Hidden Passport) run
+structurally identical scripts: perform wealth through borrowed props (a
+real rich person, a bribed employee, a borrowed mansion), defer all payment
+with "the funds haven't cleared yet" language, and escalate the lie rather
+than let it collapse. Osita's exact line to Celine at a restaurant — "the
+international wire transfer I'm expecting is still being processed... could
+you please help me settle this bill? Once the transfer clears, I'll send you
+500 million" (Osita Ep03) — is functionally the same con Sami runs on Kyra
+by luring her to America with a fabricated "job" that turns out to be unpaid
+domestic labor (Hidden Passport Ep04, Ep08). Both men lie fluently to their
+victims and coldly, transactionally to themselves the instant they are alone
+(Osita's "if I wasn't lying about my life they would never look at me,"
+Ep10; Sami's arithmetic about nanny costs vs. his and his wife's combined
+salary, Ep04).
+
+--------------------------------------------------------------------------
+2.2 THE STATUS-ANXIOUS PARTNER
+--------------------------------------------------------------------------
+Vero (Osita) is defined from her first scene by fear of being seen with the
+"wrong" vehicle/class marker at work (Ep01), and this exact anxiety recurs at
+every escalation of the series (refusing the keke Ep02, roasting a used
+Camry Ep03, threatening a security guard's job to prove her own status Ep07-
+08). Kaira/Kyra's arc runs the same engine from a different angle: her
+motive for leaving David is explicitly economic ("I would have been poor
+with him... I set it for a bigger guy," Hidden Passport Ep07b) and her
+family's blessing of the departure is likewise stated in pure material terms
+by her own mother ("Can he buy you a Benz... 60 million naira? Is that a
+husband?" Ep07b).
+
+--------------------------------------------------------------------------
+2.3 THE MORAL-DISSENTER ELDER
+--------------------------------------------------------------------------
+The Chief (Osita Ep01) functions as a one-scene version of this role —
+scolding Osita for vanity spending and lying, then letting him go with a
+threat rather than following through. Papa (Hidden Passport, recurring
+across Ep01, Ep03, Ep03b, Ep07b, Ep10) is the full-season version of the
+same archetype: he refuses to bless Kaira's American departure on
+theological/moral grounds ("God does not answer the prayers of wicked
+people," Ep10), explicitly disowns responsibility while the rest of the
+family benefits ("do not count me as part of it," Ep03b), and is proven
+right without ever being thanked for it. Both figures share the same
+structural job: they name the lie/wrongdoing plainly, are ignored, and are
+vindicated later off-screen rather than in a confrontation scene.
+
+--------------------------------------------------------------------------
+2.4 THE PRAGMATIC / COMPLICIT PARENT
+--------------------------------------------------------------------------
+The workshop Boss (Osita, recurring) plays disciplinarian and forgiver in the
+same scene ("I wanted you to serve this punishment from morning till night,
+but let me forgive you for today," Ep02) — pragmatic, not moralistic. Mama
+(Hidden Passport, recurring) is the direct counterpart: she fronts loan money
+for Kaira's ticket (per the story bible) and consistently overrides Papa's
+objections with results-first logic ("I don't care how he feels about what
+happened... what is the way forward," Ep03). Both figures enable the young
+protagonist's risky choices while performing concern about the method, not
+the goal.
+
+--------------------------------------------------------------------------
+2.5 THE OPPORTUNISTIC SIBLING
+--------------------------------------------------------------------------
+Steven (Hidden Passport, recurring across nearly every episode) is the
+clearest version of this role: he frames his sister's departure explicitly
+as a family financial strategy ("Allow Kaira to travel to America and fix
+our lives," Ep01), demands to be "settled" within three months as a condition
+of his loyalty (Ep08), and gambles borrowed money on her unconfirmed future
+income (Ep07b). Osita and His Girlfriend does not have a direct sibling
+equivalent, but Celine functions in the analogous "opportunistic intimate"
+slot — someone who frames betraying a friend as simple economic pragmatism
+("everyone is fighting for a better future... if friendship has to end
+because of this, so be it," Ep03/05).
+
+--------------------------------------------------------------------------
+2.6 THE DUPLICATE-TEMPLATE "SECOND SUITOR / RIVAL" CHARACTER
+--------------------------------------------------------------------------
+This is the single clearest cross-series structural echo. Osita and His
+Girlfriend introduces a SECOND man, explicitly also named "Osita" on-screen
+(Ep03-04), who runs an identical wealth-performance con on Celine using the
+same "funds haven't cleared" script the protagonist runs on Vero — right
+down to an escalating promised payout (500 million -> 600 million naira,
+Ep03). The Hidden Passport runs the same duplicate-template device with Sami:
+after David's passport-hiding arc concludes, Kaira/Kyra is handed to a second
+man in a second country who confiscates her passport again, for a second,
+more explicitly exploitative reason (Ep04, Ep08-10). In both shows, the
+audience is meant to recognize "here we go again" — the second man is not a
+narrative accident but a deliberate structural repeat of the first
+conflict's shape with the details swapped (money vs. labor; Nigeria vs.
+America).
+
+--------------------------------------------------------------------------
+2.7 THE FRAUDULENT AUTHORITY FIGURE
+--------------------------------------------------------------------------
+The Hidden Passport supplies two distinct versions: a fee-for-vision "man of
+God"/prophet Kyra visits for a supernatural shortcut to the truth (Ep05b),
+and a full prosperity-gospel "Pastor" later exposed and arrested for
+extorting his congregation, pivoting instantly from "touch not my anointed"
+to "how much do you people want?" the moment police corner him (Ep14). Osita
+and His Girlfriend's analog is more secular but functionally identical: the
+bribed security guard/estate "boss" impersonation (Ep04, Ep06, Ep08) is a
+fraudulent-authority device where a real employee is paid to perform false
+legitimacy for an outside mark — the same "faked credential, exposed under
+pressure, extracts money from the desperate/hopeful" shape as the pastor and
+prophet, just without the spiritual packaging.
+
+--------------------------------------------------------------------------
+2.8 THE SKEPTICAL OUTSIDE WITNESS
+--------------------------------------------------------------------------
+Amanda (Osita, Ep07-08) is the clearest single-character version: a genuine
+voice of caution who poses the show's central unresolved question directly
+("Can you confidently tell me how this man made his money?") without being
+either a villain or a co-conspirator. The Hidden Passport distributes this
+role across several one-scene functionaries instead of one recurring
+character: the carpenter who refuses to open David's door without asking
+questions ("I don't understand what is going on here," Ep03b), and the
+landlord who refuses to authorize entry without the actual tenant's consent
+("I rented it to David... if you want to open this door, call David," Ep03b).
+All of these figures share the same job: an ordinary person outside the
+central deception who states the obvious, is ignored, and is proven right.
+
+--------------------------------------------------------------------------
+2.9 THE COMPLICIT VICTIM WHO BECOMES PREDATOR
+--------------------------------------------------------------------------
+Both shows are structured so that a character who is lied to eventually runs
+an equivalent lie on someone else. Vero, deceived by Osita, nonetheless
+personally recruits her real colleagues (including her own manager) into an
+unverified job scheme built on his fiction (Osita Ep02, Ep04). Celine,
+victimized by the same man, actively schemes to take him from her friend via
+a fake pregnancy (Ep05, confirmed Ep09-10). This mirrors The Hidden
+Passport's structure where David — hurt by Kaira's secret departure plan —
+becomes the one concealing and weaponizing information against her (Ep01),
+and Kaira, having fled one exploitative arrangement, ends up bargaining
+transactionally over organs and criminal charges with her second exploiter,
+Sami (Ep16), with neither claiming the moral high ground.
+
+
+================================================================================
+SECTION 3 — DIALOGUE MECHANICS: LINES THAT DO TWO JOBS AT ONCE
+================================================================================
+Evidence that this format's best writing reveals character AND advances plot
+(or delivers comedy AND pathos) in a single line, rather than using dialogue
+purely as plot delivery.
+
+- "Vincent, you don't need confidence, you need self-awareness." (Vero to
+  Vincent, over his 2007 Camry, Osita Ep03) — Lands as a comedic zinger
+  (screenshot/quotable insult) AND reveals Vero's entire value system in one
+  line: achievement is measured by external comparison, not by earnest
+  effort. It also retroactively colors every earlier scene of her "pride" in
+  him as conditional.
+
+- "This same keke you keep insulting is what feeds this household... you
+  don't contribute anything financially." (Osita, Ep02) — Advances the plot
+  (establishes a genuine, non-con income source and household grievance)
+  while simultaneously humanizing him outside the fraud — the audience is
+  forced to hold "he is lying about being a billionaire" and "he is telling
+  the truth about being the only one who works" as true at the same time.
+
+- "I already entered all the information into our recruitment database...
+  there wasn't enough space, so I asked my gateman to keep the hard copies
+  temporarily." (Osita, explaining the CV/suya scandal, Ep04) — Delivers
+  plot information (an explanation Vero and the women accept) AND
+  characterizes Osita's specific lying technique (plausible bureaucratic
+  detail plus an unfalsifiable scapegoat) AND plants dramatic irony, since
+  the audience knows he really does use a bribed "gateman"-equivalent
+  elsewhere in the series.
+
+- "You have my kidney and I have your passport. The equation is balanced.
+  Let's see how this game goes." (David, Hidden Passport Ep02) — Delivers
+  the season's central plot mechanism (motive for the theft) AND is a dark
+  comedy line (the sheer arithmetic coldness of "the equation is balanced")
+  AND reveals character (a wounded man reframing love as a transactional
+  ledger) all in one breath.
+
+- "So Sammy, the man who brought me from Nigeria to America. All the stress,
+  all the suffering, everything he put me through, it has now destroyed the
+  kidney that gave me [life]." (Kyra, Hidden Passport Ep14) — Advances plot
+  (explains the medical crisis's ultimate cause) while functioning as an
+  emotional indictment and a confession of regret about David in the same
+  sentence, without ever separating the two.
+
+- "The kidney was for sale — he gave it to her voluntarily. Then why will he
+  steal from her?" (Papa, Hidden Passport Ep03b) — A single line of applied
+  logic that (a) advances the audience's understanding of the kidney
+  backstory's ambiguous financial nature, (b) defends David specifically
+  against the family's suspicion, and (c) reveals Papa's consistent character
+  trait — he argues from principle/fact rather than loyalty, which is exactly
+  why the family finds him inconvenient.
+
+- "Doctor, she is my sister. And I cannot marry my sister. Look at her
+  fiancé." (Steven, Hidden Passport Ep07 flashback) — Delivers a plot
+  necessity (removes the "safe" sibling-donor option, forcing the story
+  toward David) while being genuinely funny (a man reasoning his way out of
+  self-sacrifice with technically-true logic) and revealing his lifelong
+  selfishness in one exchange, well before the present-day plot needs him to
+  be selfish again.
+
+- "For a second, I didn't know I was coming to see somebody like him... let
+  me call my daughter who is pregnant for him." (Celine's mother, at the
+  police station, Osita Ep20-adjacent material) — A single line that reveals
+  new plot information (the extent of Osita's fraud against this specific
+  family) while landing as pure grief, without editorializing.
+
+
+================================================================================
+SECTION 4 — KNOWN CONTINUITY / REALISM WEAKNESSES (HONEST ACCOUNTING)
+================================================================================
+This section catalogs where the source material's inconsistency reads as
+production/generation error rather than deliberate technique — i.e., what
+NOT to reproduce when building original stories.
+
+--------------------------------------------------------------------------
+4.1 NAME DRIFT
+--------------------------------------------------------------------------
+- The Hidden Passport's female lead is transcribed inconsistently as "Kaira,"
+  "Kyra," "Kara," and "Cara" — sometimes within a single episode (Ep02-03
+  standardize to "Kara" per an on-screen caption; later episodes revert to
+  "Kyra"). This is flagged repeatedly in the source analysis rather than
+  silently corrected, because the drift appears to be a genuine feature of
+  the underlying AI transcription/production, not just an ASR quirk.
+- Her brother is rendered as both "Steven" and "Stephen" across episodes with
+  no consistent spelling.
+- Osita and His Girlfriend has a much more severe version of this problem:
+  the protagonist's real name is "Osita" (alias "Vincent" to Vero), but
+  Episode 03 introduces a SECOND, entirely separate man Vero is also dating,
+  who is repeatedly and explicitly addressed on-screen as "Osita" as well.
+  This ambiguity — one man using two names, or two men sharing one name — is
+  never resolved across the remaining 17 episodes despite being flagged at
+  nearly every subsequent episode's continuity notes.
+
+--------------------------------------------------------------------------
+4.2 VISUAL / WARDROBE DRIFT
+--------------------------------------------------------------------------
+- Papa's traditional outfit changes color between adjacent, same-night
+  scenes without explanation — a deep red agbada in Hidden Passport Ep03,
+  an all-white agbada in the same-night follow-up material, flagged
+  explicitly in the source as "AI-generation continuity drift ... not a
+  deliberate costume change signal."
+- Mama's gele/lace color similarly shifts (royal blue in Ep03, green in the
+  same-night continuation) with no in-story explanation.
+- "Vincent" and "Osita" are visually described as different actors across
+  multiple episodes of Osita and His Girlfriend — different hairstyle,
+  build, and facial hair are noted specifically in Ep06 and Ep11, compounding
+  the name-drift problem: the show may be using two different performers for
+  what is nominally the same character, or genuinely writing two characters
+  who happen to share a name.
+
+--------------------------------------------------------------------------
+4.3 CONTRADICTORY TIMELINES / OFF-SCREEN REVERSALS
+--------------------------------------------------------------------------
+- Osita and His Girlfriend Episode 04 ends on a hard cliffhanger — "Vincent"
+  throwing Vero out of his house, her response left open. Episode 07 opens
+  with the two of them already reconciled and engaged, with no reference
+  anywhere in the episode to the breakup, meaning the reconciliation happened
+  entirely off-screen and is simply assumed.
+- The Hidden Passport contains a direct contradiction the source analysis
+  flags rather than resolves: one episode ("David Wants To Revenge") ends
+  with David reclaiming the passport from his sleeping mother at night,
+  vowing to destroy it "in peace" with no one left to stop him; a separately
+  numbered Episode 07 shows David in calm, full possession of an apparently
+  intact passport, handing it back to Kaira unconditionally, with no
+  acknowledgment of the near-destruction. Depending on true episode order,
+  this is either an unresolved contradiction or evidence Episode 05 belongs
+  after Episode 07 in actual broadcast order — the source material gives no
+  way to determine which.
+- Amanda's characterization directly conflicts within the same story
+  thread: in one register she is Vero's protective friend who warns her
+  fiancé "may not even be who he claims to be" (Osita Ep07); in another
+  register, introduced without any acknowledgment of Vero, she is Osita's
+  warmly affectionate former schoolmate who has no apparent awareness of
+  Vero's existence and receives the identical flattery-and-reassurance
+  routine Osita runs on his other marks (Ep08). The show never reconciles
+  these into one consistent character arc.
+
+--------------------------------------------------------------------------
+4.4 UNEXPLAINED CHARACTER REAPPEARANCES / UNDEFINED RELATIONSHIPS
+--------------------------------------------------------------------------
+- An unnamed young man joins Kaira's house-search plan in Hidden Passport
+  Ep02-03, is trusted with a spare key and full participation in a covert
+  operation, and is never named or given an explicit relationship to the
+  family (brother? cousin? family friend?) — the source analysis flags this
+  explicitly as "genuine ambiguity" rather than assuming an answer.
+- A "carpenter" bystander appears at the start of Hidden Passport Ep04's
+  police confrontation, is briefly suspected by officers, and is never
+  explained or referenced again — reads as a stray thread rather than a
+  deliberate red herring.
+
+--------------------------------------------------------------------------
+4.5 ESCALATING NUMBERS AND TITLES AS UNINTENTIONAL TELLS
+--------------------------------------------------------------------------
+- Osita's fictional wealth figures (2.5 billion naira -> misheard "5
+  billion" -> "$6 billion" training fund, all within Episode 02) are flagged
+  by the source analysis as ambiguous between "deliberate technique" (a
+  liar losing track of his own story) and "artifact of loose improvisation"
+  in the underlying AI-generated dialogue — worth noting as a technique that
+  works whether or not it was intended.
+- Episode titles are reused verbatim across non-adjacent episodes ("The
+  Rich Poor Man" appears as the on-platform title for multiple, unrelated
+  episodes of Osita and His Girlfriend), and end-card teasers sometimes
+  mislabel the upcoming episode number (an "EPISODE 6 SOONEST" card appears
+  at the end of the episode already identified elsewhere as Episode 06).
+
+--------------------------------------------------------------------------
+4.6 UNEXPLAINED TRANSCRIPTION ARTIFACTS TREATED AS IN-WORLD FACTS
+--------------------------------------------------------------------------
+- "ISIS immigration agents" (Hidden Passport Ep10) is almost certainly a
+  mis-transcription of "ICE" (U.S. Immigration and Customs Enforcement), but
+  reads, unedited, as an unintentionally comic in-world detail.
+- A doctor's clinical explanation of renal failure is repeated nearly
+  verbatim twice within a few minutes of the same episode (Hidden Passport
+  Ep14), most likely a duplicated audio splice in production rather than an
+  intentional callback.
+
+--------------------------------------------------------------------------
+WHAT THIS MEANS FOR THE MASTER STORY ENGINE
+--------------------------------------------------------------------------
+The deliberate techniques (self-aware private monologues, specific-but-
+unfalsifiable lies, escalating numbers as a tell of a liar's fraying story,
+elder figures who are ignored and later vindicated, victims who become
+predators) are worth reproducing precisely because they are consistent,
+purposeful, and repeatable. The weaknesses (name/wardrobe drift, off-screen
+reversals of major cliffhangers, characters whose relationship to the plot
+is never defined, contradictions between episodes) are NOT stylistic choices
+— they read as the seams of fast, loosely-supervised AI-assisted production,
+and a story engine aiming for "feels human" should treat internal
+consistency (a name that never drifts, a wardrobe that tracks scene-to-scene,
+a cliffhanger that is either paid off or deliberately and legibly time-
+skipped) as a baseline quality bar precisely because these shows show what
+happens when that bar is missed.
+
+
+================================================================================
+[END OF DOCUMENT]
+================================================================================

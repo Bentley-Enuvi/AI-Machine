@@ -1,0 +1,845 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 06 "THE BALL"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 06, built only for feeding Grok's video
+  generator. The screenplay file (PART06_The_Ball.txt) is the source of truth
+  for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 33. Total runtime: 33 clips x 15s = 8 minutes 15 seconds.
+  THIS IS THE FILM'S CENTERPIECE AND DELIBERATELY HAS THE MOST CLIPS OF ANY
+  SINGLE PART — do not compress it.
+- REFERENCE PHOTOS (see 00_STORY_BIBLE.txt v2) are canonical for every
+  physical description below. NO PREGNANCY, NO ACCIDENT, NO MISCARRIAGE
+  ANYWHERE IN THIS FILE.
+- CRITICAL RULE 1 — LARGE CAST, DISTINCT FACES: this part has EIGHT named
+  characters. Every character's face/build/skin-tone/hair MUST stay sharply
+  distinct from every other in the same clip — never let two read as
+  interchangeable. Re-state full physical description every time a character
+  appears in a clip, exactly as written below.
+- CRITICAL RULE 2 — MULTI-PERSON BLOCKING: every clip with 2+ people uses
+  fixed clock positions, restated every clip, with explicit spacing (e.g. "a
+  full arm's length apart, both faces fully open to camera"). Never leave
+  blocking implicit.
+- CRITICAL RULE 3 — CAMERA VARIETY: each clip's three beats use at least two
+  distinct camera setups (wide establishing, low-angle push-in,
+  over-the-shoulder reverse, high wide pull-back, tight reaction close-up) —
+  never one static angle held for all 15 seconds.
+- CRITICAL RULE 4 — WARDROBE: no repeated outfits for any wealthy character,
+  and none of the looks below repeat anything worn in Parts 01, 02, 03, 07,
+  or 09. Teniola wears her final PLAIN outfit of the entire film in this
+  part's first two-thirds, then transitions PERMANENTLY to couture at Scene
+  09 — this is the last time she is ever dressed down again.
+- IMPORTANT: the wine-pour and both parents' arrival lines in Clips 17 and 19
+  must match, word for word, the cold-open tease already generated for
+  PART01 — this is the same night, shown here in full for the first time,
+  not a repeat performance.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes, extremely long
+honey-blonde caramel box braids worn loose past her waist, parted center.
+FOR MOST OF THIS PART: a plain, unbranded pale-blue cotton wrap dress, quiet
+and deliberately unremarkable, no jewelry beyond a thin silver chain — she
+has dressed, as always, to be forgettable. Signature physical tell: under
+humiliation, heat visibly rises up her neck into her face, her breathing
+goes shallow, her hand tightens around whatever she's holding; when she
+breaks, her crying is loud, real, and unguarded — shaking shoulders, one
+hand pressed hard against her own mouth. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, small and careful under public cruelty, finding steel by the end
+of the part.
+
+KANG JI-HOON, 31 — Korean-Nigerian man, tall, lean build, dark tousled hair
+worn slightly long and unstructured, striking light grey-blue eyes, sharp
+jaw. WARDROBE THIS PART: a fitted black tuxedo, black shirt open at the
+collar, no bow tie. Rarely smiles; an intense, moody, magnetic presence.
+VOICE: low, unhurried, faintly bored in public, hardening into total command
+once he understands what happened to his wife.
+
+CHIEF GBADE ADENUGA, tall (6'2"), commanding build, closely cropped greying
+hair, a neatly trimmed grey beard, dignified bearing. WARDROBE THIS PART: a
+formal black agbada with subtle gold embroidery at the collar and cuffs, a
+matching cap. VOICE: deep, resonant, unhurried — a presence that quiets a
+room before he raises his voice at all.
+
+MRS. RONKE ADENUGA, elegant wavy dark-blonde-highlighted hair, warm
+expressive face. WARDROBE THIS PART: a deep-gold gele, a beaded
+cream-and-gold lace kaftan gown. VOICE: warm, teasing, with real steel
+underneath when protective.
+
+HAN SEO-YEON, 23, Korean-Nigerian woman, tall (5'7"), long dark wavy hair
+worn loose, a bright, confident face capable of turning cold and performative
+on command. WARDROBE THIS PART: a beaded champagne-gold column gown with a
+slit to the knee, a diamond tennis bracelet. VOICE: bright, quick,
+Lagos-accented English, warming into cruelty when performing for a crowd.
+
+PARK MIN-JUN, 26, Korean-Nigerian man, tall (6'1"), lean-athletic build,
+black hair in a soft side part, dark brown eyes, a clean, polished,
+approachable face. WARDROBE THIS PART: a sharply fitted navy-blue suit, no
+tie — the exact same suit he wore the night the cold-open tease was shot,
+since this is that same night in full. VOICE: soft Lagos-accented English
+with a faint Korean cadence, anxious and status-watching throughout.
+
+YOON HAE-RIN, 27, Korean-Nigerian woman, tall (5'9"), long dark hair with
+soft face-framing bangs, sharp elegant features. WARDROBE THIS PART: a
+fitted black strapless gown, a single statement diamond choker, no other
+jewelry. VOICE: cool, controlled, cutting without needing volume; composure
+that cracks only once, briefly, this part.
+
+MR. HAN, late fifties, Korean-Nigerian man, formal bearing. WARDROBE THIS
+PART: a formal black tuxedo. VOICE: anxious, status-conscious, turning
+openly frightened once he understands the exposure.
+
+RECURRING SETTING — THE EKO GRAND HOTEL PORTICO AND FOYER: A columned grand
+entrance, a red carpet, flashbulbs, crystal chandeliers, marble floors just
+inside. Visual grade: warm gold flash-lit exterior giving way to a cooler,
+opulent interior glow.
+
+RECURRING SETTING — THE EKO GRAND GRAND BALLROOM: Crystal chandeliers, round
+tables dressed in white and gold, a live string quartet on a raised
+platform, waiters in white gloves, floor-to-ceiling windows over the Lagos
+skyline. Visual grade: warm chandelier gold curdling into something colder
+and harder as the cruelty escalates, then warming again into something
+closer to reverence by the part's end.
+
+RECURRING SETTING — THE ANTEROOM: A hushed private room off the ballroom,
+marble and low lamplight, a vanity, a garment bag. Visual grade: soft,
+intimate, warm lamplight.
+
+AMBIENT SOUND BASELINE: at the arrivals, flashbulbs popping, distant traffic,
+murmured red-carpet chatter; in the foyer, a live string quartet audible
+through open doors, waitstaff footsteps on marble; in the ballroom, quartet
+music under a low crowd murmur that swells into gasps, laughter, and
+eventually total silence at key beats; in the anteroom, near-total quiet but
+for the soft rustle of a garment bag unzipping.
+
+================================================================================
+SCENE 1 — "TWO CARS, ONE BALLROOM" (Clips 1-5 | 0:00-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Ji-hoon and Teniola arrive
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold flash-lit style, red carpet, flashbulbs popping,
+handheld camera, shallow depth of field. EXTERIOR — THE EKO GRAND HOTEL
+PORTICO, Victoria Island, Lagos, night. A gold step-and-repeat banner reads
+"THE LAGOS HEART FOUNDATION — TWELFTH ANNUAL GALA."
+CAMERA (overall): a wide establishing shot of the arrivals line, tightening
+to a two-shot at the car door.
+BEAT 1 (0-5s): CAMERA: wide shot, a sleek black car pulls up amid a line of
+others; flashbulbs pop for ministers, executives, Nollywood royalty already
+on the carpet.
+BEAT 2 (5-10s): CAMERA: medium shot, KANG JI-HOON, tall, dark tousled hair,
+light grey-blue eyes, fitted black tuxedo, black shirt open at the collar,
+no bow tie, steps out first, faintly bored, and offers a hand back into the
+car.
+BEAT 3 (10-15s): CAMERA: medium two-shot, TENIOLA ADENUGA, fair light golden-honey skin, hazel-green eyes, extremely long honey-blonde box
+braids loose past her waist, wearing a plain unbranded pale-blue cotton
+wrap dress, thin silver chain, steps out after him; his hand finds the
+small of her back automatically.
+Mood: quiet, unremarkable arrival, seconds before everything changes.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Let them work"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold flash-lit style, handheld camera, shallow depth of
+field. EXTERIOR — THE EKO GRAND HOTEL PORTICO, continuous.
+CAMERA (overall): a close two-shot walking with them toward the entrance.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, low,
+amused, under the flashbulbs): TENIOLA (in elite British RP accent): "You do know half these people are
+going to spend the whole night trying to work out who I am."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, close to
+a smile): JI-HOON: "Let them work."
+BEAT 3 (10-15s): CAMERA: wide shot, they walk together toward the entrance
+under a wall of flashbulbs.
+Mood: a private joke shared right before the joke stops being funny.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The Adenugas' car
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm interior car-light style against a dark night street,
+handheld camera, shallow depth of field. INTERIOR — A CAR, Ikoyi, the same
+hour.
+CAMERA (overall): a warm two-shot inside the moving car.
+BEAT 1 (0-5s): CAMERA: medium shot. CHIEF GBADE ADENUGA, tall, commanding,
+closely cropped greying hair, a neatly trimmed grey beard, wearing a
+formal black agbada with subtle gold embroidery, sits beside MRS. RONKE
+ADENUGA, elegant wavy dark-blonde-highlighted hair beneath a deep-gold
+gele, a beaded cream-and-gold lace kaftan gown, checking her earrings in a
+small compact mirror.
+BEAT 2 (5-10s): RONKE (SPEAKING; only Ronke speaks this line): RONKE:
+"Remind me why we are doing this tonight, Gbade. We could have simply
+written the cheque." GBADE (SPEAKING; only Gbade speaks this line,
+unhurried): GBADE: "Because the Foundation asked for my face this year, not
+just my signature."
+BEAT 3 (10-15s): CAMERA: close on Ronke's face turning quieter. RONKE
+(SPEAKING; only Ronke speaks this line): RONKE: "Have you spoken to Teniola
+this week?"
+Mood: an ordinary marital tease sliding into a mother's quiet worry.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — Neither of them knows
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm interior car-light style, handheld camera, shallow depth of
+field. INTERIOR — A CAR, continuous scene.
+CAMERA (overall): a close two-shot, then a wide shot of the car merging into
+traffic.
+BEAT 1 (0-5s): GBADE (SPEAKING; only Gbade speaks this line, a pause,
+jaw tightening slightly): GBADE: "Not since Sunday. She sounded well.
+Married life appears to agree with her."
+BEAT 2 (5-10s): CAMERA: close on RONKE, looking out her own window,
+unconvinced but not pressing it: RONKE: "Mm."
+BEAT 3 (10-15s): CAMERA: wide shot, the car merges into traffic, heading
+toward the same hotel three miles away.
+Mood: dramatic irony — two parents entirely unaware of what they're driving
+into. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Three more doorsteps
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm gold flash-lit style transitioning to cool blue dusk,
+handheld camera, shallow depth of field. EXTERIOR — three separate private
+gates, Ikoyi, the same hour.
+CAMERA (overall): three quick intercut wide shots, one per household.
+BEAT 1 (0-5s): CAMERA: wide shot, a private gate. HAN SEO-YEON, tall, long
+dark wavy hair loose, a beaded champagne-gold column gown with a knee slit,
+a diamond tennis bracelet, descends her front steps; PARK MIN-JUN, tall,
+lean-athletic, black hair in a soft side part, a sharply fitted navy-blue
+suit, no tie, waits at the car door. MIN-JUN (SPEAKING; only Min-jun speaks
+this line): MIN-JUN: "You look like you're about to own that entire room."
+BEAT 2 (5-10s): CAMERA: wide shot, a second gate. Through a lit window, MR.
+HAN, late fifties, formal black tuxedo, adjusts the same cufflink three
+times, already anxious.
+BEAT 3 (10-15s): CAMERA: wide shot, a third townhouse. YOON HAE-RIN, tall,
+long dark hair with soft face-framing bangs, a fitted black strapless gown,
+a single diamond choker, checks her reflection once, resets her face into
+something cool and composed, and gets into a car alone.
+Mood: three separate kinds of anxiety converging on the same room.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "FIVE MINUTES" (Clips 6-7 | 1:15-1:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "I have to take this"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-lit style, marble underfoot, handheld camera,
+shallow depth of field. INTERIOR — THE EKO GRAND HOTEL BALLROOM FOYER,
+night, continuous.
+CAMERA (overall): a wide shot of the foyer, then a close insert on a phone
+screen.
+BEAT 1 (0-5s): CAMERA: wide shot, crystal chandeliers, a live string
+quartet audible through open double doors ahead. JI-HOON and TENIOLA cross
+the foyer together.
+BEAT 2 (5-10s): CAMERA: close insert, Ji-hoon's phone lighting up in his
+jacket pocket: "KANG GROUP — LEGAL (URGENT)." JI-HOON (SPEAKING; only
+Ji-hoon speaks this line, already grim): JI-HOON: "I have to take this."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small
+teasing smile, squeezing his arm once): TENIOLA (in elite British RP accent): "Go. I'll survive five
+minutes without you." She continues alone toward the ballroom doors.
+Mood: the last ordinary moment before she is undefended. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The call
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-lit style, handheld camera, shallow depth of
+field. INTERIOR — A QUIET ALCOVE near the foyer's edge, continuous.
+CAMERA (overall): a close, still shot on Ji-hoon alone.
+BEAT 1 (0-5s): CAMERA: close on JI-HOON, phone at his ear, jaw tight.
+IMPORTANT: only Ji-hoon's own lines move his mouth; the unseen caller is
+heard only as a tinny, phone-filtered voice, never shown on screen.
+JI-HOON (SPEAKING): JI-HOON: "Talk to me."
+BEAT 2 (5-10s): CAMERA: close, holding on Ji-hoon listening, mouth
+completely still. JI-HOON (SPEAKING; only Ji-hoon speaks): JI-HOON: "Send
+me the draft. I'll read it in the car if I have to."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line): JI-HOON:
+"No. Don't touch a single line until I've seen it myself." He ends the
+call, exhales hard, starts back toward the ballroom.
+Mood: the last few minutes he spends not knowing what's happening to his
+wife. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE CONVERGENCE" (Clips 8-11 | 1:45-2:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene from Clip 9 onward): TENIOLA
+stands at 6 o'clock. SEO-YEON approaches from 12 o'clock with MIN-JUN a
+half-step behind at 1 o'clock. HAE-RIN drifts in from 9 o'clock. Each stands
+a full arm's length apart, faces fully open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — Alone in the crowd
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, live string quartet audible, low
+crowd murmur, handheld camera, shallow depth of field. INTERIOR — THE EKO
+GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a wide establishing shot of the ballroom, tightening to
+Teniola alone at its edge.
+BEAT 1 (0-5s): CAMERA: wide shot, crystal chandeliers, round white-and-gold
+tables, a live string quartet on a raised platform, floor-to-ceiling
+windows over the Lagos skyline.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA, plain pale-blue wrap dress,
+thin silver chain, drifts along the edge of the crowd alone, a champagne
+flute in hand more for something to hold than to drink.
+BEAT 3 (10-15s): CAMERA: wide shot across the room, SEO-YEON, champagne-gold
+column gown, spots her and stops mid-sentence to MIN-JUN, navy-blue suit,
+beside her.
+Mood: a single plain figure in a room built entirely out of couture.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "That's Teni"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA at 6 o'clock; SEO-YEON and MIN-JUN approaching from 12
+o'clock, a full arm's length apart from each other, both faces open to
+camera.
+CAMERA (overall): a tracking shot following Seo-yeon and Min-jun crossing
+the floor.
+BEAT 1 (0-5s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, not
+quite believing it): SEO-YEON: "Is that— that's Teni."
+BEAT 2 (5-10s): MIN-JUN (SPEAKING; only Min-jun speaks this line, going very
+still): MIN-JUN: "I didn't know she'd be here."
+BEAT 3 (10-15s): CAMERA: wide shot, they cross the ballroom floor together,
+Min-jun a half-step behind, visibly reluctant; HAE-RIN, black strapless
+gown, diamond choker, drifts toward the forming gathering from 9 o'clock,
+unhurried.
+Mood: a shark adjusting course without seeming to hurry. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Some men like rescuing a stray"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA at 6 o'clock, SEO-YEON at 12 o'clock, MIN-JUN at 1
+o'clock, a full arm's length behind Seo-yeon.
+CAMERA (overall): a close two-shot on Seo-yeon's performative brightness.
+BEAT 1 (0-5s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, a bright,
+performative smile that doesn't reach her eyes): SEO-YEON: "Teni! Since when
+do you get invited to the Heart Foundation gala?"
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, careful,
+composed): TENIOLA (in elite British RP accent): "Since my husband is on the host committee's donor list.
+Same as everyone else in this room."
+BEAT 3 (10-15s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, a light
+laugh, then softer, almost gentler, which makes it worse): SEO-YEON: "It's
+sweet, really. Some men like rescuing a stray."
+Mood: cruelty wearing the mask of a compliment. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "The accidental Mrs. Kang"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA at 6 o'clock, HAE-RIN arriving at 9 o'clock, SEO-YEON at
+12 o'clock, MIN-JUN at 1 o'clock, all a full arm's length apart, faces open
+to camera.
+CAMERA (overall): a slow push-in on Hae-rin's arrival, then a wide shot of
+the small crowd gathering.
+BEAT 1 (0-5s): CAMERA: push-in, HAE-RIN arrives into the circle, unhurried,
+looking Teniola up and down slowly.
+BEAT 2 (5-10s): HAE-RIN (SPEAKING; only Hae-rin speaks this line): HAE-RIN:
+"Well. If it isn't the accidental Mrs. Kang."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet,
+steady, though it costs her): TENIOLA (in elite British RP accent): "I have a name, Hae-rin." CAMERA:
+wide shot, three or four other wealthy guests drifting in at the edges.
+Mood: the circle closing, the ambush beginning. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT SHE DOESN'T COME FROM" (Clips 12-18 | 2:45-4:30)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA at 6 o'clock.
+SEO-YEON at 12 o'clock. MIN-JUN at 1 o'clock. HAE-RIN at 9 o'clock. Each a
+full arm's length apart, all faces fully open to camera, a dozen-guests-deep
+crowd visible at the wide edges of frame.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "You don't come from anything"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style curdling colder, handheld camera,
+shallow depth of field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+BLOCKING (fixed, restate): TENIOLA 6 o'clock, SEO-YEON 12 o'clock, MIN-JUN 1
+o'clock, HAE-RIN 9 o'clock.
+CAMERA (overall): a slow push-in on Seo-yeon performing for the crowd.
+BEAT 1 (0-5s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, an
+apologetic, performative laugh to the small crowd): SEO-YEON: "I'm sorry,
+everyone — she used to be a friend of mine, before all this."
+BEAT 2 (5-10s): SEO-YEON (SPEAKING; only Seo-yeon continues, colder now,
+losing the performance): SEO-YEON: "Some of us come from something, Teni.
+You used to say it yourself — you don't come from anything."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, whole body going rigid.
+Mood: Min-jun's own cruelty, weaponized and thrown back at her. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Worse for whom?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA 6 o'clock, SEO-YEON 12 o'clock, MIN-JUN 1 o'clock, HAE-RIN
+9 o'clock.
+CAMERA (overall): a close two-shot exchange.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, very
+quiet, costing her everything to keep it that quiet): TENIOLA (in elite British RP accent): "That is not
+a word I have ever used about myself."
+BEAT 2 (5-10s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, a short,
+unkind laugh): SEO-YEON: "You didn't have to. It was written all over you."
+MIN-JUN (SPEAKING; only Min-jun speaks this line, low, urgent, not meeting
+her eyes): MIN-JUN: "Teni. Please. Don't make this worse."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet):
+TENIOLA (in elite British RP accent): "Worse for whom?"
+Mood: a woman refusing to accept blame for her own humiliation. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "A habit of walking into rooms"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA 6 o'clock, HAE-RIN 9 o'clock, SEO-YEON 12 o'clock, MIN-JUN
+1 o'clock.
+CAMERA (overall): a wide shot revealing the gathering laughter, then a close
+insert on a phone filming.
+BEAT 1 (0-5s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, unhurried,
+looking Teniola up and down): HAE-RIN: "You have a habit of walking into
+rooms that were never built for you."
+BEAT 2 (5-10s): CAMERA: wide shot, a ripple of laughter through the crowd —
+not everyone, but enough.
+BEAT 3 (10-15s): CAMERA: close insert, a woman in the crowd lifts her phone,
+angling it, pretending to check a message; close on TENIOLA, heat visibly
+rising up her neck into her face, breathing shallow, free hand tightening
+around her champagne glass.
+Mood: public humiliation gathering an audience in real time. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "You seriously expect us to believe"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA 6 o'clock, SEO-YEON 12 o'clock, HAE-RIN 9 o'clock, MIN-JUN
+1 o'clock.
+CAMERA (overall): a wide shot of the crowd's open laughter, then a close on
+Teniola's silence.
+BEAT 1 (0-5s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, to the
+crowd, warming to her audience): SEO-YEON: "You seriously expect us to
+believe you belong here?"
+BEAT 2 (5-10s): CAMERA: wide shot, open laughter now, no longer discreet.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, mouth opening slightly, nothing
+coming out — the specific silence of being laughed at by a room that has
+decided she doesn't matter enough to defend.
+Mood: the exact humiliating silence before the physical act that follows.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Just a fact"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA 6 o'clock, HAE-RIN 9 o'clock.
+CAMERA (overall): a close two-shot, still and unhurried.
+BEAT 1 (0-5s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, softer,
+almost gentle, which makes it worse): HAE-RIN: "It's not an insult,
+sweetheart. It's just a fact."
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, face frozen, humiliated, saying
+nothing.
+BEAT 3 (10-15s): CAMERA: medium shot, SEO-YEON's hand moves toward her own
+champagne glass, tipping it forward, almost lazily.
+Mood: the last quiet second before the act that crosses every line. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — The wine
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera holding very still,
+shallow depth of field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+BLOCKING (fixed, restate): TENIOLA 6 o'clock, SEO-YEON 12 o'clock.
+CAMERA (overall): a slow, cruel push-in on the pour, then a cut to Teniola's
+face breaking.
+BEAT 1 (0-5s): CAMERA: close, SEO-YEON tips her champagne glass forward,
+pouring it over Teniola's shoulder and front — not an accident, deliberate
+and unhurried.
+BEAT 2 (5-10s): CAMERA: wide shot, the room actually gasps — this crosses a
+line even the ones laughing weren't expecting.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, freezing, soaked, real tears
+finally coming — humiliated, unstoppable, right there in front of everyone,
+her shoulders beginning to shake.
+Mood: the single most physically humiliating act in the entire film.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — She tries to leave
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a wide shot of the frozen room, then a handheld follow on
+Teniola pushing through the crowd.
+BEAT 1 (0-5s): CAMERA: close on TENIOLA, one hand pressed hard against her
+own mouth, wine dripping from her sleeve onto the marble floor, three
+hundred people watching, not one stepping forward.
+BEAT 2 (5-10s): CAMERA: wide shot, MIN-JUN looks away, unable to hold what
+he's seeing; somewhere in the crowd a young man murmurs to his date and
+laughs under his breath.
+BEAT 3 (10-15s): CAMERA: handheld follow, TENIOLA turns, blind with crying,
+and starts pushing her way out of the circle; she gets perhaps ten unsteady
+steps before freezing.
+Mood: the low point of the entire film, one heartbeat before everything
+turns. Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "THE VOICE THAT STOPS THE ROOM" (Clips 19-20 | 4:30-5:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Who exactly is telling my daughter"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a wide shot of the entire frozen room, then a close on
+Teniola's back.
+BEAT 1 (0-5s): CAMERA: wide shot, every head in the ballroom turning at
+once; the string quartet stops playing mid-phrase. A MAN'S VOICE (O.S.),
+loud enough to stop the room: CHIEF ADENUGA (O.S.): "Who exactly is telling
+my daughter where she belongs?"
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, frozen mid-step, back still to
+the room, not yet turning, whole body disbelievingly still.
+BEAT 3 (10-15s): CAMERA: wide shot, a woman's voice, sharp with fury, cuts
+in right behind it. MRS. RONKE ADENUGA (O.S.): "And who exactly poured wine
+on my daughter?"
+Mood: the exact turn of the entire scene's power. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The crowd's first recognition
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): HAE-RIN 9 o'clock, SEO-YEON 12 o'clock, MIN-JUN 1 o'clock, MR. HAN
+visible at the crowd's edge.
+CAMERA (overall): four quick reaction inserts across the frozen circle.
+BEAT 1 (0-5s): CAMERA: close insert, HAE-RIN's smile freezing on her face.
+BEAT 2 (5-10s): CAMERA: close insert, SEO-YEON's champagne glass tilting,
+forgotten, in her hand, face draining. MIN-JUN turning the color of the
+tablecloth.
+BEAT 3 (10-15s): CAMERA: close insert, MR. HAN, black tuxedo, going utterly
+still, recognizing the voice a full second before he sees the face. MR. HAN
+(SPEAKING; only Mr. Han speaks this line, under his breath, ashen): MR. HAN:
+"That's— that is Chief Gbade Adenuga."
+Mood: recognition rippling through a crowd like a current. Duration: 15
+seconds.
+
+================================================================================
+SCENE 6 — "THE NAME" (Clips 21-23 | 5:00-5:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — The crowd parts
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a wide tracking shot following the parents crossing the
+floor.
+BEAT 1 (0-5s): CAMERA: wide shot, the crowd parting. CHIEF GBADE ADENUGA,
+black agbada catching chandelier light, crosses the floor, a presence that
+silences the room before he speaks again; MRS. RONKE ADENUGA a step behind,
+gold gele and beaded gown glittering.
+BEAT 2 (5-10s): CAMERA: medium shot, Chief Adenuga reaches Teniola, one
+broad hand settling protectively at her shoulder; up close, the resemblance
+between them is suddenly unmistakable.
+BEAT 3 (10-15s): CAMERA: wide shot, a second, larger wave of recognition
+moving through the crowd — slower this time. UNNAMED GUEST (SPEAKING;
+murmuring): UNNAMED GUEST: "Wait. Her? That's his daughter?"
+Mood: the second, much larger shock landing across the whole room. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "I expect an answer"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA at center, GBADE at her shoulder, RONKE reaching her other
+side.
+CAMERA (overall): a close two-shot, then a wide shot of the silent circle.
+BEAT 1 (0-5s): GBADE (SPEAKING; only Gbade speaks this line, voice dropping,
+scanning the circle of faces): GBADE: "I asked a question. I expect an
+answer."
+BEAT 2 (5-10s): CAMERA: wide shot, nobody speaks; HAE-RIN's composure fully
+collapsed into open alarm; SEO-YEON's mouth opening and closing without
+sound.
+BEAT 3 (10-15s): CAMERA: close, RONKE reaching her daughter's other side,
+taking her wine-damp hand in both of hers, heedless of the stain. RONKE
+(SPEAKING; only Ronke speaks this line, soft): RONKE: "Oh, my darling. Look
+at you."
+Mood: a mother's tenderness landing inside total public silence. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "My name is Teniola Adenuga"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a single sustained close-up, no cuts, letting the speech
+land in full.
+BEAT 1 (0-5s): CAMERA: close on TENIOLA, wiping her face with the back of
+one hand, turning to face the room fully for the first time. TENIOLA
+(SPEAKING; only Teniola speaks (elite British RP accent) this line, shaking at first, then steadying):
+TENIOLA (in elite British RP accent): "My name is Teniola Adenuga. Chief Gbade Adenuga is my father. Mrs.
+Ronke Adenuga is my mother."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola continues (elite British RP accent), and this costs
+her the most): TENIOLA (in elite British RP accent): "I don't come from nothing. I never did. I let
+people believe it because for six years I wanted, just once, to be loved
+for myself and not for what my name is worth."
+BEAT 3 (10-15s): CAMERA: wide shot, a silence follows that is louder than
+the laughter before it; somewhere in the crowd a single glass slips from a
+hand and shatters against the marble floor.
+Mood: six years of hiding ending in one unhurried, unshaken sentence.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 7 — "WHAT IT COSTS" (Clips 24-26 | 5:45-6:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The shattered glass
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a close shot on Min-jun's collapse, then a wide reveal of
+the broken glass at his feet.
+BEAT 1 (0-5s): CAMERA: close on MIN-JUN, staring at Teniola as if seeing her
+for the first time in six years, his own champagne flute slipping from
+nerveless fingers.
+BEAT 2 (5-10s): CAMERA: wide shot, the glass shattering, unnoticed, at his
+feet.
+BEAT 3 (10-15s): MIN-JUN (SPEAKING; only Min-jun speaks this line, barely
+audible, to himself): MIN-JUN: "Adenuga. She's— she's Adenuga."
+Mood: a man watching every certainty he built collapse in real time.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Daddy's contracts"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): SEO-YEON at 12 o'clock, MR. HAN crossing from 20 feet away toward
+her.
+CAMERA (overall): a close shot on Seo-yeon's dawning horror, then a two-shot
+with her father.
+BEAT 1 (0-5s): CAMERA: close on SEO-YEON, the color of her champagne-gold
+gown draining, eyes darting across the ballroom until they find her father.
+SEO-YEON (SPEAKING; only Seo-yeon speaks this line, a whisper): SEO-YEON:
+"Daddy's contracts. Half of Han Logistics' shipping routes run through
+Adenuga Global's ports."
+BEAT 2 (5-10s): CAMERA: medium shot, MR. HAN crossing to her side quickly,
+hand finding her elbow. MR. HAN (SPEAKING; only Mr. Han speaks this line,
+low, urgent): MR. HAN: "Seo-yeon. What exactly did you just do, in front of
+that entire family?"
+BEAT 3 (10-15s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, shaking
+her head, tears rising): SEO-YEON: "I don't— I didn't know. I swear to you,
+I didn't know."
+Mood: personal cruelty suddenly carrying a family's entire business with it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — Grief, not triumph
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a close, still shot on Teniola watching from across the
+room.
+BEAT 1 (0-5s): MR. HAN (SPEAKING; only Mr. Han speaks this line, grim,
+terrified underneath): MR. HAN: "It will not matter, to them, whether you
+knew."
+BEAT 2 (5-10s): CAMERA: wide shot, TENIOLA, still held between her parents,
+watching the small private collapse happen across the room.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face — not triumph, but grief,
+plain and unguarded, for a friendship that was real once and is now
+permanently over.
+Mood: a reveal that costs her something even as it vindicates her.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 8 — "HER HUSBAND" (Clips 27-29 | 6:30-7:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — Ji-hoon runs back in
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera moving with urgency,
+shallow depth of field. INTERIOR — THE EKO GRAND GRAND BALLROOM, near the
+entrance, continuous.
+CAMERA (overall): a fast tracking shot following Ji-hoon into the room.
+BEAT 1 (0-5s): CAMERA: wide shot, KANG JI-HOON, black tuxedo, black shirt
+open at the collar, arrives back at the ballroom doors at nearly a run.
+BEAT 2 (5-10s): CAMERA: medium shot, he scans the room fast and finds her:
+wine-damp, tear-streaked, standing between an older couple he has never
+met.
+BEAT 3 (10-15s): CAMERA: tracking shot, he crosses the floor directly,
+reaching MIN-JUN first, still frozen near the shattered glass.
+Mood: arriving too late to prevent it, in time to answer it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "You're the one who poured the wine"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous. BLOCKING (fixed,
+restate): JI-HOON at 12 o'clock, MIN-JUN at 6 o'clock, a full arm's length
+apart.
+CAMERA (overall): a cold close two-shot.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, low, hard):
+JI-HOON: "You're the one who poured the wine." MIN-JUN (SPEAKING; only
+Min-jun speaks this line, hollow): MIN-JUN: "That was Seo-yeon."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, colder
+still): JI-HOON: "You stood there and let it happen. That's close enough."
+BEAT 3 (10-15s): CAMERA: wide shot, Ji-hoon crosses the last distance to
+Teniola and takes her hand, in full view of the entire ballroom, making no
+move to hide it.
+Mood: public claim replacing public shame. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "That is the only opinion that has ever mattered"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera holding still,
+shallow depth of field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous.
+CAMERA (overall): a close two-shot, then a wide shot of the room listening.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet, but
+pitched to carry): JI-HOON: "I'm sorry I wasn't here for this." TENIOLA
+(SPEAKING; only Teniola speaks (elite British RP accent) this line, a small, wrecked, real smile):
+TENIOLA (in elite British RP accent): "You're here now."
+BEAT 2 (5-10s): CAMERA: wide shot, Ji-hoon turns to look at the room — Hae-
+rin gone still, Seo-yeon unable to meet his eyes.
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, flat,
+final, to the room): JI-HOON: "Whatever any of you think you know about my
+wife — you didn't know enough to ask her name before you decided what she
+was worth. I did. That is the only opinion in this room that has ever
+mattered."
+Mood: total, quiet, public vindication. Duration: 15 seconds.
+
+================================================================================
+SCENE 9 — "THE DRESS THAT WASN'T HIDING ANYTHING" (Clips 30-33 | 7:15-8:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "You did not have to hide"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, intimate lamplight style, handheld camera, shallow depth of
+field. INTERIOR — A PRIVATE ANTEROOM off the main ballroom, marble, low
+lamplight, night, continuous.
+CAMERA (overall): a close, quiet two-shot at a vanity.
+BEAT 1 (0-5s): CAMERA: close, TENIOLA seated at a small vanity, wine-damp
+dress gone, face freshly washed, MRS. RONKE ADENUGA standing behind her,
+gently working her long honey-blonde box braids loose from their part.
+BEAT 2 (5-10s): RONKE (SPEAKING; only Ronke speaks this line, soft,
+working): RONKE: "You did not have to hide for six years, Teniola. I hope
+you know that now."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet,
+watching herself in the mirror): TENIOLA (in elite British RP accent): "I know it now."
+Mood: a mother undoing six years of hiding, one braid at a time. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — The gown
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, intimate lamplight style, handheld camera, shallow depth of
+field. INTERIOR — THE ANTEROOM, continuous.
+CAMERA (overall): a slow reveal shot, garment bag to full figure.
+BEAT 1 (0-5s): CAMERA: close, Ronke unzips a garment bag herself.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA now dressed in a floor-length
+liquid cream silk-satin wrap gown, a deep surplice neckline crossing at the
+waist, a thigh-high side slit, one shoulder bare, a wide cuff of gold and
+diamonds at her wrist, long gold drop earrings, hair swept back in soft
+waves down her bare shoulder, gold metallic stiletto sandals. THIS IS HER
+CANONICAL LOOK FOR THE REST OF THE FILM — reference this exact garment
+verbatim in every later part.
+BEAT 3 (10-15s): CAMERA: close on Teniola's face in the mirror, steady,
+transformed, no longer hiding anything.
+Mood: the same soft wrap shape she hid in for six years, now rendered in
+silk instead of cotton, with a train instead of an apology. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — The room rearranges itself
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, handheld camera, shallow depth of
+field. INTERIOR — THE EKO GRAND GRAND BALLROOM, continuous, moments later.
+CAMERA (overall): a wide shot of the doors opening, then a slow push-in on
+the room's reaction.
+BEAT 1 (0-5s): CAMERA: wide shot, the anteroom doors open; TENIOLA, in the
+cream silk-satin wrap gown described above, steps back out onto the
+ballroom floor.
+BEAT 2 (5-10s): CAMERA: wide shot, the room's hush shifts register — no
+longer the hush of cruelty, something closer to reverence; she does not
+shrink at the edges of the room anymore.
+BEAT 3 (10-15s): CAMERA: close on JI-HOON, waiting at the center of the
+floor, turning, seeing her, smiling — unguarded, involuntary, the first
+real smile of the entire story.
+Mood: the room rearranging itself around a woman who has stopped hiding.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — The walk
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm chandelier-gold style, string quartet swelling back into
+motion, handheld camera, shallow depth of field. INTERIOR — THE EKO GRAND
+GRAND BALLROOM, continuous, closing the part.
+CAMERA (overall): a wide tracking shot following them the length of the
+ballroom floor.
+BEAT 1 (0-5s): CAMERA: medium shot, Ji-hoon crosses to Teniola, takes her
+hand again.
+BEAT 2 (5-10s): CAMERA: wide tracking shot, together they walk the length
+of the ballroom floor, past HAE-RIN, past SEO-YEON, past MIN-JUN, past a
+hundred strangers who spent one hour deciding she was nothing.
+BEAT 3 (10-15s): CAMERA: wide shot, they walk toward her waiting parents,
+the string quartet swelling back into full motion, the room fully
+transformed.
+Mood: a woman walking, for the first time, exactly as herself. Duration: 15
+seconds.
+
+================================================================================
+END OF PART 06 GROK CLIP PACK — 33 CLIPS, 8:15 TOTAL RUNTIME
+================================================================================

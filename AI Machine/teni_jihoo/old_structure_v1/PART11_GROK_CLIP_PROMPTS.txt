@@ -1,0 +1,678 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 11 "WHAT MY NAME CAN DO"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 11, built only for feeding Grok's video
+  generator. The screenplay file (PART11_What_My_Name_Can_Do.txt) is the source
+  of truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 23. Total runtime: 23 clips x 15s = 5 minutes 45 seconds.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor, carried forward
+  unchanged from Part 01's Master Character Sheet. Once photos arrive, replace
+  every physical description in this file (and re-anchor every other part)
+  the same way Episode 1's photos superseded pre-photo drafts in the companion
+  "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: any clip with more than
+  one named person on screen fixes each person's position using clock-face
+  directions (or explicit left/right blocking) around the scene's anchor
+  character, and that fixed arrangement is restated in full every single
+  clip it applies to — never assumed to carry over from the prior clip. Every
+  line of dialogue is marked "SPEAKING," explicitly ruling out who else is in
+  frame but not speaking.
+- CRITICAL RULE 2 — PHONE-CALL LIP-SYNC: any clip built around a phone call
+  where only one side of the conversation is physically on screen must mark
+  the unseen speaker's every line "(male/female V.O., audio-only)" and must
+  explicitly state, every time, that the on-screen character's mouth stays
+  closed and does not move during the unseen speaker's lines — otherwise
+  Grok will lip-sync the visible face to both sides of the call.
+- CRITICAL RULE 3 — WARDROBE: no repeated outfits for any wealthy character
+  across this part or any other. Every outfit below is described in full
+  (color and garment/fabric) every time it appears, and none of it repeats
+  anything worn in Part 01 or any other already-built part. Min-jun's
+  wardrobe in this part visibly downgrades from his Part 01 sharp navy-suit
+  polish — not poverty, but a careless, unraveling version of it (ill-fitting
+  fabric, no tie, scuffed shoes, visible fatigue) — reflecting his disgrace.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an
+elegant oval face, large dark expressive eyes, natural hair — now worn in
+sleek, deliberate styling (a low chignon, or swept back) rather than the
+plain low bun of her hidden years. [PLACEHOLDER — supersede on reference
+photo arrival.] POST-REVEAL WARDROBE STANDARD: every outfit from this part
+forward is visibly couture and statement-level — bold color, designer
+silhouette, real jewelry — she no longer dresses to disappear. In this part:
+a structured cobalt-blue wool-silk blazer and matching wide-leg trousers,
+ivory silk camisole beneath, a chunky gold cuff bracelet, gold drop
+earrings, hair in a sleek low chignon (Scene 2); a deep burnt-orange silk
+kaftan lounging set with gold bangles, hair loosely wrapped in a matching
+silk headwrap (implied in later home beats, not shown on camera in this
+part's clips). Signature physical tell, unchanged: when the stakes are
+highest, her hand tightens slowly around whatever she's holding, and her
+breathing goes shallow before she composes herself — except now the same
+tell reads as controlled power rather than panic. VOICE: warm, clear
+Nigerian English, now unhurried and fully confident even in rooms that once
+intimidated her.
+
+PARK MIN-JUN, 30 — Korean-Nigerian man, born and raised in Lagos, warm
+light-tan skin, straight dark hair kept short, an open, boyish face that
+now reads as haggard rather than approachable. [PLACEHOLDER.] WARDROBE
+DOWNTURN (per Story Bible): a visible, careless decline from his Part 01
+sharply fitted navy-blue suit — not poverty, but unraveling. In Scene 1: a
+rumpled white dress shirt, untucked, collar open, no jacket, three days of
+visible stubble, hair unkempt. In Scenes 2 and 3: an ill-fitting grey suit
+bought in haste, a size too large at the shoulders, no tie, scuffed brown
+shoes that don't match, growing more disheveled — tie missing entirely,
+shirt untucked at one side — by Scene 3. VOICE: soft Lagos-accented English
+with a faint Korean cadence underneath, now cracking with visible strain,
+none of his old easy warmth left in it.
+
+HAN SEO-YEON, 27 — Korean-Nigerian woman, born and raised in Lagos, warm
+fair skin, sleek straight dark hair, a bright face now set in cold,
+deliberate composure. [PLACEHOLDER.] In Scene 1: a stark white tailored
+pantsuit, hair scraped back into a severe tight bun, a single silver
+pendant at her throat — clinical, unforgiving. VOICE: bright, quick,
+warm-sounding Lagos-accented English, now flattened into something
+precise and final.
+
+YOON HAE-RIN, 29 — Korean-Nigerian woman, born and raised in Lagos, poised
+posture, sharp cheekbones, straight dark hair in a severe blunt cut.
+[PLACEHOLDER.] In Scene 4: a fitted plum silk wrap dress, a single
+diamond ring her only jewelry, hair pulled into a severe sleek ponytail —
+cold and calculating, with one unguarded flicker of desperation beneath it
+by the scene's end. VOICE: cool, precise Lagos-accented English, every word
+placed deliberately.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, born and raised in
+Lagos, tall, immaculately groomed, controlled voice, rarely smiles.
+[PLACEHOLDER.] In Scene 2 (glimpsed near the Adenuga Global entrance): a
+deep-bottle-green three-piece suit, black tie, silver cufflinks. In Scene 3: a
+navy pinstripe suit, no tie, top shirt button undone — the closest his
+wardrobe ever comes to visibly reflecting anger. VOICE: controlled,
+precise Nigerian-accented English, now edged with real coldness when
+Teniola's name is invoked carelessly.
+
+CHAIRMAN KANG, 60s — Ji-hoon's father, Korean-Nigerian patriarch, tall,
+silver-haired, an unhurried, stern bearing that quiets rooms before he
+speaks. [PLACEHOLDER — new to this part's on-screen cast.] In Scene 3: a
+charcoal three-piece suit, deep burgundy silk tie, a single gold signet
+ring. VOICE: measured, dry, precise Nigerian-accented English with a
+faint formal Korean cadence at the edges — never raises in volume even
+when delivering the worst news in the room.
+
+RECURRING SETTING — SEO-YEON'S PENTHOUSE, EKO ATLANTIC: A sleek, minimalist
+apartment — floor-to-ceiling windows over the lit Atlantic shoreline,
+cool white marble floors, a single oversized abstract painting on one
+wall, a glass-and-steel kitchen island. Visual grade: cold blue-white
+light, glossy and clinical.
+
+RECURRING SETTING — ADENUGA GLOBAL HOLDINGS HQ PLAZA: A towering glass
+corporate headquarters on Victoria Island, the Adenuga Global crest etched
+into the lobby's marble facade, a wide outdoor plaza with a revolving-door
+entrance, uniformed security flanking it. Visual grade: bright, hard
+midday sunlight, corporate and unforgiving.
+
+RECURRING SETTING — KANG GROUP BOARDROOM: A severe glass-walled boardroom
+high above Victoria Island, a long obsidian conference table, the Kang
+Group emblem lit on one wall, a wall screen capable of projecting documents.
+Visual grade: cool steel-grey corporate light, high and imposing.
+
+RECURRING SETTING — HAE-RIN'S APARTMENT, IKOYI: An immaculate, chilly
+apartment interior — white and grey palette, minimal warmth, a glass desk
+under a single architectural desk lamp. Visual grade: cold, sharp, almost
+clinical lighting, deep shadow at the room's edges.
+
+AMBIENT SOUND BASELINE: at Seo-yeon's penthouse, distant Atlantic surf and
+the hum of the building's climate system under a heavy, unbroken silence;
+at the Adenuga Global plaza, midday Victoria Island traffic, distant
+okada horns, the soft whoosh of the revolving door, muted office chatter;
+in the Kang Group boardroom, the faint electronic hum of the wall screen
+and central air, otherwise a heavy, formal quiet; at Hae-rin's apartment,
+near-total silence but for the faint tick of a designer wall clock and
+her own voice.
+
+================================================================================
+SCENE 1 — "WHAT'S LEFT OF HIM" (Clips 1-6 | 0:00-1:30)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): SEO-YEON stands at the
+kitchen island, camera-left (roughly 10 o'clock from center frame). MIN-JUN
+sits on the sofa's edge, camera-right (roughly 2 o'clock from center
+frame), lower in frame than Seo-yeon, who remains standing throughout. This
+fixed left/right, standing/seated arrangement must be restated every clip.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "You sent that at 2am."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, glossy penthouse-drama style, blue-white light off floor-
+to-ceiling windows, the lit Atlantic shoreline visible beyond, handheld
+camera, shallow depth of field. INTERIOR — SEO-YEON'S PENTHOUSE, EKO
+ATLANTIC, night. BLOCKING (fixed, restate): SEO-YEON standing at the
+kitchen island, camera-left; MIN-JUN seated on the sofa's edge, camera-
+right, lower in frame.
+BEAT 1 (0-5s): CAMERA: wide shot establishing both. SEO-YEON, Korean-
+Nigerian woman, warm fair skin, sleek dark hair scraped into a severe tight
+bun, wearing a stark white tailored pantsuit and a single silver pendant,
+stands at the island, turning a lit phone toward herself with one finger
+without touching it. MIN-JUN, Korean-Nigerian man, warm light-tan skin,
+short dark hair now unkempt, wearing a rumpled untucked white dress shirt
+with the collar open, no jacket, three days of visible stubble, sits on
+the sofa's edge, watching her warily.
+BEAT 2 (5-10s): SEO-YEON (camera-left, standing) — SPEAKING; only Seo-yeon
+speaks this line, flat and cold: SEO-YEON: "Teni, please. I know I don't
+deserve to ask... You sent that at 2am."
+BEAT 3 (10-15s): CAMERA: cut to Min-jun, camera-right, seated — he doesn't
+deny it, his face tightening with guilt. MIN-JUN (SPEAKING; only Min-jun
+speaks): "It's not what you think."
+Mood: a cold confrontation where one person has already decided the ending.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "The free version"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, glossy penthouse-drama style, blue-white window light,
+handheld camera, shallow depth of field. INTERIOR — SEO-YEON'S PENTHOUSE,
+continuous scene. BLOCKING (fixed, restate): SEO-YEON standing, camera-
+left; MIN-JUN seated, camera-right, lower in frame.
+BEAT 1 (0-5s): MIN-JUN (camera-right, seated) — SPEAKING; only Min-jun
+speaks this line, rawer than he means to sound: MIN-JUN: "She's not just —
+Seo-yeon, you don't understand what she was to me."
+BEAT 2 (5-10s): CAMERA: close on Seo-yeon's face, camera-left, standing —
+something in it closes completely. SEO-YEON (SPEAKING; only Seo-yeon
+speaks): "No. I understand exactly what she was to you. She was the free
+version."
+BEAT 3 (10-15s): SEO-YEON (camera-left, continuing, standing) — SPEAKING;
+only Seo-yeon speaks: SEO-YEON: "And now that the free version turned out
+to be worth more than anything either of us will ever touch, you want a
+refund on the years you spent pretending she embarrassed you."
+Mood: cruelty delivered as diagnosis, without raised volume. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "My father's name on the lease"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, glossy penthouse-drama style, blue-white window light,
+handheld camera, shallow depth of field. INTERIOR — SEO-YEON'S PENTHOUSE,
+continuous scene. BLOCKING (fixed, restate): SEO-YEON standing, camera-
+left; MIN-JUN seated, camera-right, lower in frame.
+BEAT 1 (0-5s): CAMERA: insert shot, a phone buzzing face-up on the marble
+counter near Seo-yeon, an unseen caller's name lighting the screen (not
+read aloud). Her jaw tightens.
+BEAT 2 (5-10s): SEO-YEON (camera-left, standing, quieter now) — SPEAKING;
+only Seo-yeon speaks this line: SEO-YEON: "My father called me four times
+today. Han Logistics has three active tenders with Adenuga Global."
+BEAT 3 (10-15s): SEO-YEON (camera-left, continuing) — SPEAKING; only Seo-
+yeon speaks: SEO-YEON: "Do you know what happens to those tenders if my
+father keeps a man in this apartment who begged Teniola Adenuga to take
+him back, one day after humiliating her in front of the whole city?"
+Mood: the real motive surfacing — self-preservation dressed as heartbreak.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "The layover"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, glossy penthouse-drama style, blue-white window light,
+handheld camera, shallow depth of field. INTERIOR — SEO-YEON'S PENTHOUSE,
+continuous scene. BLOCKING (fixed, restate): SEO-YEON standing, camera-
+left; MIN-JUN seated, camera-right, lower in frame, now rising to stand.
+BEAT 1 (0-5s): CAMERA: medium shot, Min-jun, camera-right, standing now,
+stricken. MIN-JUN (SPEAKING; only Min-jun speaks): "Seo-yeon—"
+BEAT 2 (5-10s): CAMERA: Seo-yeon, camera-left, turning to walk toward the
+window, back to him. SEO-YEON (SPEAKING; only Seo-yeon speaks): "I didn't
+fall in love with you because you were kind, Min-jun. I fell for what you
+were becoming."
+BEAT 3 (10-15s): SEO-YEON (camera-left, back still turned, at the window)
+— SPEAKING; only Seo-yeon speaks, quieter: SEO-YEON: "And what you're
+becoming, as of this week, is a liability with my father's name on the
+lease."
+Mood: the final, clinical verdict. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The packed bag
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, glossy penthouse-drama style, blue-white window light,
+handheld camera, shallow depth of field. INTERIOR — SEO-YEON'S PENTHOUSE,
+continuous scene. BLOCKING (fixed, restate): SEO-YEON standing, camera-
+left; MIN-JUN standing now, camera-right.
+BEAT 1 (0-5s): CAMERA: close on a small overnight bag, already packed,
+being set down on the coffee table between them by Seo-yeon, camera-left.
+BEAT 2 (5-10s): MIN-JUN (camera-right, standing, genuinely stricken) —
+SPEAKING; only Min-jun speaks this line: MIN-JUN: "You're really doing
+this. Over a text."
+BEAT 3 (10-15s): SEO-YEON (camera-left, walking past him toward the
+window, done) — SPEAKING; only Seo-yeon speaks: SEO-YEON: "I'm doing this
+because for one whole year I thought I was the prize you traded up for.
+Turns out I was just the layover."
+Mood: grief flickering once beneath the coldness before it's smoothed away.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The door that locks itself
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, glossy penthouse-drama style, blue-white window light,
+handheld camera holding very still, shallow depth of field. INTERIOR —
+SEO-YEON'S PENTHOUSE, continuous scene.
+CAMERA (overall): a static wide shot holding the full distance of the
+room, then a slow push toward the closing door.
+BEAT 1 (0-5s): SEO-YEON, back to camera at the window, does not turn
+around. SEO-YEON (SPEAKING; only Seo-yeon speaks, over her shoulder): "Close
+the door on your way out. It locks itself."
+BEAT 2 (5-10s): CAMERA: Min-jun picks up the bag, waits a beat for her to
+turn — she doesn't — then walks to the door.
+BEAT 3 (10-15s): CAMERA: close on the apartment door clicking shut. Hold on
+the empty, cold hallway a moment. Hard cut to bright daylight.
+Mood: a small, final sound in a very large, very quiet apartment. Duration:
+15 seconds.
+
+================================================================================
+SCENE 2 — "FLOWERS AT THE FRONT DOOR" (Clips 7-12 | 1:30-3:00)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA stands center
+frame, facing camera, having just exited the revolving doors. MIN-JUN
+stands at her 11 o'clock, several feet away, closer to the building's glass
+facade. Two SECURITY GUARDS flank the entrance at her 2 o'clock and 4
+o'clock respectively. This fixed arrangement must be restated every clip.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Thirty seconds"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, hard corporate-daylight style, glass and marble facade,
+handheld camera, shallow depth of field. EXTERIOR — ADENUGA GLOBAL
+HOLDINGS HQ PLAZA, Victoria Island, midday. BLOCKING (fixed, restate):
+TENIOLA center, facing camera; MIN-JUN at her 11 o'clock; SECURITY GUARDS
+at 2 and 4 o'clock.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA ADENUGA, Nigerian woman, warm
+deep-brown skin, hair in a sleek low chignon, wearing a structured cobalt-
+blue wool-silk blazer and matching wide-leg trousers, an ivory silk
+camisole beneath, a chunky gold cuff bracelet, gold drop earrings, exits
+through the revolving doors, moving with total ownership of the space. At
+her 11 o'clock, MIN-JUN, Korean-Nigerian man, wearing an ill-fitting grey
+suit a size too large at the shoulders, no tie, scuffed brown shoes, holds
+a bouquet of white roses already wilting at the edges.
+BEAT 2 (5-10s): MIN-JUN (11 o'clock) — SPEAKING; only Min-jun speaks this
+line, stepping forward too fast: MIN-JUN: "Teni."
+BEAT 3 (10-15s): CAMERA: the nearer security guard (2 o'clock) moves half a
+step toward him; Teniola raises one hand, unhurried, and the guard stops.
+TENIOLA (center, SPEAKING; only Teniola speaks) — even, unhurried: TENIOLA:
+"You have thirty seconds. I'm being generous because of the flowers."
+Mood: total, unhurried command of a room that once had none of her respect.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "The way it actually was"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, hard corporate-daylight style, handheld camera, shallow
+depth of field. EXTERIOR — ADENUGA GLOBAL HOLDINGS HQ PLAZA, continuous
+scene. BLOCKING (fixed, restate): TENIOLA center; MIN-JUN at 11 o'clock;
+SECURITY GUARDS at 2 and 4 o'clock.
+BEAT 1 (0-5s): MIN-JUN (11 o'clock) — SPEAKING; only Min-jun speaks this
+line, the flowers shaking visibly in his hand: MIN-JUN: "I know I don't
+deserve— I've had time to think, and none of it matters anymore. Not the
+money, not the name. I want to start over. Just us."
+BEAT 2 (5-10s): CAMERA: close on Teniola's face, center, something gentle
+and tired crossing it. TENIOLA (SPEAKING; only Teniola speaks): "The way it
+actually was. Min-jun, do you remember the way it actually was?"
+BEAT 3 (10-15s): MIN-JUN (11 o'clock, quiet) — SPEAKING; only Min-jun
+speaks: MIN-JUN: "Every day."
+Mood: a false tenderness about to be corrected. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Just a placeholder"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, hard corporate-daylight style, handheld camera, shallow
+depth of field. EXTERIOR — ADENUGA GLOBAL HOLDINGS HQ PLAZA, continuous
+scene. BLOCKING (fixed, restate): TENIOLA center; MIN-JUN at 11 o'clock;
+SECURITY GUARDS at 2 and 4 o'clock.
+BEAT 1 (0-5s): TENIOLA (center) — SPEAKING; only Teniola speaks this line,
+even and unhurried: TENIOLA: "You introduced me to your colleagues as
+'Teni.' Not girlfriend. Just a name, like a placeholder you were
+embarrassed to fill in properly."
+BEAT 2 (5-10s): TENIOLA (center, continuing) — SPEAKING; only Teniola
+speaks: TENIOLA: "I paid for your degree, your Master's, your mother's
+hospital bed, and the one thing you couldn't manage to pay me back in was
+the word 'girlfriend' in a room with better furniture than ours."
+BEAT 3 (10-15s): CAMERA: close on Min-jun (11 o'clock), flowers lowering
+slightly, no answer forming. MIN-JUN (SPEAKING; only Min-jun speaks,
+small): "I was young. I was ashamed of myself, not you."
+Mood: a full accounting, delivered without raising her voice once. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "You were never wrong to be ashamed"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, hard corporate-daylight style, handheld camera, shallow
+depth of field. EXTERIOR — ADENUGA GLOBAL HOLDINGS HQ PLAZA, continuous
+scene. BLOCKING (fixed, restate): TENIOLA center; MIN-JUN at 11 o'clock;
+SECURITY GUARDS at 2 and 4 o'clock.
+BEAT 1 (0-5s): CAMERA: close on Teniola, center, quiet, and this costs her
+something to say plainly. TENIOLA (SPEAKING; only Teniola speaks): "No. You
+were ashamed of what you thought I was."
+BEAT 2 (5-10s): TENIOLA (center, continuing) — SPEAKING; only Teniola
+speaks: TENIOLA: "The woman you were ashamed of deserved better than you
+gave her. I just didn't know, back then, that she and the woman standing in
+front of you now were the same person the entire time."
+BEAT 3 (10-15s): CAMERA: Min-jun, 11 o'clock, has no answer; his arm,
+still extended with the flowers, begins to lower. MIN-JUN (SPEAKING; only
+Min-jun speaks, small, finally honest): "I don't know how to fix what I
+did."
+Mood: the exact reversal of the cold open's silence — now he's the one who
+can't speak. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "No repayment plan"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, hard corporate-daylight style, handheld camera, shallow
+depth of field. EXTERIOR — ADENUGA GLOBAL HOLDINGS HQ PLAZA, continuous
+scene. BLOCKING (fixed, restate): TENIOLA center, beginning to turn away;
+MIN-JUN at 11 o'clock; SECURITY GUARDS at 2 and 4 o'clock, guard at 2
+o'clock now moving in.
+BEAT 1 (0-5s): TENIOLA (center) — SPEAKING; only Teniola speaks this line:
+TENIOLA: "You don't. That's the part you're only just learning. Some
+things don't come with a repayment plan."
+BEAT 2 (5-10s): CAMERA: Teniola turns to go; Min-jun (11 o'clock) calls
+after her, the security guard at 2 o'clock now taking his elbow firmly.
+MIN-JUN (SPEAKING; only Min-jun speaks): "Teni — please — I loved you
+before any of this—"
+BEAT 3 (10-15s): TENIOLA (center, not turning back, voice steady) —
+SPEAKING; only Teniola speaks: TENIOLA: "You loved the version of me that
+cost you nothing to be seen with in private. Goodbye, Min-jun."
+Mood: a clean, unhurried exit with no cruelty needed to make the point.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — Left in the plaza
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, hard corporate-daylight style, handheld camera, shallow
+depth of field. EXTERIOR — ADENUGA GLOBAL HOLDINGS HQ PLAZA, continuous
+scene.
+CAMERA (overall): Teniola exits frame through the revolving doors; camera
+holds on the plaza and Min-jun alone.
+BEAT 1 (0-5s): CAMERA: Teniola walks back through the revolving doors
+without looking back, framed briefly through the glass before it swallows
+her.
+BEAT 2 (5-10s): CAMERA: the security guard steers Min-jun, wilting flowers
+still in hand, toward the plaza's edge. A passing WOMAN in corporate attire
+glances at the flowers, then looks away, faintly embarrassed for him.
+BEAT 3 (10-15s): CAMERA: wide, static shot — Min-jun standing alone in the
+plaza in his ill-fitting grey suit, the exact kind of public silence he
+once let Teniola stand in without defending her. Hold, then hard cut.
+Mood: the cold open's cruelty, mirrored back at him, unremarked upon.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "WHAT HIS NAME CAN'T BUY" (Clips 13-18 | 3:00-4:30)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): CHAIRMAN KANG sits at the
+head of the table, facing camera, center-back of frame. JI-HOON stands at
+the window, camera-left (roughly 9 o'clock from the table's center), often
+with his back partially to the room. This fixed arrangement must be
+restated every clip.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The email chain
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, severe corporate-drama style, steel-grey light, floor-to-
+ceiling glass over the Victoria Island skyline, handheld camera, shallow
+depth of field. INTERIOR — KANG GROUP BOARDROOM, afternoon. BLOCKING
+(fixed, restate): CHAIRMAN KANG seated at the head of the table, facing
+camera; JI-HOON standing at the window, camera-left.
+BEAT 1 (0-5s): CAMERA: wide shot. CHAIRMAN KANG, tall, silver-haired,
+stern, unhurried bearing, wearing a charcoal three-piece suit and a deep
+burgundy silk tie, sits at the head of a long obsidian table, an email
+chain projected onto the wall screen behind him. JI-HOON, tall, immaculately
+groomed, wearing a navy pinstripe suit, no tie, top shirt button undone,
+stands at the window, camera-left, back partially turned.
+BEAT 2 (5-10s): CHAIRMAN KANG (center-back, seated) — SPEAKING; only
+Chairman Kang speaks this line, reading without inflection: CHAIRMAN KANG:
+"'I still have a relationship with the Adenuga family. Nothing's changed
+there.' Sent Tuesday. To three separate clients of Bassey-Okoro Capital
+Partners. Signed, Park Min-jun."
+BEAT 3 (10-15s): CAMERA: cut to Ji-hoon, camera-left, turning from the
+window, voice controlled but very cold. JI-HOON (SPEAKING; only Ji-hoon
+speaks): "He's been selling access to a relationship that ended publicly,
+in front of four hundred witnesses."
+Mood: cold, procedural fury with no need to raise a voice. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "A market correction"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, severe corporate-drama style, steel-grey light, handheld
+camera, shallow depth of field. INTERIOR — KANG GROUP BOARDROOM, continuous
+scene. BLOCKING (fixed, restate): CHAIRMAN KANG seated at the head of the
+table, facing camera; JI-HOON standing at the window, camera-left.
+BEAT 1 (0-5s): CHAIRMAN KANG (center-back, seated) — SPEAKING; only
+Chairman Kang speaks this line: CHAIRMAN KANG: "Bassey-Okoro's board called
+this morning. They want to know if Kang Group intends to keep its seat on
+their advisory panel."
+BEAT 2 (5-10s): JI-HOON (camera-left, standing) — SPEAKING; only Ji-hoon
+speaks this line, cold and final: JI-HOON: "Tell them Kang Group's seat is
+available to whoever replaces him. Effective today."
+BEAT 3 (10-15s): CHAIRMAN KANG (center-back, seated, a thin approving nod)
+— SPEAKING; only Chairman Kang speaks: CHAIRMAN KANG: "Chief Adenuga's
+exact words, I'm told, were: 'My daughter's name is not a networking tool
+for a man who couldn't say it out loud in public for six years.'"
+Mood: a corporate machine turning, entirely without malice, entirely
+without mercy. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The withdrawals
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, severe corporate-drama style, steel-grey light, handheld
+camera, shallow depth of field. INTERIOR — KANG GROUP BOARDROOM, continuous
+scene. BLOCKING (fixed, restate): CHAIRMAN KANG standing now, buttoning his
+jacket, still center-back of frame; JI-HOON standing at the window,
+camera-left.
+BEAT 1 (0-5s): CAMERA: Chairman Kang rising, buttoning his jacket. CHAIRMAN
+KANG (SPEAKING; only Chairman Kang speaks) — dry: CHAIRMAN KANG: "Three
+clients withdrew from Bassey-Okoro this morning. Two more by lunch. Their
+reinsurance line pulled its facility an hour ago."
+BEAT 2 (5-10s): CHAIRMAN KANG (center-back, continuing, gathering a
+folder) — SPEAKING; only Chairman Kang speaks: CHAIRMAN KANG: "He'll be
+let go by end of week, if he isn't already."
+BEAT 3 (10-15s): CAMERA: close on Ji-hoon, camera-left, quiet, no
+triumph in his face, only tired clarity. JI-HOON (SPEAKING; only Ji-hoon
+speaks): "He spent six years deciding what her name was worth. Turns out
+he was right the whole time. He just had the number wrong."
+Mood: consequence without celebration. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Every four minutes"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, severe corporate-drama style, steel-grey light, handheld
+camera, shallow depth of field. INTERIOR — KANG GROUP BOARDROOM, continuous
+scene. BLOCKING (fixed, restate): CHAIRMAN KANG standing near the door,
+center-back of frame; JI-HOON standing at the window, camera-left.
+BEAT 1 (0-5s): CHAIRMAN KANG (center-back, pausing at the door) —
+SPEAKING; only Chairman Kang speaks this line: CHAIRMAN KANG: "Your mother
+asked me to tell you she wants you both at the house Sunday."
+BEAT 2 (5-10s): CHAIRMAN KANG (center-back, continuing, studying his son)
+— SPEAKING; only Chairman Kang speaks: CHAIRMAN KANG: "She also asked me
+to tell you that you've been checking your phone every four minutes since
+this meeting started. I assume that's for Teniola."
+BEAT 3 (10-15s): CAMERA: close on Ji-hoon, camera-left, not answering,
+checking his phone again the second his father leaves the room.
+Mood: a small, wry crack of warmth inside a cold scene. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Transition
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic transitional style, a hard cut from steel-grey boardroom light to
+a cold white apartment interior, handheld camera, shallow depth of field.
+CAMERA (overall): a hard cut on Ji-hoon's phone screen going dark, into an
+identical dark phone screen lighting up elsewhere.
+BEAT 1 (0-5s): CAMERA: close on Ji-hoon's phone screen dimming in the
+boardroom.
+BEAT 2 (5-10s): CAMERA: hard cut to a different phone screen lighting up
+in a dim, white-and-grey apartment — a folder open beside it, a highlighted
+paragraph visible.
+BEAT 3 (10-15s): CAMERA: pull back to reveal Hae-rin seated at a glass
+desk, alone, in near-total darkness but for the desk lamp.
+Mood: an abrupt tonal shift from corporate consequence to private
+calculation. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "ELEVEN DAYS" (Clips 18-23 | 4:15-5:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): HAE-RIN sits alone at a
+glass desk, facing camera, center frame. Her phone rests on speaker,
+propped against a water glass at her 3 o'clock, close enough to be in the
+same shot without another person ever being on screen. This is a single-
+person scene; CRITICAL RULE 2 (phone lip-sync) governs every clip below.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "I need to be careful"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, sharp, high-contrast style, a single architectural desk
+lamp the only light source, deep shadow at the room's edges, handheld
+camera, shallow depth of field. INTERIOR — HAE-RIN'S APARTMENT, IKOYI,
+night. BLOCKING (fixed, restate): HAE-RIN seated alone at a glass desk,
+center frame; her phone on speaker at her 3 o'clock, propped against a
+water glass.
+BEAT 1 (0-5s): CAMERA: medium shot. HAE-RIN, Korean-Nigerian woman, sharp
+cheekbones, straight dark hair pulled into a severe sleek ponytail, wearing
+a fitted plum silk wrap dress and a single diamond ring, sits over an
+open folder — a photocopied civil marriage contract, one paragraph
+highlighted in yellow.
+BEAT 2 (5-10s): JOURNALIST (female V.O., audio-only — heard through the
+phone speaker at Hae-rin's 3 o'clock, never shown on screen): "I need to be
+careful how I run this, Hae-rin. If it's wrong, it's my job." IMPORTANT:
+Hae-rin's mouth stays completely closed and does not move at all during
+this entire V.O. line — she is only listening.
+BEAT 3 (10-15s): CAMERA: close on Hae-rin's face, unmoved, sliding one
+finger down the highlighted paragraph, saying nothing yet.
+Mood: cold, deliberate patience before the final move. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Eleven days"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, sharp, high-contrast style, single desk-lamp lighting,
+handheld camera, shallow depth of field. INTERIOR — HAE-RIN'S APARTMENT,
+continuous scene. BLOCKING (fixed, restate): HAE-RIN seated alone at the
+glass desk, center frame; phone on speaker at her 3 o'clock.
+BEAT 1 (0-5s): HAE-RIN (center, SPEAKING; only Hae-rin speaks, cool and
+unhurried) — her mouth moves normally on this line since she is the one
+talking: HAE-RIN: "It isn't wrong. I have the document. Executed by both
+families' lawyers, one year exactly, from the date on the seal."
+BEAT 2 (5-10s): CAMERA: close insert, Hae-rin checking a calendar app on
+her phone screen, a small private smile crossing her face. HAE-RIN
+(SPEAKING; only Hae-rin speaks): "Which means, as of tonight, there are
+eleven days left on it."
+BEAT 3 (10-15s): JOURNALIST (female V.O., audio-only, through the phone
+speaker at her 3 o'clock, not shown on screen): "And you want your name
+kept out of it entirely." IMPORTANT: Hae-rin's mouth stays completely
+closed and does not move at all during this V.O. line.
+Mood: the countdown weapon assembled with total precision. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The exact wording
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, sharp, high-contrast style, single desk-lamp lighting,
+handheld camera, shallow depth of field. INTERIOR — HAE-RIN'S APARTMENT,
+continuous scene. BLOCKING (fixed, restate): HAE-RIN seated alone at the
+glass desk, center frame; phone on speaker at her 3 o'clock.
+BEAT 1 (0-5s): HAE-RIN (center, SPEAKING; only Hae-rin speaks, her mouth
+moving normally on her own line): HAE-RIN: "I want it printed exactly as a
+fact, with no name attached to where it came from."
+BEAT 2 (5-10s): HAE-RIN (center, continuing, SPEAKING; only Hae-rin
+speaks): HAE-RIN: "'Sources close to the Kang family confirm the marriage
+began as a strictly one-year contractual arrangement, set to expire in
+eleven days.' That's all. Let Lagos do the rest of the arithmetic itself."
+BEAT 3 (10-15s): JOURNALIST (female V.O., audio-only, through the phone
+speaker at her 3 o'clock, not shown on screen): "People are going to ask
+why a contract marriage needed eleven more days to become a real one, if
+it was ever going to." IMPORTANT: Hae-rin's mouth stays completely closed
+and does not move at all during this V.O. line — only her eyes react.
+Mood: precision cruelty, dressed as neutral fact. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Counting down instead of up"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, sharp, high-contrast style, single desk-lamp lighting,
+handheld camera, slow push-in, shallow depth of field. INTERIOR — HAE-
+RIN'S APARTMENT, continuous scene. BLOCKING (fixed, restate): HAE-RIN
+seated alone at the glass desk, center frame; phone on speaker at her 3
+o'clock.
+BEAT 1 (0-5s): CAMERA: slow push-in on Hae-rin's face. HAE-RIN (center,
+SPEAKING; only Hae-rin speaks) — and here something almost brittle moves
+under the coolness, she isn't smiling anymore: HAE-RIN: "That's exactly the
+question I want the whole city asking her."
+BEAT 2 (5-10s): HAE-RIN (center, continuing, quieter, almost to herself) —
+SPEAKING; only Hae-rin speaks: HAE-RIN: "Were you ever actually loved, or
+were you only ever a signature with an expiration date."
+BEAT 3 (10-15s): HAE-RIN (center, continuing) — SPEAKING; only Hae-rin
+speaks: HAE-RIN: "Let's see what her name is worth once people start
+counting down instead of counting up."
+Mood: the mask slipping just enough to reveal how much this costs her too.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The call ends
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, sharp, high-contrast style, single desk-lamp lighting,
+handheld camera holding still, shallow depth of field. INTERIOR — HAE-
+RIN'S APARTMENT, continuous scene. BLOCKING (fixed, restate): HAE-RIN
+seated alone at the glass desk, center frame; phone at her 3 o'clock.
+BEAT 1 (0-5s): CAMERA: close on Hae-rin's hand ending the call, setting the
+phone down with a small, precise click.
+BEAT 2 (5-10s): CAMERA: holding on her face, staring at the highlighted
+paragraph a long moment — alone, with no one left to perform for.
+BEAT 3 (10-15s): CAMERA: for just a second, something in her expression
+looks less like triumph and more like a woman who has run out of moves.
+HAE-RIN (SPEAKING; only Hae-rin speaks, very quietly, to the empty room):
+"Eleven days."
+Mood: victory that already tastes like defeat. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — Closing the folder
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold, sharp, high-contrast style, single desk-lamp lighting,
+handheld camera, slow pull-back, shallow depth of field. INTERIOR — HAE-
+RIN'S APARTMENT, continuous scene, closing the part.
+BEAT 1 (0-5s): CAMERA: close on Hae-rin's hands closing the folder over
+the highlighted contract.
+BEAT 2 (5-10s): CAMERA: slow pull-back, revealing the full cold, empty
+apartment around her single lamp-lit desk, the vast dark window behind
+her.
+BEAT 3 (10-15s): CAMERA: hold on the wide, cold shot a moment longer, then
+fade to black.
+Mood: a countdown now set in motion that no one else in the story knows
+about yet. Duration: 15 seconds.
+
+================================================================================
+END OF PART 11 GROK CLIP PACK — 23 CLIPS, 5:45 TOTAL RUNTIME
+================================================================================

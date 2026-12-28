@@ -1,0 +1,580 @@
+================================================================================
+EPISODE 17 — "SHE IS HOMELESS"
+Runtime: 07:12 | File: 21 - Episode 17 - She Is Homeless [1051546307236313].mp4
+================================================================================
+
+## STORY PURPOSE
+This episode collects three separate bills coming due for Osita's con at once:
+Vero loses her free housing (the mansion she'd been squatting in on Osita's
+bribe money runs out), Osita is hauled in front of police for crashing two more
+borrowed luxury cars (and is nearly connected, in the same breath, to Vero's
+mother's Bureau de Change fraud arrest), and a church he defrauded starts
+hunting him down through Vero as the woman who vouched for him. None of these
+threads resolve — each one just tightens — and the episode ends by pivoting
+Vero's arc: having lost her job, her home, and now facing exposure as a
+fraud's enabler, she decides her only move is to crawl back to "Vincent" and
+beg to be taken back. The episode is less about new incident and more about
+consequence-stacking: it dramatizes the machine of Osita's lies collapsing
+inward on the people around him, while keeping Osita himself just out of
+reach (never physically present with Vero; two of his three subplots don't
+even feature him on screen).
+
+## OPENING HOOK
+The episode opens mid-crisis with zero setup: a well-dressed woman (revealed
+seconds later to be Vero) is already shouting at a gate, her luggage sitting
+outside it, before we know who she is, where she is, or why. There is no
+title card, no recap, no establishing shot — just a woman screaming "What are
+my bags doing outside? Who threw my bags outside?" over a shot of two
+matching designer suitcases and a garment bag sitting on the pavement in
+front of an ornate mansion gate. The psychological hook is the visual
+mismatch: the woman is in an elegant white gown, the house behind her is a
+literal palace, but her bags are already outside — meaning the scene starts
+AFTER the moment of betrayal/eviction has already happened. The viewer is
+denied the "why" and has to keep watching just to find out whose house this
+is and who did this to her. Within 20 seconds a second character (a security
+guard) appears and mutters "I hope it's not Vero... she better pack her bag
+and leave" — confirming her identity to returning viewers while planting a
+second question (why is the guard dreading her specifically?) for new
+viewers.
+FIRST 3 SECONDS: Vero already mid-scream at a gate, bags dumped outside — no
+context given.
+FIRST 5 SECONDS: Repeats/escalates the same question ("what are my bags doing
+outside, who threw them") — establishes panic via repetition, a verbal tic
+that signals disbelief.
+FIRST 10 SECONDS: Cut to a security guard inside the gate, visibly rattled,
+saying to himself "I hope it's not Vero."
+FIRST 15-30 SECONDS: Vero pounds on the gate; the guard confirms it's true —
+"Madame, you have overstayed your welcome here. Hurry your bags and leave" —
+turning the cold open from mystery into open conflict in under 30 seconds.
+HOOK TYPE: In-media-res consequence cold open (starts after the inciting
+event, forces the viewer to reconstruct backstory through dialogue) combined
+with a status-reversal image (luxury gown + luxury mansion vs. bags dumped on
+the ground like garbage).
+
+---
+# SCENE 01 — Bags on the Pavement
+TIME: 00:00–00:59
+LOCATION: Exterior, ornate wrought-iron gate of a large pale-stone mansion
+(palm trees, arched balconies visible behind the wall) — matches the
+recurring "billionaire mansion" set used for Osita's cons in prior episodes.
+CHARACTERS: Vero (white long-sleeve gown, hair down and loose, no jewelry
+visible beyond small hoop earrings); an unnamed male security guard in a
+black-and-white uniform with a peaked cap and a name badge reading
+"SECURITY."
+VISUAL ACTION: Vero arrives to find two matching hard-shell suitcases (black
+and rose-gold) and a plaid/tartan duffel bag sitting on the brick pavement
+outside the locked gate. She rattles the bars, paces, knocks urgently. The
+guard is shown separately, inside, muttering to himself before walking to
+the gate.
+DIALOGUE (key lines, transcribed):
+- Vero: "What are my bags doing outside? Who threw my bags outside? I came
+  here to sleep and rest myself to understand what is happening."
+- Vero (to herself, anticipating who might be responsible): "I hope it's not
+  Vero. She better pack her bag and leave, because if I meet her there, she
+  won't like me." [NOTE: this line is delivered by the guard about Vero in
+  third person, an odd phrasing/transcription artifact — likely the guard
+  saying he hopes it isn't Vero at the gate, not Vero saying it about
+  herself. Flagged as transcript ambiguity — see Continuity Notes.]
+- Guard (to Vero): "Madame, you have overstayed your welcome here. Hurry
+  your bags and leave."
+- Vero: "What do you mean? Where do you want me to go? Do I have any other
+  place in this Abuja? This is where I'm staying."
+INFORMATION REVEALED: Vero has been living at this mansion and considers it
+her only home in Abuja; she is being actively evicted, not simply locked out
+by accident.
+INFORMATION WITHHELD: Whose house this actually is, why she's being evicted
+now, and what "overstayed your welcome" means precisely.
+EMOTIONAL BEAT: Vero's confusion curdles into panic and indignation — she
+treats this as an outrage rather than a possibility she should have seen
+coming.
+REALISM BEAT: The guard's reflexive dread ("I hope it's not Vero") plays as
+a small, human touch — he's clearly been through this kind of confrontation
+with her before and is bracing for it.
+DISCUSSION TRIGGER: Sets up the "is this really Osita's house?" question the
+audience has likely wondered about across the series.
+RETENTION PURPOSE: Immediate conflict with no exposition forces the viewer
+to keep watching just to get oriented.
+TRANSITION: Guard offers a compromise — call the house owner — which pivots
+directly into the reveal scene.
+
+---
+# SCENE 02 — The Truth About the House
+TIME: 00:59–02:56
+LOCATION: Same mansion gate.
+CHARACTERS: Vero, the security guard.
+VISUAL ACTION: Vero grips the gate bars, alternately pleading and threatening
+to call "Osita" (misheard/transcribed variously as "a sita," "us it," "artist"
+by the ASR — clearly meant as "Osita" throughout). The guard delivers a long
+monologue explaining the real situation while Vero's body language collapses
+from indignant to devastated — she puts a hand to her chest, doubles over
+slightly.
+DIALOGUE (key lines, transcribed):
+- Vero: "You better open this gate now so I can bring my bags inside, because
+  if I call Osita — Osita that was arrested — I hope this house is not a
+  lie. Oh my god."
+- Guard: "Vero, listen, let me tell you something that will help you. This
+  house never belonged to Osita. The owner of this house lives in America.
+  His sister is taking care of it. Osita only brought you here and pleaded
+  with me. He gave me 20,000 naira to allow you to stay for seven days, and
+  you have been here for more than 14 days. I almost lost my job because of
+  that — the owner of the house captured you on camera, even all those...
+  we were fighting, you said your friend had a bed inside this compound. The
+  owner of the house saw you on camera, but his sister spoke to him because
+  his sister knows you. That was why she allowed you to stay for 14 days, so
+  you could find a place. But you have really [overstayed / been a
+  problem]."
+- Vero: "You mean our sister does not own this house? How can Osita do
+  this? A [poor/aspiring] mechanic only, house like this — do you have sense
+  at all? Osita has totally ruined my life. How do I repair this now? Where
+  should I start from?"
+- Guard: "Please, madam, why are you talking to yourself? You can pack your
+  things and leave. I'm going back to the office. And don't ever knock on
+  this gate again. If you try it, I'll call the estate security and they
+  will throw you out like a criminal — like a thief."
+- Vero (pleading, offering money): "Please come back. Can I stay? Even if
+  it's just for one week, I'll pay you 20,000. Let me just stay for another
+  one week. Within that one week I'll find a place to stay. Please, I don't
+  have any place here again — I've lost my job already, I'm a human being
+  like you. What if I am your sister? [Guard cuts her off:] This emotional
+  blackmail you are trying to play now cannot work. My sister can never be
+  as foolish as you are, or sit and never own this house... you were
+  supposed to know he never owned the house, but because you were foolish
+  you didn't know — he was still bragging that he owned the house. Now I'm
+  calling security to come—"
+- Guard (to a colleague, off-gate): "Osita was arrested, he crashed
+  somebody's Rolls Royce." / Second voice: "Exactly, that's how he has been
+  borrowing people's cars. Now, carry your bags and leave."
+INFORMATION REVEALED: The mansion was never Osita's — it belongs to an
+absent owner living in America, managed by his sister, who let Vero stay
+out of personal favor after Osita bribed the guard (₦20,000 for a 7-day
+stay) and then overstayed it to 14+ days; security footage caught the
+overstay and some kind of "fighting"; the guard and household staff already
+know Osita was arrested for crashing a Rolls Royce.
+INFORMATION WITHHELD: Exactly what the "fighting" on camera was about; where
+Osita is now; whether Vero herself half-knew and chose not to ask questions.
+EMOTIONAL BEAT: Vero's self-image collapses in real time — she goes from
+righteous anger at the guard to self-directed despair ("how do I repair
+this now") to a last, undignified bribery attempt, to being cut down by the
+guard's "emotional blackmail" line.
+REALISM BEAT: The guard's specificity (₦20,000, 7 days, camera footage, the
+sister's personal relationship with Vero) makes the lie's mechanics feel
+concrete rather than vague — a hallmark of how this show grounds its cons.
+DISCUSSION TRIGGER: Retroactively reframes every earlier "mansion" scene
+with Vero in it — was she ever inside a house Osita actually controlled?
+RETENTION PURPOSE: Each new detail (the bribe, the camera, the overstay)
+raises the stakes of "how bad is this" incrementally rather than dumping it
+all at once.
+TRANSITION: Hard cut on "carry your bags and leave" to Vero alone.
+
+---
+# SCENE 03 — Ruined and Alone
+TIME: 02:59–03:11
+LOCATION: Same gate, now shot from a distance/side angle, guard no longer in
+frame.
+CHARACTERS: Vero (alone).
+VISUAL ACTION: Vero stands motionless at the gate, breathing heavily,
+speaking to no one.
+DIALOGUE: "God, my life is completely ruined. Oh — since I will never be
+well with you." [line trails, ambiguous phrasing — likely addressed to
+Osita/Vincent in absentia]
+INFORMATION REVEALED: None new — this is a pure emotional beat.
+INFORMATION WITHHELD: Where she goes next.
+EMOTIONAL BEAT: A brief, quiet grief beat after two scenes of shouting —
+gives the audience a breath before the next thread starts.
+REALISM BEAT: The unglamorous physical detail (heavy breathing, no
+dialogue polish) sells genuine shock rather than performance.
+DISCUSSION TRIGGER: None distinct.
+RETENTION PURPOSE: A deliberate low point/pause that resets tension before
+introducing an entirely new subplot.
+TRANSITION: Hard cut to a police station interior — no visual link, pure
+juxtaposition.
+
+---
+# SCENE 04 — The Bill Comes Due
+TIME: 03:11–04:47
+LOCATION: A police station interview room — a senior officer's desk, Nigeria
+Police flag and crest visible on the wall, service portraits/certificates
+behind the desk, two uniformed constables flanking the door.
+CHARACTERS: Osita (seated, in a casual maroon/wine knit sweater and jeans —
+notably NOT in any "Vincent" billionaire wardrobe, hair natural/curly,
+unshaven — visually coded as his "real," unmasked self); a senior police
+officer in blue uniform behind the desk; a man in white agbada with gold
+embroidery (identified as one car owner); a woman in black corporate dress
+(identified as the second car owner); background constables.
+VISUAL ACTION: Osita sits hunched forward in a chair facing the desk, the
+two car owners standing over him. The officer taps a pen/gestures while
+laying out figures.
+DIALOGUE (key lines, transcribed):
+- Officer: "How do you intend to repay them for the cars you crashed?"
+- Osita: "Sir, sir, I don't know what to do. Please... I don't have money. I
+  am poor and broke."
+- Officer: "You have heard them, right? When will you replace those cars?
+  How much is your Rolls Royce?"
+- Male car owner (agbada): "A total of 1,500,000,000 naira."
+- Officer: "And you?"
+- Female car owner: "600,000,000 naira, brand new, 2026 model."
+- Officer: "You've heard it — 1 billion 500 million naira plus 600 million,
+  that is 2 billion 100 million naira. When will you pay?"
+- Osita: "So the amount of money you are calling here, even in my next life
+  I will not make it — so there is no hope. Have mercy on me, forgive me,
+  tell them to forgive me. I promise I will change, I will never do this
+  again. In fact, I will become a pastor. I will become a pastor."
+- Officer: "Do you think we are joking here? Young man, tomorrow you will be
+  charged to court, and if you cannot pay I promise you will never see
+  outside again for the rest of your life. But wait — what is your name
+  again?"
+- Osita: "My name is Osita."
+- Officer: "There is a woman who is currently standing for trial and has
+  been remanded for over two weeks now. They said a young man by the name
+  of Osita gave her fake dollars to go and change at the Bureau de Change,
+  and she went there and was arrested. Is that you?"
+- Osita: "Sir, it's not me..."
+- Officer: "If I find out that you are the one, it's worse — because I'm
+  going to contact the officer handling her case now."
+- Osita: "Oh my goodness, sir, I'm begging you, please don't let the
+  trouble increase. The trouble is already too much. Please let it reduce,
+  not increase."
+INFORMATION REVEALED: Osita crashed (not stole, per this dialogue —
+"crashed"/"borrowing people's cars") two more vehicles: a ₦1.5 billion Rolls
+Royce and a ₦600 million brand-new "2026 model" car, owed to two different
+named-by-role (not named-by-name) victims. Total demand: ₦2.1 billion. Osita
+is threatened with a court charge and indefinite imprisonment. He flatly
+denies being the "Osita" connected to the fake-dollar Bureau de Change
+fraud victim — directly referencing the story bible's Vero's-mother arrest
+thread — even though he shares the exact name.
+INFORMATION WITHHELD: Whether the officer believes his denial; what happens
+to him after this room (no arrest/court scene shown in this episode); the
+name of either car owner.
+EMOTIONAL BEAT: Osita is reduced to begging and improvising ("I will become
+a pastor") — a darkly comic beat given the later church scene revealing he
+already impersonated religious generosity there.
+REALISM BEAT: The officer's procedural tone (naming exact sums, asking for
+confirmation "you've heard it") plays like real Nigerian police-drama
+staging; the random pivot to the Bureau de Change case feels like an
+authentic "oh, one more thing" interrogation tactic.
+DISCUSSION TRIGGER: Is Osita lying about the fake-dollar case, given he was
+just caught lying about owning the mansion? The audience has more context
+than the officer does.
+RETENTION PURPOSE: A near-miss cliffhanger — the show almost directly
+connects two major open loops (car theft/crash charges + Vero's mother's
+arrest) in the same room, then pulls back via Osita's denial, keeping both
+threads open rather than resolving either.
+TRANSITION: Hard cut to a different desk/different uniforms — a new,
+seemingly unconnected case.
+
+---
+# SCENE 05 — The Chief's Bail
+TIME: 04:47–04:59
+LOCATION: A different area of what appears to be the same police station
+(different desk, different officers in blue caps/berets, "NIGERIA POLICE"
+signage visible).
+CHARACTERS: A chief in red/maroon traditional attire with coral bead
+regalia (subtitled as "Chifamadee," almost certainly a mis-transcription of
+a name like "Chief Amadi" or a title+name combination), signing paperwork; a
+senior officer standing over him; several other uniformed police.
+DIALOGUE (key lines, transcribed):
+- Officer: "You are lucky your son came to your rescue and paid for those
+  roofing materials. If not, we would have charged you to court. Next time
+  be very careful — you are a chief, you are not supposed to be making this
+  kind of mistake."
+- Chief: "Officer, next time I'll be very careful."
+- Officer: "Your bail has been granted and this case is closed. Be mindful
+  of the people you have around."
+- Chief: "Officer, I have learnt my lesson. In this life, nobody will make
+  me make such a mistake again."
+INFORMATION REVEALED: An unrelated (on the surface) chief was in police
+custody over a dispute involving unpaid/disputed roofing materials, bailed
+out at the last minute by "his son."
+INFORMATION WITHHELD: The chief's full name, who his son is, and whether
+this connects to Osita's con network at all — no character in this scene
+mentions Osita, Vero, or any of the show's established plots.
+EMOTIONAL BEAT: A brief, almost comic-relief beat of an authority figure
+being humbled and chastised.
+REALISM BEAT: The officer's lecture ("you are a chief, you are not
+supposed to be making this kind of mistake") lands as a stock morality-play
+line typical of Nigerian TV police scenes.
+DISCUSSION TRIGGER: Viewers familiar with the series' Episode 01 "Chief"
+thread may wonder if this is the same man reappearing — the episode gives no
+confirming detail either way.
+RETENTION PURPOSE: A tonal palate-cleanser/curiosity beat wedged between two
+heavier scenes; also functions as a brief tease of a possible new or
+recurring subplot without committing to it.
+TRANSITION: Hard cut to a corporate/ministry office interior.
+
+---
+# SCENE 06 — The Unredeemed Pledge
+TIME: 04:59–06:45
+LOCATION: "Jesus Is King Ministry" administrative office — dark wood
+panelling, a backlit gold crown-and-ministry-name logo on the wall, framed
+books/trophies on shelves, a laptop and desk nameplate reading "SECRETARY."
+CHARACTERS: Pastor James (dark suit, tie, silver-haired), Sister Elizabeth
+(secretary, black fitted dress, seated at the desk with a laptop and phone).
+VISUAL ACTION: Pastor James stands over Elizabeth's desk, prompting her to
+place a call on speaker; she dials, gets a disconnected-number message, then
+dials a second number.
+DIALOGUE (key lines, transcribed):
+- Pastor James: "Sister Elizabeth, that young man who came here made a
+  pledge of 900 million naira — Osita, if I remember his name correctly —
+  has he redeemed his pledge?"
+- Elizabeth: "No pastor, he has not even come. After that day I have never
+  seen him again."
+- Pastor James: "I think you should call him — because you know rich men
+  are always engaged, they have a lot of engagements, maybe he has
+  forgotten."
+- Elizabeth: "Okay pastor, I'll call him now." [dials] "Please put it on
+  speaker." [automated message:] "The number you are trying to call is
+  currently switched off. Please try again later."
+- Pastor James: "Ah, what about that girl who brought him to the church?
+  Please call her."
+- Elizabeth (on phone): "Hello Vero, how is your day going?"
+- Vero (phone, background street ambience): "My day is [not] fine, but
+  please, who am I speaking with?"
+- Elizabeth: "My name is Elizabeth from Jesus Is King Ministry. I'm calling
+  because of the pledge the young man you brought to our church made — the
+  young man by the name of Osita made a total donation pledge of 900
+  million naira, so we are calling to find out when he will be coming to
+  redeem the pledge."
+- Vero: "Please, I beg you, in the name of God, I did not make any
+  donation. Osita is the one who made the donation, so please don't involve
+  me in this. Please."
+- Pastor James (taking the phone): "Let me have the phone. Hello, this is
+  Pastor James. Oh Vero, what did you just say? Why don't you talk to the
+  young man and ask him to come and redeem his pledge? And you are telling
+  me that we must not involve you — is that the way you behave?"
+- Vero: "Pastor, please, I did not make any donation. Don't involve me in
+  this."
+- Pastor James: "Hello? Hello? The call has ended. What?"
+INFORMATION REVEALED: Osita made a massive, still-unredeemed pledge (₦900
+million, per the clearest reading — a separate line briefly and likely
+erroneously transcribes it as "$9.9 million," a probable ASR error given the
+naira figure is repeated cleanly twice elsewhere) to this church, using Vero
+as his social vouching mechanism. His phone is switched off — he is
+unreachable to everyone right now, not just Vero. The church now considers
+Vero complicit/responsible by association.
+INFORMATION WITHHELD: When or why Osita made this pledge (no prior scene of
+it has appeared in this episode); whether the church will escalate against
+Vero specifically.
+EMOTIONAL BEAT: Vero is cornered a second time in the same episode by
+consequences of a scam she didn't orchestrate but is being held liable for
+by association — escalating her sense of persecution from all sides.
+REALISM BEAT: The disconnected-number automated voice message and Vero
+answering on a street/outdoor background (rather than a set) both register
+as small verisimilitude details.
+DISCUSSION TRIGGER: How many other institutions has "Osita/Vincent" made
+empty pledges to using Vero's name as social collateral?
+RETENTION PURPOSE: A third, independent thread converging on the same hour
+of Vero's day — reinforces the "everything is collapsing at once" pacing.
+TRANSITION: Hard cut from the office to an outdoor street scene.
+
+---
+# SCENE 07 — Back to Vincent
+TIME: 06:45–07:12
+LOCATION: A tree-lined street/roadside, residential buildings visible in the
+background — a different, humbler location than the mansion.
+CHARACTERS: Vero (alone, same white gown, now standing beside her luggage
+on the street rather than at a gate).
+VISUAL ACTION: Vero stands with her suitcases beside her, speaking directly
+into camera/to herself, then trails off with a sigh.
+DIALOGUE (key lines, transcribed): "Oceeta [Osita] has messed up my life
+from beginning to end. I resigned from my job. I ended my relationship. And
+now, because of the donation he made in the church, they are calling me. How
+do I solve this problem? I don't even have a place to stay. I don't even
+have a home. The only thing I will do now is to go back and [find] my
+boyfriend Vincent. I am sure that guy loves me so much, and I'm sure he
+will accept me back — because apart from that, it means I have to go back
+to the village. I will go and ask Vincent for forgiveness. Let him just
+accept me back." (sighs)
+INFORMATION REVEALED: Vero explicitly confirms, in her own words, that she
+resigned her job and ended a prior relationship for Osita — matching the
+story bible's Malvis Technology resignation thread. She frames "Vincent" as
+her boyfriend distinctly from "Osita" the con man who "messed up her life,"
+suggesting she compartmentalizes the persona from the man even while aware
+of both names. Her stated fallback options are exactly two: reconcile with
+Vincent, or return to her village in defeat.
+INFORMATION WITHHELD: Whether Vincent/Osita will actually take her back;
+whether she has any inkling he already has other women (Celine, etc.) running
+the same script.
+EMOTIONAL BEAT: Resignation and self-diminishment — she has gone from
+righteous fury (Scene 1) to a desperate, dependent decision to return to the
+very source of her ruin.
+REALISM BEAT: Her use of both names in the same breath ("Osita has messed up
+my life... go back to my boyfriend Vincent") captures a very human
+compartmentalization — blaming the con while still loving the persona.
+DISCUSSION TRIGGER: Direct address of the audience's central relationship
+question, immediately reinforced by the end-card poll.
+RETENTION PURPOSE: Ends on a forward-looking decision/cliffhanger rather
+than a resolution — sets up the explicit next-episode premise.
+TRANSITION: Cut to black end-card.
+
+---
+# END CARD
+TEXT ON SCREEN: "Should Vincent Forgive And Accept Vero Back? SHARE THIS
+VIDEO" (yellow text on black, red arrow pointing to a red "SHARE THIS VIDEO"
+button graphic).
+FUNCTION: Direct, explicit discussion-trigger/engagement-bait mechanism —
+turns the episode's cliffhanger into a literal audience poll and a share
+call-to-action in the same beat.
+
+================================================================================
+RETENTION MAP — EPISODE 17
+================================================================================
+- 0:00 — Cold open with bags already outside (no context) — forces viewer to
+  watch for orientation.
+- 0:20 — Guard's dread ("I hope it's not Vero") — confirms character identity
+  for returning viewers, teases history for new ones.
+- 1:00-2:56 — Escalating reveal (bribe amount, days overstayed, camera
+  footage, sister's leniency) — information doled out incrementally rather
+  than all at once.
+- 2:56 — Guard casually drops "Osita was arrested, he crashed somebody's
+  Rolls Royce" — a mid-scene hook bridging directly into the next subplot.
+- 3:11 — Hard tonal/location cut to police station — juxtaposition keeps
+  pace brisk after an emotional low.
+- 4:04 — Officer stops mid-negotiation to ask "what is your name again?" —
+  a suspense beat before the Bureau de Change connection lands.
+- 4:19 — The near-collision of two major open loops (car crash debt + fake
+  dollar fraud) in the same interrogation — high-tension almost-reveal.
+- 4:47 — Unexplained scene-break to a seemingly unrelated chief's bail
+  hearing — curiosity hook (why show us this at all?).
+- 5:26 — Disconnected-number message — a small suspense beat before the
+  secretary pivots to calling Vero instead.
+- 6:26 — Pastor James grabs the phone and confronts Vero directly — raises
+  her stakes right after the mansion scene already devastated her.
+- 6:45 — Call abruptly "ends" — unresolved tension carried into the final
+  monologue.
+- 7:05-7:12 — Vero's decision to return to Vincent, ending on a sigh rather
+  than an action — a classic will-she-or-won't-she cliffhanger.
+- End card — explicit poll question converts the cliffhanger into an active
+  audience prompt.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 17
+================================================================================
+TOUCHED (from prior story bible):
+- Vero's resigned job at Malvis Technology — explicitly reconfirmed in her
+  own words ("I resigned from my job").
+- Vero's ended relationship (her prior boyfriend/ex thread) — reconfirmed
+  ("I ended my relationship") but not detailed further.
+- Osita's history of crashing/"borrowing" other people's cars (previously
+  the G-Wagon, Rolls-Royce theft from "Honorable," suit-rental fraud) — a
+  new Rolls Royce (₦1.5bn) and a second car (₦600m) are added to this
+  pattern; unclear if either is the same "Honorable" incident from the bible
+  or entirely new victims.
+- Vero's mother's Bureau de Change fake-dollar arrest — directly referenced
+  by the police officer, who links it to "a young man named Osita." Osita
+  denies it. NOT resolved — the officer says he will check with the
+  handling officer, and the episode cuts away before any confirmation.
+- The mansion-eviction pattern hinted in the bible as an "eviction plan
+  greenlit by Vincent" — this episode's account complicates that framing:
+  the guard's explanation makes it sound like a passive, mundane
+  consequence (a time-limited bribe that ran out and was caught on camera),
+  not an active malicious plot. See Continuity Notes below.
+
+NEW OPEN LOOPS INTRODUCED THIS EPISODE:
+- Osita's ₦900 million (once transcribed "9.9 million," likely an ASR
+  error) unredeemed pledge to "Jesus Is King Ministry" — never explained
+  when/why he made it; the church now considers Vero complicit and has her
+  contact information.
+- Osita's phone is switched off/unreachable — a new detail; is he in hiding,
+  in custody, or simply between personas?
+- The chief ("Chifamadee"/possibly "Chief Amadi") bailed out over a roofing
+  materials dispute by "his son" — introduced with zero connection to any
+  established character; may or may not tie to the dormant Episode 01
+  "Chief" thread. Left completely unresolved and unexplained within this
+  episode.
+- The mansion's real owner (living in America) and his sister (the actual
+  gatekeeper of the property) — new named-by-role characters who never
+  appear on screen, only referenced.
+- Two new car-crash victims (Rolls Royce owner in white agbada, ₦600m
+  "2026 model" owner in black) — neither named on screen; total ₦2.1
+  billion demanded, no resolution shown of whether Osita is actually
+  charged.
+
+STILL DORMANT (not touched this episode):
+- The Chief from Episode 01 (unless Scene 05's chief is secretly this
+  character — ambiguous, unconfirmed).
+- Isabella ("Ma," Episode 05).
+- The security guard's original ultimatum (a different guard/thread from
+  earlier episodes).
+- Vero's rejected ex-boyfriend (named only obliquely as "I ended my
+  relationship" here, no detail).
+- The hitman/kidnapping cliffhanger (Vero's ₦1.5M contract on Celine,
+  wrong-woman kidnapping, refund dispute) — not mentioned at all.
+- Celine and her family's counterfeit cash / Bureau de Change threat — not
+  mentioned at all this episode (only Vero's mother's parallel case is
+  referenced).
+- Silas and the mechanic shop — does not appear this episode.
+- Silas's permanent ban on Osita delivering cars — arguably reinforced
+  thematically (Osita is shown crashing cars again) but not explicitly
+  referenced.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 17
+================================================================================
+- Explicit end-card poll: "Should Vincent Forgive And Accept Vero Back?"
+  paired with a "SHARE THIS VIDEO" call-to-action — the episode's primary,
+  designed-in engagement mechanism.
+- Was the mansion eviction an active plot against Vero, or simply an
+  incidental consequence of a bribe running out? The episode's own dialogue
+  supports the latter, which may surprise viewers expecting a more
+  deliberate betrayal.
+- Is Osita telling the truth when he denies being the "Osita" tied to the
+  Bureau de Change fraud victim, given he was just proven to be lying about
+  owning the mansion?
+- How many other institutions/people has Osita name-dropped Vero to as
+  social collateral (the church pledge) without her knowledge or consent?
+- Is the bailed-out "chief" in Scene 05 connected to any prior character, or
+  a wholly new, unexplained figure?
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+This episode ends on Vero's explicit stated intention to return to
+"Vincent" and beg forgiveness ("I will go and ask Vincent for forgiveness.
+Let him just accept me back"), directly reinforced by the end-card question
+"Should Vincent Forgive And Accept Vero Back?" The next file in the
+folder's numbering is Episode 18, titled "She Wants Her Man Back" — a title
+that lines up naturally with this episode's final beat as a direct
+continuation, though (per instructions) this is only an observation of the
+episode's own forward-facing setup and the adjacent file's title, not a
+claim about Episode 18's actual content, which has not been transcribed
+here.
+
+================================================================================
+CONTINUITY NOTES / AMBIGUITIES (not smoothed over)
+================================================================================
+- The ASR transcript contains a likely misattribution in Scene 01 ("I hope
+  it's not Vero, she better pack her bag and leave...") — grammatically this
+  reads as if Vero is talking about herself in the third person, which
+  makes little sense; far more plausible is that this is the guard's
+  internal dread line, misassigned by the diarization-free transcript. Flag
+  for anyone re-cutting dialogue from this file.
+- The pledge amount is stated clearly twice as "900 million naira" but once
+  transcribed as "$9.9 million" in the same scene — almost certainly a
+  single ASR mishearing of "naira" figures rather than a real discrepancy in
+  the script, but noted rather than silently corrected.
+- This episode's explanation for Vero's homelessness (a time-limited bribe
+  to a caretaker, overstayed and caught on camera, house never Osita's at
+  all) is notably more mundane/passive than the bible's prior framing of an
+  "eviction plan greenlit by Vincent and an unnamed woman in purple" intended
+  to prove Osita "doesn't own anything." Either that plan was a different,
+  unseen incident, or this episode retroactively reframes/softens it into an
+  incidental consequence rather than a deliberate scheme — the transcript
+  gives no on-screen confirmation either way, and no "woman in purple"
+  appears in this episode at all.
+- Osita's wardrobe/appearance in the police station (casual maroon sweater,
+  natural hair, no billionaire styling) is a visual continuity choice worth
+  noting — it reads as intentional (his "unmasked," broke real self facing
+  real consequences) rather than a production error, consistent with how
+  he's been depicted in prior arrest/exposure scenes per the bible.
+- The Scene 05 "chief" (subtitled "Chifamadee") appears with zero dialogue
+  connection to Osita, Vero, or any established plot thread — this could be
+  a genuine new/parallel filler subplot, a mistaken insert, or a very
+  obliquely connected thread (e.g., if "his son" who paid for the roofing
+  materials is later revealed to be someone in Osita's orbit). Reported
+  as-is, not force-connected.
+- No scene in this episode shows Osita and Vero, Osita and Celine, or Osita
+  in his "Vincent" persona directly on screen together — he is discussed by
+  others in three separate scenes (guard, police, church) but never appears
+  opposite Vero at all this episode, which is a structurally unusual choice
+  (the title character is largely absent from his own titular relationship's
+  crisis episode).

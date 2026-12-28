@@ -1,0 +1,963 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 11 "THE REAL WEDDING"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+1. Separate production version of Part 11, built only for feeding Grok's
+   video generator. The screenplay file (PART11_The_Real_Wedding.txt) is the
+   source of truth for story/dialogue/character. This is the FINAL part of
+   the entire series and, alongside Part 06, one of its two deliberate
+   centerpieces — it is allowed, and expected, to run long. Do not compress
+   it.
+2. NO PREGNANCY, NO ACCIDENT, NO MISCARRIAGE, NO ULTRASOUND, NO MEDICAL CRISIS
+   ANYWHERE IN THIS FILE. This has been fully removed from the series.
+3. Grok has no memory between prompts. Every clip is fully self-sufficient —
+   character, wardrobe, prop, lighting, and voice descriptions are repeated in
+   full, near-identical wording, every time, on purpose.
+4. WARDROBE, GENERAL RULE: no outfit below repeats anything worn verbatim in
+   Parts 01, 02, 03, 06, 07, 09, or 10. WARDROBE, WEDDING EXEMPTION: Teniola's
+   THREE looks in this part (Korean bridal hanbok, Yoruba traditional
+   aso-oke, and the evening reception gown) and Ji-hoon's THREE looks (Korean
+   groom's hanbok, ceremonial agbada, and his return to signature black
+   tuxedo) are the wedding's deliberate visual centerpieces — new, fully
+   described, never reused from any earlier part, but permitted to be the
+   most elaborate looks either character has worn in the series. Every other
+   character still follows the general no-repeat rule.
+5. LARGEST CAST OF ANY PART: this is a full two-family wedding. Every
+   character's face/build/skin-tone/hair MUST stay sharply distinct from
+   every other in the same clip — never let two read as interchangeable.
+   Re-state full physical description every time a character appears,
+   exactly as written below.
+6. CLOCK-POSITION BLOCKING: every clip with 2+ people restates fixed clock
+   positions and explicit spacing every single time — never left implicit —
+   so no character is ever staged directly behind or hidden by another, even
+   in the large crowd scenes.
+7. CAMERA VARIETY: each clip's three beats use at least two distinct camera
+   setups (wide establishing, low-angle push-in, over-the-shoulder reverse,
+   high wide pull-back, tight reaction close-up) — never one static angle
+   held for all 15 seconds.
+8. Each clip closes with an explicit mood line and a duration tag. Generate
+   clips IN ORDER, 1 through 36. Total runtime: 36 clips x 15s = 9 minutes.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos, 00_STORY_BIBLE.txt)
+================================================================================
+
+TENIOLA "TENI" ADENUGA-KANG, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes with long
+natural lashes, full lips, extremely long honey-blonde/caramel box braids.
+SCENE 2 (KOREAN CEREMONY) WARDROBE: a full traditional Korean bridal hanbok —
+a deep crimson silk chima (skirt) beneath a golden-yellow silk jeogori
+(jacket) trimmed in wide bands of embroidered peonies and cranes at the
+cuffs, wide sleeves hiding her hands, a tall black jokduri headpiece studded
+with pearl and coral ornaments over her center-parted braids, twin spots of
+traditional red danji rouge on each cheek. SCENES 3-4 (YORUBA CEREMONY AND
+SPRAYING) WARDROBE: a hand-beaded coral-and-gold aso-oke iro-and-buba,
+layered strands of coral beads at her throat and wrists, a towering matching
+coral-and-gold gele, braids gathered beneath it. SCENES 5-7 (EVENING
+RECEPTION) WARDROBE: a floor-length ivory-and-gold silk slit gown, a fitted
+bodice hand-embroidered in fine gold thread, a thigh-high slit, a single
+gold cuff, braids swept into a low chignon studded with small gold pins.
+Signature tell: when overwhelmed with joy rather than fear, the same heat
+that once rose in humiliation now rises as a visible, happy flush; her
+hands, once shaking, stay entirely steady all day. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, unguarded and joyful throughout, steadying into quiet
+reflection for the closing voiceover.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, tall, lean build, dark
+tousled hair worn slightly long and unstructured, striking light grey-blue
+eyes, sharp jaw, an intense, moody, magnetic presence, almost exclusively
+fitted all-black for the entire series until today. SCENE 2 (KOREAN
+CEREMONY) WARDROBE: a deep indigo silk durumagi robe over a cream hanbok
+jacket and trousers, a wide red-and-blue sash, a black horsehair samo hat —
+the first non-black look of the entire series. SCENES 3-4 (YORUBA CEREMONY
+AND SPRAYING) WARDROBE: a rich ivory agbada heavily embroidered in burgundy
+thread at the collar and sleeves, a matching cap. SCENES 5-7 (EVENING
+RECEPTION) WARDROBE: a fitted black tuxedo, no bow tie — his one deliberate
+return to signature black for the night. Signature tell: his face, famous
+throughout the series for rarely smiling, smiles openly and repeatedly
+today, unguarded, for the first time without restraint. VOICE: low,
+unhurried, warm, entirely without its old composed distance.
+
+CHIEF GBADE ADENUGA, Teniola's father, tall (6'2"), commanding build, closely
+cropped greying hair, a neatly trimmed grey beard, dignified bearing.
+WARDROBE (all day): a formal cream-and-gold embroidered agbada with a wide
+matching cap, a red silk pocket square, a gold-and-red pendant at his chest
+— new, never worn before in the series (the Ball's black agbada does not
+repeat here). VOICE: deep, resonant, unhurried, carrying easily without
+needing to rise.
+
+MRS. RONKE ADENUGA, Teniola's mother. WARDROBE (day ceremony): a vivid
+coral-and-gold aso-oke iro-and-buba, an elaborately tied matching gele,
+layered coral beads. WARDROBE (evening reception): a softer champagne-gold
+lace boubou gown, hair swept loose and wavy beneath a smaller evening gele.
+VOICE: warm, teasing, openly emotional today in a way she has not allowed
+herself before in the series.
+
+CHAIRMAN KANG, 60s, Ji-hoon's father, tall, silver-haired, stern, unhurried
+bearing. WARDROBE (Korean ceremony): a deep charcoal durumagi over a grey
+silk hanbok set. WARDROBE (evening reception): a black tuxedo with a
+silver-grey silk waistcoat. VOICE: measured, dry, warmer today than at any
+earlier point in the series.
+
+MRS. KANG, 50s, Ji-hoon's mother, elegant dark hair in a neat updo, poised
+bearing. WARDROBE (Korean ceremony): a soft jade-green silk hanbok with
+wide gold-embroidered sleeves, hair in a low traditional knot. WARDROBE
+(evening reception): a dusty-rose silk column gown, hair returned to its
+usual neat updo. VOICE: warm, measured, openly affectionate toward Teniola.
+
+MADAM KANG (GRANDMOTHER KANG), 70, silver-white hair in an elegant short
+updo, 5'5", a commanding but warm presence, often leaning lightly on a
+carved wooden cane. WARDROBE (all day): a formal black silk hanbok-adjacent
+robe embroidered edge to edge in gold thread, a single jade pin at her
+collar — her established formal family-occasion look, distinct from the
+softer at-home plum robe she wore in Part 10. Signature tell: dry wit that
+melts, without warning, into complete unguarded warmth. VOICE: warm, dry,
+commanding, delighted throughout today in a way rarely seen from her.
+
+ALAGA IDURO (bride's-side spokeswoman), 50s, a formidable, warm-faced older
+Nigerian woman, deep purple aso-oke geleand wrapper, a ceremonial fan in one
+hand. VOICE: musical, theatrical, half-sung, commanding a crowd with ease.
+
+ALAGA IJOKO (groom's-side spokeswoman), 50s, a Nigerian woman in bright
+gold aso-oke, seated near the Kang family's row, her own ceremonial fan.
+VOICE: quick, witty, matching the Alaga Iduro's rhythm in call-and-response.
+
+HAN SEO-YEON, 23, Korean-Nigerian woman, tall (5'7"), long dark wavy hair.
+WARDROBE (as a guest, brief appearance): muted gold aso-ebi wrapper and
+blouse, no elaborate gele, dressed respectfully rather than to be noticed, a
+small wrapped gift in both hands. VOICE: quiet, brief, no dialogue this
+part beyond a nod — present at the day's edges only.
+
+FAMILY ATTENDANT (Korean ceremony guide), 60s, formal dark hanbok, calm,
+practiced manner. VOICE: gentle, instructive, unhurried.
+
+RECURRING SETTING — THE ADENUGA MANSION MORNING ROOM, IKOYI: A bright,
+bustling preparation room, aunties in half-tied gele, a tailor's assistant
+kneeling at a hem, a full-length mirror. Visual grade: warm morning light,
+saturated color from the fabrics everywhere.
+
+RECURRING SETTING — THE KANG FAMILY MAIN RESIDENCE, PREPARATION ROOM: A
+quieter, contained room, a hanbok laid across a low table, the clean scent
+of starched silk implied visually through soft directional light. Visual
+grade: cool, clean morning light, muted and precise.
+
+RECURRING SETTING — THE KANG FAMILY ESTATE PRIVATE RECEPTION HALL (PAEBAEK):
+An intimate room, low cushions, a raised platform, a folding screen painted
+with cranes, a low wooden pyebaek table laid with dried jujubes and roasted
+chestnuts in lacquered bowls. Visual grade: warm, soft, close lantern-lit
+intimacy.
+
+RECURRING SETTING — THE ADENUGA ESTATE REAR GARDEN (YORUBA CEREMONY AND
+DANCING): A vast striped canopy tent in coral and gold, rows of aso-ebi-clad
+guests, a raised dais, live dundun talking drummers to one side, a cleared
+dance floor before it. Visual grade: high, saturated afternoon sunlight,
+rich color everywhere.
+
+RECURRING SETTING — THE RECEPTION MARQUEE: Long tables draped in coral and
+gold, string lights overhead competing with fading daylight, both families
+seated together. Visual grade: warm golden-hour light softening into string-
+light glow.
+
+RECURRING SETTING — THE GARDEN DANCE FLOOR AT NIGHT: The same garden, now
+lit only by string lights against full darkness, the crowd thinned to its
+warmest core. Visual grade: deep night blue cut through by warm string-
+light gold.
+
+AMBIENT SOUND BASELINE: at the two houses, morning bustle, fabric rustling,
+distant kitchen prep, birdsong; at the paebaek, hushed murmurs, the soft
+clatter of jujubes in a lacquered bowl, gentle laughter; at the Yoruba
+ceremony, dundun talking drums, a call-and-response crowd, distant traffic
+far beyond the tent; at the spraying, full live band — talking drums,
+shekere, saxophone — layered under a joyful crowd roar; at the toast, a
+quieter room hum, glasses clinking, warm applause; at the night dance floor,
+a slowed band, wind through the garden, distant crickets.
+
+================================================================================
+SCENE 1 — "TWO HOUSES, ONE MORNING" (Clips 1-5 | 0:00-1:15)
+================================================================================
+SUPER (on-screen text, Clip 1 only): THE ONE-YEAR ANNIVERSARY — THE DAY THE
+CONTRACT WOULD HAVE ENDED
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The Adenuga morning room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm saturated morning-light style, handheld camera, shallow depth
+of field. INTERIOR — THE ADENUGA MANSION MORNING ROOM, Ikoyi. ON SCREEN
+TEXT: "THE ONE-YEAR ANNIVERSARY — THE DAY THE CONTRACT WOULD HAVE ENDED."
+CAMERA (overall): a wide bustling establishing shot, tightening to a close
+two-shot at the mirror.
+BEAT 1 (0-5s): CAMERA: wide shot, aunties in half-tied gele, a tailor's
+assistant kneeling at a hem, saturated fabric color everywhere.
+BEAT 2 (5-10s): CAMERA: medium shot, MRS. RONKE ADENUGA, elegant wavy dark-
+blonde-highlighted hair, a vivid coral-and-gold aso-oke iro-and-buba, gele
+not yet tied, coral beads laid on the dresser, directing two cousins.
+BEAT 3 (10-15s): CAMERA: close two-shot, TENIOLA, fair light golden-honey skin,
+hazel-green eyes, long honey-blonde box braids loose, a simple dressing
+robe, face bare, entering; RONKE turning to look at her, overcome. RONKE
+(SPEAKING; only Ronke speaks this line, softer): RONKE: "Come here. Let your
+mother look at you one more time before the whole world starts looking too."
+Mood: a mother's private pride before a very public day. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "This is just my face today"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm saturated morning-light style, handheld camera, shallow depth
+of field. INTERIOR — THE MORNING ROOM, continuous. BLOCKING (fixed,
+restate): TENIOLA at 6 o'clock, RONKE at 12 o'clock, a full arm's length
+apart, both faces open to camera.
+CAMERA (overall): a close two-shot at the mirror.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small
+nervous laugh): TENIOLA (in elite British RP accent): "Mummy, if you cry now, we will both be ruined
+before the gele is even on."
+BEAT 2 (5-10s): RONKE (SPEAKING; only Ronke speaks this line, already
+blinking hard, laughing at herself): RONKE: "I am not crying. This is just
+my face today."
+BEAT 3 (10-15s): CAMERA: wide shot, both women laughing together at the
+mirror, cousins fussing with fabric in the background.
+Mood: warmth and nerves in equal measure. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The Kang residence, Madam Kang directs the room
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool clean morning-light style, static camera, shallow depth of
+field. INTERIOR — THE KANG FAMILY MAIN RESIDENCE, PREPARATION ROOM,
+continuous morning.
+CAMERA (overall): a wide shot of the quieter room, tightening to a close on
+Madam Kang.
+BEAT 1 (0-5s): CAMERA: wide shot, a Korean seamstress steaming a folded
+hanbok on a low table, clean directional light.
+BEAT 2 (5-10s): CAMERA: medium shot, MADAM KANG, 70, silver-white hair in an
+elegant short updo, 5'5", a formal black silk hanbok-adjacent robe
+embroidered edge to edge in gold thread, a single jade pin at her collar,
+seated in a high-backed chair, directing with a raised finger.
+BEAT 3 (10-15s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+dry): MADAM KANG: "His grandfather wore that exact durumagi to his own
+wedding and complained about the collar for forty years afterward. Make
+sure this one does not itch, or I will personally hear about it for the
+next forty."
+Mood: dry, commanding warmth before the day begins. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "A man should never rush that knot"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool clean morning-light style, handheld camera, shallow depth of
+field. INTERIOR — THE PREPARATION ROOM, continuous. BLOCKING (fixed,
+restate): JI-HOON standing at 12 o'clock, MADAM KANG seated at 6 o'clock, a
+full arm's length apart, both faces open to camera.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): CAMERA: medium shot, JI-HOON, tall, dark tousled hair, light
+grey-blue eyes, half into a cream hanbok jacket, hair damp, uncharacteristically
+flustered, entering. JI-HOON (SPEAKING; only Ji-hoon speaks this line):
+JI-HOON: "Halmeoni, I cannot get this sash to sit correctly."
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line, not
+moving, entirely unbothered): MADAM KANG: "That is because you are rushing,
+and a man should never rush the one knot in his life he is only required to
+tie once. Sit."
+BEAT 3 (10-15s): CAMERA: close insert, she rises and ties the sash correctly
+in three unhurried motions.
+Mood: a grandmother's blunt love, one last time before the ceremony. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "You finally stop being the only one"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool clean morning-light style, static camera, shallow depth of
+field. INTERIOR — THE PREPARATION ROOM, continuous. BLOCKING (fixed,
+restate): JI-HOON seated at 12 o'clock, MADAM KANG standing beside him at 6
+o'clock, a full arm's length apart.
+CAMERA (overall): a close, quiet two-shot.
+BEAT 1 (0-5s): CAMERA: close insert, Madam Kang patting Ji-hoon's shoulder
+once, the sash now correctly tied.
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+quietly, just for him): MADAM KANG: "I told you, the first week I met her,
+that she was the only person in this family who ever answered me honestly."
+BEAT 3 (10-15s): MADAM KANG (SPEAKING; only Madam Kang continues): MADAM
+KANG: "Today you finally stop being the only one who takes that long to say
+the true thing out loud."
+Mood: a private blessing before the public one. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE BOWING" (Clips 6-11 | 1:15-2:45)
+================================================================================
+BLOCKING NOTE (restate every clip in this scene): CHAIRMAN KANG and MRS.
+KANG seated on the raised platform at 12 o'clock, MADAM KANG seated beside
+them at 11 o'clock, TENIOLA and JI-HOON standing/kneeling before the
+platform at 6 o'clock, each grouping a full arm's length apart, all faces
+open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The hushed hall
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm soft lantern-lit style, static camera, shallow depth of
+field. INTERIOR — THE KANG FAMILY ESTATE PRIVATE RECEPTION HALL, late
+morning.
+CAMERA (overall): a wide establishing shot, tightening to the platform.
+BEAT 1 (0-5s): CAMERA: wide shot, a hushed intimate room, low cushions, a
+folding screen painted with cranes, a low wooden pyebaek table laid with
+dried jujubes and roasted chestnuts in lacquered bowls.
+BEAT 2 (5-10s): CAMERA: medium shot, CHAIRMAN KANG, tall, silver-haired,
+stern bearing, a deep charcoal durumagi over grey silk hanbok, seated on the
+platform beside MRS. KANG, elegant dark hair in a neat traditional knot, a
+soft jade-green hanbok with wide gold-embroidered sleeves.
+BEAT 3 (10-15s): CAMERA: medium shot, MADAM KANG, formal black-and-gold
+embroidered robe, jade pin at her collar, seated beside them in the seat of
+highest honor.
+Mood: a small room holding a very large moment. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The bride enters
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm soft lantern-lit style, slow handheld camera, shallow depth
+of field. INTERIOR — THE RECEPTION HALL, continuous.
+CAMERA (overall): a slow reveal shot, entrance to full figure.
+BEAT 1 (0-5s): CAMERA: wide shot, the room's hush deepening as TENIOLA
+enters.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA in a full traditional Korean
+bridal hanbok — a deep crimson silk chima beneath a golden-yellow silk
+jeogori trimmed in wide bands of embroidered peonies and cranes, wide
+sleeves hiding her hands, a tall black jokduri headpiece studded with pearl
+and coral over her center-parted braids, twin spots of red danji rouge on
+her cheeks.
+BEAT 3 (10-15s): CAMERA: medium shot, JI-HOON following her in, a deep
+indigo silk durumagi robe over a cream hanbok jacket and trousers, a wide
+red-and-blue sash, a black horsehair samo hat — the first non-black look of
+the entire series.
+Mood: a bride and groom transformed by a tradition neither grew up assuming
+they'd be given. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The deep bow
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm soft lantern-lit style, static camera, shallow depth of
+field. INTERIOR — THE RECEPTION HALL, continuous. BLOCKING (fixed, restate):
+TENIOLA and JI-HOON at 6 o'clock facing the platform, CHAIRMAN KANG, MRS.
+KANG, and MADAM KANG at 12 o'clock, a full arm's length of floor between
+them.
+CAMERA (overall): a low-angle wide shot capturing the full bow.
+BEAT 1 (0-5s): FAMILY ATTENDANT (SPEAKING; only the attendant speaks this
+line, gently): FAMILY ATTENDANT: "Keunjeol. The deep bow. Twice, to honor
+them properly."
+BEAT 2 (5-10s): CAMERA: low-angle wide shot, Teniola and Ji-hoon performing
+the full formal bow together, foreheads nearly to the floor.
+BEAT 3 (10-15s): CAMERA: close on CHAIRMAN KANG's stern face visibly
+softening as he watches.
+Mood: formal respect becoming visible tenderness. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "I sleep considerably better now"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm soft lantern-lit style, static camera, shallow depth of
+field. INTERIOR — THE RECEPTION HALL, continuous. BLOCKING (fixed, restate):
+CHAIRMAN KANG and MRS. KANG at 12 o'clock, TENIOLA and JI-HOON at 6 o'clock.
+CAMERA (overall): a close two-shot, platform to couple.
+BEAT 1 (0-5s): CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this line,
+formal but warm underneath): CHAIRMAN KANG: "When my son first told me a
+courthouse clerk had married him to a stranger by accident, I will admit I
+did not sleep well that week."
+BEAT 2 (5-10s): CHAIRMAN KANG (SPEAKING; only Chairman Kang continues,
+genuine): CHAIRMAN KANG: "I sleep considerably better now, watching the two
+of you bow to this family like you have always belonged in it. Because you
+have."
+BEAT 3 (10-15s): MRS. KANG (SPEAKING; only Mrs. Kang speaks this line,
+softer, directly to Teniola): MRS. KANG: "You have made a hard man gentle
+and a careful man brave in under two years, Teniola. That is no small dowry
+to bring into any family."
+Mood: a father-in-law's guarded heart finally opening in public. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The chestnut toss
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm soft lantern-lit style, handheld camera, shallow depth of
+field. INTERIOR — THE RECEPTION HALL, continuous. BLOCKING (fixed, restate):
+MADAM KANG at 12 o'clock on the platform, TENIOLA at 6 o'clock below,
+gathering her skirt, a full arm's length apart.
+CAMERA (overall): a slow-motion push-in on the toss and catch.
+BEAT 1 (0-5s): CAMERA: close, MADAM KANG scooping a handful of dried
+jujubes and chestnuts from the lacquered bowls with real theatrical relish.
+BEAT 2 (5-10s): CAMERA: slow-motion medium shot, the fruit tossed toward
+Teniola, who catches a generous handful in the wide gathered fold of her
+crimson chima skirt with both hands, laughing.
+BEAT 3 (10-15s): FAMILY ATTENDANT (SPEAKING; only the attendant speaks this
+line, warmly, to the room): FAMILY ATTENDANT: "A full skirt. The old saying
+goes: as many as she catches, so many children this house will be blessed
+with."
+Mood: an old blessing performed with real joy. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Too old to wait patiently"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm soft lantern-lit style, handheld camera, shallow depth of
+field. INTERIOR — THE RECEPTION HALL, continuous. BLOCKING (fixed, restate):
+TENIOLA at 6 o'clock, MADAM KANG at 12 o'clock, JI-HOON beside Teniola at 5
+o'clock, steadying her skirt, all faces open to camera.
+CAMERA (overall): a close two-shot, then a wide shot of the whole small room
+laughing.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, laughing,
+slightly breathless, looking down at the fruit in her skirt): TENIOLA (in elite British RP accent): "I
+don't know whether to be delighted or terrified by that number, Halmeoni."
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+dryly, already reaching for more chestnuts): MADAM KANG: "Delighted. I have
+already decided I am too old to wait patiently for either answer."
+BEAT 3 (10-15s): CAMERA: wide shot, JI-HOON laughing openly, steadying the
+fruit in her skirt with one hand so none spills, the whole small room warm
+and unhurried.
+Mood: the warmest, least guarded room this story has ever shown. Duration:
+15 seconds.
+
+================================================================================
+SCENE 3 — "WHAT THE FATHERS SAY" (Clips 12-18 | 2:45-4:30)
+================================================================================
+BLOCKING NOTE (restate every clip in this scene): CHIEF ADENUGA at 12
+o'clock on the dais, TENIOLA and JI-HOON at 6 o'clock before him, the ALAGA
+IDURO at 9 o'clock, the ALAGA IJOKO at 3 o'clock near the Kang family's row,
+each a full arm's length apart, all faces open to camera, the crowd visible
+at the wide edges of frame.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The tent and the crowd
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE ADENUGA ESTATE REAR GARDEN, early afternoon.
+CAMERA (overall): a sweeping wide establishing shot of the whole tent.
+BEAT 1 (0-5s): CAMERA: wide shot, a vast striped canopy tent in coral and
+gold, hundreds of guests in matching coral-and-gold aso-ebi, gele towers,
+agbada everywhere.
+BEAT 2 (5-10s): CAMERA: medium shot, live dundun talking drummers seated to
+one side, mid-rhythm.
+BEAT 3 (10-15s): CAMERA: medium shot, CHIEF GBADE ADENUGA, tall, commanding,
+closely cropped greying hair, a neatly trimmed grey beard, a formal cream-
+and-gold embroidered agbada with a wide matching cap, a red silk pocket
+square, a gold-and-red pendant, standing at the center of the dais.
+Mood: a wall of color and joy dwarfing every ballroom this story has shown
+before. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The Alaga Iduro
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE GARDEN DAIS, continuous. BLOCKING (fixed,
+restate): ALAGA IDURO at 9 o'clock, crowd visible beyond at wide edges.
+CAMERA (overall): a medium shot, drummers punctuating each line.
+BEAT 1 (0-5s): CAMERA: medium shot, the ALAGA IDURO, 50s, formidable, warm-
+faced, deep purple aso-oke gele and wrapper, a ceremonial fan in hand,
+addressing the crowd, half-singing.
+BEAT 2 (5-10s): ALAGA IDURO (SPEAKING; only the Alaga Iduro speaks this
+line, warm and theatrical): ALAGA IDURO: "Today we are not here to ask
+whether this marriage should happen — the court beat all of us to that
+question two years ago!"
+BEAT 3 (10-15s): CAMERA: wide shot, the crowd erupting in laughter.
+Mood: a musical, theatrical tradition landing exactly as it's meant to.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — The Alaga Ijoko answers
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE GARDEN DAIS, continuous. BLOCKING (fixed,
+restate): ALAGA IJOKO at 3 o'clock near the Kang family's row, ALAGA IDURO
+at 9 o'clock, a full arm's length and the width of the dais apart.
+CAMERA (overall): an over-the-shoulder reverse between the two spokeswomen.
+BEAT 1 (0-5s): CAMERA: medium shot, the ALAGA IJOKO, 50s, bright gold aso-
+oke, seated near the Kang family's row, rising with her own fan.
+BEAT 2 (5-10s): ALAGA IJOKO (SPEAKING; only the Alaga Ijoko speaks this
+line, grinning): ALAGA IJOKO: "The groom's family has brought everything
+the tradition asks — and one or two things it did not, because a Kang does
+not arrive anywhere underprepared!"
+BEAT 3 (10-15s): CAMERA: wide shot, attendants carrying forward woven trays
+of yams, kola nuts, honey, alligator pepper, and drinks toward the dais,
+more laughter rippling through the crowd.
+Mood: call-and-response tradition, warm and specific. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "The only thing that was ever truly ours to give"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, static camera, shallow
+depth of field. EXTERIOR — THE GARDEN DAIS, continuous. BLOCKING (fixed,
+restate): CHIEF ADENUGA at 12 o'clock, TENIOLA and JI-HOON at 6 o'clock.
+CAMERA (overall): a close shot on Chief Adenuga receiving the tray.
+BEAT 1 (0-5s): CAMERA: close, CHIEF ADENUGA receiving the sealed envelope and
+tray with both hands, a gesture of deep respect.
+BEAT 2 (5-10s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this
+line, his deep voice carrying easily over the lawn): CHIEF ADENUGA: "We
+accept what is offered, and we give in return the only thing that was ever
+truly ours to give — her hand, freely, to a man who has already spent two
+years earning it in ways no list of yams could measure."
+BEAT 3 (10-15s): CAMERA: wide shot, TENIOLA, a hand-beaded coral-and-gold
+aso-oke iro-and-buba, layered coral beads, a towering matching gele, and
+JI-HOON, a rich ivory agbada embroidered in burgundy thread, standing
+together at the dais center.
+Mood: a formal blessing spoken plainly, at last, in daylight. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — The kneeling and the prostration
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, low-angle handheld
+camera, shallow depth of field. EXTERIOR — THE GARDEN DAIS, continuous.
+BLOCKING (fixed, restate): CHIEF ADENUGA and MRS. RONKE ADENUGA at 12
+o'clock, TENIOLA kneeling and JI-HOON prostrating at 6 o'clock, a full arm's
+length apart, faces open to camera where visible.
+CAMERA (overall): a low-angle wide shot capturing the full prostration.
+BEAT 1 (0-5s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this line,
+quieter, though it still carries): CHIEF ADENUGA: "Kneel, both of you."
+BEAT 2 (5-10s): CAMERA: low-angle wide shot, Teniola kneeling gracefully, a
+cousin steadying her gele; Ji-hoon lowering himself fully into a complete
+prostration flat to the ground before Chief and Mrs. Adenuga.
+BEAT 3 (10-15s): CAMERA: wide shot, the crowd gasping, then applauding,
+several older women dabbing their eyes with the edges of their geles.
+Mood: total, public, cross-cultural respect. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Thank you for learning that from somebody"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE GARDEN DAIS, continuous. BLOCKING (fixed,
+restate): MRS. RONKE ADENUGA at 12 o'clock, JI-HOON rising at 6 o'clock, a
+full arm's length apart.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): MRS. RONKE ADENUGA (SPEAKING; only Ronke speaks this line,
+openly emotional, laughing through tears): RONKE: "Ah-ah, get up, get up,
+you will ruin that beautiful agbada — but thank you. Thank you for learning
+that from somebody."
+BEAT 2 (5-10s): CAMERA: wide shot, Chief Adenuga raising both hands over the
+kneeling couple, the whole lawn quieting at once, drummers stilling their
+sticks.
+BEAT 3 (10-15s): CAMERA: close on CHIEF ADENUGA's face, solemn, about to
+speak.
+Mood: the whole tent holding its breath together. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — The blessing
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, static camera, shallow
+depth of field. EXTERIOR — THE GARDEN DAIS, continuous. BLOCKING (fixed,
+restate): CHIEF ADENUGA at 12 o'clock, TENIOLA and JI-HOON kneeling at 6
+o'clock.
+CAMERA (overall): a slow push-in on Chief Adenuga, then a wide pull-back on
+the erupting crowd.
+BEAT 1 (0-5s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga speaks this line,
+deep, unhurried): CHIEF ADENUGA: "E ku aiku — long life to you both. May
+this house never know the hunger I once feared for my daughter and never
+once needed to."
+BEAT 2 (5-10s): CHIEF ADENUGA (SPEAKING; only Chief Adenuga continues, his
+voice thickening despite himself): CHIEF ADENUGA: "May you never again be
+told, by anyone, in any room, that you do not belong in it. Aṣẹ. So be it."
+BEAT 3 (10-15s): CAMERA: wide pull-back, THE CROWD (SPEAKING; only the
+crowd, as one, joyful roar): CROWD: "Aṣẹ!" — the talking drums exploding
+back into rhythm, the whole tent erupting.
+Mood: a father's blessing landing across an entire crowd at once. Duration:
+15 seconds.
+
+================================================================================
+SCENE 4 — "THE SPRAYING" (Clips 19-23 | 4:30-5:45)
+================================================================================
+BLOCKING NOTE (restate every clip in this scene): TENIOLA and JI-HOON at the
+center of the dance floor at 12 o'clock, well-wishers approaching from 6
+o'clock one at a time, each a full arm's length apart, faces open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The dance begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE GARDEN DANCE FLOOR, continuous.
+CAMERA (overall): a wide shot of the cleared floor, tightening to the
+couple's dance.
+BEAT 1 (0-5s): CAMERA: wide shot, a cleared circle of lawn, the dundun
+drummers joined by a full live band — shekere, a saxophone line.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA and JI-HOON dancing at the
+center, unhurried and joyful, her coral-and-gold aso-oke catching the light
+with every turn.
+BEAT 3 (10-15s): CAMERA: wide shot, guests beginning to approach the floor's
+edge, drawn toward the dance.
+Mood: joy replacing every cruelty this dance floor's ancestor-ballroom once
+held. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The spray
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, slow-motion handheld
+camera, shallow depth of field. EXTERIOR — THE DANCE FLOOR, continuous.
+BLOCKING (fixed, restate): TENIOLA and JI-HOON at 12 o'clock, CHIEF ADENUGA
+approaching from 6 o'clock, a full arm's length away, aso-ebi-clad money-
+sweepers moving low at 3 and 9 o'clock.
+CAMERA (overall): a slow-motion push-in on the falling notes.
+BEAT 1 (0-5s): CAMERA: medium shot, CHIEF ADENUGA lifting a fistful of crisp
+naira notes and showering them over the couple's heads.
+BEAT 2 (5-10s): CAMERA: slow-motion close, the notes drifting down through
+the sunlight like confetti.
+BEAT 3 (10-15s): CAMERA: wide shot, aso-ebi-clad money-sweepers gathering
+the bills into wide cloths without interrupting the dance, MRS. RONKE
+ADENUGA and cousins now spraying too.
+Mood: a joyful, specific, deeply traditional celebration. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Madam Kang joins the spray
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE DANCE FLOOR, continuous. BLOCKING (fixed,
+restate): MADAM KANG at 9 o'clock, RONKE at 3 o'clock, a full arm's length
+apart, both faces open to camera.
+CAMERA (overall): a close two-shot, then a wide shot of both women dancing.
+BEAT 1 (0-5s): CAMERA: medium shot, MADAM KANG, formal black-and-gold robe
+swaying, half-pulled onto the floor by a laughing RONKE, producing her own
+fistful of naira notes from a small embroidered pouch.
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+delighted, shouting over the music): MADAM KANG: "Nobody warned me this was
+better than a Korean wedding banquet!"
+BEAT 3 (10-15s): RONKE (SPEAKING; only Ronke speaks this line, laughing,
+matching her energy): RONKE: "Nobody warned me a durumagi could dance like
+that either!"
+Mood: two matriarchs from two traditions, fully delighted, fully united.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — Seo-yeon at the edge
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE DANCE FLOOR'S EDGE, continuous. BLOCKING
+(fixed, restate): TENIOLA dancing at 12 o'clock in the middle distance,
+SEO-YEON standing at 6 o'clock among the wider crowd, several arm's lengths
+apart, both faces open to camera when in frame together.
+CAMERA (overall): a wide shot finding Seo-yeon in the crowd, then a close
+insert on the brief eye contact.
+BEAT 1 (0-5s): CAMERA: wide shot, HAN SEO-YEON, tall, long dark wavy hair
+pulled back simply, muted gold aso-ebi wrapper and blouse, no elaborate
+gele, standing quietly among the crowd, a small wrapped gift in both hands.
+BEAT 2 (5-10s): CAMERA: close insert, Teniola's eyes finding Seo-yeon's
+across the dancing for one brief moment; Teniola gives a small, genuine nod.
+BEAT 3 (10-15s): CAMERA: medium shot, Seo-yeon nodding back, setting the
+gift quietly on the gift table, and slipping back into the crowd without
+approaching further.
+Mood: a quiet, incomplete, honest kind of closure. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The spin
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic high saturated afternoon-sunlight style, handheld camera, shallow
+depth of field. EXTERIOR — THE DANCE FLOOR, continuous.
+CAMERA (overall): a wide shot spinning with the couple, then a close on
+their laughter.
+BEAT 1 (0-5s): CAMERA: wide shot, JI-HOON spinning TENIOLA once, naira notes
+still drifting down around them.
+BEAT 2 (5-10s): CAMERA: close on both of them laughing, entirely unguarded.
+BEAT 3 (10-15s): CAMERA: wide pull-back, the whole joyful crowd dancing
+around them, no cruelty or curiosity left in the room at all.
+Mood: total, public happiness in the exact kind of room that once judged
+her. Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "THE TOAST" (Clips 24-29 | 5:45-7:15)
+================================================================================
+BLOCKING NOTE (restate every clip in this scene): JI-HOON standing at 12
+o'clock, TENIOLA seated/rising beside him at 1 o'clock, both families seated
+together at 6 o'clock across the long tables, MADAM KANG at the head of the
+table at 9 o'clock, each a full arm's length apart, faces open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Both families, one table
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm golden-hour light softening into string-light glow, static
+camera, shallow depth of field. INTERIOR — THE RECEPTION MARQUEE, early
+evening.
+CAMERA (overall): a wide establishing shot of the long tables.
+BEAT 1 (0-5s): CAMERA: wide shot, long tables draped in coral and gold,
+string lights overhead, both families seated together rather than divided.
+BEAT 2 (5-10s): CAMERA: medium shot, CHIEF and MRS. ADENUGA beside CHAIRMAN
+and MRS. KANG, MADAM KANG at the head of it all, already refilling her own
+wine glass.
+BEAT 3 (10-15s): CAMERA: medium shot, JI-HOON, now in a fitted black
+tuxedo, no bow tie, his one deliberate return to signature black, standing
+with a champagne glass raised, the room quieting.
+Mood: two families indistinguishable from one another at last. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "The single luckiest clerical error"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light-glow style, static camera, shallow depth of
+field. INTERIOR — THE MARQUEE, continuous. BLOCKING (fixed, restate):
+JI-HOON at 12 o'clock, both families at 6 o'clock.
+CAMERA (overall): a medium shot on Ji-hoon, then a wide shot of the crowd
+laughing.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, unhurried,
+unafraid of being watched): JI-HOON: "Two years ago a courthouse clerk
+mixed up two files and married me to a stranger who had come in that
+morning for something else entirely."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon continues): JI-HOON: "I
+want it on record, in front of everyone who matters to both of us, that it
+is the single luckiest clerical error in the history of the Lagos state
+registry."
+BEAT 3 (10-15s): CAMERA: wide shot, warm laughter rippling through the
+marquee.
+Mood: warmth and wit before the real weight lands. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "Eleven days"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light-glow style, static camera, shallow depth of
+field. INTERIOR — THE MARQUEE, continuous. BLOCKING (fixed, restate):
+JI-HOON at 12 o'clock, TENIOLA seated at 1 o'clock looking up at him.
+CAMERA (overall): a close two-shot, unhurried.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quieter
+now, costing him nothing to say plainly): JI-HOON: "Eleven days. That is
+how long was left on a piece of paper the night I finally told her the
+truth instead of hiding behind a filing. She said yes before I had even
+finished asking the question."
+BEAT 2 (5-10s): CAMERA: close on JI-HOON, looking directly at Teniola.
+JI-HOON (SPEAKING; only Ji-hoon continues): JI-HOON: "Today is not day
+eleven. It isn't day one, or any number worth counting at all."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon continues): JI-HOON:
+"Today is just the day this stopped being something that could quietly
+expire, and became, in front of every person either of us has ever loved,
+simply true."
+Mood: the title's countdown finally, explicitly closed. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — Teniola rises
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light-glow style, static camera, shallow depth of
+field. INTERIOR — THE MARQUEE, continuous. BLOCKING (fixed, restate):
+TENIOLA rising at 1 o'clock, JI-HOON at 12 o'clock, both families at 6
+o'clock.
+CAMERA (overall): a medium shot on Teniola rising, then a wide shot of the
+room listening.
+BEAT 1 (0-5s): CAMERA: medium shot, TENIOLA, a floor-length ivory-and-gold
+silk slit gown, a fitted bodice hand-embroidered in fine gold thread, a
+thigh-high slit, a single gold cuff, braids in a low chignon studded with
+gold pins, rising with her own glass.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, warm,
+steady): TENIOLA (in elite British RP accent): "I spent six years being loved by a man too ashamed to
+say my name properly in a room with good furniture."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola continues (elite British RP accent)): TENIOLA (in elite British RP accent): "I
+want the record to also show that the second time around, I married a man
+who prostrated himself flat on my mother's lawn in an agbada in front of
+four hundred people rather than risk her thinking he didn't mean it."
+Mood: the bride claiming the last word of the whole story. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "Never a ballroom at all"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light-glow style, static camera, shallow depth of
+field. INTERIOR — THE MARQUEE, continuous. BLOCKING (fixed, restate):
+TENIOLA at 1 o'clock, JI-HOON at 12 o'clock.
+CAMERA (overall): a close shot on Teniola, then a wide shot of both
+families.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, genuinely
+moved): TENIOLA (in elite British RP accent): "I don't come from nothing. I never did. But I have
+finally found the room I was always meant to walk into — and it turns out
+it was never a ballroom at all."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola continues (elite British RP accent)): TENIOLA (in elite British RP accent): "It
+was just this family. Both of them."
+BEAT 3 (10-15s): CAMERA: wide shot, both families applauding, glasses
+raised.
+Mood: the story's central wound finally, fully healed. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — Madam Kang's toast
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm string-light-glow style, handheld camera, shallow depth of
+field. INTERIOR — THE MARQUEE, continuous. BLOCKING (fixed, restate):
+MADAM KANG at 9 o'clock, rising, TENIOLA and JI-HOON at 12 o'clock, a full
+arm's length apart.
+CAMERA (overall): a medium shot on Madam Kang, then a wide shot of the
+marquee dissolving into laughter.
+BEAT 1 (0-5s): CAMERA: medium shot, MADAM KANG standing unsteadily, glass
+raised high, delighted.
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+cutting cleanly through the sentimental hush): MADAM KANG: "On behalf of the
+only member of this family who liked her before anyone else had the sense
+to — sit down, both of you, and let an old woman finally eat her dinner."
+BEAT 3 (10-15s): CAMERA: wide shot, the whole marquee erupting into laughter
+and applause, glasses raised on every side.
+Mood: comic warmth closing the toast on exactly the right note. Duration:
+15 seconds.
+
+================================================================================
+SCENE 6 — "THE LAST DANCE" (Clips 30-32 | 7:15-8:00)
+================================================================================
+BLOCKING NOTE (restate every clip in this scene): TENIOLA and JI-HOON at the
+center of the dance floor, foreheads nearly touching, no other named
+character in frame, camera circling them at a full arm's length distance.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — Alone on the floor
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold,
+handheld camera, shallow depth of field. EXTERIOR — THE GARDEN DANCE FLOOR
+AT NIGHT, continuous.
+CAMERA (overall): a wide shot of the thinned, warm crowd, tightening to the
+couple.
+BEAT 1 (0-5s): CAMERA: wide shot, string lights fully lit against full
+darkness, the band slowed, the crowd thinned to its warmest core.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA in her ivory-and-gold gown and
+JI-HOON in his black tuxedo, dancing alone at the center, foreheads nearly
+touching.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet,
+just for him): TENIOLA (in elite British RP accent): "Do you remember what Hae-rin said to me, that
+first night. That I have a habit of walking into rooms that were never
+built for you."
+Mood: a quiet, private callback amid a very public night. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — "They had no choice but to rearrange"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold,
+static camera, shallow depth of field. EXTERIOR — THE DANCE FLOOR, continuous.
+CAMERA (overall): a close, slow-circling two-shot.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, low,
+close): JI-HOON: "I remember."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, a small
+real smile): TENIOLA (in elite British RP accent): "She was almost right. They weren't built for me. I
+think I just kept walking into them anyway until they had no choice but to
+rearrange themselves around me instead."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet,
+absolutely certain): JI-HOON: "This one built itself around you today on
+purpose. All four hundred of them. I watched it happen."
+Mood: the story's oldest insult, finally answered for good. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — Two worlds, one song
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold, slow
+handheld camera, shallow depth of field. EXTERIOR — THE DANCE FLOOR,
+continuous.
+CAMERA (overall): a slow circling wide shot.
+BEAT 1 (0-5s): CAMERA: close, Teniola laughing softly, resting her head
+against Ji-hoon's chest.
+BEAT 2 (5-10s): CAMERA: wide shot, the two of them turning slowly under the
+string lights.
+BEAT 3 (10-15s): CAMERA: wide shot, the drums and a string quartet both
+audible at once, neither drowning out the other, two entire worlds finally
+playing the same song.
+Mood: total, unguarded peace. Duration: 15 seconds.
+
+================================================================================
+SCENE 7 — "WHAT SHE KNOWS NOW" (Clips 33-36 | 8:00-9:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — The rise begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold, slow
+crane-up camera, shallow depth of field. EXTERIOR — HIGH ABOVE THE GARDEN,
+continuous, closing the film.
+CAMERA (overall): a slow, continuous rise above the entire wedding.
+BEAT 1 (0-5s): CAMERA: crane shot beginning at dance-floor height, TENIOLA
+and JI-HOON still turning slowly at the center.
+BEAT 2 (5-10s): CAMERA: rising further, the whole tent, both families
+scattered across it in coral, gold, black, and jade, string lights strung
+overhead like a second sky.
+BEAT 3 (10-15s): TENIOLA (V.O.) (SPEAKING; voiceover only, warm, reflective,
+unhurried): TENIOLA (V.O.) (in elite British RP accent): "Six years ago, a man I loved introduced me to
+his colleagues without the word 'girlfriend' in his mouth, and I told myself
+the missing word didn't mean anything. It meant everything."
+Mood: the film's closing reflection beginning over its widest possible
+image. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 34 | 8:15-8:30 — The smallest kind of love
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold, slow
+crane camera continuing to rise, shallow depth of field. EXTERIOR — HIGH
+ABOVE THE GARDEN, continuous.
+CAMERA (overall): the crane shot continuing its rise, wider still.
+BEAT 1 (0-5s): CAMERA: wide aerial-adjacent shot, the tent now a single warm
+constellation of light against the dark garden.
+BEAT 2 (5-10s): TENIOLA (V.O.) (SPEAKING; voiceover only): TENIOLA (V.O.) (in elite British RP accent):
+"I used to think being loved quietly, without anyone finding out what I was
+worth, was the safest kind of love there was. I know now it was just the
+smallest kind — the kind that fits in a room nobody else is allowed into."
+BEAT 3 (10-15s): CAMERA: wide shot, the dance floor below, Ji-hoon and
+Teniola still turning, tiny now against the whole scene.
+Mood: the film's core lesson, spoken plainly at last. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 35 | 8:30-8:45 — "Exactly what I was worth"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold,
+static high wide camera, shallow depth of field. EXTERIOR — HIGH ABOVE THE
+GARDEN, continuous.
+CAMERA (overall): a held high wide shot, unmoving.
+BEAT 1 (0-5s): TENIOLA (V.O.) (SPEAKING; voiceover only): TENIOLA (V.O.) (in elite British RP accent):
+"What I have now doesn't fit in any room at all. It took a courthouse
+clerk's mistake, a wine glass, a stolen bracelet, a folder with a deadline
+circled in another woman's handwriting, and eleven days I will never get
+back, to teach me the difference."
+BEAT 2 (5-10s): CAMERA: held wide shot, naira notes and the last drift of
+white frangipani petals settling slowly through the string-light glow over
+the whole garden.
+BEAT 3 (10-15s): TENIOLA (V.O.) (SPEAKING; voiceover only): TENIOLA (V.O.) (in elite British RP accent):
+"I would not trade a single humiliating minute of it."
+Mood: the whole story's cost, named and accepted without regret. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 36 | 8:45-9:00 — Final image
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic deep night-blue style cut through by warm string-light gold,
+static high wide camera holding on the final frame, shallow depth of field.
+EXTERIOR — HIGH ABOVE THE GARDEN, continuous, the closing shot of the
+entire series.
+CAMERA (overall): one unbroken held wide shot, no cuts, ending on a freeze.
+BEAT 1 (0-5s): TENIOLA (V.O.) (SPEAKING; voiceover only): TENIOLA (V.O.) (in elite British RP accent):
+"Every one of them was the price of finding out, for certain, exactly what
+I was worth — and exactly who was always going to say so, out loud, in
+front of everyone."
+BEAT 2 (5-10s): CAMERA: held high wide shot, at the exact center of the
+frame, small against the whole garden, JI-HOON dips TENIOLA once, slowly,
+her ivory-and-gold gown pooling like poured light across the grass.
+BEAT 3 (10-15s): CAMERA: the frame holds on the two of them, every string
+light in the garden reflected for one full second in her eyes, before the
+image slowly fades to black. TITLE CARD: "THE WOMAN THEY THOUGHT WAS POOR."
+SUPER: "SOME ROOMS HAVE TO BE WALKED INTO TWICE BEFORE THEY BELONG TO YOU."
+Mood: the final image of the entire series — total, earned, unhurried
+peace. Duration: 15 seconds.
+
+================================================================================
+END OF PART 11 GROK CLIP PACK — 36 CLIPS, 9:00 TOTAL RUNTIME
+================================================================================

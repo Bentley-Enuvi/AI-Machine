@@ -1,0 +1,451 @@
+================================================================================
+EPISODE 13a (Aug 28 upload) — "The Hidden Passport Episode 13"
+Runtime: 09:06 (546.44s) | Series: The Hidden Passport
+================================================================================
+
+## STORY PURPOSE
+This file's content is fully distinct across its entire 9:06 runtime — it is
+NOT a shot-for-shot re-upload of identical scenes. It covers four separate
+beats: (1) an escalating Sami/Kyra house-conflict over a dog occupying her
+room, ending on an implied-threat exit line; (2) a new, previously-unseen
+subplot introducing "Elizabeth," David's therapist, with mutual flirtation
+("maybe we will heal together... maybe even love again"); (3) Kyra forced
+into unpaid manual labor for a paying client of Sami's, culminating in Sami
+hurling the kidney-donation backstory at her as an insult ("return the
+kidney to its owner... prove you are not a parasite"); and (4) a family
+scene (Papa vs. Mama/Steven) over a pastor's "land liberation" prayer-scam
+pitching a ₦1,500,000 fee.
+
+I do not have the Aug 29 "Episode 13" file's content to compare directly, so
+I cannot confirm whether that file duplicates this one, covers different
+scenes from the same episode, or is simply mislabeled. What I can say: this
+file's dialogue is internally continuous and non-repeating from 0:00 to
+9:06 — there is no seam suggesting it loops back or repeats footage. Given
+that these AI-drama channels are known (per prior episodes in this project)
+to split single episodes into parts or occasionally repost with edits, my
+best guess is that the Aug 29 file is either a distinct set of scenes from
+the same numbered episode, or a separate genuinely-different episode that
+was mislabeled "13" — but this is a guess, not a finding, and should be
+reconciled against the other agent's report rather than assumed here.
+
+Structurally, this episode's real job is to open TWO new fronts at once: it
+plants a therapist/romance subplot for David that has no prior seeding in
+the bible (Episodes 01-09), and it plants a "prayer-scam pastor" subplot for
+the Nigeria-side family that also has no prior seeding. Meanwhile it pushes
+the Sami/Kyra arc from psychological cruelty into physical danger/exploitation
+(unpaid contract labor, an unexplained hidden pistol, and an implied "walk"
+threat while the wife is away).
+
+## OPENING HOOK
+The episode opens cold, mid-conflict, with no establishing narration: Kyra's
+first line is "What is the dog doing in my room and on my bed?" — the
+viewer is dropped directly into a domestic humiliation with zero setup. The
+unusual element is the specific image itself: a dog occupying a woman's bed
+is a jarring, almost comic degradation cue that Sami immediately weaponizes
+literally ("that dog is more important than you in this house"), stated
+twice for emphasis. The question that enters the viewer's mind is not "what
+happened" but "how did it get this bad, and how far will he take it" — the
+scene answers by escalating within 90 seconconds to Sami revealing his wife
+is away on vacation ("it is just you and me in this house... now you will
+see what I am truly capable of") and ordering Kyra to come with him to an
+unspecified place in the neighborhood "to walk." What's withheld: where
+they're going and what "truly capable of" means. A viewer would hesitate to
+scroll because the scene has moved from petty domestic cruelty to something
+that reads as physically ominous in under a minute and a half, with the
+exit line landing right on the location cut.
+HOOK TYPE: in-medias-res domestic humiliation escalating into an implied
+physical-danger cliffhanger (no narration, dialogue-only cold open).
+
+---
+# SCENE 01 — THE DOG IN HER ROOM
+TIME: 00:00–01:29 | LOCATION: Sami's house, living room / bedroom area
+(orange armchair, warm lamp lighting) | CHARACTERS: Kyra, Sami (off-screen
+dog implied, not shown mopping this frame)
+VISUAL ACTION: Contact sheet shows Kyra in an orange wrap dress, standing
+and gesturing angrily at Sami, who is seated calmly on a sofa/armchair in a
+casual shirt — a deliberate power-imbalance staging (he sits, she stands
+and pleads/argues). By 1:06 the framing tightens on the same setup as the
+exchange turns openly threatening.
+DIALOGUE (key lines): "What is the dog doing in my room and on my bed?" —
+"Kyra, that dog is more important than you in this house." — "I should go
+into town with which passport?" / "Whether you have a passport or not, find
+your way into town and stop disturbing me." — "I will call your wife now
+and tell her everything." / "Go ahead... do you think I'm afraid of her?"
+— "Angela, Angela, Angela." [Kyra mock-calls the wife's name] — "Do you
+think my wife is around? She has gone on vacation. It is just you and me in
+this house. Now, you will see what I am truly capable of." — "Come with
+me. We are going somewhere to walk. There is a place in this neighborhood
+where we can go." — "Are you ready to follow me?" / "Yes, I am."
+INFORMATION REVEALED: Sami has confiscated Kyra's passport a second time
+(referenced casually, "with which passport" — she has none to leave with).
+Sami's wife is named Angela and is currently away on vacation, leaving Kyra
+alone in the house with him. Sami escalates from petty cruelty (the dog) to
+an explicit threat of unspecified action once he confirms no one else is
+present.
+INFORMATION WITHHELD: What "the place in the neighborhood" is, what Sami
+plans to do there, and why Kyra capitulates ("yes, I am") instead of
+refusing outright.
+EMOTIONAL BEAT: Kyra's despair curdles from indignant to resigned/afraid
+within the scene; Sami's tone never rises — his flat, unbothered delivery
+("how is that my business," "find your way") is what makes the threat land
+as credible rather than performative.
+REALISM BEAT: The dog-vs-woman line is repeated verbatim twice, a
+naturalistic (if slightly clumsy) rhetorical tic rather than a scripted
+callback — consistent with the show's semi-improvised dialogue style seen
+in prior episodes.
+DISCUSSION TRIGGER: The line "that dog is more important than you in this
+house" is the kind of quotable-cruelty line built for comment sections and
+reaction clips.
+RETENTION PURPOSE: Cliffhanger-adjacent exit — ends on Kyra agreeing to
+follow Sami somewhere unspecified while they are alone, directly baiting the
+next scene/episode for payoff.
+TRANSITION: Hard cut to a completely different setting/subplot (David and
+Elizabeth) — no visual bridge, consistent with the show's scene-stacking
+style of parallel storylines rather than intercutting.
+
+---
+# SCENE 02 — THERAPY SESSION (DAVID & ELIZABETH)
+TIME: 01:30–02:48 | LOCATION: An office (floral-patterned wall art, wood
+desk — reads as a therapist's office) | CHARACTERS: David, Elizabeth
+(new named character — David's therapist)
+VISUAL ACTION: Contact sheet shows a woman in a floral top seated behind a
+desk in an office setting (1.9 min frame), and later David and Elizabeth in
+a more casual medium two-shot in the same office (2.7 min frame) — staging
+shifts from formal desk-and-client to a more relaxed, personal register as
+the conversation turns flirtatious.
+DIALOGUE (key lines): "Elizabeth, after our last therapy session on Monday,
+you told me our next session will be on Friday. But today is Tuesday and
+you invited me to come. Why this sudden change?" / "Yes, exactly. I invited
+you." — "David, have you eaten?" ... "he once told me that heartbreak was
+one of the reasons you chose to stay single and dedicate yourself to
+helping other people heal. Maybe it's time you give yourself that same
+chance to heal... you deserve to be happy again. And maybe even love
+again." — "Who is the therapist now?" / "Anybody can be a therapist.
+Besides, you haven't completely healed yourself either... So, maybe we will
+heal together." — "Come with me. Let's go and eat." / "Alright, let's go."
+INFORMATION REVEALED: A new character, Elizabeth, is confirmed as David's
+therapist and has been seeing him on a Monday/Friday cadence; she broke
+the pattern to call him in early, on a pretext (checking if he'd eaten),
+that reads as a deliberate excuse to see him. Both characters have subtext
+suggesting mutual romantic interest, with David explicitly reframing their
+dynamic ("who is the therapist now") and Elizabeth accepting the "heal
+together" framing rather than shutting it down. Elizabeth is stated to be
+single because of her own past heartbreak, mirrored against David's.
+INFORMATION WITHHELD: No context is given for how much time has passed
+since the bible's last confirmed David beat (the public suicide attempt and
+custody). This scene reads as David functioning normally, out in public,
+capable of banter and flirtation — a significant tonal gap that the episode
+does not address or explain.
+EMOTIONAL BEAT: Warm, teasing, mutually vulnerable — a tonal outlier against
+every other scene in this episode, functioning as an emotional palate
+cleanser between two much darker plotlines.
+REALISM BEAT: The back-and-forth about "have you eaten" as a coded caring
+gesture, and Elizabeth's "watching my weight" deflection, are naturalistic,
+lightly comic beats.
+DISCUSSION TRIGGER: The "maybe we will heal together" / "maybe even love
+again" lines are clearly designed as shipping-bait for viewers who want to
+see David move on.
+RETENTION PURPOSE: Introduces a brand-new romantic open loop (will David and
+Elizabeth become a couple?) entirely independent of the Kyra/Sami and family
+plotlines — widens the show's stakes rather than resolving anything.
+TRANSITION: Hard cut to Kyra alone in a large hall with a mop — no bridge.
+CONTINUITY FLAG: This scene is not seeded anywhere in the Episodes 01-09
+bible, and its casual, healed-enough-to-flirt tone sits awkwardly next to
+the bible's last known David beat (public suicide attempt, taken into
+custody). Either substantial time has passed off-screen, this scene occurs
+earlier in the internal timeline than that event despite the "Episode 13"
+label (the show has shown non-linear ordering before), or this is a new
+writer-introduced retcon/soft reset of David's arc. Flagging rather than
+resolving.
+
+---
+# SCENE 03 — KYRA'S MONOLOGUE (THE HALL, ALONE)
+TIME: 02:49–03:19 | LOCATION: A large event hall (bare floor, rows of
+stacked/arranged chairs visible) | CHARACTERS: Kyra (solo, direct-address
+internal monologue)
+VISUAL ACTION: Kyra alone, mop in hand, in the same orange dress from Scene
+01 (visual continuity marker — same day/outfit), speaking to herself/camera
+in a hall clearly not her home.
+DIALOGUE (key lines): "So, I now have to mop this whole hall just to have a
+place to sleep. Sammy must have collected money from the man holding this
+conference and brought me here to work so he can take the money for
+himself... I never believed in karma, but right now, I don't even know what
+is happening to me. Even the pistol hidden under the bed, I cannot touch it
+anymore. No, I have another plan. I will expose Sammy in front of his wife
+and end this once and for all. I will wait for his wife to return, even if
+I have to face the consequences after that. Let us see Sammy. You have no
+idea who you are dealing with."
+INFORMATION REVEALED: Kyra has correctly guessed Sami's exploitation scheme
+(pocketing a client's payment while using her as free labor) before it is
+confirmed in Scene 04. She states a plan: wait for Angela (the wife) to
+return and expose Sami directly to her face.
+INFORMATION WITHHELD: The pistol. This is a brand-new, unexplained detail —
+"even the pistol hidden under the bed, I cannot touch it anymore" implies
+(a) there is a gun hidden under a bed in this house, (b) Kyra has known
+about it and previously could/would touch it, and (c) something now
+prevents her (most likely literal: the dog now occupies that bed/room from
+Scene 01, physically blocking access). The episode never states whose gun
+it is, why it's there, or what Kyra intended to do with it. This is a
+loaded, deliberately ambiguous line — self-defense weapon, means of escape,
+or worse — left entirely open.
+EMOTIONAL BEAT: Shift from despair to grim resolve — the "you have no idea
+who you are dealing with" closing line is a rare moment of Kyra reclaiming
+agency/threat posture rather than pure victimhood.
+REALISM BEAT: Direct-address internal monologue delivered mid-chore, a
+recurring device in this show for exposition without a scene partner.
+DISCUSSION TRIGGER: The pistol line is the single most speculation-bait
+detail in the episode — an unexplained Chekhov's gun (literally) dropped
+with no setup and no immediate follow-up.
+RETENTION PURPOSE: Plants a major unresolved object (the pistol) and a
+concrete plan (expose Sami to Angela) — both are pure open loops carried
+forward with zero resolution in this episode.
+TRANSITION: Direct continuation — Peter (a new character) arrives at the
+hall, folding into the same location/scene.
+
+---
+# SCENE 04 — SAMI AND PETER (THE CLIENT)
+TIME: 03:19–04:26 | LOCATION: Same event hall | CHARACTERS: Sami, Peter
+(new character — the client renting the hall for a conference), Kyra
+(present, mopping, silent during this exchange)
+VISUAL ACTION: Contact sheet shows Sami and another man (maroon/dark polo)
+in conversation mid-hall, then focuses on Sami alone reassuring Peter.
+DIALOGUE (key lines): "Sammy, what is going on? You told me you would bring
+three or four people to mop this place... Why is there only one girl here?"
+/ "Don't worry about that. That girl is very hard-working. She will handle
+everything." — "It is already 9am and the meeting starts by 12.30pm...
+Are you sure one person can [do this]?" / "I assure you Peter, she will
+finish within two hours or at most two hours and 30 minutes. You have my
+word." — "I paid you $1,500 to handle the cleaning and the arrangement. So
+tell me what exactly is going on. Why are you doubting me?" — "If this hall
+is not ready by 12, I will refund your entire payment. Every dollar." /
+"Okay. Wait and see."
+INFORMATION REVEALED: Confirms Kyra's suspicion exactly: Peter paid Sami
+$1,500 for hall cleaning/setup ahead of a 12:30pm conference, and Sami is
+supplying only Kyra (unpaid) to do the entire job alone within roughly 2–3
+hours, pocketing the difference. This is concrete financial detail —
+specific dollar amount, specific timeline — that grounds Sami's exploitation
+in verifiable terms rather than vague cruelty.
+INFORMATION WITHHELD: Whether Peter ever learns Kyra isn't a paid
+professional worker, and whether the hall gets finished on time (never
+shown/resolved on-screen).
+EMOTIONAL BEAT: Comic-adjacent tension (Sami's overconfident reassurances
+against an implausible timeline) layered over the audience's awareness that
+Kyra is the one actually bearing the risk of the bet Sami is making with her
+labor.
+REALISM BEAT: Specific dollar figures ($1,500) and clock-time deadlines
+(9am start, 12:30pm meeting) — the show's naturalistic economic detail
+matches prior episodes' habit of quoting exact sums (₦20–30 million pressure
+from Steven, etc.).
+DISCUSSION TRIGGER: Sami's confident lie to Peter's face ("that girl is
+very hard-working... you have my word") while Kyra silently mops in the
+background is a dramatic-irony beat viewers are likely to call out.
+RETENTION PURPOSE: Externally validates Kyra's monologue theory in near
+real time — a fast-payoff loop that rewards attentive viewers within
+seconds of the setup.
+TRANSITION: Peter exits (implied); Sami turns his attention directly to
+Kyra within the same scene/location.
+
+---
+# SCENE 05 — SAMI TURNS ON KYRA / THE KIDNEY INSULT
+TIME: 04:26–05:25 | LOCATION: Same event hall | CHARACTERS: Sami, Kyra
+VISUAL ACTION: Contact sheet shows Sami standing directly over/beside Kyra
+as she mops, a close, confrontational two-shot — the power dynamic from
+Scene 01 (him seated/she standing) inverted into him looming while she
+works at floor level.
+DIALOGUE (key lines): "Kyra, why are you being so slow?... We have to
+leave here within the next two hours." / "Sammy, just get out of here and
+allow me to do this work my own way." — "Kyra, if you are not done with
+this job within the next two hours, just know that you are not coming back
+to the house... Do you understand me?" — "Sammy, I don't blame you. I blame
+myself for resigning from my job, ending my relationship and cutting ties
+with everything I knew just to come here in search of a better life." —
+"That only shows how foolish you are. You keep moving around looking for
+someone to depend on. You are a parasite." / "Did you just call me a
+parasite?" / "Of course you are a parasite. If you are not, then return the
+kidney to its owner and prove to me that you are not a parasite. Return
+what was given to you." — "Sammy, it is fine. Do whatever you like. But one
+day you will regret everything you are doing to me." / "You will not see
+that day. The only thing you will see is the sky."
+INFORMATION REVEALED: Kyra explicitly owns her own agency in the breakup
+("I blame myself for... ending my relationship") — the first time in this
+episode she takes responsibility rather than framing herself as purely a
+victim of circumstance. Sami, in an insult, directly invokes David's kidney
+donation to Kaira ("return the kidney to its owner") — meaning Sami is
+aware of this specific, private backstory detail, weaponizing it purely to
+degrade her.
+INFORMATION WITHHELD: How Sami knows about the kidney donation (whether
+Kyra told him herself, in confidence, at some earlier point, or whether it
+is simply common knowledge/rumor) is never addressed.
+EMOTIONAL BEAT: The scene's cruelest moment by far — Sami reaches for the
+one biological, irreversible thing David gave Kaira and turns it into a
+taunt, which is a new low even by this character's established standard.
+Sami's closing line ("the only thing you will see is the sky") is
+deliberately ambiguous — could mean death, could mean nothing more than
+"you'll be homeless/outdoors" — but lands with clear threatening intent.
+REALISM BEAT: The insult escalates organically from a work-pace argument
+into a deeply personal attack, matching the show's pattern of using small
+domestic friction as the entry point into its darkest lines.
+DISCUSSION TRIGGER: "Return the kidney to its owner" directly links this
+episode's America plotline back to the show's founding organ-donation
+premise — a clip-worthy, thematically loaded line likely to generate
+"omg he really said that" reactions and connects two previously-separate
+story strands (Nigeria/David and America/Sami) for the first time.
+RETENTION PURPOSE: Ends the Kyra/Sami arc for this episode on an unresolved,
+ominous threat ("the only thing you will see is the sky") rather than any
+resolution of the hall job, the pistol, or the exposure plan.
+TRANSITION: Hard cut to Nigeria — the family living room — no bridge.
+
+---
+# SCENE 06 — THE PASTOR'S "LAND LIBERATION" PITCH
+TIME: 05:25–09:06 (episode end) | LOCATION: Family living room, Nigeria
+(matching outfits — Papa and Steven in white agbada-style outfits, Mama in
+a yellow/gold traditional outfit and headwrap) | CHARACTERS: Papa, Mama,
+Steven
+VISUAL ACTION: Contact sheet shows the three standing in a triangle
+formation in the living room for most of the scene (5.7–8.0 min frames),
+with a final frame (8.7 min) showing physical closeness/an embrace-like
+gesture between family members despite the argument's contentious content —
+a visual softening that contrasts with the dialogue's tension.
+DIALOGUE (key lines): "Papa, please I want you to take this seriously...
+It [concerns] our family, Kara, you and me and the future of this family...
+We need to come together and remain united." / "Of course unity is
+important, but not at the expense of common sense... Ever since you people
+started this whole American arrangement with Kara, I have preferred to
+stay on my own." — "It is about what the pastor told me. That great man of
+God... He said we need what he called a land liberation for this family...
+our enemies have buried charms and other spiritual objects in the land
+where we are living." — "This is exactly how I know you have been
+brainwashed. That pastor has filled your mind with fear and negativity...
+He asked you to bring money for materials, olive oil and other things...
+correct?" — "He is asking for 1,500,000 for the land liberation." / "How
+much did God charge you for the life you have and the oxygen you breathe?
+Is the oxygen not free?... If God wanted to charge you for the oxygen you
+breathe, would you be able to afford it?" — "Nobody is attacking me and
+nobody has buried anything in this house. If he claims that something is
+buried here, let him prove it. That is exactly how these people operate.
+They create fear, then offer themselves as the solution... he is not coming
+into my house for any land liberation." — "Mama, I told you Papa would not
+agree. He does not want Kara to succeed. He knows that if this prayer is
+done, things might change for her." / "[Papa, to Steven] Seeing you a
+grown man accepting everything without questioning, it shows how badly you
+have been influenced. I am ashamed... This discussion is over. I have
+nothing more to say." / "Can you imagine? So that is the end of it all."
+INFORMATION REVEALED: A brand-new subplot — a pastor has told Mama that the
+family's property has buried "charms and spiritual objects" placed by
+enemies/jealous neighbors opposed to Kaira's success in America, and that a
+₦1,500,000 "land liberation" prayer ceremony is required to remove them.
+Steven backs Mama's request; Papa flatly refuses and delivers an extended,
+pointed rebuttal framing the pastor as a fear-based scammer.
+INFORMATION WITHHELD: Whether Mama and Steven will pursue the ritual/payment
+without Papa's consent or the house's participation (Papa explicitly says
+"if you decide to borrow money and give him, that is your choice" — leaving
+the door open for them to proceed elsewhere), and whether the pastor or any
+concrete consequence of this subplot appears again.
+EMOTIONAL BEAT: Papa is the clear moral center of the scene (as established
+in the bible), delivering an impassioned, almost sermon-like rebuttal of
+prosperity-gospel exploitation; Mama and Steven's shared frustration lands
+as genuine but their motive (funding for "family unity"/prayers, layered on
+top of Steven's already-established wedding-money pressure) reads as another
+version of the same extraction pattern seen throughout the series.
+REALISM BEAT: Papa's rhetorical device — "how much did God charge you for
+the oxygen you breathe" — is a specific, culturally-grounded argument style
+(religious-skepticism-via-religious-logic) that feels observed rather than
+generic.
+REALISM/TRANSCRIPTION FLAG: One line ("Martin is buried here") appears
+to be a speech-to-text misfire — in context Papa is mid-argument insisting
+nothing is buried and that he is fine/protected, so this is very likely a
+garbled rendering of something like "nothing is buried here," not an actual
+new name/character. Treating as transcription noise, not canon. There is
+also a clearly corrupted line ("the people of the city of the city of the
+city...") that is pure transcription/audio artifact and carries no content.
+DISCUSSION TRIGGER: Papa's "oxygen" monologue is quotable, meme-ready
+pushback against prosperity-gospel pastors — the kind of line built to
+generate agreement/argument in comments.
+RETENTION PURPOSE: Ends the episode on an unresolved family fracture —
+Papa's refusal is firm but does not foreclose Mama/Steven acting behind his
+back, and the closing line ("Can you imagine? So that is the end of it
+all.") is delivered with resigned frustration rather than acceptance,
+signaling this is not actually over.
+TRANSITION: Episode ends here (no further scenes; runtime concludes at
+09:06).
+
+================================================================================
+RETENTION MAP — EPISODE 13a
+================================================================================
+00:00 — Cold open, no context: dog-in-the-bed humiliation (instant hook)
+01:06 — Escalation: "you will see what I am truly capable of" (dread beat)
+01:29 — Kyra agrees to follow Sami somewhere unnamed (mini-cliffhanger)
+01:30 — Hard tonal pivot: warm/flirty therapist subplot (contrast beat)
+02:35 — "Maybe we will heal together" (new romance tease)
+02:49 — Kyra's monologue reveals the pistol under the bed (speculation bait)
+03:19 — Peter's arrival externally confirms Kyra's theory in real time
+04:26 — Sami looms over Kyra, power-dynamic visual inversion
+05:04 — "You are a parasite... return the kidney to its owner" (arc-crossing gut-punch)
+05:23 — "The only thing you will see is the sky" (ominous, ambiguous threat)
+05:25 — Hard cut to Nigeria: new pastor-scam subplot cold open
+07:14 — "He is asking for 1,500,000" (concrete financial stakes)
+09:06 — Ends on unresolved family fracture, no scene of reconciliation shown on-screen
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 13a
+================================================================================
+1. Where is Sami taking Kyra "to walk," and what does he mean by "you will
+   see what I am truly capable of"? (opened 01:06, unresolved)
+2. Whose pistol is hidden under the bed, why could Kyra "touch it" before
+   and not now, and what was/is she planning to do with it? (opened 02:56,
+   unresolved — the single largest new mystery object introduced this
+   episode)
+3. Will Kyra actually expose Sami to Angela (the wife) once she returns
+   from vacation, and when does Angela return? (opened 03:04, unresolved)
+4. Does the hall get finished/cleaned in time for Peter's 12:30pm meeting,
+   and does Peter ever learn Kyra is unpaid, uncredentialed labor? (opened
+   03:36, unresolved — scene ends before the deadline is shown)
+5. How does Sami know about David's kidney donation to Kaira, and did Kyra
+   herself disclose it? (opened 05:04, unresolved)
+6. What does Sami's closing threat "the only thing you will see is the sky"
+   actually mean — death, homelessness, something else? (opened 05:23,
+   unresolved)
+7. Will Mama/Steven pursue the pastor's "land liberation" ritual and the
+   ₦1,500,000 payment without Papa's consent, given Papa explicitly left
+   that door open ("if you decide to borrow money and give him, that is
+   your choice")? (opened 08:34, unresolved)
+8. Will David and Elizabeth's mutual attraction develop into an actual
+   relationship, and how does this square with David's last known state in
+   the bible (public suicide attempt, custody)? (opened 01:30, unresolved —
+   also a continuity question, not just a plot one)
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 13a
+================================================================================
+- "Kyra, that dog is more important than you in this house." (repeated
+  twice) — instantly quotable cruelty line.
+- "I should go into town with which passport?" — a direct, blunt
+  reassertion of the show's title motif in a single line.
+- "Return the kidney to its owner and prove to me that you are not a
+  parasite." — the episode's most shocking line; ties the America plot
+  directly back to the founding kidney-donation premise.
+- "The only thing you will see is the sky." — ambiguous, ominous, and
+  purpose-built for comment-section theorizing.
+- "How much did God charge you for the life you have and the oxygen you
+  breathe?" — Papa's extended rebuttal is quotable, meme-ready religious
+  skepticism likely to generate strong agree/disagree reactions.
+- "Maybe we will heal together... and maybe even love again." — shipping
+  bait for a brand-new pairing (David/Elizabeth).
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+This episode closes without resolving any of its four active threads: Kyra
+still has not confronted Angela or explained the pistol; the hall-job
+deadline is never shown paying off; Sami's final threat is left hanging
+uninterpreted; and the pastor/land-liberation money fight ends on Papa's
+refusal without showing whether Mama and Steven comply or go around him.
+Given the bible's noted pattern of "Kayla Set To Expose Sammy" / "Kyra Set
+To Do The Unexpected" / "Sammy Pays Kyra With Her Own Coin" episode titles
+already circulating in the wider series, the most likely next-episode
+payoff is the Angela-confrontation Kyra plans in Scene 03/05 — this episode
+plants that fuse without lighting it. The David/Elizabeth subplot and the
+pastor subplot both read as newly-opened, freestanding threads with no
+immediately obvious tie to the Kyra/Sami main line, and their resolution
+(or lack of one) should be checked against whatever the companion agents
+find in Episodes 10-12 and the parallel Aug 29 "Episode 13" file.

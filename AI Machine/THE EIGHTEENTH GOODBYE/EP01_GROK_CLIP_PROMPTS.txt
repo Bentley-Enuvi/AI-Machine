@@ -1,0 +1,1019 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 01 "NUMBER EIGHTEEN"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 1, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP01_Number_Eighteen.txt) is untouched and remains the source of truth for
+  story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 26. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 26 clips x 15 seconds = 6 minutes 30 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- CRITICAL RULE — PHONE CALLS / SINGLE SPEAKER ON SCREEN: whenever a clip has
+  only ONE character visible (a phone call where the other person is heard
+  only, never shown), every beat where the unseen caller speaks MUST say so
+  explicitly and MUST state that the on-screen character's mouth stays closed
+  and does not move during that line. Without this, Grok will lip-sync the
+  ONE visible face to BOTH voices, making the on-screen character appear to
+  say the other person's dialogue too. Always label the unseen speaker's
+  lines "(male V.O., audio-only)" or "(female V.O., audio-only)" — never bare
+  "(V.O.)" — and add a line like "her/his mouth stays closed and does not
+  move" in that beat's camera/action description. This was found and fixed
+  after a real generation showed the visible character mis-voicing the
+  unseen caller's lines — treat every future phone-call clip the same way.
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN AT ONCE: whenever two or more
+  characters are visible together (not a phone call — everyone is in frame),
+  Grok can attribute a line to the WRONG visible face even when the line is
+  correctly labeled with a name, if there's nothing anchoring which face is
+  which. Every scene with 2+ people on screen must (1) fix each character to
+  a stated position — e.g. "left to right: DAMI — ADRIAN — OBI" — repeated
+  identically in every clip of that scene, (2) restate that position next to
+  the character's name every time they speak or are described (e.g. "OBI,
+  the man on the RIGHT"), and (3) mark every line of dialogue "SPEAKING" and
+  explicitly rule out the other visible characters for lines where mix-ups
+  are likely (e.g. "only Adrian speaks this line, not Dami or Obi"). This was
+  found and fixed after a real generation had one character ask a question
+  that was actually written for a different character, and had a third
+  character answer a line written for someone else. Treat every future
+  multi-person scene the same way — fixed seating/standing positions stated
+  every time, not just once at the top of the scene.
+- STANDING STRUCTURE RULES (apply to every episode, not just this one): (1)
+  open with a real hook in the first 0-3 seconds — no slow build; (2) every
+  ~10 seconds should land something new (a hook, an action, a reveal), not
+  a scene coasting on atmosphere; (3) use genuine location variety per
+  episode — not just two or three settings; (4) every episode ends on a
+  cliffhanger, no soft landings; (5) let a character use wordplay sometimes
+  — a line with a double meaning rather than a flat statement; (6) this is
+  NOT a horror series — Adrian's Scene 1 nightmare and Ngozi's spirit-
+  husband material are the only deliberately ambiguous supernatural threads
+  in the whole season; don't add new horror-movie devices (shadows,
+  stingers, monster teases) to other characters' scenes — end on a
+  character/relationship-driven cliffhanger instead.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home she wears a soft, visibly expensive oversized designer t-shirt
+(grey or faded-pink) and matching soft jogger shorts — loungewear, not
+budget wear. At the office or in more composed
+scenes she wears a fitted cream or beige knee-length dress with
+three-quarter sleeves and a thin belt at the waist, small diamond stud
+earrings, a delicate bracelet, nude pointed-toe heels. Her hands are
+expressive — she gestures when arguing, goes still when devastated.
+Signature physical tell: when she is about to cry, her jaw sets hard first,
+chin lifting slightly, before the tears actually come — she fights it
+visibly before she loses. VOICE: clear alto range, unmistakably Lagos-
+Nigerian English — rhythmic, quick consonants, rising pitch on rhetorical
+questions ("Did a GHOST visit you?"), can go from a rapid-fire, almost
+musical scold straight into a cracked, quiet whisper inside the same
+breath. When she laughs for real (not performed), it's a short, surprised,
+slightly husky bark, cut off fast, like she didn't mean to let it out.
+
+ADRIAN — SHOWN ON CAMERA throughout every scene he appears in, including
+every clip covering his phone call with Bella, from the moment the call
+begins until it ends (intercut with Bella's side, not left as a disembodied
+voice). A Nigerian man in his mid-30s, athletic-broad build, deep-brown
+skin, closely cropped fade haircut, a full, well-groomed black beard, a
+small silver stud in one ear. Dressed in a sharply tailored charcoal-grey
+suit jacket over a white dress shirt worn open at the collar, no tie, a
+white pocket square. He is seated in a black leather executive office
+chair, one hand holding his phone to his ear, elbow on the armrest, his
+expression tense and guarded, eyes flicking away from camera when the
+conversation turns difficult. RECURRING SETTING — ADRIAN'S OFFICE: a modern
+high-rise office at dusk, floor-to-ceiling windows behind him showing a
+lit-up city skyline, warm gold desk-lamp light, a dark wood desk, a
+bookshelf with a small brass globe and framed items just visible behind
+him. VOICE: deep baritone, tired, with the particular flatness of someone
+who has already decided to disappear and is only delivering the closing
+lines. Speaks in short, clipped sentences, long pauses before each one,
+faint audible breath before he says anything difficult — the sound of a
+man choosing every word to reveal as little as possible. Lagos-Nigerian
+accent, softer and more clipped than Bella's, almost formal even in
+refusal.
+
+FUNKE ADEBAYO — Bella's best friend, heard only in this episode as a
+phone voice (audio only, no visual needed, but if a visual is generated:
+curvier build, big natural afro tied loosely, bold gold hoop earrings,
+brightly patterned outfit, hands constantly moving when she talks even on
+a call). VOICE: high-energy, fast, loud, theatrical Lagos-Nigerian accent
+that leans hard into exaggerated pitch swings for comic effect — she can
+go from a gasp to a shout to a cackle inside two seconds. Her exclamations
+("Ah-ah!", "Ah ah ah!", "Imagine!") should land like punctuation marks,
+sharp and sudden, not smoothed over. Underneath the noise there is real,
+unshowy loyalty — her volume is affection, not cruelty.
+
+MRS. COLE — Bella's mother, refined and elegant, early-to-mid 60s, warm
+deep-brown skin with fine, graceful features and a warm, easy smile. For
+formal family occasions she wears an elaborate champagne-gold gele
+(elaborately folded traditional head tie) with a matching gold-threaded
+lace or sequined traditional outfit, a fine gold necklace and matching
+drop earrings — the look of a dignified society woman, not a plain
+housewife. For ordinary days at home she wears a well-tailored, visibly
+expensive Ankara buba and wrapper in rich, high-quality fabric, still with
+subtle gold jewelry — never downscale, even casually. Hands often busy —
+directing household staff, adjusting her
+outfit — even mid-argument. VOICE: matronly, warm at the edges but naggy
+in cadence, a rising sing-song lilt when listing grievances ("because your
+Aunty Ngozi's daughter—"), the pitch climbing with each clause, but the
+moment something lands too hard emotionally, her voice drops suddenly,
+flat and quiet, all performance gone.
+
+MR. CHIDI COLE — Bella's father, dignified and composed, early-to-mid 60s,
+a full, well-groomed grey beard, deep-brown skin. For formal or "chief-at-
+home" scenes he wears an elaborate traditional navy-and-gold aso-oke
+agbada with a matching cap, a large coral bead necklace, and carries a
+polished wooden cane with a silver handle — the bearing of a respected
+elder, not a background father. For ordinary family-dinner scenes he wears
+a crisp, visibly expensive tailored traditional shirt in fine fabric,
+buttoned to the collar, a gold wristwatch at his cuff — never plain or
+downscale. Sits very still,
+hands folded or resting flat on the table (or on his cane), eyes down more
+than on the people talking. VOICE: low, slow, economical — he uses roughly
+a third as many words as anyone else in the room, and the silences between
+his sentences are where the actual information lives. A faint, almost
+imperceptible catch in his throat is the only sign of the guilt he's
+carrying.
+
+NEIGHBOR — heard only, unseen, through a wall. A generic, concerned Lagos
+neighbor's voice, shouted, ordinary and startled rather than angry.
+
+RECURRING SETTING — BELLA'S APARTMENT: A beautiful, spacious, clearly
+expensive apartment in a high-rise tower in Lekki Phase 1, Lagos —
+reflecting Bella's wealthy family background, not a starter flat. Floor-
+to-ceiling windows with a skyline or lagoon view, polished marble or wide-
+plank engineered hardwood floors, a plush designer area rug, sleek modern
+furniture (a tufted velvet headboard, a minimalist glass-and-brass side
+table, a curated set of fresh flowers), tasteful art on the walls, warm
+recessed lighting supplementing the window light. Visual grade: warm,
+naturalistic, slightly desaturated shadows, handheld-feeling camera rather
+than glossy studio polish — the emotion should still read as a real
+Nollywood domestic drama, not a real-estate commercial, even though the
+space itself is unmistakably upscale.
+
+RECURRING SETTING — THE COLE FAMILY MANSION DINING ROOM, IKOYI: A grand,
+old-money family estate in Ikoyi, Lagos — the Cole family reads as
+seriously wealthy, and every detail of this room should confirm it,
+never contradict it. A long, gleaming dark mahogany dining table set for
+a formal Sunday family lunch, fine white china with a gold rim, crystal
+water glasses, polished silver cutlery, cloth napkins in silver rings, a
+low arrangement of fresh flowers as a centerpiece. Elegant matching
+upholstered dining chairs (no mismatched furniture anywhere in this
+house). A crystal chandelier overhead in place of a plain ceiling fan.
+Large windows dressed with heavy tailored drapes, framed original art
+(not just family photographs) on the walls alongside a few tasteful
+formal family portraits, gleaming marble or dark polished hardwood
+floors, a discreet uniformed household steward visible in the background
+serving or clearing dishes. The Sunday spread itself is lavish and
+elaborately plated — jollof rice, grilled fish, coconut rice, salad,
+chin chin — clearly catered or prepared by domestic staff, not a modest
+home-cooked afternoon meal. Visual grade: bright, warm, slightly
+glamorous daylight through tall windows, more saturated and polished than
+the apartment scenes, the specific golden light of a wealthy Lagos
+family's Sunday afternoon.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos traffic hum (softened, as befits a well-
+insulated estate), birdsong in daylight exteriors-adjacent interiors, the
+faint clink of fine china and cutlery in the dining room, near-total
+quiet in the apartment scenes except for breathing and dialogue — silence
+is a deliberate tool here, not
+an absence.
+
+================================================================================
+SCENE 1 — "THE CALL" (Clips 1-10 | 0:00-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Please don't call me again."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting, soft
+handheld camera drift (not shaky, just faintly alive), shallow depth of
+field, intercutting between two locations within the same clip.
+BEAT 1 (0-5s): INTERIOR — a beautiful, spacious, clearly expensive high-rise apartment in Lekki Phase 1, Lagos, late morning, soft directional sunlight through gauzy
+curtains, warm lamp-lit tones, a plush designer area rug, a house plant on the
+windowsill just out of focus in the background. BELLA COLE, a 34-year-old
+Nigerian woman — fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+past her shoulders, wearing a soft, visibly expensive oversized designer t-shirt —
+sits on the edge of her unmade bed, phone pressed to her ear, answering
+mid-conversation, expression calm, almost bored.
+BEAT 2 (5-10s): CUT TO — INTERIOR, ADRIAN'S OFFICE: a modern high-rise
+office at dusk, floor-to-ceiling windows showing a lit city skyline behind
+him, warm gold desk-lamp light, dark wood desk. ADRIAN, a Nigerian man in
+his mid-30s, athletic build, deep-brown skin, closely cropped fade,
+full groomed black beard, small silver ear stud, wearing a tailored
+charcoal-grey suit jacket over a white shirt open at the collar, seated in
+a black leather executive chair, phone to his ear, expression tense and
+guarded. He speaks first, in a deep tired baritone, Lagos-Nigerian accent,
+short clipped sentences: ADRIAN (quiet, flat): "Please don't call me
+again."
+BEAT 3 (10-15s): CUT BACK — Bella in her bedroom, brow furrowing fully
+now, disbelief creeping into her voice, clear Lagos-Nigerian alto: BELLA:
+"Adrian. Is this a joke?" Hold on a tight medium close-up of her face as
+the question lands, camera motionless, waiting.
+Mood: quiet, ordinary domestic morning curdling into dread in real time —
+underplayed, not yet loud. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "You said it twice."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting, soft
+handheld camera drift, shallow depth of field, intercutting between two
+locations.
+BEAT 1 (0-5s): INTERIOR — same upscale Lekki Phase 1, Lagos bedroom: warm lamp-lit
+tones, gauzy curtain light, woven rug, unmade bed. BELLA COLE — 34-year-
+old Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+past her shoulders, soft, visibly expensive oversized designer t-shirt — is still seated
+on the edge of the bed, phone to her ear, leaning forward, elbow on knee.
+Her voice rises sharply, incredulous, clear Lagos-Nigerian alto: BELLA:
+"No." A short, disbelieving exhale follows the word.
+BEAT 2 (5-10s): CUT TO — INTERIOR, ADRIAN'S OFFICE, same high-rise office
+at dusk, city skyline behind him, warm gold desk-lamp light. ADRIAN — mid-
+30s, athletic build, deep-brown skin, closely cropped fade, full groomed
+black beard, small silver ear stud, charcoal-grey suit jacket, white shirt
+open at the collar, seated in his black leather chair — replies, voice
+low and evasive, Lagos-Nigerian accent: ADRIAN (quiet): "I know it's
+sudden. I'm sorry."
+BEAT 3 (10-15s): CUT BACK — Bella stands halfway, phone still clamped to
+her ear, voice climbing fast, rhythmic and rhetorical, free hand slicing
+the air: BELLA: "Yesterday — YESTERDAY — you told me you loved me. You
+said it twice. I remember, because I made you say it a second time to be
+sure!" Camera pushes in slightly to a tight medium close-up as her voice
+peaks.
+Mood: disbelief tipping fast into anger, comic exasperation still visible
+under the hurt. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Did a ghost visit you?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting,
+handheld camera drift, shallow depth of field, intercutting between two
+locations.
+BEAT 1 (0-5s): INTERIOR — same upscale Lekki Phase 1, Lagos bedroom, warm lamp-lit
+tones. BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build,
+warm light, fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair loose past her shoulders, oversized faded-pink cotton
+t-shirt — is now fully standing, pacing a tight line beside the bed, phone
+pressed hard to her ear, voice loud and fast: BELLA (loud, fast): "So what
+changed between yesterday and today?!" Her free hand gestures sharply
+outward on "changed."
+BEAT 2 (5-10s): She stops pacing abruptly, voice rising into near-
+shouting, half-serious half-mocking: BELLA: "Did you wake up with amnesia?
+Did a ghost visit you?!"
+BEAT 3 (10-15s): CUT TO — INTERIOR, ADRIAN'S OFFICE, same high-rise office
+at dusk, city skyline behind him. ADRIAN — mid-30s, athletic build, deep-
+brown skin, closely cropped fade, full groomed black beard, small silver
+ear stud, charcoal-grey suit jacket, white shirt open at the collar,
+seated in his black leather chair — says nothing, just exhales slowly,
+looking away from camera toward the window, jaw tight, visibly deciding
+whether to tell her the truth. Silence lands hard on both ends. Hold on a
+medium close-up of his conflicted face, motionless.
+Mood: rapid comic frustration snapping suddenly into genuine tension.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Actually..."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting,
+handheld camera drift, shallow depth of field, slight desaturation
+creeping into the color grade for tension, intercutting between two
+locations.
+BEAT 1 (0-5s): INTERIOR, ADRIAN'S OFFICE — modern high-rise office at
+dusk, floor-to-ceiling windows showing a lit city skyline, warm gold desk-
+lamp light, dark wood desk. ADRIAN — mid-30s, athletic build, deep-brown
+skin, closely cropped fade, full groomed black beard, small silver ear
+stud, charcoal-grey suit jacket, white shirt open at the collar, seated in
+his black leather executive chair, phone to his ear — speaks reluctantly,
+deep tired baritone, halting delivery, faint audible breath before the
+difficult word, Lagos-Nigerian accent: ADRIAN (halting, quiet): "Actually
+... I saw something last night."
+BEAT 2 (5-10s): CUT TO — INTERIOR, same upscale Lekki Phase 1, Lagos bedroom. BELLA
+COLE — 34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose past her shoulders, soft, visibly expensive oversized designer t-shirt —
+stands frozen beside the bed, phone still to her ear, her expression
+shifting instantly to alarm, grip on the phone visibly tightening,
+knuckles paling.
+BEAT 3 (10-15s): BELLA (sharp, alarmed, voice cracking upward): "Saw
+what?! A snake? Your ex? What?!" Tight close-up on her face, eyes wide,
+breathing faster.
+Mood: dread sharpening fast into real panic — the funny register of the
+last two clips is gone entirely now. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "You cannot just—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting
+dimming slightly for tension, handheld camera drift, shallow depth of
+field, intercutting between two locations.
+BEAT 1 (0-5s): INTERIOR, ADRIAN'S OFFICE — same high-rise office at dusk,
+city skyline behind him, warm gold desk-lamp light. ADRIAN — mid-30s,
+athletic build, deep-brown skin, closely cropped fade, full groomed black
+beard, small silver ear stud, charcoal-grey suit jacket, white shirt open
+at the collar, seated in his black leather chair, elbow on the armrest,
+eyes closed briefly before answering — responds flat and closed-off, deep
+tired baritone, Lagos-Nigerian accent: ADRIAN (flat): "I don't want to
+talk about it."
+BEAT 2 (5-10s): CUT TO — INTERIOR, same upscale Lekki Phase 1, Lagos bedroom. BELLA
+COLE — 34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose past her shoulders, soft, visibly expensive oversized designer t-shirt —
+grips the phone tighter with both hands, body angled forward, voice
+fraying: BELLA (desperate, cutting in fast, voice cracking): "You don't
+want to—" she stops herself mid-sentence, inhaling sharply.
+BEAT 3 (10-15s): BELLA (louder again, pleading and furious at once):
+"Adrian, you cannot just—" CUT TO — Adrian in his office, cutting her off
+before she finishes, his expression closing down completely, about to
+speak the final line. Tight close-up on Bella's face freezing mid-word,
+listening, free hand pressed flat against her own chest.
+Mood: desperation being interrupted mid-sentence, the specific
+helplessness of being denied the last word. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The line goes dead
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting now
+noticeably dimmer and cooler in tone, handheld camera holding very still
+(the stillness itself is the effect here), shallow depth of field,
+intercutting between two locations for the final beat of the call.
+BEAT 1 (0-5s): INTERIOR, ADRIAN'S OFFICE — same high-rise office, now
+dimmer, city lights sharper against a darker sky. ADRIAN — mid-30s,
+athletic build, deep-brown skin, closely cropped fade, full groomed black
+beard, small silver ear stud, charcoal-grey suit jacket, white shirt open
+at the collar, seated in his black leather chair — delivers one last
+line, final and cold, deep tired baritone, Lagos-Nigerian accent: ADRIAN
+(final, quiet): "I said don't call me again." He pulls the phone from his
+ear and ends the call himself, exhaling, not looking satisfied, just
+final.
+BEAT 2 (5-10s): CUT TO — INTERIOR, same upscale Lekki Phase 1, Lagos bedroom. BELLA
+COLE — 34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose past her shoulders, soft, visibly expensive oversized designer t-shirt —
+remains frozen, phone still raised to her ear even though the call has
+ended, no sound from the speaker now, her face entirely slack.
+BEAT 3 (10-15s): Her eyes stay fixed on nothing in particular; her jaw
+sets hard the way it does right before she loses composure, chin lifting
+slightly — the visible fight against tears beginning. Slow, silent push-in
+to an extreme close-up on her eyes.
+Mood: the precise, silent second shock lands, just before the reaction
+breaks — minimal dialogue, mostly silence. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Reaching for the pillow
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting, dim
+and quiet, handheld camera with a very slow, almost imperceptible drift,
+shallow depth of field. INTERIOR — same upscale Lekki Phase 1, Lagos bedroom,
+continuous scene, near-total silence apart from breathing.
+CAMERA (overall): medium shot held steady throughout, deliberately NOT
+cutting or moving — the stillness of the camera is what makes the
+building physical tension read as dread rather than mere fidgeting.
+BEAT 1 (0-5s): CAMERA: medium shot, static. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+past her shoulders, soft, visibly expensive oversized designer t-shirt —
+slowly lowers the phone from her ear, staring blankly at the dark screen
+in her hand.
+BEAT 2 (5-10s): CAMERA: same static medium shot, unmoving. She sets the
+phone down on the bed without looking at it, her breathing audibly
+quickening, shoulders beginning to shake very slightly, still no
+dialogue.
+BEAT 3 (10-15s): CAMERA: still the same medium shot, camera holding
+steady. She grabs a pillow from the bed in both hands and presses it hard
+against her own face, her whole body curling forward over it, the tension
+in her shoulders and back visibly building toward something about to
+break.
+Mood: the silent, physical build right before an emotional detonation —
+no words, only breath and motion. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The scream
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting,
+handheld camera with a small, sudden jolt of shake timed to the vocal
+release, shallow depth of field. INTERIOR — same upscale Lekki Phase 1,
+Lagos bedroom, continuous scene.
+CAMERA (overall): medium shot with a single sudden handheld jolt timed to
+the scream itself, then settling back to stillness as it fades — the
+one moment of camera instability in the whole apartment sequence,
+reserved for the loudest beat.
+BEAT 1 (0-5s): CAMERA: medium shot, static, held tight in anticipation.
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, long dark wavy hair loose past her shoulders, soft,
+visibly expensive oversized designer t-shirt — still has the pillow
+pressed to her face, her body coiled tight, a beat of held stillness
+before release.
+BEAT 2 (5-10s): CAMERA: a sudden jolt of handheld shake exactly on the
+scream, camera pushing in slightly with the force of it. She screams into
+the pillow — one long, full-throated, theatrical scream of pure disbelief
+and grief, loud and unrestrained, her whole upper body curling forward
+with the physical force of it, both hands gripping the pillow hard
+against her own face.
+BEAT 3 (10-15s): CAMERA: settling back to stillness, medium shot, as the
+sound fades. The scream tapers into ragged, gasping breaths; she doesn't
+lift her face from the pillow yet, shoulders still heaving.
+Mood: full, loud, unfiltered release — big and theatrical on purpose, not
+restrained or "tasteful." Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The neighbor
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm naturalistic lighting,
+handheld camera, shallow depth of field. INTERIOR — same upscale Lekki
+Phase 1, Lagos bedroom, continuous scene.
+CAMERA (overall): medium shot, a quick startled whip toward the wall on
+the bang, then back to Bella for the punchline — comic timing carried by
+the camera's own reaction, not just the actors'.
+BEAT 1 (0-5s): CAMERA: medium shot on Bella, face buried in the pillow.
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, long dark wavy hair loose past her shoulders, soft,
+visibly expensive oversized designer t-shirt — still has her face buried
+in the pillow, breathing hard, when a loud, sudden banging sound hits the
+wall behind her bed, startling her upright.
+BEAT 2 (5-10s): CAMERA: quick whip-pan toward the wall the sound came
+from, holding there a beat. A NEIGHBOR's voice — unseen, off-screen,
+through the wall, generic concerned Lagos-Nigerian accent, shouted and
+startled — calls out: NEIGHBOR (O.S., shouting): "MADAM, IS EVERYTHING
+OKAY?!"
+BEAT 3 (10-15s): CAMERA: whip back to a medium close-up on Bella's face
+for the punchline. Bella lifts her tear-streaked face from the pillow,
+visibly annoyed now on top of everything else, and shouts back at the
+wall without hesitation, voice sharp and clipped, Lagos-Nigerian alto:
+BELLA (shouting, sharp): "I'M FINE!" A beat of stillness after, her face
+somewhere between fury and dark amusement at her own situation.
+Mood: sudden dark-comic interruption cutting through raw grief — a real
+tonal whiplash, intentional. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — Evening settles
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, lighting shifting gradually from
+midday warmth to golden late-afternoon light through the curtains (time
+has passed within this single held shot), slow, barely-moving camera,
+shallow depth of field. INTERIOR — same upscale Lekki Phase 1, Lagos
+bedroom, now in evening light.
+CAMERA (overall): wide static shot for the entire clip, no movement at
+all — after nine clips of escalating handheld energy, the stillness of a
+locked-off wide shot itself signals the exhaustion.
+BEAT 1 (0-5s): CAMERA: wide static shot of the whole room, Bella small
+within it. BELLA COLE — 34-year-old Nigerian woman, fuller hourglass
+build, warm light, fair skin, long dark wavy hair now looser and more
+tousled than before, soft, visibly expensive oversized designer t-shirt —
+sits on the floor with her back against the bed frame, knees drawn up,
+breathing finally steady.
+BEAT 2 (5-10s): CAMERA: same wide shot, unmoving. Her eyes are fixed on
+the ceiling, unfocused, exhausted; faint mascara smudges are visible
+under her eyes now, the physical aftermath of the earlier tears. No
+dialogue.
+BEAT 3 (10-15s): CAMERA: still the same wide static shot, holding, letting
+the silence stretch to the very end of the clip. A long, slow exhale. Her
+expression settles from devastation into a hollow, tired calm — the
+specific stillness of someone who has cried everything out for now.
+Mood: the quiet exhaustion after an emotional storm — the bridge into the
+next scene. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE NUMBER" (Clips 11-18 | 2:30-4:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Counting begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light (a single
+practical lamp source, soft pool of light against a darkening room),
+handheld camera drift, shallow depth of field. INTERIOR — same upscale Lekki Phase 1, Lagos apartment, now the living room, seated on a plush designer area rug, evening. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+long dark wavy hair now loose and slightly tousled, oversized faded-pink
+cotton t-shirt, faint smudged mascara still visible beneath her eyes like
+war paint — sits cross-legged on a plush designer area rug, an open notebook resting on
+her knees, pen in hand.
+CAMERA (overall): slow, quiet handheld drift, gradually tightening from a
+wide establishing angle to a close two-shot of her face and the page —
+mirroring how the dread narrows her whole world down to that notebook.
+BEAT 1 (0-5s): CAMERA: wide shot of Bella alone in the vast, elegant
+living room, emphasizing how small she looks in the space. She writes
+slowly, her lips moving as she counts under her breath, voice barely
+audible, clear Lagos-Nigerian alto: BELLA (quiet, counting): "One. Two."
+BEAT 2 (5-10s): CAMERA: drifting closer to a medium shot over her
+shoulder, the notebook page just visible. She continues, pen moving
+steadily down the page, voice still low and private: BELLA: "Four. Nine."
+BEAT 3 (10-15s): CAMERA: close-up alternating between the notebook page
+(numbers visible but names blurred/illegible for privacy) and her face.
+Her pen slows dramatically, hovering above the page, her expression
+tightening as the count grows heavier.
+Mood: quiet, private, a dread that is building specifically because
+nobody else is in the room to interrupt it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The shaking hand
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same Lekki, Lagos living
+room floor, continuous scene. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, long dark wavy hair loose and slightly tousled, soft, visibly expensive oversized designer t-shirt, faint smudged mascara —
+remains seated cross-legged on the rug, notebook on her knees, pen hand
+now visibly trembling.
+CAMERA (overall): stays close throughout, tightening further still —
+this clip lives entirely in close-up, no wide relief.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella's face and notebook
+together. BELLA (quiet, unsteady): "Twelve." Her handwriting on the page
+noticeably less neat than a moment ago.
+BEAT 2 (5-10s): CAMERA: push in slightly tighter on her face. BELLA
+(voice thinner): "Fifteen. Seventeen." A long pause follows the last
+number — she doesn't write immediately.
+BEAT 3 (10-15s): CAMERA: close-up tight on her trembling fingers around
+the pen and the blank space waiting on the page. Her pen hovers, hand
+shaking more visibly now. No further dialogue this clip.
+Mood: dread tightening from private unease into real fear, entirely
+through physical performance rather than words. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "EIGHTEEN?!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, camera
+pushing in slowly across the clip from medium to close-up, shallow depth
+of field. INTERIOR — same Lekki, Lagos living room floor, continuous
+scene. BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin, long dark wavy hair loose and slightly tousled, oversized
+faded-pink cotton t-shirt, faint smudged mascara — stares down at the
+notebook, her whole body suddenly very still.
+CAMERA (overall): one continuous push-in across the whole clip, medium to
+tight close-up, timed to arrive exactly as her voice peaks in Beat 3.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in just beginning. BELLA
+(whisper): "Eighteen." A beat. Then, quieter still, almost disbelieving:
+"Adrian."
+BEAT 2 (5-10s): CAMERA: push-in continues, now a medium close-up. She
+reads the same line back again, voice building fast from the whisper into
+something louder and shakier: BELLA (louder, building): "Eighteen?!"
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up exactly as
+the shout peaks. Her voice cracks into a near-shout, working herself up,
+free hand slapping the notebook page: BELLA: "EIGHTEEN?! What is this
+now?!"
+Mood: disbelief cracking fully open into panic — the emotional pivot point
+of the whole scene. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Calling Funke
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same Lekki, Lagos living
+room floor, continuous scene. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, long dark wavy hair loose and slightly tousled, soft, visibly expensive oversized designer t-shirt — grabs her phone off the rug
+and dials fast, thumb stabbing at the screen, phone quickly to her ear.
+CAMERA (overall): medium close-up throughout, handheld, slightly faster/
+jumpier energy than the previous two clips to sell the shift from private
+dread to urgent action.
+IMPORTANT — SINGLE SPEAKER ON SCREEN: only Bella is visible in this clip.
+Funke is heard only, never shown. During her line in Beat 3, Bella's mouth
+stays closed and does not move — she is silently listening/reacting. This
+dialogue is audio-only, spoken by an unseen female caller, and must never
+be voiced or lip-synced by Bella.
+BEAT 1 (0-5s): CAMERA: medium shot on her hands dialing, whip up to her
+face as she raises the phone. The dial tone rings twice, audible through
+the phone speaker, Bella's leg bouncing with impatience.
+BEAT 2 (5-10s): CAMERA: medium close-up on her face. The call connects.
+BELLA (urgent, breathless, Lagos-Nigerian alto, speaking): "Funke. I need
+you to sit down."
+BEAT 3 (10-15s): CAMERA: tight close-up on Bella's listening face, mouth
+closed, not moving; urgency written on it, camera holding steady. A female
+voice — FUNKE ADEBAYO, heard only through the phone, never shown on
+screen, high-energy, fast, loud, theatrical Lagos-Nigerian accent —
+answers, startled, audio-only, NOT spoken by Bella: FUNKE (female V.O.,
+audio-only, startled): "I'm already sitting, why—" Bella cuts in before
+she can finish (Bella's own next word is not part of this clip).
+Mood: urgent, breathless momentum after the private panic of the previous
+clip — the audience about to get a release valve. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "I am on EIGHTEEN!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same Lekki, Lagos living
+room floor, continuous scene. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, long dark wavy hair loose and slightly tousled, soft, visibly expensive oversized designer t-shirt — kneels upright now, phone
+pressed hard to her ear, free hand gesturing even though Funke can't see
+her.
+CAMERA (overall): medium shot easing into a tight close-up exactly as she
+says the number out loud — this is the clip's whole point, and the
+camera should arrive there right on cue.
+IMPORTANT — SINGLE SPEAKER ON SCREEN: only Bella is visible in this clip.
+Funke is heard only, never shown. During her line at the end of Beat 1,
+Bella's mouth stays closed and does not move. Funke's dialogue is
+audio-only, spoken by an unseen female caller, and must never be voiced or
+lip-synced by Bella.
+BEAT 1 (0-5s): CAMERA: medium shot, Bella kneeling, gesturing, speaking.
+BELLA (fast, urgent): "I just counted. Properly counted. On paper." Then
+Bella's mouth closes and stays still as a female voice, FUNKE (heard only
+through the phone, never shown on screen, high-energy Lagos-Nigerian
+accent), responds with confusion, audio-only, NOT spoken by Bella: FUNKE
+(female V.O., audio-only): "Counted what?"
+BEAT 2 (5-10s): CAMERA: push-in beginning, medium close-up. BELLA (voice
+climbing toward a shout): "The men, Funke!" Her free hand slaps her own
+knee for emphasis.
+BEAT 3 (10-15s): CAMERA: arrives at a tight close-up exactly as she
+shouts the number. BELLA (full shout now, half-laughing half-horrified):
+"Eighteen! I am on EIGHTEEN!" Her face contorts between disbelief and
+dark comedy.
+Mood: comic-tragic peak — the number said out loud in full for the first
+time to another person. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — Funke's explosion
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same Lekki, Lagos living
+room floor, continuous scene. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, long dark wavy hair loose and slightly tousled, soft, visibly expensive oversized designer t-shirt — holds the phone slightly away
+from her own ear, wincing at the volume coming out of it, an unwilling
+smile beginning to fight its way onto her face.
+CAMERA (overall): medium close-up on Bella throughout, held static and
+steady — the comedy is entirely vocal here (Funke's performance), so the
+camera's job is just to hold still and watch it land on Bella's face.
+IMPORTANT — SINGLE SPEAKER ON SCREEN, BELLA HAS NO DIALOGUE THIS ENTIRE
+CLIP: only Bella is visible; Funke is heard only, never shown, and speaks
+every line in this clip. Bella's mouth stays closed and does not move at
+any point in Beats 1, 2, or 3 — she is silently listening and reacting
+with her face only, never speaking. All of Funke's dialogue is audio-only,
+spoken by an unseen female caller, and must never be voiced or lip-synced
+by Bella — do not generate any mouth movement on Bella synced to these
+lines.
+BEAT 1 (0-5s): CAMERA: medium close-up, static, on Bella's listening face,
+mouth closed. A female voice — FUNKE ADEBAYO, heard only through the
+phone, never shown on screen, loud, theatrical, high-energy Lagos-Nigerian
+accent, near-shouting — explodes, audio-only, NOT spoken by Bella: FUNKE
+(female V.O., audio-only, loud, theatrical): "EIGHTEEN?! Ah-ah! Bella!"
+BEAT 2 (5-10s): CAMERA: holds the same static medium close-up, Bella's
+mouth still closed. FUNKE (female V.O., audio-only, building further,
+faster): "Ah ah ah! No, no, this one is not normal o!"
+BEAT 3 (10-15s): CAMERA: still static, watching Bella's face break into a
+grin, mouth remaining closed throughout — her reaction is entirely
+physical, no speech. FUNKE (female V.O., audio-only, punchline delivery,
+emphatic): "Eighteen is not a number, eighteen is a WARNING!" Bella's face
+fully breaks into an unwilling grin despite herself, shaking her head.
+Mood: big, theatrical comic explosion cutting straight through the earlier
+dread. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Laughing through tears
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light, handheld
+camera drift, shallow depth of field. INTERIOR — same Lekki, Lagos living
+room floor, continuous scene. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, long dark wavy hair loose and slightly tousled, soft, visibly expensive oversized designer t-shirt, fresh tears now mixing with
+the earlier smudged mascara — laughs for real, a short, husky, surprised
+bark of a laugh, one hand wiping at her eyes.
+CAMERA (overall): close-up throughout, camera drifting very slightly
+closer by the end to catch the tears-and-laughter mix in full detail.
+IMPORTANT — SINGLE SPEAKER ON SCREEN: only Bella is visible in this clip.
+Funke is heard only, never shown. During her lines in Beats 2 and 3,
+Bella's mouth stays closed and does not move — she is laughing/crying
+physically, not speaking. Funke's dialogue is audio-only, spoken by an
+unseen female caller, and must never be voiced or lip-synced by Bella.
+BEAT 1 (0-5s): CAMERA: close-up on Bella's face, speaking. BELLA
+(half-laughing, half-crying, voice thick): "Funke, please don't make it
+worse—"
+BEAT 2 (5-10s): CAMERA: holding the close-up, slight drift inward, on
+Bella's face, mouth closed and still. A female voice — FUNKE ADEBAYO,
+heard only through the phone, never shown on screen, loud theatrical
+Lagos-Nigerian accent — talks over her, unbothered, audio-only, NOT
+spoken by Bella: FUNKE (female V.O., audio-only, overlapping, insistent):
+"I'm not making it worse, I'm telling you the truth!"
+BEAT 3 (10-15s): CAMERA: tight close-up on her face, mouth still closed,
+the tears and laughter genuinely mixed, not sequential — a purely
+physical reaction, no speech from Bella. FUNKE (female V.O., audio-only,
+landing the line): "Somebody should have called an emergency meeting
+after number ten!" Bella doubles over slightly, laughing and crying at
+once, shoulders shaking.
+Mood: warmth cutting cleanly through grief — the emotional relief valve of
+the whole scene. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — Match cut to Sunday
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm golden lamp light beginning
+to bleed into bright daylight tones by the end of the clip (a match-cut
+transition device), handheld camera slowly widening out, shallow depth of
+field. INTERIOR — same Lekki, Lagos living room floor, continuous scene,
+transitioning.
+CAMERA (overall): starts on a close-up and steadily widens across the
+full clip, ending on a wide shot — the opposite move from most of this
+scene's push-ins, marking this as a transition rather than an escalation.
+BEAT 1 (0-5s): CAMERA: close-up on Bella's face. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, long dark
+wavy hair loose and slightly tousled, oversized faded-pink cotton t-shirt
+— laughs a real, cracked, exhausted laugh, wiping her eyes with the back
+of her hand, phone still loosely held near her ear.
+BEAT 2 (5-10s): CAMERA: widening to a medium shot as the lighting shifts.
+The sound of her laughter continues over the image as the lighting begins
+to shift, warm lamp-glow slowly bleeding into bright midday sunlight — a
+visual and audio match-cut in progress.
+BEAT 3 (10-15s): CAMERA: continues widening to a full wide shot, slow
+fade/transition completing exactly at the 15-second mark. The image
+resolves into a new bright daylight setting beginning to take shape at
+the very edge of frame (a wooden dining table edge, a hint of patterned
+tablecloth) as her laughter fades into the ambient sound of a family
+gathering.
+Mood: release and exhaustion carrying forward into the next scene's
+different energy. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "SUNDAY RICE" (Clips 19-26 | 4:30-6:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The dropped spoon
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight through
+net curtains, slightly more saturated warm color grade than the apartment
+scenes, static or very slow camera movement, deeper focus (more of the
+room legible). INTERIOR — the Cole family mansion dining room, Ikoyi,
+Lagos: a long gleaming mahogany dining table set with fine gold-rimmed
+china, crystal glasses, and polished silver cutlery, matching upholstered
+chairs, a crystal chandelier overhead, framed original art alongside
+formal family portraits, gleaming marble floors, a lavish elaborately
+plated Sunday spread (jollof rice, grilled fish, coconut rice, salad) —
+clearly a wealthy family's formal Sunday lunch, a uniformed steward
+visible in the background.
+CAMERA (overall): opens on a wide establishing shot of the full table to
+sell the room's wealth, then moves to a handheld-feeling medium shot for
+the rest of the clip — nothing locked-off or static, a real conversation
+being covered.
+BEAT 1 (0-5s): CAMERA: wide establishing shot down the length of the
+table, slowly pushing in toward Mrs. Cole as she speaks. MRS. COLE —
+Bella's mother, refined and elegant, early-to-mid 60s, warm deep-brown
+skin, wearing an elaborate champagne-gold gele and matching gold-threaded
+lace outfit, fine gold jewelry, warm easy smile — is mid-sentence,
+spooning rice onto her own plate, voice in a rising matronly Lagos-
+Nigerian sing-song: MRS. COLE: "—because your Aunty Ngozi's daughter just
+did her introduction last month, and I only asked whether you still speak
+with—"
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on Bella, favoring her
+reaction over her mother's continuing voice. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, long dark
+wavy hair now pulled back neatly, wearing a designer Ankara-print silk
+wrap dress, fine gold jewelry, and delicate gold stud earrings — sits
+across the table, her expression tightening as the sentence continues,
+jaw setting, eyes narrowing.
+BEAT 3 (10-15s): CAMERA: quick whip-leaning cut to a tight close-up on the
+spoon hitting the plate, then immediately to a medium two-shot capturing
+both women's faces at once. Bella drops her spoon onto her plate with a
+loud, sharp clatter, cutting Mrs. Cole off mid-sentence — her face open
+and exasperated; Mrs. Cole's face caught mid-word, startled.
+Mood: a warm, ordinary domestic scene about to erupt — the specific
+tension of a familiar argument everyone at the table has had before.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "No husband entering the menu"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight through
+net curtains, warm saturated color grade. INTERIOR — same Ikoyi family
+dining room, continuous Sunday lunch scene.
+CAMERA (overall): handheld-feeling coverage favoring whoever is
+NOT speaking as much as whoever is — reactions carry this clip as much as
+lines do.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, camera pushing in
+slightly as she leans forward. BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, long dark wavy hair pulled
+back neatly, designer Ankara-print silk wrap dress, fine gold jewelry —
+leans forward across the table, voice sharp and pleading, clear Lagos-
+Nigerian alto: BELLA: "Mummy! Ah! Please!"
+BEAT 2 (5-10s): CAMERA: cut to a matching medium close-up on Mrs. Cole,
+same eye-line, same framing as Bella's shot — a true reverse angle. MRS.
+COLE — Bella's mother, refined and elegant, early-to-mid 60s, warm deep-
+brown skin, elaborate champagne-gold gele and matching gold-threaded lace
+outfit, fine gold jewelry — reacts with mild defensiveness, hands still
+busy with her plate: MRS. COLE (defensive): "What now?"
+BEAT 3 (10-15s): CAMERA: pull back to a medium two-shot across the table,
+both women fully in frame, camera static to let the comic timing land.
+BELLA (voice rising further, half-laughing with frustration): "Can we eat
+ONE Sunday meal — just one! — in this house without 'husband' entering
+the menu?" Both women's reactions held in frame together.
+Mood: frustration boiling over into familiar, half-comic family conflict.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "I am RETIRED"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight through
+net curtains, warm saturated color grade. INTERIOR — same Ikoyi family
+dining room, continuous Sunday lunch scene.
+CAMERA (overall): a fast, comic rhythm of cuts, each beat landing on a
+fresh angle so the escalation feels quick rather than static.
+BEAT 1 (0-5s): CAMERA: medium close-up on Mrs. Cole. MRS. COLE — Bella's
+mother, refined and elegant, early-to-mid 60s, warm deep-brown skin,
+elaborate champagne-gold gele and matching gold-threaded lace outfit, fine
+gold jewelry — starts to defend herself, hand raised slightly: MRS. COLE:
+"I only asked a small—"
+BEAT 2 (5-10s): CAMERA: hard cut to a tight close-up on Bella, camera
+holding rock-still to let the flat finality of the line land. BELLA COLE
+— 34-year-old Nigerian woman, fuller hourglass build, warm light, fair
+skin, long dark wavy hair pulled back neatly, designer Ankara-print silk
+wrap dress — cuts her off, firm and final, voice flat and loud: BELLA:
+"No, Mummy. No husband, no relationship, no anything. I am RETIRED."
+BEAT 3 (10-15s): CAMERA: whip to a close-up on Mrs. Cole's face for the
+shock and the choke, then a quick pull-out to a medium two-shot to catch
+both women's reactions together for the punchline. Mrs. Cole's face
+shifts to genuine shock, hand halting mid-motion with a spoon, nearly
+choking on a mouthful of rice: MRS. COLE (shocked, sputtering): "Retired?
+You are thirty-four, not sixty-five!"
+Mood: sharp comic escalation, the argument tipping toward absurdity on
+purpose. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — Standing, full volume
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight through
+net curtains, warm saturated color grade. INTERIOR — same Ikoyi family
+dining room, continuous Sunday lunch scene.
+CAMERA (overall): a single continuous low-angle push-in tracking Bella's
+rise to full height, building the shot's energy in sync with her voice.
+BEAT 1 (0-5s): CAMERA: low angle, starting at a medium shot level with
+Bella seated, beginning a slow push-in as she rises. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+long dark wavy hair pulled back neatly, designer Ankara-print silk wrap
+dress — pushes back her chair and stands fully, voice cracking louder
+with each word, gesturing emphatically: BELLA (standing, escalating):
+"Exactly! Thirty-four! Not fourteen!"
+BEAT 2 (5-10s): CAMERA: continuing the low-angle push-in, now framing her
+from below at nearly full height, emphasizing her dominating the room.
+BELLA (louder still): "I have my own head! I know what I want—"
+BEAT 3 (10-15s): CAMERA: push-in completes on a low-angle medium close-up
+of Bella at full volume, then a quick cut to Mrs. Cole's face in profile
+at the edge of frame for her reaction. BELLA (full volume, voice breaking
+slightly on the word): "—and what I want, right now, this year, is
+PEACE!" MRS. COLE — refined and elegant, early-to-mid 60s, elaborate
+champagne-gold gele and matching gold-threaded lace outfit — opens her
+mouth to respond, then visibly stops herself, taken aback by the
+intensity.
+Mood: full-volume defiance — the loudest, most theatrical beat in the
+episode so far. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Set something on fire"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight through
+net curtains dimming very slightly for emotional weight, warm color grade.
+INTERIOR — same Ikoyi family dining room, continuous Sunday lunch scene.
+CAMERA (overall): a slow, steady push-in on Bella through the first two
+beats, then a hard cut out to a wide static shot for the silence — the
+size of the final frame is what sells the devastation.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, slow push-in beginning.
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, long dark wavy hair pulled back neatly, designer
+Ankara-print silk wrap dress — still standing, voice raw and loud, close
+to tears now rather than purely angry: BELLA: "I have my job! I have my
+own apartment! I can travel, I can build, I can adopt if I ever want a
+child—"
+BEAT 2 (5-10s): CAMERA: push-in continues, now a tight close-up on her
+face, chin lifting, jaw tightening (her signature pre-cry tell). BELLA
+(voice cracking fully, near-shouting): "—I can do EVERYTHING with my life
+except one thing—"
+BEAT 3 (10-15s): CAMERA: hard cut out to a still, wide shot of the entire
+table, nobody moving, nobody speaking — the framing itself creating the
+silence. BELLA (raw, devastated): "—survive whatever keeps sending men
+running from me like I set something on fire!" Total silence falls
+immediately after.
+Mood: raw devastation landing hard, the comic register fully gone now.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Papa looks up
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight dimming
+slightly for tension, warm color grade, minimal camera movement. INTERIOR
+— same Ikoyi family dining room, continuous scene, tense silence following
+the outburst.
+CAMERA (overall): slow alternating close-ups, near-static, letting the
+silence between cuts do the emotional work.
+BEAT 1 (0-5s): CAMERA: close-up on Bella sitting back down, camera
+holding still. BELLA COLE — 34-year-old Nigerian woman, fuller hourglass
+build, warm light, fair skin, long dark wavy hair pulled back neatly,
+designer Ankara-print silk wrap dress — sits back down slowly, voice now
+quiet and drained: BELLA (quiet, drained): "I'm tired, Mummy."
+BEAT 2 (5-10s): CAMERA: slow cut to a close-up on Mr. Chidi Cole, framed
+so his downcast eyes are visible before he lifts them. MR. CHIDI COLE —
+Bella's father, dignified and composed, early-to-mid 60s, full well-
+groomed grey beard, wearing an elaborate traditional navy-and-gold aso-oke
+agbada with a matching cap and a large coral bead necklace — finally
+looks up from his plate for the first time in the scene, his expression
+heavy, guilty.
+BEAT 3 (10-15s): CAMERA: close-up alternating in two quick cuts between
+Bella's exhausted face and Mr. Chidi Cole's guarded, guilty one, timed to
+the dialogue exchange. MR. CHIDI COLE (low, measured, Lagos-Nigerian
+accent): "Bella. Sit down and finish your food."
+Mood: quiet, guilty weight settling over the table after the storm.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "Not today"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight, warm
+color grade, minimal camera movement. INTERIOR — same Ikoyi family dining
+room, continuous scene.
+CAMERA (overall): opens tight on Mr. Chidi Cole, then widens to a medium
+three-shot to let the audience watch all three faces read each other at
+once for the final beat.
+BEAT 1 (0-5s): CAMERA: close-up on Mr. Chidi Cole, eyes down. MR. CHIDI
+COLE — Bella's father, dignified and composed, early-to-mid 60s, full
+well-groomed grey beard, traditional navy-and-gold aso-oke agbada with a
+matching cap and a large coral bead necklace — speaks quietly, avoiding
+eye contact with either woman, voice low and measured: MR. CHIDI COLE:
+"We will talk. Not today."
+BEAT 2 (5-10s): CAMERA: quick cut to a close-up on Mrs. Cole's sideways
+glance, then back to Mr. Chidi Cole refusing to meet it, in the same
+shot. MRS. COLE — refined and elegant, early-to-mid 60s, elaborate
+champagne-gold gele and matching gold-threaded lace outfit — shoots him a
+sharp, alarmed sideways look, which he pointedly refuses to meet, his eyes
+staying fixed on his plate.
+BEAT 3 (10-15s): CAMERA: pull back to a medium three-shot holding all
+three faces in frame together, static, letting the audience watch all
+three read each other in real time. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, long dark wavy hair
+pulled back neatly, designer Ankara-print silk wrap dress — watches the
+silent exchange between her parents, her own expression shifting from
+exhaustion into sharp, suspicious attention.
+Mood: tension coiling under a surface that's trying to look calm.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — The realization
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright natural daylight, warm
+color grade, shallow depth of field narrowing as the clip progresses.
+INTERIOR — same Ikoyi family dining room, dead silence, nobody eating.
+CAMERA (overall): one continuous, slow, steady push-in across the entire
+clip, medium shot to extreme close-up — no cuts, the movement itself is
+the emotional engine of this clip.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, push-in just beginning.
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair pulled back neatly, designer Ankara-print silk wrap
+dress — stares at her father, her expression still, unreadable at first.
+BEAT 2 (5-10s): CAMERA: push-in continues steadily, now a tight close-up
+on her eyes and brow. Her expression shifts slowly into a dawning
+realization — eyes narrowing very slightly, jaw tightening — the specific
+look of someone connecting a silence and a flinch into an unspoken truth.
+No dialogue.
+BEAT 3 (10-15s): CAMERA: push-in completes on an extreme close-up on her
+eyes as the realization fully lands, then a hard cut to black. On-screen
+text overlay fades in against the black at the very end: "EIGHTEEN
+relationships. Zero real explanations. Comment the ONE WORD that
+describes what you think is really going on with Bella."
+Mood: unsettling, quiet dread, ending on a direct address to the viewer.
+Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 01 GROK CLIP PACK — 26 CLIPS, 6:30 TOTAL RUNTIME
+================================================================================
+Next: once you've test-generated a few of these and confirmed the format
+works well in Grok (character consistency, voice delivery, pacing), tell me
+and I'll produce the same clip-pack breakdown, at this same depth, for
+Episodes 2 through 20.
+================================================================================

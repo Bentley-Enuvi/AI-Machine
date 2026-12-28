@@ -1,0 +1,705 @@
+================================================================================
+EPISODE 02 — "THE RICH POOR MAN"
+Runtime: 11:47 | File: 02 - Episode 02 - The Rich Poor Man [27207034005665587].mp4
+================================================================================
+(No on-screen title card observed in any sampled frame — only the "MARVELLOUS TV"
+channel bug appears throughout. Title taken from the filename, which fits the
+episode's content: a poor mechanic's apprentice performing a rich man's life.)
+
+## STORY PURPOSE
+This episode does not resolve any of Episode 01's cliffhangers — instead it widens
+the blast radius of Osita's lie. What was, in Ep01, a private deception aimed at
+one girlfriend now spreads outward in two directions at once: upward into Osita's
+real employment (his boss overhears "billion" talk live on the phone and openly
+states he doesn't believe the excuse) and outward into Vero's real workplace
+(she publicly commits her resignation and recruits her own colleagues and manager
+into the fiction via a stack of real CVs). The episode's job is to multiply the
+number of real people and real stakes riding on a lie that hasn't cracked yet,
+while grounding the audience with a hard, comic gut-punch at the very end that
+reminds them exactly how poor Osita actually is.
+
+## OPENING HOOK
+The episode opens cold, mid-argument, with zero setup: Osita is leaning out of a
+battered yellow three-wheeled "keke" (tricycle taxi) — driving it himself — trying
+to offer Vero a ride to her office. Vero, dressed sharp in office wear, recoils.
+
+FIRST 3 SECONDS: Osita, in a plain green polo (not his "Vincent" finery, not his
+mechanic coveralls), leans out of the keke: "Babe, let me drop you off at your
+office."
+FIRST 5 SECONDS: Vero, confused/offended: "Were you talking to me?"
+FIRST 10 SECONDS: She pivots into a status-anxiety tirade — "does my class have
+anything to do with the KK [keke]?" — worrying aloud about what her colleagues
+would think if they saw her step out of "this thing."
+FIRST 15-30 SECONDS: Full blowup. Osita defends the keke as an honest income
+source ("this same keke you keep insulting is what feeds this household...
+everything I earn from it is what I use to take 100% responsibility in this
+house, you don't contribute anything financially"). Vero escalates to personal
+insult — "you don't even own any of the cars you just insulted, the only thing
+you have in abundance is mouth... get out, just drive away, broke boy!" — and
+storms off.
+
+WHY THIS WORKS (psychologically): Any viewer carrying over from Episode 01 has a
+fixed mental image of "Osita/Vincent" tied to a luxury rental car and a glossy
+persona. Opening on him personally driving a rickety tricycle is a direct visual
+contradiction of that image, with no narration to explain it. The brain's
+immediate question isn't "what happens next" in the abstract — it's a concrete,
+answerable-feeling puzzle: did the billionaire act already collapse? Is this a
+flashback to before he became "Vincent"? Is this a one-off cost-cutting measure?
+That specific, resolvable-feeling question is harder to walk away from than a
+vague hook, because it promises a clean answer is coming. Layered on top of that
+is a second, purely emotional hook: the sheer volume and cruelty of the fight
+("broke boy") is a hard tonal pattern-interrupt from the expected luxury-flaunting
+opening, which itself creates a "wait, what changed?" curiosity gap.
+WHAT'S WITHHELD: No explanation is given for why Osita is driving the keke
+himself instead of arriving in a rented luxury car; no timeline anchor (before or
+after Ep01's events); whether this is routine or exceptional.
+HOOK TYPE: In-medias-res visual-contradiction hook (established persona vs.
+onscreen reality) stacked with a raw, high-volume relationship-conflict hook.
+
+---
+# SCENE 01 — The Keke Standoff
+TIME: 00:00–01:01 (approx.)
+LOCATION: Street outside a gated residential compound (paved driveway, high
+fence with security gate, palm trees — likely Vero's or a family home).
+CHARACTERS: Osita (driving a yellow "keke napep" tricycle taxi, wearing a plain
+green polo shirt — not his mechanic coveralls, not his "Vincent" wardrobe), Vero
+(sharp office wear: black blouse, red trousers, black handbag).
+VISUAL ACTION: Osita leans out of the keke's open frame, gesturing and pleading;
+Vero stands rigid, arms folding, visibly disgusted, backing away from the
+vehicle as the argument escalates.
+DIALOGUE (key lines, transcribed):
+  Osita: "Babe, let me drop you off at your office... let me drop you off and
+    save you the stress."
+  Vero: "Vincent, take a very good look at me — does my class have anything to
+    do with the KK? Do you really know my level? ...I would rather trek to
+    work... Imagine my colleagues see me stepping out of this thing before
+    entering the office. What category do you expect them to place me in? A
+    local champion, a village buffoon?"
+  Osita: "No matter what you say, never forget that this same keke you keep
+    insulting is what feeds this household. Everything I earn from it is what
+    I use to take 100% responsibility in this house. You don't contribute
+    anything financially, yet you keep disrespecting the very thing that keeps
+    us going. I honestly don't understand you anymore."
+  Vero: "Listen carefully, Vincent. Yesterday you came to my office to pick me
+    up, I told you clearly, without hiding anything, that I would never use
+    your KK. If you ever come to pick me up with it, I will deny you again and
+    again without any regrets. Now this morning you're asking me to enter the
+    same god-forsaken KK so you can drop me at work? ...I am no longer in that
+    class. It is either luxury or nothing. Either you pick me up in a luxury
+    car or don't bother coming for me at all."
+  Vero: "This is morning and honestly I don't have time for this — you don't
+    even own any of the cars you just insulted [i.e. she means "praised"/
+    invoked]. The only thing you have in abundance is mouth. Get out, just
+    drive away! Broke boy!"
+INFORMATION REVEALED: Vero addresses him as "Vincent" even in private, everyday
+life — confirming (as in Ep01) that she has no idea his real name is Osita.
+Osita, for the first time in the series so far, pushes back and defends honest
+labor rather than simply performing the rich persona — a new, more sympathetic
+color on his character. A new fact not established in Ep01: Osita apparently
+also personally drives a keke as an income source that helps support "this
+household" (unclear whether this is a side hustle, a family-owned vehicle, or a
+one-time substitution for the rented luxury car — genuinely ambiguous).
+INFORMATION WITHHELD: No context for whether this keke-driving is routine.
+EMOTIONAL BEAT: Vero's classist contempt collides with Osita's genuine hurt and
+pride in honest work — the fight reads less like a "billionaire" spat and more
+like a real, ugly class-anxiety argument between two working people.
+REALISM BEAT: The specific anxiety about being seen by coworkers in a "lesser"
+vehicle is a very recognizable, real social-status fear; Osita's outburst about
+being the sole financial provider ("you don't contribute financially") lands as
+an authentic grievance independent of the whole "Vincent" con.
+DISCUSSION TRIGGER: Is Vero's refusal understandable social self-preservation or
+naked classism/materialism? Is Osita's "I feed this household" defense
+sympathetic, or is it undercut by the fact the audience knows he's also lying to
+her about being a billionaire?
+RETENTION PURPOSE: Maximum-conflict cold open; establishes within the first
+minute that this episode will keep testing the seams of the "Vincent" persona.
+TRANSITION: Vero storms off on foot.
+
+---
+# SCENE 02 — Damage-Control Phone Call
+TIME: 01:01–01:47 (approx.)
+LOCATION: Roadside, outside the gate (Vero alone, waiting).
+CHARACTERS: Vero (phone in hand), Osita (voice only).
+VISUAL ACTION: Vero paces, checks her phone, clearly agitated and pressed for
+time.
+DIALOGUE: Vero (to herself): "Why is he wasting time? I'm almost late." Then,
+on the phone: "Hello babe, I'm still waiting for you... I'm just standing
+outside the gates, I hope you're coming now, I'm almost late already." Osita:
+"Hello Vero... sorry I'll be late, I'll be on my way soon... don't worry, I'll
+be coming to pick you up soon, just give me some time." Vero: "Okay, thank you
+baby. Love you. Bye."
+INFORMATION REVEALED: Despite the explosive fight moments earlier, the couple
+snaps back to affectionate normalcy almost instantly ("love you, bye") — an
+established volatile-but-quick-to-reconcile relationship pattern.
+EMOTIONAL BEAT: Whiplash from rage to tenderness in under a minute of runtime.
+REALISM BEAT: The rapid blowup-then-reconciliation cycle is a recognizable
+pattern in real relationships under financial/status strain.
+RETENTION PURPOSE: Resets tension just enough to pivot into the workshop
+subplot without losing the audience's investment in "will he actually show up
+in a proper car this time."
+TRANSITION: Cut to the workshop.
+
+---
+# SCENE 03 — Workshop: Forgiveness and the G-Wagon Assignment
+TIME: 01:47–02:32 (approx.)
+LOCATION: "Silas Luxury Mechanic" workshop — a glossy showroom-garage with a
+lit signage crest reading "S I L A S — LUXURY MECHANIC," polished dark floors,
+and a lineup of client luxury vehicles visible in the background (a Rolls-Royce,
+a Bentley, a black Mercedes G-Wagon).
+CHARACTERS: Osita (kneeling on the floor, in black mechanic coveralls), the
+Boss (older, grey-bearded man, also in a black coverall, holding a wrench).
+VISUAL ACTION: Osita kneels before his boss in a punishment posture; the boss
+stands over him, then softens and tells him to rise.
+DIALOGUE: Boss: "Osita, I wanted you to serve this punishment from morning
+till night, but let me forgive you for today. [If you're] ever misbehaving in
+this workshop again, you will kneel down from morning till night. Now stand
+up." Osita: "Thank you sir. I promise I'll never misbehave again." Boss:
+"Osita, you have been working with me for years, I know you're a good
+mechanic. [But a] good mechanic without discipline is still a liability."
+Osita: "Thank you sir, I have learnt my lesson." Boss: "Fine. Now what about
+that G-Wagon I assigned to you this morning?" Osita: "Sir, it's ready, I
+finished everything on it, I was only waiting to take it back on a test drive
+before you ask me to kneel down." Boss: "Good. Take it for the test drive,
+then report back to me. If you disappear again, I won't be the one looking for
+you — you'll be the one looking for another workshop to work in." Osita: "Yes
+sir, thank you sir."
+INFORMATION REVEALED: The workshop is explicitly named "Silas Luxury Mechanic"
+on signage (never shown/confirmed in Ep01's summary as far as the bible notes
+— a new concrete detail rather than a contradiction). A kneeling punishment for
+some prior offense is referenced obliquely but never specified on-screen —
+plausibly connected to the Ep01 Chief incident, but this is not confirmed by
+name, so I'm flagging it as an unconfirmed inference rather than a resolution
+of that loop. The G-Wagon test-drive assignment is the exact mechanism Osita
+will exploit again to see Vero — a direct echo of Ep01's playbook.
+INFORMATION WITHHELD: What the original offense actually was; whether the
+Chief ever followed through on his Ep01 threat to report Osita.
+EMOTIONAL BEAT: Osita's contrition plays as hollow/performed to the audience,
+who already expects him to misuse this exact car minutes later — dramatic
+irony.
+REALISM BEAT: The mentor/apprentice discipline dynamic and the boss's "a good
+mechanic without discipline is still a liability" line feel like authentic
+workplace texture.
+DISCUSSION TRIGGER: Will he get away with the same trick twice?
+RETENTION PURPOSE: Re-arms the Chekhov's-gun of "misusing a client's car" that
+paid off dramatically in Ep01, priming the audience to watch for the repeat.
+TRANSITION: Musical interlude begins.
+
+---
+# SCENE 04 — "Fake It Till You Make It" Transformation Montage
+TIME: 02:35–02:59 (approx.)
+LOCATION: A modest, worn interior room — faded curtains, plastic patio chairs,
+a bare wooden bench — visibly not a "billionaire's" space.
+CHARACTERS: Osita, alone.
+VISUAL ACTION: Musical montage of Osita changing out of his mechanic coveralls
+into the "Vincent" look — a shiny red satin shirt, sunglasses, jewelry — inside
+this shabby room, the mirror-image opposite of the wealth he's about to
+perform.
+NARRATION/LYRICS (song): "Fake it till you make it, living life... True
+success, no they make noise, true success, no they show off... We no need a
+loud voice... Mirror, tell me what you see, mirror, mirror, is that the real
+you? You can fool some people..."
+INFORMATION REVEALED: Visual confirmation of the disguise mechanics — the
+costume change literally happens inside poverty, a strong irony image. The
+song functions as blunt, on-the-nose thematic narration, naming the show's
+whole premise ("fake it till you make it," "is that the real you," "you can
+fool some people [but not all]") without needing a character to say it aloud.
+EMOTIONAL BEAT: A tonal pause/palate-cleanser between plot beats.
+RETENTION PURPOSE: Uses music rather than dialogue to keep hammering the
+theme, which lets the plot scenes stay focused on escalation instead of
+moralizing.
+TRANSITION: Hard cut to the G-Wagon driving through the street.
+
+---
+# SCENE 05 — Pickup: Dream Talk, Passport, and a New Falsifiable Lie
+TIME: 02:59–04:31 (approx.)
+LOCATION: A modest residential street, then the G-Wagon's interior (black
+leather, panoramic sunroof, Mercedes badge on the center console).
+CHARACTERS: Osita/"Vincent" (red satin shirt, sunglasses, driving), Vero
+(passenger).
+VISUAL ACTION: The G-Wagon pulls up; Osita apologizes for lateness; they drive
+off together, warm and affectionate.
+DIALOGUE:
+  Osita: "Babe, sorry I came late, please hop in, let's go." Vero: "It's fine
+    baby, thank you so much." Osita: "I'm sincerely sorry for coming to pick
+    you up late this morning." Vero: "It's fine, you don't need to apologize."
+  Osita: "So how was your night actually? My night was awesome. Can I ask you
+    a question? Did you dream about me?" Vero: "Yes I did, I had a beautiful
+    dream — the two of us traveled to Santorini together, we were cruising,
+    enjoying life, then somehow we ended up in the Caribbean, we even went on
+    a luxury yacht cruise."
+  Osita: "Wow. Then I'll make that dream become reality, maybe within the next
+    one month. I'll personally take you to Santorini, then we'll visit the
+    Caribbean, I'll show you beautiful beaches, beautiful islands, beautiful
+    landscapes. Tell me, have you ever been to Barbados?" Vero: "I've not even
+    been to Ghana before." Osita: "Seriously? Do you even have an
+    international passport?" Vero: "No, I don't even have an international
+    passport." Osita: "Then thank God you met a man like me — go and process
+    your international passport immediately. I would have transferred the
+    money to you today [but I'm] expecting clearance on some international
+    fund settlements and cross-border payments — once those transactions are
+    completed, everything will be settled. For now, use your own money to
+    process your passport, do it as quickly as possible, after that we'll
+    begin your visa applications." Vero: "Okay, so you'll also apply for your
+    own visa?" Osita: "No, I don't need to — I'm a UK citizen. My travel
+    documentation already gives me access to most of the destinations I'll be
+    visiting." Vero: "Wow, so you don't even have to stress yourself."
+    Osita: "Exactly."
+INFORMATION REVEALED: A brand-new, specific, checkable lie: "Vincent" claims to
+be a UK citizen. A subtle scam mechanic is shown explicitly: he never actually
+pays for anything — he always defers to "a transaction that's about to clear,"
+and in this instance directly tells Vero to spend her own money on her passport
+while he takes the credit for the plan.
+INFORMATION WITHHELD: Whether Vero will actually spend her own money on a
+passport is left open — not shown or resolved this episode.
+EMOTIONAL BEAT: Playful, romantic, aspirational surface tone masking real
+financial exploitation underneath — classic dramatic irony for the audience.
+REALISM BEAT: The "I'm waiting on a transfer to clear, use your own money for
+now" line is an extremely recognizable real-world romance-scam pattern,
+grounding the fiction in something viewers may know from real life.
+DISCUSSION TRIGGER: "Would you fall for this?" / Is Osita crossing a moral
+line by steering Vero toward spending her own money based on a total fiction?
+RETENTION PURPOSE: Introduces a concrete, falsifiable claim (UK citizenship)
+that raises the stakes for a future unraveling.
+TRANSITION: Osita's phone rings mid-drive.
+
+---
+# SCENE 06 — The Boss's Call Collides With the Persona
+TIME: 04:31–05:36 (approx.)
+LOCATION: Cross-cut between the Silas Luxury Mechanic workshop (boss, phone to
+ear, pacing among the luxury cars) and the G-Wagon's interior (Osita driving,
+Vero beside him).
+CHARACTERS: The Boss (voice + workshop visuals), Osita/"Vincent" (in full
+persona, on speaker in front of Vero).
+DIALOGUE: Boss: "Hello, yes, hello — Osita, where are you? I told you to come
+test drive that G-Wagon, it's over 30 minutes now and you're nowhere to be
+found. Where exactly are you? Again, this morning?" Osita (answering in the
+"Vincent" voice, in front of Vero): "Sir, please don't worry. I'm expecting
+confirmation on a new 2.5 billion investment settlement, I'll conclude the
+remaining international transfers — everything is under control." Boss
+(bewildered/furious): "5 billion — what nonsense are you talking about? Where
+are you — come back immediately. Is there any problem with the vehicle?"
+Osita improvises further: "Actually, my new executive personal assistant is
+arriving from Scotland today, she'll be [starting] as the chief executive
+officer of my newest Abuja branch. Please prepare logistics, arrange hotel
+accommodation, airport protocol, and make sure she's comfortable when she
+arrives. I'm tied up with high-level business meetings and international
+investment negotiations at the moment." Boss: "Sir, I'm—" Osita: "I'm heading
+somewhere very important, I'll head straight to the airport, we'll meet there
+and discuss everything face to face. Alright, bye for now." Boss (to himself,
+exasperated): "Can you imagine this boy?"
+INFORMATION REVEALED: In the single riskiest moment of the episode, Osita
+answers his real boss's angry call using the entire "Vincent" script — full
+billion-figure business-speak — while sitting right next to Vero. Whether this
+is habit, panic, or deliberate performance for Vero's benefit is left
+ambiguous, but it means the persona has now visibly bled into his real
+employment relationship in a way the boss directly hears and cannot make sense
+of ("5 billion, what nonsense"). The boss's "again, this morning?" line implies
+this is already a recognized pattern of unexplained disappearances, not a
+one-off.
+INFORMATION WITHHELD: Vero's reaction to overhearing this call is not clearly
+shown on camera — the frames favor Osita's performance, so it's unclear how
+much of this she consciously registers as strange.
+EMOTIONAL BEAT: Comic absurdity for the audience (who can hear both sides) sits
+on top of genuine rising danger — this is the most reckless single choice
+Osita makes in the episode.
+REALISM BEAT: This scene stretches plausibility for comedic/dramatic effect
+more than any other in the episode — flagging it honestly as a place where
+the show prioritizes farce over naturalism.
+DISCUSSION TRIGGER: "Why would he answer like that in front of Vero?" / "How
+has the boss not fired him already?"
+RETENTION PURPOSE: Sharply escalates the "will Osita's lie collapse" loop —
+the boss now has firsthand, verbatim evidence something is very wrong, even if
+he can't yet name what.
+TRANSITION: Vero's drop-off approaches.
+
+---
+# SCENE 07 — Drop-off and the Job Promise
+TIME: 05:36–06:41 (approx.)
+LOCATION: G-Wagon interior, nearing Vero's office.
+CHARACTERS: Osita/"Vincent," Vero.
+DIALOGUE: Osita: "Babe, just... [cross over] from here to your office, I need
+to rush to the airport immediately, I would have driven you into the office
+compound." Vero: "Honestly, I would have loved that." Osita: "Oh, that reminds
+me — remember you told me some of your friends are looking for jobs?" Vero:
+"Yes." Osita: "Good. Tell everyone of them to send their CVs, especially those
+interested in working in my branches in the UK, Dubai and the United States.
+Collect all their CVs, [I'll] personally interview every one of them. Anyone
+who passes, I'll post them to any of our international branches, handle their
+employment documentation, visa processing, flight arrangements, accommodation,
+and relocation allowances. I just feel like changing the lives of people
+around you. As for you — you don't even need to continue working, just
+resign. I'll take care of you completely." Vero: "Thank you so much baby,
+you're so kind."
+INFORMATION REVEALED: The single largest promise of the episode — Vincent
+offers to employ Vero's entire social network across three countries and
+tells her outright to quit her real job.
+INFORMATION WITHHELD: Whether Vero will actually resign is left as an open
+question, not resolved this episode.
+EMOTIONAL BEAT: Vero's total, unguarded trust and gratitude — the emotional
+high point of her arc this episode, setting up a much harder fall later.
+REALISM BEAT: The small detail that he can't drive her "into the office
+compound" (only near it) quietly maintains the long-running plot device of
+nobody else at her workplace ever getting a close look at the car or the man.
+DISCUSSION TRIGGER: "Should Vero actually quit her job over this?" — strong
+bait for viewers to warn her not to.
+RETENTION PURPOSE: Opens a major, dangerous new loop — a real resignation
+based on a total fiction.
+TRANSITION: Song bridge.
+
+---
+# SCENE 08 — Bridge Song and the Cover-Story Plan
+TIME: 06:41–07:05 (approx.)
+LOCATION: G-Wagon interior, Osita now alone.
+CHARACTERS: Osita.
+NARRATION/LYRICS (song bridge): "But what life is for lies... fake it, do you
+make it..."
+DIALOGUE (internal monologue): "Now if I get back to the workshop, my boss
+will say I wasted time and that I went somewhere I wasn't supposed to go. I
+have to think fast. I will just park the vehicle and tell him it developed a
+fault on the road and that I was trying to fix it before bringing it back to
+the workshop. At least he won't think I went somewhere else. Let me pull over
+now and change my clothes."
+INFORMATION REVEALED: Confirms Osita is actively managing two separate lies in
+parallel (to Vero and to his boss) and plans a staged "breakdown" cover story;
+confirms he changes clothes again to switch back out of the "Vincent" costume.
+EMOTIONAL BEAT: A rare quiet, anxious, calculating beat that humanizes the
+mental toll of sustaining two lies at once.
+RETENTION PURPOSE: Builds suspense toward the confrontation with the boss.
+TRANSITION: Cut to Osita, back in coveralls, beside the parked G-Wagon.
+
+---
+# SCENE 09 — The Faked Breakdown, and a Boss Who Isn't Fooled
+TIME: 07:05–07:59 (approx.)
+LOCATION: Roadside ("along Fadeyi street" per dialogue); the G-Wagon parked
+with its hood popped open.
+CHARACTERS: Osita (back in black coveralls), the Boss (voice, then visually
+back at the workshop among the luxury cars).
+DIALOGUE: Osita: "Hello, Oga Boss." Boss: "Hello, Osita, where are you?"
+Osita: "[Boss], just send some of the guys to come assist me — this car
+suddenly broke down on the road." Boss: "And you didn't call me immediately?
+You were talking about... 2.5 billion. Where exactly were you?" Osita: "No,
+sir, I think there was a call diversion — you know how network providers
+sometimes mix up calls. I believe my call was actually accidentally connected
+to someone else." Boss: "Osita, I know your voice. It was your voice I heard,
+and what you were saying didn't make any sense. Where exactly are you now?"
+Osita: "I'm along Fadeyi street, I was driving through Fadeyi street when the
+vehicle suddenly developed this fault. Please send the boys with your tools so
+we can diagnose it and fix it." Boss: "Okay, don't worry, I'm sending Sebastian
+to meet you right away." Osita: "Okay, Oga, I'm here waiting." Boss: "Nice one,
+good." Osita (to himself, relieved): "Now nobody will shout at me for coming
+back late."
+INFORMATION REVEALED: Critically, the boss explicitly does NOT accept the
+"call diversion" excuse — "I know your voice, what you were saying didn't make
+any sense" — meaning the boss remains directly, personally suspicious that
+Osita is hiding something involving large sums of money, even though he can't
+yet prove or pursue it (he still needs the car fixed first). Osita's closing
+relief line is played straight, but it's dramatically ironic — the suspicion
+was deferred, not defused.
+EMOTIONAL BEAT: Osita's premature relief lands as false comfort for the
+audience, who just heard the boss's suspicion stated in plain language.
+REALISM BEAT: The "network call diversion" excuse is a low-effort, very
+recognizable real-life lie, and the boss's flat refusal to accept it feels
+grounded rather than cartoonish.
+DISCUSSION TRIGGER: "Will the boss expose him?" / "How long until the boss
+investigates further?"
+RETENTION PURPOSE: Keeps the "will Osita's lie collapse" loop alive and
+sharpens it — the boss is now an active, second source of suspicion alongside
+Ep01's Chief.
+TRANSITION: Cut to Vero's workplace.
+
+---
+# SCENE 10 — Office CV Drive: Vero Goes Public
+TIME: 07:59–09:10 (approx.)
+LOCATION: A glossy corporate interior with an "EXECUTIVE LOUNGE" sign visible
+on the wall — consistent with the Malvis Technology aesthetic established in
+Ep01.
+CHARACTERS: Vero (red trousers, black top, handbag) and three female
+colleagues, all holding CV papers/folders.
+DIALOGUE: Vero: "I want to give all of you an opportunity you must not joke
+with. Take it seriously, prepare very well, because you will be attending a
+professional interview — you're not applying to work in Nigeria. If you're
+successful, you'll be posted to one of [his] international branches, the
+company will handle your visa processing and other travel arrangements. All
+you need to do is perform well during the interview. I'm not doing this
+because I want anything in return, I simply want to see all of you grow...
+[Some of you think I take this job too seriously], but the truth is I'll be
+resigning very soon. I'll still be enjoying life, traveling around the world,
+visiting places like the Caribbean and anywhere I want. I won't have to stress
+over work anymore, but I'll still be living comfortably." Colleague: "Ma, I'm
+praying that everything works out, may God help us." Vero: "[If God] answers
+this prayer, I really want to change my family's life. You will change your
+family's life. Just don't forget to thank me later."
+INFORMATION REVEALED: Vero now publicly, at her real workplace, states she
+intends to resign and promises overseas jobs to real colleagues — a huge
+escalation of Ep01's private boast to her manager into a group commitment with
+real material stakes for other real people. NOTE ON "Ma": the frame confirms
+this is a colleague respectfully addressing Vero as "Ma" (a common Nigerian
+workplace honorific for a senior/older woman) — NOT, as an initial
+transcript-only read suggested, a reference to anyone's mother. Flagging this
+correction explicitly since the audio alone is ambiguous.
+EMOTIONAL BEAT: Vero is shown fully believing her own promises and genuinely
+wanting to help others — she reads as naive and complicit-by-negligence rather
+than malicious, which adds sympathy to a character who otherwise looked
+shallow in Scene 01.
+REALISM BEAT: The "Ma" honorific and the office setting feel authentic to
+Nigerian corporate workplace culture.
+DISCUSSION TRIGGER: Is Vero also somewhat responsible for recklessly spreading
+an unverified promise to her own colleagues, or is she purely a victim here
+too?
+RETENTION PURPOSE: Dramatically raises the human cost of a future collapse —
+it would no longer just hurt Vero, but an entire office.
+TRANSITION: Continues into CV tally.
+
+---
+# SCENE 11 — The Manager's CV Surfaces
+TIME: 09:10–09:53 (approx., same location/scene as Scene 10)
+LOCATION: Same corporate lounge.
+CHARACTERS: Vero and colleagues.
+DIALOGUE: Colleague: "[I] collected CVs from my brother, my cousins and some
+of my friends, I have about 10 CVs here." Vero: "Very good, you can even
+collect more — he needs a lot of manpower, he prefers giving Nigerians
+opportunities instead of employing people from other countries, whenever
+qualified candidates are available." Colleague: "I also collected CVs from
+some of my friends, I have about five CVs here. And there's something else —
+even our manager gave me his CV to submit." Vero: "Really? So our manager
+understands what it means to seek a better future. I thought he wanted to
+issue me a query one day, but now he's sending me his CV. That's fine, I won't
+repay him with evil, I'll help him too. Everyone deserves an opportunity to
+change their family's life."
+INFORMATION REVEALED: Vero's own workplace manager — the authority figure she
+once feared discipline from — is now submitting his own CV through her,
+hoping to benefit from "Vincent." This directly escalates the Ep01 loop about
+Vero's manager (previously only the audience for her boast; now an active
+believer with something to lose).
+DISCUSSION TRIGGER: Dramatic irony for viewers — the whole office may soon be
+humiliated together if this collapses.
+RETENTION PURPOSE: Raises the eventual-collapse stakes even further by naming
+a specific, higher-status victim.
+TRANSITION: Cut to the G-Wagon.
+
+---
+# SCENE 12 — CV Handover in the G-Wagon
+TIME: ~09:10–10:39 (likely intercut with or immediately following Scenes 10-11)
+LOCATION: G-Wagon interior.
+CHARACTERS: Osita/"Vincent," Vero (now holding a large physical stack of CV
+papers on her lap).
+DIALOGUE: Vero: "Babe, these are the CVs we talked about, they're my friend's
+CVs. Please help them, I want to see the people who have always stood by me
+succeed. If they get these jobs, they'll know I'm serious." Osita: "That's
+fine, but I hope they are qualified. It's not just about submitting a CV, this
+is an international brand, not a local company. [I'll] post successful
+candidates to any of our branches worldwide, they must be ready for the job."
+Vero: "[Some may not be fully] qualified, the others will learn quickly if
+your company trains them, I know they'll improve." Osita: "That's exactly why
+I've set aside about $6 billion through my training and development fund. I
+don't believe certificates alone make a great employee, I value skill,
+commitment, and the ability to deliver results... I'll review every CV
+personally... they'll receive an email and a phone call with their interview
+schedule, [they need] to prepare well. Okay, bye baby, bye, take care."
+INFORMATION REVEALED: The fictional dollar figures keep inflating and
+shifting inconsistently — "2.5 billion" (naira, implied), the boss's misheard
+"5 billion," and now "$6 billion" for a training fund — a realistic tell of an
+improvised lie growing past what its teller can actually track.
+REALISM BEAT: The escalating, slightly-inconsistent enormous numbers read as
+an authentic portrait of a liar losing track of his own story, whether by
+design or as an artifact of loose improvisation.
+RETENTION PURPOSE: Piles up more specific, falsifiable promises for a future
+episode to potentially detonate.
+TRANSITION: Cut to a domestic interior scene.
+
+---
+# SCENE 13 — Domestic Complaint (Ambiguous)
+TIME: 10:40–10:56 (approx.)
+LOCATION: A modest living room — worn couch, faded wall posters — visibly not
+the glossy office or the luxury car; possibly Osita's own home.
+CHARACTERS: A man matching Osita's build/face (in a plain dark-green shirt and
+jeans — his own clothes, neither coveralls nor "Vincent" wardrobe) seated on a
+couch; Vero (still in her red trousers/black top office outfit, holding a
+folder), standing over him, visibly angry.
+DIALOGUE: Vero: "Just look at the person I'm dating, you can't even change the
+life of anyone around me, I regret dating you." [Man]: "Vero, what is the
+meaning of this? Where is all this coming from?" Vero: "It's coming from the
+fact that you can't even help the people around me." [Ambiguous
+line]: "Yes, I'm calling you my boyfriend."
+INFORMATION REVEALED / FLAGGED AMBIGUITY: I'm flagging this scene honestly
+rather than forcing a clean reading, because it does not fit cleanly with what
+immediately precedes it. Scenes 07 and 12 just showed Vincent promising to
+employ Vero's entire circle and Vero responding with unqualified gratitude
+("you're so kind"); this scene shows her accusing the same relationship of
+being unable to "help the people around me" and saying she "regrets dating"
+him. Possible explanations, none confirmed: (a) this is a genuinely separate,
+later complaint about something unspecified, placed here by the editors
+without clear transition; (b) the scene is presented out of strict chronological
+order relative to the CV storyline; (c) Whisper's segmentation and my frame
+sampling missed context that would clarify it. I am not smoothing this into a
+tidy explanation — it reads as a real inconsistency or at minimum an
+under-explained beat.
+TRANSITION: Cut to a street food stall.
+
+---
+# SCENE 14 — The Aboki Suya Stand
+TIME: 10:56–11:34 (approx.)
+LOCATION: A street food stall with a hand-painted "SUYA & COLD DRINKS" sign,
+skewered meat grilling on a rack.
+CHARACTERS: Osita (back in dark, plain clothes — his real self), an elderly
+street vendor in traditional Hausa cap and kaftan, addressed as "Aboki"
+(a common Nigerian term for a Hausa/northern trader, often used generically
+rather than as a proper name).
+VISUAL ACTION: Osita hands the vendor a thick stack of papers — the same CVs
+just seen being collected for the fictional international jobs.
+DIALOGUE: Aboki: "Aussita [Osita], today I don't have free meat for you."
+Osita: "Calm down, Aboki, calm down. I brought something for you." Aboki:
+"What did you bring?" Osita: "Look at these papers, they are CVs, you can see
+them." Aboki: "[Use] them to wrap and sell your suya. Just give me some meat
+to eat." [Haggling continues over portion size] Osita: "It's not plenty now."
+Aboki: "It's plenty... there are almost 50 [sheets]—" Osita: "Okay, okay."
+[More back-and-forth] Aboki: "Add small now, this one is too small." Osita:
+"Okay, this one don't reach." Osita: "Thank you, Aboki. If I get more papers I
+will bring them for you, please bring [more meat], I need them." Aboki:
+"[Understood], well well, I'll bring more next time."
+INFORMATION REVEALED: A hard, comic reality check — Osita is shown genuinely
+penniless, attempting to barter the very same CVs meant for glamorous
+international placements for a few sticks of roast meat, at a stall where the
+vendor knows him by his real name.
+EMOTIONAL BEAT: Darkly comic and poignant — the widest gap the episode shows
+between the fantasy Osita performs and the reality he actually lives, placed
+immediately after the audience just watched him promise millions in overseas
+jobs.
+REALISM BEAT: The street-vendor haggling over portion size ("this one don't
+reach") is vivid, specific, relatable slice-of-life texture.
+DISCUSSION TRIGGER: Almost certainly the most quotable/shareable moment of the
+episode — the sheer irony of "CVs for suya" invites comment and screenshot
+sharing.
+RETENTION PURPOSE: Ends the episode's story body on a vivid, memorable image
+of the lie's real cost, right before the outro.
+TRANSITION: Outro song.
+
+---
+# SCENE 15 — Outro Song
+TIME: 11:34–11:47
+LOCATION: N/A (musical outro over final visuals).
+LYRICS (transcribed, some words garbled): "Truth go shine forever... fake
+life, fake life... no matter how you cover, one day, one day your [face/visa]
+go show."
+RETENTION PURPOSE: A direct thematic promise to the audience that the truth
+will eventually surface — without saying when — functioning as a soft
+cliffhanger/tease into the next episode.
+
+================================================================================
+RETENTION MAP — EPISODE 02
+================================================================================
+00:00 — Cold open: Osita driving a keke himself; Vero refuses, shocked/appalled
+         (visual-contradiction hook).
+00:17-00:29 — Argument escalates to "broke boy" insult; Vero storms off.
+00:29-00:47 — Phone call; instant reconciliation ("love you, bye").
+00:47-01:32 — Workshop: kneeling punishment, forgiveness, G-Wagon test-drive
+         assigned (re-arms the "misuse a client's car" device from Ep01).
+02:35-02:59 — Musical transformation montage; thematic song names the show's
+         premise outright ("fake it till you make it").
+02:59-03:11 — Pickup in the G-Wagon; warmth restored.
+03:11-04:31 — Dream talk (Santorini/Caribbean), passport instructions, new
+         falsifiable lie: "I'm a UK citizen."
+04:31-05:36 — Boss's real call collides live with the "Vincent" persona in
+         front of Vero — riskiest beat of the episode.
+05:36-06:41 — Job promises to Vero's entire circle; Vero told to resign.
+06:41-07:05 — Internal monologue; cover-story plan; costume change.
+07:05-07:59 — Faked breakdown call; boss explicitly states he isn't fooled
+         ("I know your voice, it didn't make sense") — unresolved suspicion.
+07:59-09:10 — Office scene: Vero publicly commits to resigning, recruits
+         colleagues for the fictional jobs.
+09:10-09:53 — Manager's own CV surfaces among the collected papers.
+09:10-10:39 — CV handover in the car; inflating, inconsistent billion-dollar
+         figures ($6B training fund).
+10:40-10:56 — Ambiguous domestic complaint scene (flagged, unresolved).
+10:56-11:34 — Aboki suya stand: Osita bartering CVs for meat — stark poverty
+         reality check, comic gut-punch.
+11:34-11:47 — Outro song: "truth go shine forever" thematic promise.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 02
+================================================================================
+LOOPS FROM THE STORY BIBLE:
+1. Vero's real money source (Range Rover Velar / VIP Uber) — NOT touched at
+   all this episode. No mention.
+2. Will Osita's lie collapse — ACTIVELY ESCALATED, not resolved. Two new
+   near-misses: the boss overhears live "billion" talk on speakerphone, and
+   the boss explicitly states outright that he recognizes Osita's voice and
+   that "what you were saying didn't make any sense." The boss is now
+   personally, directly suspicious in a way he wasn't in Ep01, though he
+   hasn't connected it to a specific fake identity yet.
+3. Will Vero's lie/boast to her manager collapse — ESCALATED SIGNIFICANTLY.
+   What was a private boast to one manager in Ep01 is now a group commitment
+   to resign plus a recruitment drive among her colleagues, including that
+   very manager's own submitted CV. The stakes of a future collapse are now
+   much larger and more public.
+4. Will the Chief report Osita to his boss (Ep01 cliffhanger) — NOT
+   explicitly addressed. The workshop kneeling-punishment scene could
+   plausibly be a consequence of that incident, but this is never confirmed
+   by name on-screen — treat as an unconfirmed partial-touch, not a
+   resolution.
+5. The laundromat's "one more time" ultimatum — NOT touched. No laundromat
+   or clothing-rental scene appears in this episode.
+
+NEW LOOPS OPENED IN EPISODE 02:
+A. Will Vero actually resign her real job, based entirely on a fictional
+   promise? (Major new dangling thread.)
+B. Real CVs — including Vero's manager's — have been handed over for jobs at
+   a company that does not exist. What happens when nothing materializes?
+C. The boss is now personally, specifically suspicious that Osita is involved
+   in something secretive and large-scale — a more direct, harder-to-shake
+   threat to Osita's job than the vague Ep01 Chief complaint.
+D. A new concrete, falsifiable lie: Osita/"Vincent" claims UK citizenship —
+   a detail that could be tested (e.g., a request to see a passport) in a
+   future episode.
+E. The persona's financial figures are escalating and inconsistent (2.5
+   billion, misheard "5 billion," $6 billion) — a subtle tell that the lie is
+   outgrowing what Osita can consistently track, which a sharp-eyed character
+   could eventually catch him on.
+F. An unresolved, ambiguous domestic complaint scene (Scene 13) where Vero
+   accuses her boyfriend of being unable to "help the people around me" and
+   says she regrets dating him — seemingly at odds with her gratitude just
+   scenes earlier. Left genuinely unclear whether this is a continuity issue
+   or an intentional, under-explained beat.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 02
+================================================================================
+1. THE KEKE OPENING FIGHT: Is Vero's refusal to be seen in a tricycle
+   relatable social self-preservation, or naked classism? Is Osita's "I feed
+   this household" defense sympathetic, or undercut by the fact he's also
+   deceiving her about being a billionaire? Likely to split viewers into
+   "team Vero" and "team Osita" camps immediately. Answer not delayed — the
+   scene plays the conflict straight without resolving who's "right."
+2. ANSWERING THE BOSS IN "VINCENT" VOICE: Most viewers will find this
+   baffling and reckless — why would he do this in front of Vero, and why
+   hasn't the boss fired him already? Likely to generate comments
+   speculating on motive (habit vs. panic vs. showing off). Not resolved —
+   played for both comedy and mounting tension.
+3. VERO RECRUITING HER OWN COLLEAGUES/MANAGER: Is Vero complicit/reckless
+   for spreading an unverified promise through her real workplace, or purely
+   a victim of Osita's deception? A moral gray area likely to divide
+   viewers, especially once they anticipate the fallout for people who had
+   nothing to do with the original lie.
+4. TELLING VERO TO QUIT HER JOB: Classic "please don't do this" bait —
+   viewers likely to comment warnings directly at the screen. Left
+   unresolved (not shown whether she resigns).
+5. THE ABOKI SUYA SCENE: The stark, comic irony of bartering job-application
+   papers for street meat is likely the most quotable/shareable moment of the
+   episode — invites comments on the absurdity/tragedy of the contrast, no
+   moral ambiguity here, purely a gut-punch/comic beat.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+Multiple live fuses are burning simultaneously by the episode's end, several
+lit for the first time here: (1) the boss's stated, specific suspicion that
+Osita's overheard phone conversation involved him personally and didn't make
+sense; (2) a stack of real CVs — including the manager's — now sitting with a
+fictional "Vincent" and no real company behind them; (3) Vero's public
+commitment to resign and to deliver overseas jobs to her colleagues; and (4) a
+newly specific, checkable lie (UK citizenship) plus visibly inconsistent
+billion-figure claims that a sharper listener could catch. Any one of these
+threads breaking would cause a far larger, more public collapse than Ep01's
+private near-miss with the Chief. The audience is pulled forward wanting to
+see which domino falls first — and the outro song's "truth go shine forever"
+lyric functions as an explicit promise that one of them eventually will.

@@ -1,0 +1,616 @@
+================================================================================
+EPISODE 06 — "BREAK UP" (on-platform title: "Break up - The Rich Poor Man")
+Runtime: 08:33 | File: 06 - Episode 06 - Break Up [1374283474809083].mp4
+================================================================================
+
+## STORY PURPOSE
+This episode does two structural jobs at once. First, it closes out the
+Vincent/Vero relationship thread that Episode 04 left on a cliffhanger
+("Vincent" ordering Vero out of his house, cut to black before her
+response) — Vero answers that confrontation not by leaving quietly but by
+publicly humiliating him and declaring the breakup final. Second, having
+cleared that thread, the episode pivots immediately and fully into the
+PARALLEL "Osita" storyline (the second wealthy-suitor persona previously
+only glimpsed in Episodes 03-04), giving him his own complete, self-
+contained fake-billionaire caper: bribe a neighbor into posing as a
+security guard at a borrowed mansion, install Vero there, and improvise
+increasingly absurd lies (world leaders, football stars) to cover for his
+poverty. The episode functions as a hinge — burying one deception thread
+and fully activating the other — while escalating the same core theme:
+the fake-wealth lie is now being run by (at least) two men on the same
+woman, and both schemes depend on bribing real working-class people
+(a mechanic-workshop boss's suspicion in the old thread; a neighbor/estate
+security guard in the new one) who could expose everything at will.
+
+## OPENING HOOK
+FIRST 3 SECONDS: The episode opens with zero setup, zero title card, and
+mid-action — a woman (Vero, yellow tank top) hoists a large black bucket
+and dumps a full cascade of water over a man in a soaked red polo shirt,
+who stands frozen, arms slightly out, water pouring off him onto the
+floor and a coffee table with a TV remote and Bible/notebook on it.
+FIRST 5 SECONDS: His line lands first — "Vero, what is the meaning of
+this?" — confirming this is a retaliation, not a random incident, and
+that we've walked into the middle of a fight already in progress.
+FIRST 10 SECONDS: Vero's reply is a full, blunt severance: "Vincent, I am
+leaving you and I am leaving you for good. If you ever call my number
+again, you will know the type of person I am. Don't you ever call my
+number in your entire miserable life." She turns and walks out; he stands
+dripping, saying nothing.
+FIRST 15-30 SECONDS: Almost without a breath, the SAME shot rhythm
+continues but the emotional register flips entirely — Vero is now on the
+phone, sweet and needy: "Hello baby, please I want you to come and pick
+me up and take me to one of your mansions," lying that "the person I'm
+staying with just threw me out."
+WHY IT WORKS (psychological mechanic): the viewer is dropped into the
+CONSEQUENCE of a cliffhanger they may not have seen build (no recap, no
+"previously on") — so the hook isn't curiosity about what happens next in
+an ongoing scene, it's confusion-resolving pull: "wait, why is she pouring
+water on him, who IS this guy, what did he do?" That question is answered
+within 3 lines of dialogue (satisfying, cheap, fast), which would normally
+release tension — except the very next beat re-triggers it by revealing
+Vero is already moving on to ANOTHER man before the water on the first one
+has dried, using an outright lie to get picked up. The hook's real
+engine is the whiplash: payoff-of-an-old-question immediately generates
+a NEW, uglier question ("she has another boyfriend already lined up?"),
+so there's no safe moment to stop watching. Withheld: who the second man
+is, whether he's rich or also faking, and why she needed a story about
+being "thrown out" instead of just asking for help.
+HOOK TYPE: In-media-res consequence-of-cliffhanger hook, immediately
+chained into a second, unrelated hook (a phone call built on a lie) —
+back-to-back hooks with no breathing room between them.
+
+---
+# SCENE 01 — The Water and the Breakup
+TIME: 00:00-00:11
+LOCATION: A modest house interior (matches Ep04's "Vincent's own modest
+home") — plain walls, a couch, coffee table with remote/notebook.
+CHARACTERS: Vero (yellow tank top, black jeans); "Vincent" (soaked red
+polo shirt, black jeans/leather-look trousers).
+VISUAL ACTION: Vero pours a full bucket of water over Vincent's head and
+torso; he stands still, drenched, saying nothing while she delivers her
+line and exits frame.
+DIALOGUE (transcribed): "Vero, what is the meaning of this?" / "Vincent,
+I am leaving you and I am leaving you for good. If you ever call my
+number again, you will know the type of person I am. Don't you ever call
+my number in your entire miserable life." / (cut) "Bye, forever."
+INFORMATION REVEALED: The Ep04 cliffhanger has a resolution — Vero was not
+the one who got thrown out of that scene submissively; she counter-attacks
+and ends the relationship on her own terms, humiliating him physically
+(the water) on the way out.
+INFORMATION WITHHELD: What specifically Vincent said or did right before
+this (the show gives no flashback to the actual "why" — we only get the
+aftermath), and whether this breakup is really final.
+EMOTIONAL BEAT: Petty, cathartic public humiliation — Vero reclaiming
+power after being ordered out in Ep04.
+REALISM BEAT: The silent, soaked, non-reacting Vincent reads as a man who
+knows he has no moral ground to argue from — believable body language for
+someone caught in a lie finally being called out.
+DISCUSSION TRIGGER: A viewer could easily take Vero's side (petty revenge
+against a boyfriend who tried to throw her out) or side with Vincent
+(is dousing someone with water excessive?) — no on-screen judgment either
+way.
+RETENTION PURPOSE: Delivers the promised "break up" from the title in the
+first 8 seconds, so viewers who came only for that get instant payoff,
+which paradoxically buys the show room to pivot into a different plot
+immediately after.
+TRANSITION: Hard cut — Vero's face changes from fury to a soft, pleading
+tone mid-scene as she's suddenly on the phone.
+
+---
+# SCENE 02 — The Very Next Phone Call
+TIME: 00:11-00:22
+LOCATION: Unclear/transitional — Vero shown mid-call, later walking a city
+street with two rolling suitcases (a divided/estate neighborhood,
+apartment blocks and parked cars visible).
+CHARACTERS: Vero only (voice of the man she's calling not distinctly
+separated from Scene 3 in audio, but visually a different call).
+VISUAL ACTION: Vero on her phone, composed and coaxing rather than angry.
+DIALOGUE (transcribed): "Hello baby, please I want you to come and pick
+me up and take me to one of your mansions." / "The person I'm staying
+with just threw me out and told me to leave. But you didn't tell me
+anything. Do I really need to tell you [that] you have so many houses
+that you can't even count them? Is it too much to ask you to take me to
+just one of them? Is it fair that you have so many houses while I'm
+suffering and squatting with someone else? Please, I'm already outside by
+the roadside with my bags... Pick me up."
+INFORMATION REVEALED: Vero has (at minimum) another wealthy-presenting
+man in her life she can call "baby" and lean on immediately after ending
+things with Vincent — and she is willing to fabricate a reason ("thrown
+out") rather than admit the real situation.
+INFORMATION WITHHELD: This man's identity/name (he is never named on
+screen by Vero — only later, by others, as "Osita"); whether this is a
+new relationship or one that's been running in parallel with Vincent all
+along.
+EMOTIONAL BEAT: Vero's tone-shift from fury to manipulative sweetness in
+under 10 seconds is the beat — a viewer who just watched her demolish one
+man immediately watches her work a different angle on another.
+REALISM BEAT: The "you have so many houses you can't even count them, is
+it fair that you have so many while I squat" guilt-trip is a very
+recognizable manipulation pattern — leveraging a partner's own bragging
+against him.
+DISCUSSION TRIGGER: Is Vero the actual con artist of this show, working
+multiple "billionaires" simultaneously, rather than a naive victim of
+Osita/Vincent's lies? This scene is the strongest evidence yet for that
+read.
+RETENTION PURPOSE: Opens the new-thread hook (who is this other man?)
+immediately on the heels of the resolved old thread, so there's no lull.
+TRANSITION: Hard cut to a different man answering his phone in a
+completely different location.
+
+---
+# SCENE 03 — Osita's Panic (the Poverty Reveal)
+TIME: 00:22-00:53
+LOCATION: A weathered, low-income compound — bare earth yard, a plain
+wooden bench, a rundown building with peeling paint and shutter windows
+in the background. Visually distinct from both Vincent's house (Scene 01)
+and any of the show's mansion sets.
+CHARACTERS: A man in a plain black zip-front coverall/jumpsuit, alone,
+eating from a bowl and answering his phone. (Note: this man's face,
+hairstyle and build read as visually DIFFERENT from the red-polo
+"Vincent" of Scene 01 — see CONTINUITY NOTE below.)
+VISUAL ACTION: He answers the phone seated on the bench, gestures with
+his free hand, stands and paces once he registers the problem, then a
+neighbor in a checkered shirt approaches him.
+DIALOGUE (transcribed): "What happened? What's wrong?" ... "Hey, my
+goodness. What am I going to do now? Where will I take this girl. I'm
+finished. This fake life will finally put me in serious trouble. What am
+I supposed to do now? She's already outside waiting for me. How do I
+escape this situation? Oh my goodness and it's already evening. I don't
+even have money. If I had money, I would have lodged her in a hotel for
+the night and then think of a solution tomorrow. If I truly had money...
+would I be sitting here drinking Gary [likely garri, a cheap cassava
+staple — a poverty marker]?"
+INFORMATION REVEALED: This second man is explicitly, plainly poor — no
+ambiguity, no rented-car gloss here; he says it outright to himself.
+"This fake life" line confirms he is knowingly running the same kind of
+con Vincent runs. Establishes his real economic status in the plainest
+language the show has used yet for either persona.
+INFORMATION WITHHELD: His name (not yet stated on screen at this point).
+EMOTIONAL BEAT: Panic and self-loathing — a rare moment of the "billionaire"
+persona completely dropped, alone, no audience to perform for.
+REALISM BEAT: Talking to himself while eating garri, openly listing what
+he'd do "if I truly had money," is a strong, unguarded character beat —
+this is the show's most direct "mask off" moment for either fake
+billionaire so far.
+DISCUSSION TRIGGER: Does this scene humanize him (he's genuinely trapped
+and poor, sympathetic) or does it damn him further (he chose to keep
+lying anyway)?
+RETENTION PURPOSE: Sets up the practical problem the rest of the episode
+solves (where does he put her tonight) and confirms the audience's
+suspicion that he's broke.
+TRANSITION: A neighbor in a checkered shirt walks up mid-panic.
+
+---
+# SCENE 04 — The Neighbor Deal (Bribing a Fake Security Guard)
+TIME: 00:53-02:59
+LOCATION: Same rundown compound, then a cut to an opulent mansion gate for
+the second half of the negotiation (a scene-geography jump the show does
+not explain — presumably meant to represent the two men walking/driving
+to the actual estate mid-conversation).
+CHARACTERS: The coverall-clad man (addressed later as "Osita"); his
+neighbor (checkered shirt, later shown in a full security-guard uniform
+with a chest tag reading "SECURITY").
+VISUAL ACTION: Two men talking urgently; cut to them standing in front of
+a large white-columned mansion with wrought-iron gates, the neighbor now
+dressed as a uniformed security officer, cap and all.
+DIALOGUE (transcribed, key lines): "Neighbor, you look worried... My
+girlfriend needs accommodation. The person she's staying with just threw
+her out." / "Go and bring her to your house now." / "Bring her to where?
+Here? God forbid! ... I cannot risk my job. If I lose this job, where
+will I get another one?" / "But your boss is not around. He traveled
+abroad... stays away for at least three months. He only left last week."
+/ "...allow me to bring my girlfriend, Vero here. She will only stay for
+one week... Who will she be staying as — a housemaid, or...?" / "She will
+stay as the boss's girlfriend — to her, I am the boss. Please don't let
+her know that I am not the owner of the house. Once she gets here, address
+me with respect. Whenever I call you, answer 'Yes boss.' Make it look
+real." / "What do I stand to gain from all this?" / "I will send you
+20,000 Naira right now. Later I will send you more money." / Neighbor's
+conditions: "She must not bring any of your friends into this house. She
+must stay here alone and she must treat me with respect. If she speaks to
+me disrespectfully, I will personally throw her out."
+INFORMATION REVEALED: The mechanism behind this episode's fake-mansion
+illusion — a real neighbor, dressed as a security guard, bribed with
+20,000 Naira (plus a vague promise of more), impersonating staff at his
+actual employer's house while the employer is traveling abroad. This is
+the same core device as the established "6-Starz Height Estate, Abuja"
+bribed-security-guard trick from earlier episodes, now reused/repeated
+as a recurring signature move of the show rather than a one-off.
+INFORMATION WITHHELD: The neighbor's real name; how long this arrangement
+has existed or whether it's the first time; what happens if the real
+homeowner returns early.
+EMOTIONAL BEAT: Desperation sliding into scheme-mode — a nervous, mutually
+reluctant transaction between two men who both know it's risky.
+REALISM BEAT: The neighbor's hard-nosed negotiating ("what do I stand to
+gain," refusing at first, setting explicit behavioral conditions before
+agreeing) makes the bribe feel earned rather than free, and gives him
+leverage that pays off later in the episode.
+DISCUSSION TRIGGER: Would you risk your real job to help a friend run a
+lie like this for money? The neighbor's conditions foreshadow that he
+will hold real power over "Osita" once Vero arrives.
+RETENTION PURPOSE: Answers the "how will he solve this" question raised
+in Scene 03, while planting a ticking clock (only "one week") and an
+armed threat (the neighbor can expose or evict at will).
+TRANSITION: Hard cut to Vero, already reunited with the man, complaining
+about being kept waiting.
+
+---
+# SCENE 05 — Reunion, Wardrobe Change, and the Prime Minister Lie
+TIME: 02:59-04:50
+LOCATION: A residential street (bags on the curb, an SUV), then driving,
+then arriving at the mansion gate.
+CHARACTERS: Vero (yellow top, black jeans, luggage); the second man, now
+changed into a black Gucci-monogram polo shirt and slim trousers (a
+wardrobe upgrade from the workwear coverall of Scene 03/04 — consistent
+with the show's established pattern of "Vincent"/"Osita" dressing the
+part only for scenes with Vero).
+VISUAL ACTION: He pulls up in a silver/white SUV; they load her two
+suitcases into the trunk; they talk animatedly at the car before driving
+off; the car arrives at the same mansion gate seen in Scene 04.
+DIALOGUE (transcribed): "Babe, I've been waiting for you for more than 2
+hours, you kept me stranded." / "I was on a very important zoom meeting
+with the Prime Minister of Spain. He was upset with me because I didn't
+come to the United States to watch his country win the World Cup live
+with him. I had to spend time apologizing... that wasn't enough, the
+Prime Minister of Argentina also joined the meeting. He complained that I
+had not been returning his calls... so I couldn't just end the meeting
+abruptly. I had to settle everyone first before leaving." / "Please don't
+be angry with me — when you operate at my level these things happen
+almost every day." / "Wow, so you also discussed with the Prime
+Ministers?" / "That is just ordinary. Almost all the presidents and Prime
+Ministers around the world have my number and I have theirs. If I call
+them, they answer. One of these days I will call the Crown Prince of
+Dubai on a video call and let you say hello to him personally." / "I
+can't wait for that day."
+INFORMATION REVEALED: A new flavor of fabricated wealth-signaling from
+this persona — not sums of money (the show's usual "billion Naira" motif)
+but claimed personal relationships with real-world heads of state
+(Prime Ministers of Spain and Argentina, the Crown Prince of Dubai),
+an escalation/variant on the established "increasingly wild, inconsistent
+fictional claims" pattern.
+INFORMATION WITHHELD: Whether Vero actually believes this or is simply
+playing along for the lifestyle.
+EMOTIONAL BEAT: Vero's genuine-looking awe versus the audience's inside
+knowledge (we just watched him panicking over having no money and eating
+garri less than 4 minutes of runtime earlier) — dramatic irony played for
+both comedy and unease.
+REALISM BEAT: The specificity of the excuse (two named countries, a World
+Cup detail, a promised future call) is exactly the kind of overly-detailed
+lie a nervous liar tells to sound convincing — oversells itself.
+DISCUSSION TRIGGER: How is Vero not catching on to lies this absurd? Sets
+up viewer frustration/comedy at her credulity.
+RETENTION PURPOSE: Confirms the persona's central deception is alive and
+being actively performed for Vero in real time, raising stakes for when
+(not if) it collapses.
+TRANSITION: Straight cut to arrival at the mansion.
+
+---
+# SCENE 06 — The Mansion, the Security Guard, and the Firing
+TIME: 04:50-06:20
+LOCATION: Exterior of a large white-columned mansion with manicured
+hedges, palm trees, a black SUV in the driveway, wrought-iron gates.
+CHARACTERS: Vero; the "boss" persona; the bribed neighbor, now fully in
+uniform (peaked cap, white shirt, black tie, "SECURITY" chest tag).
+VISUAL ACTION: Vero and the man arrive with suitcases; the security guard
+stands by rather than immediately rushing to help with the bags; Vero
+turns her fury on him publicly, finger-pointing, escalating until he is
+fired on the spot in front of the gate and the mansion facade.
+DIALOGUE (transcribed): "Babe, welcome to my humble abode." / "Wow, you
+have a very beautiful house here." / "Of course, this is just one of
+them. I have several houses. I have estates in Port Harcourt and Lagos.
+I have honestly lost count of how many properties I own." / "Wait! Look
+at this security man. Don't you know you're supposed to rush over and
+carry these bags? Do you want to lose your job? Come here immediately and
+carry these two bags." / "Please take it easy. This man has worked for me
+for more than 10 years. He has always been loyal and hardworking." /
+"Loyal? He's not professional. If he were truly professional, he would
+know his job. Your boss brought his woman home, and you stood there
+watching her struggle with her luggage instead of rushing to help. That
+is unacceptable... I don't like this guy. First impressions matter and
+his first impression was terrible. For me, just sack him... he doesn't
+deserve to walk for you. Don't you know it is a privilege for you to be
+working in a mansion like this? Do you even know who he is? He speaks
+with presidents. He speaks with prime ministers. Yet you are working for
+him and you have learnt nothing." / Guard: "Madam, please. I don't like
+the way you're talking to me... Boss, please talk to her. I don't
+appreciate the way she is speaking to me." / Vero: "Babe, can you hear
+him? Right in your presence he's talking back at me, he's challenging me.
+For the last time, fire him. I just want to hear you tell him you're
+fired, and if you don't want to tell him, then I will tell him myself."
+/ Man: "Security man, you are fired!" / Guard (aside, in character):
+"Okay sir, thank you, boss" — then privately, once alone: "In this house
+I will follow you [and] frustrate you. You don't know me yet. I will
+make sure you lose your job."
+INFORMATION REVEALED: Vero escalates a minor slight (a security guard not
+rushing to help with bags) into a full firing, revealing a status-anxious,
+entitled streak consistent with her established behavior (recruiting
+colleagues' CVs, publicly humiliating Vincent over the Camry). The man
+initially tries to defend the guard (his own real-life friend/neighbor)
+but caves under pressure and "fires" him to keep up appearances — showing
+he will sacrifice his real relationships to protect the lie.
+INFORMATION WITHHELD: Whether the "firing" is real or purely theatrical
+for Vero's benefit (contextually it must be theatrical, since the guard
+isn't really employed by this "boss" at all — but the guard's private,
+resentful aside suggests he's taking real personal offense despite
+knowing it's fake).
+EMOTIONAL BEAT: Public humiliation of a working-class man for
+entertainment/status — an uncomfortable, class-charged scene.
+REALISM BEAT: The guard's quiet, private threat ("I will make sure you
+lose your job") the moment he's alone is the most realistic beat in the
+scene — a real person would not simply absorb public humiliation for
+20,000 Naira without resentment building.
+DISCUSSION TRIGGER: Vero's cruelty toward someone she believes is a
+lowly employee — is this the show's clearest indictment of her character
+yet? Also: was the man wrong to sacrifice his friend's dignity to keep
+the lie alive?
+RETENTION PURPOSE: Plants a live, personal threat (the guard now has
+motive and standing to blow up the whole scheme) that pays off in the
+final scene.
+TRANSITION: Cut to the mansion's interior foyer.
+
+---
+# SCENE 07 — Interior Reassurance and the Football Beat
+TIME: 06:20-07:47
+LOCATION: A grand mansion foyer — crystal chandelier, curved double
+staircase, marble floor, plush seating, a coffee table with fresh flowers.
+CHARACTERS: Vero and the man.
+VISUAL ACTION: They stand close, talking; he prepares to leave "for a
+meeting"; the scene ends with a warm embrace before he exits.
+DIALOGUE (transcribed): "You're welcome. I think in one week's time I'll
+get you an even better place." / "Better place? I'm very okay with here.
+There's no place better than this... I'm not asking for more. I'm not a
+greedy person. I'm very, very okay with this place." / "I like hearing
+that, but I always want the best for you." / "I have to rush back now so
+I can continue the meeting I told you about. I still have a lot of
+important people to speak with and many calls to make. I haven't even
+congratulated [Whisper heard: "Lamini Amman"/likely a real footballer's
+name, possibly Lamine Yamal] yet for his recent success. Once I get home
+I'll give him a call. That young man is doing great." / "I don't even
+know who [that name] is. I don't watch football. Me, I'm just happy you
+brought me here." / "It's fine, you won't— I understand. Take good care
+of yourself. I'll be back soon. I'll be waiting. Thank you once again,
+babe." (Embrace.)
+INFORMATION REVEALED: Vero performs contentment/humility ("I'm not a
+greedy person") even while having just gotten a man fired minutes earlier
+— a telling contradiction in her self-image versus her behavior. The man
+continues stacking specific, falsifiable claims (a real athlete's name)
+on top of the earlier Prime Minister lies — Whisper's transcription is
+uncertain here (heard as "Lamini Amman"), a likely mishearing of a real
+footballer's name used to sell the illusion; flagged as a transcription
+uncertainty rather than resolved.
+INFORMATION WITHHELD: Where he's actually going now (not "a meeting" —
+presumably back to his real, poor life).
+EMOTIONAL BEAT: A tender, affectionate close to the scene that sits
+uneasily against everything the audience knows is fake underneath it.
+REALISM BEAT: Vero not knowing the footballer's name and not caring
+("I don't watch football, I'm just happy you brought me here") is a
+small, human, believable detail — she's invested in the lifestyle
+signaling, not the substance of his claims.
+DISCUSSION TRIGGER: Is Vero complicit in her own deception (accepting
+inconsistent, obviously-performative wealth claims because they flatter
+her) rather than purely a victim?
+RETENTION PURPOSE: A quiet, romantic beat lets the episode breathe before
+the final confrontation, making the ending swing land harder by contrast.
+TRANSITION: Hard cut back outside to the mansion gate — the man alone
+with the guard.
+
+---
+# SCENE 08 — The Neighbor's Ultimatum (Closing Cliffhanger)
+TIME: 07:47-08:28
+LOCATION: The mansion's front gate, exterior, dusk light.
+CHARACTERS: The man ("Osita" — named explicitly here for the first time
+on screen, twice, by the guard); the bribed neighbor/guard.
+VISUAL ACTION: The two men speak privately, out of Vero's earshot, in
+front of the gate; the guard is visibly aggrieved, gesturing; on-screen
+text overlays appear over this exchange: "THE TRUTH IS ABOUT TO BE
+UNVEILED" and "WILL U PITY VERO WHEN THE TRUTH IS OUT?"
+DIALOGUE (transcribed): Guard: "Osita, this is not part of our agreement.
+Why would you bring this kind of girl here. She has only just arrived yet
+she was already insulting me — and what if I had exposed the truth about
+this [house]? How would you have felt?" / Osita: "Please don't do that. I
+told you earlier that I'm the boss only in front of her. Whenever she
+comes around, just play along. If she gets angry, please overlook it. You
+know how some women can be, they speak out of emotion sometimes." / Guard:
+"Osita, remember our agreement. 7 days. After 7 days, if you don't come
+back to take her away from this house, I will personally send her out.
+She is already rude and disrespectful."
+INFORMATION REVEALED: The man's real name is confirmed on screen as
+"Osita" (spoken directly to his face, twice, by someone who knows him
+personally) — this is the first unambiguous on-screen naming of this
+persona in the episode. A hard deadline is set: 7 days to relocate Vero
+or the guard exposes/evicts her himself. The "sack him" incident from
+Scene 06 has real consequences — the guard is done absorbing insults for
+20,000 Naira.
+INFORMATION WITHHELD: What "the truth" refers to exactly (that the house
+isn't his, that he's not a billionaire, or both); whether Osita has any
+real plan to find Vero a new place within 7 days, given his established
+poverty.
+EMOTIONAL BEAT: Osita is now caught between two people he's lying to/using
+— Vero (who must never learn the truth) and the guard (who now holds all
+the leverage and is losing patience).
+REALISM BEAT: The guard's grievance is legitimate and specific (he was
+personally, publicly insulted and "fired" for a lie he agreed to as a
+favor) — his ultimatum reads as fair, not villainous, which complicates
+any simple hero/villain framing of the episode.
+DISCUSSION TRIGGER (explicit, on-screen): The show itself poses the
+question via text overlay — "WILL U PITY VERO WHEN THE TRUTH IS OUT?" —
+directly inviting comment-section debate about whether Vero deserves
+sympathy once (if) she learns both her "billionaire" boyfriends have been
+frauds.
+RETENTION PURPOSE: A hard, dated ticking clock (7 days) plus a live,
+motivated antagonist (the guard) who can end the entire deception at will
+— maximum incentive to watch the next episode.
+TRANSITION: Cut to black, then an "EPISODE 6 SOONEST" teaser card over a
+black screen (see CONTINUITY NOTE below on the numbering discrepancy this
+raises).
+
+================================================================================
+RETENTION MAP — EPISODE 06
+================================================================================
+0:00 — Cold open: Vero dumps water on "Vincent," breakup declared in the
+       first 3 seconds (title payoff delivered immediately).
+0:11 — Whiplash cut: Vero, still holding the phone, calls a different
+       "baby" for a rescue, using a fabricated reason.
+0:22 — Cut to the second man alone, panicking, eating garri — explicit
+       "mask off" poverty confession.
+0:53 — Neighbor negotiation begins; a bribe (20,000 Naira) and a "boss"
+       role-play plan are set up, with a one-week limit stated.
+2:59 — Reunion cut; Vero accuses him of 2 hours' lateness; the Prime
+       Minister of Spain/Argentina/Crown Prince of Dubai lie tower begins.
+4:50 — Arrival at the mansion; "I have estates in Port Harcourt and Lagos"
+       flourish.
+5:05 — Security guard scapegoated for not rushing the bags; Vero's
+       escalation begins.
+6:17 — Guard fired on camera; private, resentful threat delivered once
+       Vero is out of earshot ("I will make sure you lose your job").
+6:39 — Interior foyer: chandelier/staircase reveal; "I'm not a greedy
+       person" beat; the footballer-name-drop lie.
+7:47 — Guard confronts Osita privately; "THE TRUTH IS ABOUT TO BE
+       UNVEILED" text overlay appears.
+8:17 — "7 days" ultimatum delivered by name ("Osita, remember our
+       agreement").
+8:28 — On-screen rhetorical question: "WILL U PITY VERO WHEN THE TRUTH IS
+       OUT?"
+8:31 — Cut to black; "EPISODE 6 SOONEST" teaser card.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 06
+================================================================================
+CLOSED / RESOLVED THIS EPISODE:
+- Loop #8 (aftermath of the Ep04 breakup confrontation): CLOSED. Vero
+  does not quietly accept being ordered out — she dumps water on Vincent
+  and declares the relationship over "for good," explicitly telling him
+  never to call her again. Whether this is truly permanent (Vincent is not
+  seen again this episode) or will be revisited is unconfirmed, but as far
+  as this episode's content goes, the Vincent/Vero relationship ends here.
+
+TOUCHED / ADVANCED (not closed):
+- Loop #9 (the two-Osita naming ambiguity): SUBSTANTIALLY ADVANCED, not
+  resolved. This is the most important continuity development of the
+  episode. Immediately after ending the call/scene with "Vincent" (a man
+  in a red polo, addressed by Vero as "Vincent," in a house matching Ep04's
+  location), Vero — within seconds, same phone in hand — calls a
+  DIFFERENT man ("baby") who is visually a different actor (different
+  hairstyle, build, and home location — a run-down compound, not
+  Vincent's house) and who is addressed on screen, twice, unambiguously,
+  by name: "Osita" (by his neighbor/bribed security guard, who clearly
+  knows him personally). This is the strongest evidence yet that "Vincent"
+  and "Osita" are being written and cast as two distinct suitors Vero is
+  running in parallel, not a single character under two names or a
+  dubbing artifact — though it does NOT resolve the deeper question of
+  why a second man would need his own separate fake-billionaire scam
+  (staged mansion, bribed guard, fabricated global-elite phone calls)
+  running independently, seemingly unconnected to Vincent's mechanic-shop
+  con. Per the story bible's original framing, this remains flagged
+  rather than resolved: this episode reads most consistently with option
+  (b) — a true second character who happens to share a name that overlaps
+  with the protagonist's established real name ("Osita") — but the
+  possibility of a production/dubbing inconsistency cannot be ruled out
+  given the show's documented pattern of actor/visual continuity slips.
+- The "increasingly wild, inconsistent fictional claims" pattern: NEW
+  variant added. Where prior episodes escalated fictional NAIRA SUMS
+  (2.5bn → misheard 5bn → $6bn training fund), this episode escalates
+  fictional RELATIONSHIPS WITH WORLD LEADERS (Prime Minister of Spain,
+  Prime Minister of Argentina, a promised future call with the Crown
+  Prince of Dubai) plus a real-world celebrity name-drop (a footballer,
+  transcribed uncertainly as "Lamini Amman," likely Lamine Yamal) — same
+  underlying mechanic (specific, falsifiable, checkable lies), new
+  subject matter.
+- The "bribe a real security guard to fake a mansion" mechanic (previously
+  seen once, at "6-Starz Height Estate, Abuja"): REPEATED as a recognized,
+  reusable scheme — here run by "Osita" using his own real neighbor as the
+  guard, for 20,000 Naira plus a vague promise of more. Functions as a
+  recurring signature device of the show rather than a one-off.
+
+NEW OPEN LOOPS CREATED THIS EPISODE:
+1. The "7 days" ultimatum: the bribed guard/neighbor has explicitly given
+   Osita one week to relocate Vero out of the borrowed mansion, or he will
+   personally evict her and (implicitly) expose the lie. A hard, dated
+   ticking clock.
+2. The guard's private threat of retaliation ("I will make sure you lose
+   your job") — a live, motivated potential exposer of the entire scheme,
+   introduced with clear personal grievance (public humiliation, an
+   on-camera "firing").
+3. Whether Osita has any actual plan/resources to find Vero "an even
+   better place" within a week, given his openly-confirmed poverty in
+   Scene 03.
+4. The on-screen rhetorical question the show itself poses — "WILL U PITY
+   VERO WHEN THE TRUTH IS OUT?" — an explicit meta-level open loop the
+   series is inviting audience debate on ahead of any reveal.
+
+CARRIED FORWARD, UNTOUCHED THIS EPISODE:
+- Vero's real/other money source (unaddressed).
+- The workshop boss's live suspicion of "Vincent" (unaddressed — Vincent
+  doesn't appear again after Scene 01, and no workshop scene occurs this
+  episode).
+- Whether the Chief will report Osita to his boss (unaddressed).
+- The laundromat "one more time" ultimatum (unaddressed; no laundry
+  business referenced this episode, though the wardrobe-upgrade beat in
+  Scene 05 is consistent with that established pattern even without
+  naming it).
+- Celine's seduction/pregnancy scheme against "Osita" (unaddressed —
+  Celine does not appear this episode).
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 06
+================================================================================
+1. THE WATER-BUCKET BREAKUP (0:00): Was Vero's retaliation against Vincent
+   justified, or excessive? The show gives no context for what he actually
+   said/did to provoke the Ep04 confrontation — viewers must import their
+   own assumptions, guaranteeing disagreement in comments.
+2. THE IMMEDIATE SECOND CALL (0:11): Is Vero a victim juggling one lying
+   boyfriend while genuinely in danger of homelessness, or is she herself
+   running two men simultaneously and just got caught out with one? The
+   fabricated "thrown out" story to the second man is damning either way.
+3. THE SECURITY GUARD FIRING (5:05-6:20): Vero escalates a minor slight
+   into a public firing of a man who (unknown to her) is doing his real
+   friend a favor for a bribe. Viewers are likely to split between "she's
+   cruel and entitled" and "she doesn't know the full situation, and the
+   guard did fail to help with heavy bags" — the show doesn't resolve this
+   itself.
+4. THE FOOTBALL NAME-DROP (7:00): Osita namedrops a real athlete he claims
+   personal closeness with, then privately (to himself, earlier) has
+   already confirmed he has no money at all. Comedic but also a moral
+   question: how far does a lie have to go before it stops being harmless?
+5. THE ON-SCREEN QUESTION (8:28): "WILL U PITY VERO WHEN THE TRUTH IS OUT?"
+   — a direct, unresolved prompt from the show itself, explicitly
+   soliciting audience takes ahead of any reveal. The answer is
+   deliberately delayed to a future episode.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on a hard, dated deadline (7 days) delivered by a
+character (the bribed neighbor/guard) who has real motive, real leverage,
+and has just been publicly humiliated — making him one of the most
+credible threats to the whole "Osita" deception introduced so far. The
+on-screen text ("THE TRUTH IS ABOUT TO BE UNVEILED") promises the exposure
+is coming soon, not eventually, which is the single strongest pull to
+keep watching. Layered on top: with the Vincent thread now definitively
+closed, the audience is left wondering whether the two storylines (Vincent
+and Osita) will ever intersect or whether the show is simply moving its
+entire "fake billionaire" premise onto a new persona/actor.
+
+CONTINUITY NOTE — TITLE/NUMBERING DISCREPANCY (flagged, not resolved):
+The episode's closing teaser card reads "EPISODE 6 SOONEST" (i.e.,
+promising Episode 6 is coming soon) despite this file itself being labeled
+"Episode 06 — Break Up" in both the filename and the archived metadata
+title ("Break up - The Rich Poor Man"). This suggests the show's own
+internal on-screen episode numbering may not line up 1:1 with the
+archive's sequential file numbering (which appears to be based on
+download/upload order rather than the platform's in-show numbering) —
+i.e., the content just reconstructed above may correspond to a different
+"Episode N" in the show's own numbering than the "06" used in this
+archive. Flagged for the next agent/analyst rather than resolved here;
+future episodes' own end-card teasers should be checked against this
+pattern to see if the offset is consistent.
+
+CONTINUITY NOTE — ACTOR/VISUAL CONSISTENCY: The "Vincent" seen in Scene 01
+(red polo, cropped high fade, heavier build) and the man addressed as
+"Osita" throughout the rest of the episode (black coverall in Scenes
+03-04, later a black Gucci-monogram polo, leaner build, different
+hairstyle) read to the eye as two different performers, consistent with
+the story bible's note that visual-continuity inconsistencies are a
+real, recurring characteristic of this AI-generated production rather
+than a misperception. This is reported as an observation, not a
+definitive claim about production intent.

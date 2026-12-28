@@ -1,0 +1,717 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 09 "ENOUGH"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 09, built only for feeding Grok's video
+  generator. The screenplay file (PART09_Enough.txt) is the source of truth
+  for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 25. Total runtime: 25 clips x 15s = 6 minutes 15 seconds.
+- REFERENCE PHOTOS ARE CANONICAL (see 00_STORY_BIBLE.txt v2). Every physical
+  description below matches the bible exactly and supersedes any earlier
+  placeholder wording.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: any clip with two or more
+  named people fixes their positions using clock-face directions (or explicit
+  left/right framing for two-person scenes), restated in full every clip it
+  applies to. Every line is marked "SPEAKING," explicitly ruling out the other
+  characters in frame.
+- CRITICAL RULE 2 — WARDROBE: Teniola is fully post-reveal in this part —
+  every outfit is visibly couture, statement-level, never repeated verbatim
+  beyond continuity within one continuous scene. Every other wealthy
+  character gets a fully new, fully described outfit for every scene/occasion,
+  never reused from an earlier appearance. Min-jun's wardrobe shows a visible
+  downturn — a lesser, careless version of his once-sharp corporate polish,
+  not poverty — reflecting his ongoing professional decline.
+
+================================================================================
+MASTER CHARACTER SHEET
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes with long natural
+lashes, full lips, extremely long honey-blonde/caramel box braids worn loose,
+parted center. Fully post-reveal: every outfit is visibly couture,
+statement-level fashion. In Scenes 1-2: a fitted emerald-green silk halter
+gown with a thigh-high slit, statement diamond drop earrings, braids swept
+over one shoulder. In Scenes 3-4 (one week later): a strapless deep-sapphire
+silk taffeta ball gown with a structured bodice, a sapphire-and-diamond
+necklace, braids swept into a low twist. Signature physical tell: when
+humiliated or frightened, heat visibly rises up her neck into her face, her
+breathing goes shallow, and her hands shake before she can compose herself.
+VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, quick and confident in private, smaller
+and more careful in rooms trying to strip her of agency.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, tall, lean build, dark
+tousled hair worn slightly long and unstructured, striking light grey-blue
+eyes, sharp jaw, an intense, moody, magnetic presence. Almost exclusively
+fitted all-black as his signature look. In Scenes 1-2: a fitted
+charcoal-black three-piece suit, no tie, onyx cufflinks. In Scenes 3-4: a
+black tuxedo with a deep-burgundy silk bow tie and matching pocket square.
+Signature physical tell: his jaw visibly tightens and his voice drops lower
+and more controlled — never louder — in the seconds just before his anger
+actually surfaces; in this part, for the first time, it does surface, twice,
+in full voice. VOICE: low, measured, faintly accented Lagos English with a
+controlled formality that cracks, rarely and dramatically, into real heat.
+
+YOON HAE-RIN, 27 — Korean-Nigerian woman, tall (5'9"), long dark hair with
+soft face-framing bangs, sharp elegant features, poised posture. At the Kang
+Foundation Gala: a fitted emerald-green silk mermaid gown with a thigh-high
+slit, ruby drop earrings — new, never repeated from any earlier appearance.
+On the terrace: the same emerald gown continues (same continuous night,
+permitted repeat). VOICE: cool, precise Lagos-accented English, every word
+placed deliberately, cracking into real emotion only at the very end of this
+part.
+
+CHOI YUNA, 26 — Korean-Nigerian woman, dark hair worn loose and wavy, 5'7",
+favors fitted tweed or structured designer dresses in dark colors with gold
+jewelry. At the gala: a structured charcoal tweed cocktail dress with gold
+hardware buttons, a gold cuff bracelet at her wrist (the planted object is a
+separate diamond tennis bracelet), a gold-toned designer clutch. Signature
+tell: a subtle, superior half-smile in near-permanent residence, and her
+fingers drift to touch her own jewelry — an earring or the gold cuff — a beat
+before she says something untrue. VOICE: bright, warm-sounding Lagos-accented
+English, capable of sounding completely sincere while lying.
+
+PARK MIN-JUN, 26 — Korean-Nigerian man, tall (6'1"), lean-athletic build,
+black hair, dark brown eyes, a face that once read as instantly trustworthy.
+Visible professional decline: at the gala he wears a navy suit a size loose
+now, unpressed at the cuffs, no tie, top button undone without style, hair
+slightly overgrown, faint stubble — a careless, lesser version of his once-
+sharp corporate polish, not poverty, just unraveling. VOICE: soft
+Lagos-accented English with a faint Korean cadence, once warm and easy, now
+strained, over-eager, trying too hard to land a joke that used to land
+itself.
+
+CHAIRMAN KANG, 60s — Ji-hoon's father, tall, silver-haired, stern, unhurried
+bearing. At the gala: a black tuxedo with a silver-grey silk waistcoat and a
+black bow tie. VOICE: measured, dry, precise Nigerian-accented English with a
+faint formal Korean cadence.
+
+MRS. KANG, 50s — Ji-hoon's mother, elegant dark hair in a neat updo, poised
+bearing. At the gala: a gunmetal-grey beaded column gown, diamond drop
+earrings. VOICE: warm, measured Nigerian-accented English with a faint formal
+Korean cadence.
+
+RECURRING SETTING — THE WHARFSIDE HOTEL ENTRANCE, VICTORIA ISLAND: A
+glass-fronted luxury hotel portico at night, valets in white gloves, a line
+of black cars idling, warm exterior lighting overhead giving way to the harsh
+white strobe of press flashbulbs. Visual grade: warm portico gold cut through
+by cold camera-flash white.
+
+RECURRING SETTING — JI-HOON'S CAR, INTERIOR: A dark, quiet luxury sedan
+interior, a privacy screen raised behind the front seats, streetlights
+strobing rhythmically across the windows as the car moves through traffic.
+Visual grade: cool blue-black interior, warm intermittent amber light sweeps.
+
+RECURRING SETTING — THE BALMORAL GRAND BALLROOM, IKOYI (KANG FOUNDATION
+GALA): A grand ballroom in silver and ice-blue palette, orchids in tall
+crystal vases, a head table for Chairman and Mrs. Kang, a live string
+quartet, waitstaff circulating. Visual grade: cool silver-blue ballroom
+light, glossier and colder than the warm gold of the Adenuga ballroom.
+
+RECURRING SETTING — REAR GARDEN TERRACE, THE BALMORAL GRAND: An outdoor
+terrace strung with warm string-lights, a low stone balustrade, the muffled
+sound of the ballroom's string quartet leaking through glass doors behind it.
+Visual grade: cool night air, warm pinpoint string-light glow.
+
+AMBIENT SOUND BASELINE: at the hotel entrance, idling car engines, rapid
+camera shutter clicks, overlapping shouted questions, a valet's whistle; in
+the car, muffled traffic noise, the low hum of the engine, silence between
+the two people inside; at the Balmoral ballroom, a live string quartet under
+low crowd murmur, glasses clinking, shifting to a sudden collective gasp and
+hush; on the terrace, faint string-quartet music through glass, a light night
+breeze, distant Lagos traffic hum.
+
+================================================================================
+SCENE 1 — "THE PRICE OF BEING SEEN" (Clips 1-5 | 0:00-1:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): TENIOLA and JI-HOON walk side
+by side, Teniola at camera-left, Ji-hoon at camera-right, moving from the
+hotel doors (background) toward the car (foreground). The photographer
+cluster is positioned at 12 o'clock relative to the couple, directly ahead,
+blocking their path.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Merge Adenuga Global with the Kang Group?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime drama style, warm portico light overhead, harsh
+white camera-flash strobes cutting across the frame, handheld camera with a
+sudden, urgent energy, shallow depth of field. EXTERIOR — THE WHARFSIDE HOTEL
+ENTRANCE, Victoria Island, Lagos, night.
+CAMERA (overall): opens on a calm wide shot, then jolts into handheld urgency
+as the ambush begins.
+BEAT 1 (0-5s): CAMERA: wide shot. TENIOLA ADENUGA, 23, Nigerian woman, fair light golden-honey skin, hazel-green eyes, long honey-blonde box braids swept over
+one shoulder, wearing a fitted emerald-green silk halter gown with a
+thigh-high slit and statement diamond drop earrings, walks camera-left beside
+JI-HOON, camera-right, Korean-Nigerian man, tall, dark tousled hair, light
+grey-blue eyes, wearing a fitted charcoal-black three-piece suit, no tie,
+onyx cufflinks. They walk calmly toward a waiting car.
+BEAT 2 (5-10s): CAMERA: a cluster of six or seven PHOTOGRAPHERS (unnamed)
+surges into frame at 12 o'clock, cameras raised, flashbulbs firing
+rapid-fire. PHOTOGRAPHER 1 (SPEAKING; only this photographer speaks this
+line), shouting: "Mrs. Kang! Is it true this marriage was brokered to merge
+Adenuga Global's shipping assets with the Kang Group's manufacturing arm?!"
+BEAT 3 (10-15s): CAMERA: quick reaction shot — Teniola's hand flies up
+instinctively against the flash glare, her breath catching high in her chest,
+her face beginning to pale.
+Mood: a physical ambush, sudden and violating, dressed as financial news
+instead of gossip. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "A seat on the Kang board"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime drama style, harsh flash-strobe lighting, handheld
+camera, shallow depth of field. EXTERIOR — THE WHARFSIDE HOTEL ENTRANCE,
+continuous scene. BLOCKING (fixed, restate): Teniola camera-left, Ji-hoon
+camera-right, photographer cluster at 12 o'clock ahead of them.
+CAMERA (overall): tight cuts between the shouting photographers and Ji-hoon's
+hardening face.
+BEAT 1 (0-5s): PHOTOGRAPHER 2 (SPEAKING; only this photographer speaks this
+line), shouting over the first: "Did your father arrange this to secure a
+seat on the Kang board?!"
+BEAT 2 (5-10s): CAMERA: close on Ji-hoon, camera-right, his jaw setting hard,
+stepping half in front of Teniola without appearing to decide to.
+BEAT 3 (10-15s): PHOTOGRAPHER 3 (SPEAKING; only this photographer speaks this
+line), camera raised past Ji-hoon's shoulder, shouting directly at Teniola:
+"Miss Adenuga — analysts are calling this the biggest silent acquisition in
+Lagos history! Is that what you are? An acquisition?!"
+Mood: cruelty aimed specifically at her agency, dressed in financial
+language instead of class insult. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The word that lands
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime drama style, harsh flash-strobe lighting, handheld
+camera holding closer and stiller, shallow depth of field. EXTERIOR — THE
+WHARFSIDE HOTEL ENTRANCE, continuous scene. BLOCKING (fixed, restate):
+Teniola camera-left, Ji-hoon camera-right, photographer cluster at 12
+o'clock.
+CAMERA (overall): a sustained close-up on Teniola's face absorbing the
+insult, no cuts.
+BEAT 1 (0-5s): CAMERA: tight close-up. Teniola's face doesn't crumple, but
+her eyes go glassy and fixed, the word "acquisition" visibly landing on her
+like a physical blow.
+BEAT 2 (5-10s): CAMERA: holding. Her hand at her side curls slowly into a
+fist against the emerald silk, knuckles whitening.
+BEAT 3 (10-15s): CAMERA: a valet (unnamed, background, 3 o'clock) tries
+uselessly to wave the photographers back; a phone held higher than the rest
+is visibly livestreaming rather than photographing, its screen light
+catching Teniola's face.
+Mood: the specific, suffocating helplessness of being erased in front of
+cameras that don't care if it's true. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Get back."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime drama style, harsh flash-strobe lighting, handheld
+camera with sudden decisive movement, shallow depth of field. EXTERIOR — THE
+WHARFSIDE HOTEL ENTRANCE, continuous scene. BLOCKING (fixed, restate):
+Teniola camera-left, Ji-hoon camera-right, photographer cluster at 12
+o'clock.
+CAMERA (overall): a sharp push-in on Ji-hoon as he takes control of the
+moment.
+BEAT 1 (0-5s): JI-HOON (camera-right) — SPEAKING; only Ji-hoon speaks this
+line, low and controlled but carrying: "Get back. Now."
+BEAT 2 (5-10s): CAMERA: a photographer (unnamed) ignores him, camera raised
+past his shoulder, shouting: "Sir — is it true you didn't choose your own
+wife? The boardroom chose her for you?!"
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line), his voice
+sharper now, stepping fully between Teniola and the cameras: "I said get
+back."
+Mood: controlled fury breaking into open protective action. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The jacket, the wall
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy nighttime drama style, harsh flash-strobe lighting fading as
+the car door closes, handheld camera, shallow depth of field. EXTERIOR — THE
+WHARFSIDE HOTEL ENTRANCE, continuous scene, ending INTERIOR the car. BLOCKING
+(fixed, restate): Teniola camera-left, Ji-hoon camera-right.
+CAMERA (overall): a close two-shot walking them to the car, ending on the
+door closing and flash-light muffled behind glass.
+BEAT 1 (0-5s): CAMERA: medium shot. Ji-hoon shrugs out of his charcoal-black
+suit jacket in one motion and settles it over Teniola's shoulders, high
+enough to block the worst of the lenses from her face.
+BEAT 2 (5-10s): CAMERA: tracking shot, his hand firm and open at the small of
+her back, walking her the last steps to the car, his own face turned toward
+the cameras the whole way, shielding her.
+BEAT 3 (10-15s): CAMERA: the car door shuts. Cut to INTERIOR, muffled
+silence, the flashbulbs still firing uselessly outside against tinted glass,
+visible only as faint white pulses through the window.
+Mood: protection offered wordlessly. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "WHAT HE DIDN'T MEAN TO SAY" (Clips 6-9 | 1:15-2:15)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): Interior car, back seat.
+TENIOLA seated camera-left, JI-HOON seated camera-right, facing forward,
+turning to each other only at scripted beats.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Shaking hands
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic intimate nighttime drama style, streetlights strobing rhythmically
+across the windows, handheld camera holding very still, shallow depth of
+field. INTERIOR — JI-HOON'S CAR, moving through Victoria Island traffic,
+night, continuous scene.
+CAMERA (overall): a static two-shot, then a close insert on Teniola's hands.
+BEAT 1 (0-5s): CAMERA: two-shot. TENIOLA, camera-left, still wearing Ji-
+hoon's charcoal-black suit jacket over her emerald gown, hands folded tightly
+in her lap. JI-HOON, camera-right, white shirt visible under an open
+waistcoat, staring straight ahead.
+BEAT 2 (5-10s): CAMERA: close insert on Teniola's hands, visibly shaking,
+small involuntary tremors, pressing her palms flat against her knees to still
+them.
+BEAT 3 (10-15s): JI-HOON (camera-right) — SPEAKING; only Ji-hoon speaks this
+line, quiet, not looking at her, his own voice unsteady: "Are you all right."
+Mood: the aftermath tremor of real violation, and a question asked for once
+without an audience to perform for. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "An acquisition"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic intimate nighttime drama style, streetlights strobing, handheld
+camera, shallow depth of field. INTERIOR — JI-HOON'S CAR, continuous scene.
+BLOCKING (fixed, restate): Teniola camera-left, Ji-hoon camera-right.
+CAMERA (overall): slow push-in on both faces as the exchange deepens.
+BEAT 1 (0-5s): TENIOLA (camera-left) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, a short, humorless breath that isn't quite a laugh: "They didn't even
+call me poor this time. They just decided I wasn't a person at all. An
+asset. A line in somebody's merger memo."
+BEAT 2 (5-10s): CAMERA: Ji-hoon turns to look at her fully, something raw
+moving under his composed face. JI-HOON (SPEAKING; only Ji-hoon speaks):
+"That's not an answer."
+BEAT 3 (10-15s): CAMERA: close on Teniola, surprised by the question beneath
+the question, her chin trembling once before she gets it under control.
+Mood: the first crack in two people's practiced composure, aimed at each
+other instead of the world. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Is it costing you anything?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic intimate nighttime drama style, streetlights strobing, handheld
+camera, shallow depth of field. INTERIOR — JI-HOON'S CAR, continuous scene.
+BLOCKING (fixed, restate): Teniola camera-left, Ji-hoon camera-right.
+CAMERA (overall): a slow, deliberate close-up on their hands as he reaches
+for hers.
+BEAT 1 (0-5s): TENIOLA (camera-left) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, quieter, more honest than she means to be: "No. I'm not."
+BEAT 2 (5-10s): CAMERA: Ji-hoon reaches across the seat and takes her hand
+where it sits clenched on her knee, carefully unfolding her fingers with his
+own, one at a time. JI-HOON (SPEAKING; only Ji-hoon speaks), low: "They keep
+writing that this was a transaction. That none of it was ever supposed to
+cost either of us anything."
+BEAT 3 (10-15s): TENIOLA (camera-left) — SPEAKING; only Teniola speaks (elite British RP accent),
+barely above a whisper: "And is it costing you anything?"
+Mood: an unguarded reach for connection. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The ride home
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic intimate nighttime drama style, streetlights strobing, handheld
+camera holding still, shallow depth of field. INTERIOR — JI-HOON'S CAR,
+continuous scene.
+CAMERA (overall): a long, static hold on their joined hands, then a slow pull
+to a wide two-shot.
+BEAT 1 (0-5s): CAMERA: close on their joined hands; Ji-hoon tightens his grip
+slightly around hers, not letting go, without speaking.
+BEAT 2 (5-10s): CAMERA: Teniola looks down at their joined hands, then out
+the window, her expression unreadable, something new and unnamed crossing
+her face.
+BEAT 3 (10-15s): CAMERA: wide shot, the car gliding through the Lagos night,
+neither of them letting go, streetlights sweeping across both their faces in
+slow rhythm. Hard cut to next scene's location.
+Mood: quiet, wordless intimacy. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE BRACELET" (Clips 10-18 | 2:15-3:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — Not on the list
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light, a
+live string quartet visible in the background, handheld camera, shallow depth
+of field. INTERIOR — THE BALMORAL GRAND BALLROOM, Ikoyi, Kang Foundation
+Gala, night, one week later. BLOCKING: MIN-JUN positioned near the entrance,
+camera-left; an unnamed SECURITY GUARD at his 12 o'clock.
+BEAT 1 (0-5s): CAMERA: medium shot. PARK MIN-JUN, 26, Korean-Nigerian man,
+tall, black hair, wearing a navy suit a size loose now, unpressed at the
+cuffs, no tie, top button undone without style, hair slightly overgrown,
+faint stubble, lingers near the entrance, working an angle with a junior
+associate.
+BEAT 2 (5-10s): CAMERA: an unnamed SECURITY GUARD approaches him, polite but
+firm, gesturing back toward the entrance. Min-jun's practiced charm visibly
+fails to land — his smile too eager, too quick, not landing the way it once
+did.
+BEAT 3 (10-15s): CAMERA: he is walked back toward the doors, glancing once
+across the room to where TENIOLA, unseen by him, crosses the floor in a
+strapless deep-sapphire silk taffeta ball gown, braids swept into a low
+twist, a sapphire-and-diamond necklace at her throat.
+Mood: a quiet, unglamorous portrait of a man's decline, glimpsed at the edge
+of someone else's rising world. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "Not for much longer"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING (fixed, restate): HAE-RIN at 1 o'clock
+relative to camera center, CHOI YUNA at 11 o'clock, both watching Teniola
+cross the room at 6 o'clock in the distance.
+BEAT 1 (0-5s): CAMERA: medium two-shot. HAE-RIN, Korean-Nigerian woman, tall,
+long dark hair with soft bangs, wearing a fitted emerald-green silk mermaid
+gown with a thigh-high slit, ruby drop earrings, at 1 o'clock, watches
+Teniola across the room.
+BEAT 2 (5-10s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line, low: "She's still here. After everything the papers finally got right
+about what she is."
+BEAT 3 (10-15s): CHOI YUNA (11 o'clock), Korean-Nigerian woman, dark hair
+worn loose and wavy, wearing a structured charcoal tweed cocktail dress with
+gold hardware buttons and a gold cuff bracelet, touches her own gold cuff,
+smiling — SPEAKING; only Choi Yuna speaks this line: "Not for much longer, if
+you don't want her to be."
+Mood: a plan set quietly in motion beneath a pleasant smile. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "Let me hold that for you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING: TENIOLA center-frame; CHOI YUNA
+approaching from her 11 o'clock.
+CAMERA (overall): a warm, deceptively friendly two-shot that turns predatory
+in the final beat.
+BEAT 1 (0-5s): CAMERA: medium shot. TENIOLA, center, deep-sapphire silk
+taffeta ball gown, sapphire-and-diamond necklace, holds a small beaded
+clutch. CHOI YUNA, at her 11 o'clock, charcoal tweed cocktail dress, gold
+cuff bracelet, approaches warmly, air-kissing both cheeks.
+BEAT 2 (5-10s): CHOI YUNA (11 o'clock) — SPEAKING; only Choi Yuna speaks this
+line, bright and performative, reaching for Teniola's clutch as if to help:
+"Let me hold that for you, darling, your hands are full—"
+BEAT 3 (10-15s): CAMERA: close insert — Yuna's hand dips briefly into the
+open clutch, dropping a diamond tennis bracelet inside, quick and practiced,
+before handing the bag back. Teniola, adjusting her wrap, does not notice.
+Mood: a crime committed inside a gesture of friendliness. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Has anyone seen my bracelet?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene, near the dessert table.
+CAMERA (overall): wide shot of the room rippling into sudden hush.
+BEAT 1 (0-5s): CAMERA: wide shot. CHOI YUNA, charcoal tweed cocktail dress,
+raises her voice deliberately, theatrically, cutting through the ambient
+string quartet.
+BEAT 2 (5-10s): CHOI YUNA — SPEAKING; only Choi Yuna speaks this line,
+loudly, to no one and everyone: "Wait — has anyone seen my bracelet? The
+diamond one, my grandmother's, I had it on not ten minutes ago—"
+BEAT 3 (10-15s): CAMERA: reaction shot — a hush spreads outward through the
+crowd like a stone dropped in water, heads turning toward the sound.
+Mood: a staged accusation beginning to take hold of an entire room. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "Didn't Yuna just hand you her bag?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera with a slow predatory drift toward Hae-rin, shallow depth of
+field. INTERIOR — THE BALMORAL GRAND BALLROOM, continuous scene. BLOCKING
+(fixed, restate): Teniola center, Hae-rin at 1 o'clock, Yuna at 11 o'clock.
+CAMERA (overall): a slow push-in on Hae-rin stepping into the circle.
+BEAT 1 (0-5s): CAMERA: medium shot. HAE-RIN, at 1 o'clock, emerald-green silk
+mermaid gown, ruby drop earrings, steps in, unhurried, eyes fixed on
+Teniola's clutch.
+BEAT 2 (5-10s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line, loud enough to carry, almost gentle, which makes it worse: "Didn't Yuna
+just hand you her bag to hold, sweetheart?"
+BEAT 3 (10-15s): CAMERA: whip-pan — every head within twenty feet turns
+toward Teniola at once. Close on Teniola's face: heat rising instantly up her
+throat into her cheeks, breathing already shallow and fast.
+Mood: a room's temperature dropping in real time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "Open your bag"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera holding tighter and stiller, shallow depth of field. INTERIOR
+— THE BALMORAL GRAND BALLROOM, continuous scene. BLOCKING (fixed, restate):
+Teniola center, Hae-rin at 1 o'clock, Yuna at 11 o'clock.
+CAMERA (overall): tight cuts building toward the reveal of the bracelet.
+BEAT 1 (0-5s): TENIOLA (center) — SPEAKING; only Teniola speaks (elite British RP accent) this line,
+voice smaller than she wants it, genuinely confused: "I don't — I didn't take
+anything—"
+BEAT 2 (5-10s): CHOI YUNA (11 o'clock) — SPEAKING; only Choi Yuna speaks this
+line, feigning gentle reluctance, touching her own earring: "I'm sure it's a
+misunderstanding. Would you just — open your bag? For everyone's peace of
+mind?"
+BEAT 3 (10-15s): CAMERA: wide shot — a crowd of twenty or thirty guests has
+fully formed, phones lifting to film. Teniola's hands shake visibly as she
+begins to open the clutch.
+Mood: a public trial assembling itself around one woman's shaking hands.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "There it is, then"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light
+dimming slightly at the frame's edges for emotional weight, handheld camera
+holding very still, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Teniola center,
+Hae-rin at 1 o'clock, Yuna at 11 o'clock.
+CAMERA (overall): a sustained close-up on the open clutch and Teniola's face,
+no cuts.
+BEAT 1 (0-5s): CAMERA: close-up, the diamond bracelet visible sitting on top
+inside the open clutch. A collective gasp moves through the crowd.
+BEAT 2 (5-10s): A WOMAN NEARBY (unnamed, background) — SPEAKING; only this
+woman speaks this line, not bothering to lower her voice: "Well. There it is,
+then. Money doesn't always buy manners, does it."
+BEAT 3 (10-15s): CAMERA: tight close-up on Teniola, frozen, the bracelet
+glittering in her open palm, her mouth open but no words coming, eyes
+searching the crowd and finding no one who believes her. Her hand trembles so
+badly the bracelet nearly slips from her fingers.
+Mood: the exact same suffocating public silence from the ballroom cold-open,
+replaying in a different room, dressed in a different lie. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Old habits reach further"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Teniola center,
+Hae-rin at 1 o'clock, Yuna at 11 o'clock.
+CAMERA (overall): close on Teniola through her attempted denial, then a cut
+to Hae-rin's soft cruelty.
+BEAT 1 (0-5s): TENIOLA (center) — SPEAKING; only Teniola speaks (elite British RP accent) this line,
+barely audible, to herself as much as anyone: "I didn't take this. I
+didn't —"
+BEAT 2 (5-10s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line, soft, almost pitying: "Nobody's angry, darling. Old habits reach
+further than a new surname does, I suppose."
+BEAT 3 (10-15s): CAMERA: reaction cut — scattered, uncomfortable laughter
+through the crowd; Yuna's hand drifts to her own earring again, smiling.
+Mood: cruelty delivered with a smile, the crowd complicit by silence.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — Frozen
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera holding still, shallow depth of field. INTERIOR — THE
+BALMORAL GRAND BALLROOM, continuous scene.
+CAMERA (overall): a wide shot holding the full tableau before the next
+scene's interruption.
+BEAT 1 (0-5s): CAMERA: wide shot, Teniola frozen at the center of the crowd,
+bracelet still in her open palm, no one moving to help her.
+BEAT 2 (5-10s): CAMERA: slow push toward the ballroom's main entrance, where
+a tall figure has just entered at speed.
+BEAT 3 (10-15s): CAMERA: a hard cut, the entrance figure resolving into focus
+as the next clip's sole subject.
+Mood: the held breath just before an intervention. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "ENOUGH" (Clips 19-25 | 4:30-6:15)
+================================================================================
+BLOCKING NOTE (repeat every clip 19-22): JI-HOON stands center-frame, facing
+the circle. HAE-RIN stands at his 1 o'clock. CHOI YUNA stands at his 11
+o'clock. TENIOLA stands just behind his shoulder at 6 o'clock. Clips 23-25
+move to the terrace with only Ji-hoon (camera-left) and Hae-rin
+(camera-right).
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Where exactly did that bracelet come from"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera with sudden decisive movement, shallow depth of field.
+INTERIOR — THE BALMORAL GRAND BALLROOM, continuous scene. BLOCKING (fixed,
+restate): Ji-hoon center, Hae-rin at 1 o'clock, Yuna at 11 o'clock, Teniola
+at 6 o'clock behind him.
+CAMERA (overall): a sharp push-in on Ji-hoon's controlled fury.
+BEAT 1 (0-5s): CAMERA: wide shot. JI-HOON, black tuxedo, deep-burgundy silk
+bow tie, arrives at the edge of the crowd, takes in the scene in under two
+seconds, his face going very still and very cold.
+BEAT 2 (5-10s): JI-HOON (center) — SPEAKING; only Ji-hoon speaks this line,
+not raising his voice, somehow louder than if he had: "Where exactly did that
+bracelet come from."
+BEAT 3 (10-15s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line, recovering her composure fast: "Ji-hoon. It's simple. Yuna's missing
+bracelet turned up in your wife's—"
+Mood: cold, immediate command entering a room mid-collapse. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The tell
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Ji-hoon center,
+Hae-rin at 1 o'clock, Yuna at 11 o'clock, Teniola at 6 o'clock behind him.
+CAMERA (overall): a tight cut to Yuna as her tell fires under pressure.
+BEAT 1 (0-5s): JI-HOON (center) — SPEAKING; only Ji-hoon speaks this line,
+cutting across Hae-rin, to Yuna directly: "You handed her your bag not ten
+minutes ago. I watched you do it from across the room. Did you, at any
+point, remove your bracelet before handing it over?"
+BEAT 2 (5-10s): CAMERA: close on Yuna, her hand drifting to her own earring
+again — the tell firing exactly when it shouldn't. CHOI YUNA (SPEAKING; only
+Choi Yuna speaks this line), too quickly: "I — of course not, I would
+never—"
+BEAT 3 (10-15s): CAMERA: reaction shot — the crowd's attention swiveling
+fully onto Yuna now, murmurs starting.
+Mood: a liar's own body betraying her in real time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Shall we?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Ji-hoon center,
+Hae-rin at 1 o'clock, Yuna at 11 o'clock, Teniola at 6 o'clock behind him.
+CAMERA (overall): a wide static hold on total silence.
+BEAT 1 (0-5s): JI-HOON (center, flat, final) — SPEAKING; only Ji-hoon speaks
+this line: "Security has been reviewing the entrance and floor cameras all
+evening, as they do at every one of my family's events. I'd be happy to have
+someone pull the footage from the dessert table in the next five minutes, in
+front of everyone holding a phone up. Shall we?"
+BEAT 2 (5-10s): CAMERA: wide shot. Total silence — Yuna's face drained of
+color, Hae-rin opening her mouth and finding nothing to say.
+BEAT 3 (10-15s): CAMERA: Ji-hoon takes the bracelet gently from Teniola's
+still-trembling hand and sets it down on the nearest table without ceremony.
+JI-HOON (SPEAKING; only Ji-hoon speaks this line), quiet, turning to Teniola,
+entirely unguarded in front of the room: "Teni. Let's go."
+Mood: quiet vindication and public tenderness. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Not welcome in another room I am standing in"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool silver-blue chandelier light,
+handheld camera, shallow depth of field. INTERIOR — THE BALMORAL GRAND
+BALLROOM, continuous scene. BLOCKING (fixed, restate): Ji-hoon center,
+Hae-rin at 1 o'clock, Yuna at 11 o'clock, Teniola at 6 o'clock behind him;
+CHAIRMAN KANG and MRS. KANG visible seated at the head table in the
+background, roughly 2 o'clock.
+CAMERA (overall): a sharp push-in on Ji-hoon delivering the public severance,
+then a reaction cut to his parents.
+BEAT 1 (0-5s): JI-HOON (center) — SPEAKING; only Ji-hoon speaks this line,
+his voice rising for the first time in front of a crowd, carrying to every
+table: "Everyone here just watched you engineer a theft to humiliate my wife
+in a room full of witnesses, at my family's own gala, under my parents' own
+roof."
+BEAT 2 (5-10s): JI-HOON (continuing, center) — SPEAKING; only Ji-hoon speaks
+this line: "As of tonight, you are not welcome at another Kang Group
+function, another Kang family gathering, or another room I am standing in,
+for as long as I live. Consider it said, in front of everyone you were hoping
+would take your side."
+BEAT 3 (10-15s): CAMERA: reaction shot, background 2 o'clock — CHAIRMAN
+KANG, black tuxedo, silver-grey silk waistcoat, does not move to soften it;
+MRS. KANG, gunmetal-grey beaded gown, diamond drop earrings, her face
+unreadable but silent, offering no objection. HAE-RIN's composure visibly
+falters in public for the first time in the story.
+Mood: a formal, permanent severance delivered as public spectacle. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The corridor
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, cool corridor lighting, handheld
+camera, shallow depth of field. INTERIOR — A CORRIDOR OFF THE BALMORAL GRAND
+BALLROOM, continuous scene.
+CAMERA (overall): a two-shot holding still as composure breaks.
+BEAT 1 (0-5s): CAMERA: Ji-hoon walks Teniola out through a crowd that parts
+in silence, his arm fully around her.
+BEAT 2 (5-10s): CAMERA: once clear of the room, Teniola's shoulders curl
+inward, her breath coming in short, uneven pulls; she stops walking, one hand
+braced against the corridor wall.
+BEAT 3 (10-15s): CAMERA: Ji-hoon stands with her, saying nothing, one hand
+steady on her back until her breathing evens out.
+Mood: the private cost of a public vindication. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "You didn't have to say that"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool nighttime style, warm string-lights strung along a stone
+terrace, muffled string-quartet music through glass doors behind them,
+handheld camera, shallow depth of field. EXTERIOR — REAR GARDEN TERRACE, THE
+BALMORAL GRAND, night, moments later. BLOCKING (fixed, restate): HAE-RIN
+camera-right, JI-HOON camera-left.
+CAMERA (overall): a static two-shot, tightening on Ji-hoon as his anger
+surfaces a second time, now in private.
+BEAT 1 (0-5s): CAMERA: medium two-shot. HAE-RIN, camera-right, emerald-green
+gown catching the string-lights, arms crossed against the night air, her
+composure visibly thinner now that no one is watching. HAE-RIN (SPEAKING;
+only Hae-rin speaks this line), coldly, but her voice shakes underneath it:
+"You didn't have to say that in front of my own friends. In front of your
+parents."
+BEAT 2 (5-10s): JI-HOON, camera-left, black tuxedo, turns on her, his voice
+rising for the second time tonight, real, unmistakable force behind it.
+JI-HOON (SPEAKING; only Ji-hoon speaks this line): "I said it in front of
+them on purpose. You had a woman plant stolen jewelry on my wife in a room
+full of three hundred people, because a headline finally said the true thing
+out loud — that I chose her — and you cannot survive that being true."
+BEAT 3 (10-15s): HAE-RIN (camera-right, something cracking in her composure)
+— SPEAKING; only Hae-rin speaks this line: "I was engaged to you for three
+years, Ji-hoon—"
+Mood: controlled fury finally spent in a place with no audience left to
+perform for. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "It's enough, Hae-rin."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool nighttime style, warm string-lights, handheld camera, shallow
+depth of field. EXTERIOR — REAR GARDEN TERRACE, THE BALMORAL GRAND,
+continuous scene. BLOCKING (fixed, restate): HAE-RIN camera-right, JI-HOON
+camera-left.
+CAMERA (overall): a slow push-in on Hae-rin's stunned silence, closing the
+part.
+BEAT 1 (0-5s): JI-HOON (camera-left, flatly) — SPEAKING; only Ji-hoon speaks
+this line: "And you left. At the registry. In front of both our families.
+Nobody made you do that. I am done pretending this is about pride, or
+propriety. It's enough, Hae-rin. It's finished."
+BEAT 2 (5-10s): JI-HOON (continuing, camera-left, quieter) — SPEAKING; only
+Ji-hoon speaks this line: "I already said so in there, in front of everyone.
+This is just me making sure you heard it out here too, where there's no one
+left to perform for."
+BEAT 3 (10-15s): CAMERA: close on Hae-rin, camera-right, genuinely stunned
+into silence for the first time in the story, her mouth slightly open, no
+reply coming. Ji-hoon turns and walks back inside, leaving her alone under
+the string-lights.
+Mood: a final, unanswerable confrontation — the end of one battle and the
+quiet start of a far more dangerous one. Duration: 15 seconds.
+
+================================================================================
+END OF PART 09 GROK CLIP PACK — 25 CLIPS, 6:15 TOTAL RUNTIME
+================================================================================

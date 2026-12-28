@@ -1,0 +1,957 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 01 "THE ROOM THAT WASN'T HERS"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 01, built only for feeding Grok's video
+  generator. The screenplay file (PART01_The_Room_That_Wasnt_Hers.txt) is the
+  source of truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 35. Total runtime: 35 clips x 15s = 8 minutes 45 seconds.
+- REFERENCE PHOTOS HAVE ARRIVED (see 00_STORY_BIBLE.txt v2). Every physical
+  description below has been updated to match and is now CANONICAL.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: Clips 1-6 (the ballroom)
+  involve four named people at once (Teniola, Min-jun, Seo-yeon, Hae-rin).
+  Positions are fixed using clock positions around Teniola and
+  restated every clip; every line is marked "SPEAKING," explicitly ruling out
+  the other characters in frame.
+- CRITICAL RULE 2 — WARDROBE: no repeated outfits for any wealthy character.
+  Teniola dresses modestly and plainly by CHOICE throughout this entire part
+  (she has not yet revealed her identity) — described each time, never
+  designer, never repeated verbatim beyond what continuity within one
+  continuous scene requires. Min-jun's wardrobe visibly upgrades across the
+  four-year montage, per the Story Bible's one permitted "starts humble"
+  exception.
+- CRITICAL RULE 3 — NO VISUAL POVERTY-CODING, EVER: Min-jun's family is an
+  AVERAGE, comfortable working family, never poor or wretched. Every clip set
+  in their flat must explicitly describe clean, brightly-painted white walls,
+  colorful fabrics and decor, and warm, good lighting — never "bare," "worn,"
+  "low-wattage," "faded," or "grainy" on their own. Nothing in this file
+  should ever read as dirty, dim, or drab. Teniola's skin and beauty must be
+  described as visibly radiant/luminous in every single clip she appears in,
+  even in her plainest, most deliberately unremarkable wardrobe — modest
+  clothes, never modest beauty.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes with long natural lashes, full lips,
+extremely long honey-blonde/caramel box braids worn loose past her waist,
+parted center. In this part she has NOT yet revealed her identity, so every
+outfit is deliberately plain, good-quality, colorful but unbranded and quiet
+— never designer, never flashy, chosen to blend in rather than stand out.
+Her beauty and glowing skin are NEVER hidden by her plain wardrobe — she
+stands out in every room regardless of what she's wearing. Signature
+physical tell: when humiliated, heat visibly rises up her neck into her
+face, her breathing goes shallow, and her hand tightens around whatever
+she's holding before she can compose herself. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, quick and confident in private, but noticeably smaller and more
+careful in rooms where she feels unwelcome.
+
+PARK MIN-JUN, 26 — Korean-Nigerian man, born and raised in Lagos, tall
+(6'1"), lean-athletic build, black hair styled in a soft side part, dark
+brown eyes, a clean, polished, approachable face that reads as instantly
+trustworthy — the kind of face strangers like within a minute. In
+his university years (this part's flashback), his wardrobe is genuinely
+modest but always clean, well-fitting, and in real color — a young man from
+an average family, not a poor one. By the montage's end and in the
+present-day reception scene, he wears a sharply fitted navy-blue two-button
+suit, white shirt, no tie, a plain steel wristwatch — a rising professional's
+polish, not yet old-money flash. VOICE: soft Lagos-accented English with a
+faint Korean cadence underneath, warm at first, increasingly clipped and
+evasive as his shame grows.
+
+MRS. PARK, mid-40s in this part's flashback timeline — Min-jun's mother,
+Korean-Nigerian woman, a warm, round, expressive face, hair wrapped in a
+bright, cheerful headscarf at home. WARDROBE: colorful ankara-print house
+dresses in warm, cheerful tones (orange, blue, yellow) — an average working
+mother's clothes, always clean and well-fitting, never faded or worn thin.
+VOICE: warm, familiar, entirely unselfconscious about asking for help —
+affection and quiet entitlement delivered in the same breath.
+
+MR. PARK, mid-to-late 40s in this part's flashback timeline — Min-jun's
+father, Korean-Nigerian man, a steady, unhurried, average-civil-servant's
+manner, close-cropped greying hair. WARDROBE: plain but clean, well-fitting
+short-sleeve shirts in solid warm colors (sky blue, sage green), never
+faded or shabby. VOICE: mild, unhurried, given to softening any request with
+"small thing, small thing."
+
+HAN SEO-YEON, 23 — Korean-Nigerian woman, born and raised in Lagos, tall
+(5'7"), warm fair skin, long dark wavy hair worn loose, a bright,
+confident face built for easy laughing — capable of a fleeting "hidden
+envy" look before her betrayal is revealed. Dressed head-to-toe
+in visible wealth: in the boutique scene, a fitted emerald-green silk shift
+dress, gold hoop earrings, a structured cognac-brown leather designer
+handbag; at the gala, a beaded champagne-gold column gown with a slit to
+the knee, a diamond tennis bracelet. VOICE: bright, quick, warm-sounding
+Lagos-accented English, capable of turning casually cruel without changing
+its pleasant tone at all.
+
+YOON HAE-RIN, 27 — Korean-Nigerian woman, born and raised in Lagos, tall
+(5'9"), poised posture, sharp elegant cheekbones, long dark hair with soft
+face-framing bangs. At the gala: a fitted black strapless gown with a single
+statement diamond choker, no other jewelry — deliberately minimalist and
+expensive-looking. VOICE: cool, precise Lagos-accented English, every word
+placed deliberately, never raising in volume even when she is at her
+cruelest.
+
+CHIEF GBADE ADENUGA — Teniola's father, tall (6'2"), commanding build,
+close-cropped grey-flecked hair, a neatly trimmed grey beard, a commanding
+presence that quiets rooms before he speaks. At the gala: a formal black
+agbada with subtle gold embroidery at the collar and cuffs, a matching
+cap. VOICE: deep, resonant,
+unhurried Nigerian baritone — he does not need to raise it to be heard.
+
+MRS. RONKE ADENUGA, late 40s — Teniola's mother, elegant, warm-faced,
+wavy dark-blonde-highlighted hair worn loose. In her morning-
+room scene: a relaxed cream silk robe over a matching camisole set,
+tasteful pearl studs — an "at home" look that still reads as visibly
+comfortable and moneyed. VOICE: warm, teasing, with real steel underneath
+when she's worried.
+
+RECURRING SETTING — THE ADENUGA GALA BALLROOM: A private grand ballroom on
+Victoria Island, Lagos — crystal chandeliers overhead, marble floors, round
+tables dressed in white and gold, a live string quartet on a small raised
+platform, waitstaff in white gloves circulating with trays. Floor-to-
+ceiling windows along one wall show the glittering Lagos skyline at night.
+Visual grade: warm gold ballroom light, glossy and cinematic, a stark
+contrast to the more naturalistic grade of the flashback scenes.
+
+RECURRING SETTING — MIN-JUN'S FAMILY FLAT, YABA (SIX YEARS EARLIER): A
+modest, cheerful, well-kept rented flat, home to an AVERAGE, comfortable
+working family — never poor, never wretched. Walls painted a clean, bright
+warm white throughout; colorful patterned cloths and textiles on tables and
+furniture; potted plants on windowsills; family photos in mismatched frames;
+warm, generous lamp light and good natural daylight through clean windows.
+The bedroom/study: a small desk crowded with textbooks, a neatly made bed
+with a colorful patterned cover, framed photos on the wall. The kitchen:
+bright, tidy, a pot always simmering, a transistor radio. The sitting room:
+a well-kept sofa with a colorful folded throw. Visual grade: warm,
+sun-washed, nostalgic — never dim, never grainy, never drab. This home
+should always look loved and lived-in, not lacking.
+
+RECURRING SETTING — GLASS-WALLED VICTORIA ISLAND OFFICE TOWER RECEPTION: A
+sleek corporate reception space, floor-to-ceiling glass overlooking the
+city at dusk, a bar cart, small clusters of besuited guests holding
+cocktails, ambient jazz. Visual grade: cool blue-toned corporate polish.
+
+RECURRING SETTING — VICTORIA ISLAND BOUTIQUE: A bright, minimalist designer
+boutique interior — white walls, brass clothing racks, a single curved
+velvet bench, soft directional lighting on displayed garments.
+
+RECURRING SETTING — THE ADENUGA MANSION MORNING ROOM, IKOYI: A sunlit,
+elegant morning room inside a genuinely opulent Ikoyi mansion — pale marble
+floors, a round glass breakfast table, fresh flowers, floor-to-ceiling
+windows onto a manicured garden, a uniformed household staff member visible
+passing in the background.
+
+AMBIENT SOUND BASELINE: at the gala, a live string quartet under low
+crowd murmur and occasional polite laughter, glasses clinking; in the Yaba
+flat, cheerful distant Lagos street noise (okada horns, muffled music,
+children playing) through an open window, a transistor radio playing softly
+in the kitchen scenes, a pot simmering, the scratch of a pen, a laptop's
+soft fan hum; at the office tower reception, ambient jazz and low
+cocktail-party chatter; at the boutique, soft ambient lounge music and the
+rustle of garment bags; at the mansion, birdsong through an open window and
+the distant clink of breakfast china.
+
+================================================================================
+SCENE 1 — "THE ROOM THAT WASN'T HERS" (Clips 1-7 | 0:00-1:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): Teniola stands at the
+center of a loose circle, facing camera. Using clock positions around her:
+MIN-JUN stands at her 9 o'clock, slightly behind her shoulder, visibly
+uncomfortable. SEO-YEON stands at her 11 o'clock, front-left, holding a
+champagne glass. HAE-RIN stands at her 1 o'clock, front-right, poised and
+unhurried. This fixed arrangement must be restated every clip so the
+correct face is never assigned the wrong line.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "You seriously expect us to believe you belong here?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, a live
+string quartet visible on a small platform in the background, handheld
+camera with a slow, elegant drift, shallow depth of field. INTERIOR — THE
+ADENUGA GALA BALLROOM, Victoria Island, Lagos, night.
+CAMERA (overall): opens on a wide shot of the circle forming around
+Teniola, then slowly tightens toward her face across the clip.
+BEAT 1 (0-5s): CAMERA: wide shot establishing the fixed blocking. TENIOLA
+ADENUGA, 23, Nigerian woman, fair light golden-honey skin luminous under the
+chandelier light, hazel-green eyes, long honey-blonde box braids worn
+loose, wearing a plain, unbranded pale-blue cotton wrap dress — quiet and
+deliberately unremarkable next to the glittering room, though her beauty
+still visibly outshines everyone around her — stands center, facing
+camera. At her 9 o'clock, MIN-JUN, Korean-Nigerian man, sharply fitted
+navy-blue suit, no tie, looks visibly uneasy. At her 11 o'clock, SEO-YEON,
+Korean-Nigerian woman, beaded champagne-gold column gown, holds a
+champagne flute loosely.
+BEAT 2 (5-10s): SEO-YEON (11 o'clock) — SPEAKING; only Seo-yeon speaks this
+line, not Min-jun or Hae-rin — a light, performative laugh, just loud
+enough to carry: SEO-YEON: "You seriously expect us to believe you belong
+here?"
+BEAT 3 (10-15s): CAMERA: quick reaction cut around the circle — a ripple of
+laughter from two or three unnamed wealthy women visible at the edge of
+frame; one lifts a phone, angling it as if checking a message, clearly
+filming. Camera settles tight on Teniola's face: her jaw tightens, heat
+visibly rising up her neck.
+Mood: a cruelty performed for an audience — casual, public, and designed to
+be enjoyed by everyone except its target. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Don't make this worse."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): MIN-JUN at 9 o'clock, SEO-YEON
+at 11 o'clock, HAE-RIN at 1 o'clock, TENIOLA center.
+CAMERA (overall): tight cuts between Min-jun and Teniola, holding on her
+hand for the final beat.
+BEAT 1 (0-5s): MIN-JUN (9 o'clock) — SPEAKING; only Min-jun speaks this
+line, not looking directly at Teniola, voice low and urgent: MIN-JUN:
+"Teni. Please. Don't make this worse."
+BEAT 2 (5-10s): TENIOLA (center) — SPEAKING; only Teniola speaks (elite British RP accent), her voice
+quiet and costing her visible effort to keep steady: TENIOLA (in elite British RP accent): "Worse for
+whom?"
+BEAT 3 (10-15s): CAMERA: tight insert shot on Teniola's hand at her side,
+fingers tightening slowly around the stem of a champagne glass, knuckles
+whitening slightly.
+Mood: the first small, private crack beneath a controlled exterior.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Never built for you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera with a slow predatory drift toward Hae-rin, shallow depth of field.
+INTERIOR — THE ADENUGA GALA BALLROOM, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 9 o'clock, SEO-YEON at 11 o'clock, HAE-RIN at 1
+o'clock, TENIOLA center.
+CAMERA (overall): a slow, unhurried push-in on Hae-rin as she steps closer
+and delivers the scene's sharpest line.
+BEAT 1 (0-5s): CAMERA: medium shot, HAE-RIN (1 o'clock), Korean-Nigerian
+woman, fitted black strapless gown, statement diamond choker, sharp
+cheekbones, blunt dark hair — steps in, unhurried, looking Teniola up and
+down slowly.
+BEAT 2 (5-10s): HAE-RIN (1 o'clock) — SPEAKING; only Hae-rin speaks this
+line. HAE-RIN, cool and precise, every word deliberate: HAE-RIN: "You have
+a habit of walking into rooms that were never built for you."
+BEAT 3 (10-15s): CAMERA: reaction cut — open laughter now, louder, less
+discreet, from the surrounding unnamed guests; a woman's phone visibly
+raised, filming. Camera holds on Teniola's face: heat fully risen into her
+cheeks, eyes beginning to burn, breathing visibly shallow, her skin still
+glowing beautifully even through the distress.
+Mood: cruelty that has stopped pretending to be subtle. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The silence that can't speak
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light dimming
+slightly at the edges of frame for emotional weight, handheld camera
+holding very still, shallow depth of field. INTERIOR — THE ADENUGA GALA
+BALLROOM, continuous scene. BLOCKING (fixed, restate): MIN-JUN at 9
+o'clock, SEO-YEON at 11 o'clock, HAE-RIN at 1 o'clock, TENIOLA center.
+CAMERA (overall): a single sustained close-up on Teniola's face, no cuts —
+the stillness is the performance.
+BEAT 1 (0-5s): CAMERA: tight close-up on Teniola. She opens her mouth
+slightly as if to answer — and nothing comes. Her eyes dart once toward
+Min-jun, who looks away immediately.
+BEAT 2 (5-10s): SEO-YEON (11 o'clock) — a sudden, deliberate act, not an
+accident: she tips her champagne glass forward and pours it over Teniola's
+shoulder and front, the pale liquid soaking into the fabric. Teniola gasps,
+frozen, humiliation now physical as well as verbal — real tears finally
+spill down her face in front of the room.
+BEAT 3 (10-15s): HAE-RIN (1 o'clock, off-camera during this beat, voice
+only over the held shot of Teniola, now visibly wine-damp and crying) —
+SPEAKING; only Hae-rin speaks this line: HAE-RIN (softer, almost gentle,
+which makes it worse): "It's not an insult, sweetheart. It's just a fact."
+Mood: the specific, suffocating humiliation of being unable to speak, now
+literally soaked in it, while a room decides you don't matter. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Who exactly is telling my daughter—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera, shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM,
+continuous scene. BLOCKING (fixed, restate): MIN-JUN at 9 o'clock, SEO-YEON
+at 11 o'clock, HAE-RIN at 1 o'clock, TENIOLA center.
+CAMERA (overall): holds on Teniola through the silence, then a sudden sharp
+reframe toward off-screen space as a booming voice cuts through the room.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Teniola, tear-streaked and
+wine-damp, still fighting to compose her face as she turns to leave.
+BEAT 2 (5-10s): CHIEF ADENUGA (male V.O., audio-only — not yet visible on
+screen), a deep, resonant, unhurried Nigerian baritone, loud enough to cut
+through the entire ballroom: CHIEF ADENUGA: "Who exactly is telling my
+daughter where she belongs?" IMPORTANT: Teniola's mouth stays completely
+closed and does not move at all while this V.O. line plays — only her eyes
+widen slightly in recognition.
+BEAT 3 (10-15s): MRS. RONKE ADENUGA (female V.O., audio-only — not yet
+visible on screen), right behind her husband's line, voice sharp with a
+mother's fury: MRS. RONKE ADENUGA: "And who exactly poured wine on my
+daughter?" IMPORTANT: Teniola's mouth stays completely closed and does not
+move at all while this V.O. line plays. CAMERA: whip-pan across the circle
+— the live string quartet visibly stops mid-phrase, instruments lowering;
+Hae-rin's composed smile visibly freezes; Seo-yeon's champagne glass
+tilts, forgotten, in her hand, her face draining as she realizes what she
+just heard; Min-jun's face drains of color entirely.
+Mood: the exact moment a room's cruelty collapses into silence, hit twice
+in a row. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The room turns
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic glossy ballroom-drama style, warm gold chandelier light, handheld
+camera doing a slow 360-degree-feeling drift across the frozen ballroom,
+shallow depth of field. INTERIOR — THE ADENUGA GALA BALLROOM, continuous
+scene.
+CAMERA (overall): a slow, wide, sweeping shot across dozens of frozen
+faces, all turned in the same direction, ending on a hard cut to black.
+BEAT 1 (0-5s): CAMERA: wide shot, every head in the ballroom turned toward
+the same off-screen point, utterly still, the string quartet's instruments
+lowered mid-note.
+BEAT 2 (5-10s): CAMERA: slow push toward Hae-rin's face, her earlier
+composure completely gone, replaced by open alarm.
+BEAT 3 (10-15s): CAMERA: hard cut to total black — no fade, an abrupt cut.
+Mood: a single sentence reversing an entire room's power in real time.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Title card
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Pure black screen, no camera movement, elegant white serif title
+typography fading in, then a second line fading in beneath it.
+BEAT 1 (0-5s): Black screen, silent except a low, tense string note held
+under it.
+BEAT 2 (5-10s): TITLE TEXT fades in, centered, elegant white serif: "THE
+WOMAN THEY THOUGHT WAS POOR."
+BEAT 3 (10-15s): A second line fades in beneath it, smaller: "SIX MONTHS
+EARLIER." Both hold, then fade to black.
+Mood: a clean, confident tonal reset before dropping back in time.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "FOUR YEARS OF SACRIFICE" (Clips 8-16 | 1:45-4:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Tuition paid, again"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, bright clean
+white-painted walls, warm generous lamp light, cheerful distant Lagos
+street noise (okada horns, children playing) through an open window,
+handheld camera, shallow depth of field. INTERIOR — MIN-JUN'S FAMILY FLAT,
+YABA, a modest, cheerful, well-kept home belonging to an AVERAGE,
+comfortable working family, night, four years earlier.
+CAMERA (overall): opens on Min-jun at his desk, then reframes to include
+Teniola on the bed behind him.
+BEAT 1 (0-5s): CAMERA: medium shot. MIN-JUN, 22 in this flashback,
+Korean-Nigerian man, tall lean-athletic build, black hair in a soft side
+part, wearing a clean, well-fitting royal-blue cotton t-shirt — modest but
+never shabby — studies at a small desk crowded with textbooks under a
+single warm desk lamp, a colorful patterned cloth visible on the wall
+behind him.
+BEAT 2 (5-10s): CAMERA: reframe to a wider shot revealing TENIOLA, 19 in
+this flashback, sitting cross-legged on the bed behind him, laptop open,
+wearing a soft coral-pink cotton t-shirt and denim shorts — ordinary,
+unremarkable loungewear, though her fair light golden-honey skin is luminous and her
+beauty impossible to miss even dressed this simply. A soft phone chime
+sounds; a payment notification lights her screen: "UNIVERSITY TUITION —
+PAID IN FULL."
+BEAT 3 (10-15s): CAMERA: close-up on Min-jun turning, having seen the
+reflected screen light. MIN-JUN: "Again? Teni, this is the third time this
+year." Cut to Teniola, not looking up, small private smile: TENIOLA (in elite British RP accent):
+"Finish your degree. That's the only thing I asked for."
+Mood: quiet, easy generosity, offered without any expectation of being
+seen. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "I didn't lend it to you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, bright clean
+white-painted walls, warm lamp light, handheld camera, shallow depth of
+field. INTERIOR — MIN-JUN'S FAMILY FLAT, YABA, continuous scene.
+CAMERA (overall): a slow push-in on the two of them as he crosses the room
+to her.
+BEAT 1 (0-5s): CAMERA: medium shot. MIN-JUN, royal-blue cotton t-shirt,
+crosses the small, tidy room toward the bed. MIN-JUN: "I'm going to repay
+every naira of this. I mean it."
+BEAT 2 (5-10s): CAMERA: push-in continues. TENIOLA, coral-pink t-shirt,
+denim shorts, skin glowing warm under the lamp light, sets the laptop
+aside, looks at him directly, meaning it completely: TENIOLA (in elite British RP accent): "I didn't
+lend it to you."
+BEAT 3 (10-15s): CAMERA: close two-shot. Min-jun kneels by the bed, wraps
+his arms around her waist, presses his face into her shoulder — a real,
+grateful, unguarded embrace. Muffled, half-laughing: MIN-JUN: "Then let me
+repay you by marrying you." She laughs — a real, easy, unguarded laugh.
+Mood: real tenderness, the emotional high point before everything curdles.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — Montage: the laptop, the fever nights
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic montage style, bright clean lighting
+shifting between locations, handheld camera, shallow depth of field.
+CAMERA (overall): a quick montage rhythm, three distinct micro-scenes
+compressed into one clip.
+BEAT 1 (0-5s): INTERIOR, a bright, clean, well-lit Lagos electronics shop
+counter. TENIOLA, denim jacket over a crisp white tee, skin luminous, slides
+a laptop box across the counter to MIN-JUN, royal-blue t-shirt, who stares
+at it, stunned, as if it's nothing to her and everything to him.
+BEAT 2 (5-10s): INTERIOR, the Park family's own bedroom in the Yaba flat at
+2 a.m. — clean warm-white walls, a colorful patterned bedspread, a warm
+bedside lamp glowing (never dim or grim; NOT a hospital, no medical
+equipment anywhere). CAMERA: slow push-in from the doorway, low angle.
+TENIOLA, fair light golden-honey skin luminous in the lamplight, a soft
+lavender cardigan over pyjama-like loungewear, braids tied up loosely, sits
+on the edge of MIN-JUN'S MOTHER's bed, pressing a cool folded cloth to the
+feverish older woman's forehead and holding her hand gently, while MIN-JUN
+sleeps upright, exhausted, in a chair nearby.
+BEAT 3 (10-15s): INTERIOR, the Yaba flat, night, warm lamp light. TENIOLA
+works quietly at a laptop, her face lit warmly by its glow, while MIN-JUN
+sleeps beside her.
+Mood: quiet, unglamorous devotion, repeated so often it becomes invisible
+to the person receiving it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Montage: graduation, screaming proud
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, celebratory montage style, bright daylight, handheld camera
+with energetic movement, shallow depth of field.
+CAMERA (overall): a joyful, kinetic montage — camera moves WITH the
+celebration rather than observing it statically.
+BEAT 1 (0-5s): EXTERIOR/INTERIOR, a university graduation ceremony, bright
+daylight. MIN-JUN, in a graduation gown over his same modest but colorful
+wardrobe, crosses a stage.
+BEAT 2 (5-10s): CAMERA: whip to the crowd. TENIOLA, a bright yellow floral
+sundress, skin glowing in the sunlight, on her feet, screaming his name,
+genuinely and uncomplicatedly proud, clapping hard.
+BEAT 3 (10-15s): CAMERA: quick match-cut to a SECOND graduation (his
+Master's, a different gown color, a different day) — the same joyful beat
+repeated, Teniola on her feet again, louder this time.
+Mood: pure, uncomplicated pride — the version of this relationship that was
+real. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — Montage: the job, the jump
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic montage style, bright clean interior
+lighting, handheld camera, shallow depth of field. INTERIOR — the Yaba
+flat, day.
+CAMERA (overall): a single unbroken take capturing a spontaneous celebratory
+moment.
+BEAT 1 (0-5s): MIN-JUN, royal-blue t-shirt, sits with a phone to his ear,
+listening, his face slowly breaking into disbelief.
+BEAT 2 (5-10s): He lowers the phone, grinning: MIN-JUN: "I got it. Teni,
+I got the job." TENIOLA, a warm terracotta-orange house dress, skin
+glowing, gasps, hands flying to her mouth.
+BEAT 3 (10-15s): CAMERA: she jumps into his arms; he catches her, spinning
+her once in the small, bright, colorfully-furnished living room, both of
+them laughing.
+Mood: the last fully happy, fully equal moment between them. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — Montage: the tie, the interview
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic style, bright morning light through
+a clean window, handheld camera, shallow depth of field. INTERIOR — the
+Yaba flat, morning.
+CAMERA (overall): a slow, intimate close shot on their hands.
+BEAT 1 (0-5s): CAMERA: close-up on Teniola's hands, steady and sure,
+straightening Min-jun's tie in front of a small mirror.
+BEAT 2 (5-10s): CAMERA: pull back to a two-shot. MIN-JUN, now wearing his
+first sharply fitted navy-blue suit (new, a visible upgrade from his
+earlier wardrobe), hands trembling slightly with nerves, while Teniola's
+stay perfectly steady.
+BEAT 3 (10-15s): TENIOLA (soft, encouraging): "They'd be lucky to have
+you." He exhales, nods, and heads for the door.
+Mood: quiet, steady support at the exact threshold of his rise. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Montage: the first expensive suit
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, upscale montage style, boutique lighting, handheld
+camera, shallow depth of field. INTERIOR — a men's tailoring boutique,
+Victoria Island, day.
+CAMERA (overall): a delighted, bright two-shot.
+BEAT 1 (0-5s): MIN-JUN, now visibly more polished, tries on a genuinely
+expensive charcoal-grey suit in a tailor's mirror.
+BEAT 2 (5-10s): TENIOLA, denim jacket, crisp white tee, skin luminous,
+stands beside him, delighted, clapping once, genuinely happy for him.
+BEAT 3 (10-15s): CAMERA: close on Min-jun's face in the mirror — pride, but
+also, for the first time, the faintest flicker of self-consciousness about
+who's standing beside him.
+Mood: the first visible seed of shame, planted quietly inside a happy
+moment. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — Montage: richer rooms, quieter hands
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm-to-cool transitional montage style, shifting from bright
+domestic warmth to corporate polish, handheld camera, shallow depth of
+field.
+CAMERA (overall): a slow dolly-in across a changing apartment, ending on a
+detail shot of two hands not touching.
+BEAT 1 (0-5s): INTERIOR, the Yaba flat, now visibly nicer — better
+furniture, a bigger television, a fresh coat of paint over walls that were
+already clean and bright to begin with.
+BEAT 2 (5-10s): CAMERA: cut to a corporate cocktail function, Min-jun in
+his navy suit among visibly wealthier colleagues, Teniola beside him in a
+plain cream dress, skin glowing under the venue's warm light.
+BEAT 3 (10-15s): CAMERA: close insert shot — Min-jun's hand at his side,
+NOT reaching for Teniola's, where in an earlier clip he would have. She
+notices; her face flickers with quiet hurt she doesn't voice.
+Mood: material success arriving exactly as intimacy quietly leaves.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — End of montage
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic style, soft warm evening light,
+handheld camera holding still, shallow depth of field. INTERIOR — the
+upgraded Yaba flat, evening.
+CAMERA (overall): a static wide shot holding the distance between them.
+BEAT 1 (0-5s): Wide shot, Min-jun and Teniola in the same room, not
+touching, not speaking, each occupied with their own phone.
+BEAT 2 (5-10s): CAMERA: slow, almost imperceptible push-in, the silence
+stretching.
+BEAT 3 (10-15s): Teniola glances up at him once, searching his face for
+something that used to be there automatically; he doesn't notice, still
+looking at his phone. Hard cut to the next scene's location.
+Mood: the quiet, undramatic way love starts to erode. Duration: 15
+seconds.
+
+================================================================================
+SCENE 3 — "THE RESTOCKING" (Clips 17-19 | 4:00-4:45)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): MRS. PARK stands at the
+stove at 12 o'clock. MR. PARK sits at the table at 9 o'clock. MIN-JUN sits
+at the same table at 8 o'clock, a full arm's length from his father, a
+textbook open in front of him. TENIOLA stands beside Mrs. Park at 1
+o'clock, drying a plate.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "The rice finished faster"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, bright clean
+white-painted walls, a colorful patterned cloth runner on the table, warm
+afternoon light through a clean window, a transistor radio playing softly,
+handheld camera, shallow depth of field. INTERIOR — MIN-JUN'S FAMILY FLAT,
+YABA, kitchen, an AVERAGE, comfortable, cheerful working family's home,
+afternoon, within the same four-year period. BLOCKING (fixed, restate):
+MRS. PARK at 12 o'clock at the stove, MR. PARK at 9 o'clock at the table,
+MIN-JUN at 8 o'clock beside him, TENIOLA at 1 o'clock beside Mrs. Park.
+CAMERA (overall): a warm wide establishing shot, tightening to Mrs. Park at
+the stove.
+BEAT 1 (0-5s): CAMERA: wide shot. MRS. PARK, Min-jun's mother, mid-40s,
+warm round face, hair wrapped in a bright orange-and-blue headscarf,
+wearing a cheerful ankara-print house dress in warm orange and blue, stirs
+a simmering pot. MR. PARK, similar age, a steady, unhurried manner, wearing
+a plain clean sky-blue short-sleeve shirt, sits folding a newspaper. TENIOLA,
+a simple yellow cotton sundress, her fair light golden-honey skin glowing warmly in
+the kitchen light, dries a plate beside Mrs. Park.
+BEAT 2 (5-10s): MRS. PARK (12 o'clock) — SPEAKING; only Mrs. Park speaks
+this line, sighing: MRS. PARK: "The rice finished faster than I budgeted
+this month. And the groundnut oil. His father's pay doesn't reach until the
+twenty-fifth."
+BEAT 3 (10-15s): MR. PARK (9 o'clock) — SPEAKING; only Mr. Park speaks this
+line, gently, not looking up from his paper: MR. PARK: "Small thing, my
+dear. We're not asking plenty."
+Mood: an ordinary domestic request, delivered with total, practiced ease.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "It's nothing, aunty"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, bright clean
+lighting, handheld camera, shallow depth of field. INTERIOR — MIN-JUN'S
+FAMILY FLAT, YABA, kitchen, continuous scene. BLOCKING (fixed, restate):
+MRS. PARK at 12 o'clock, MR. PARK at 9 o'clock, MIN-JUN at 8 o'clock,
+TENIOLA at 1 o'clock.
+CAMERA (overall): a close, warm two-shot on the handoff.
+BEAT 1 (0-5s): CAMERA: close insert, TENIOLA, yellow cotton sundress, sets
+down her dish towel, reaches into her bag on the counter, and presses
+folded notes into Mrs. Park's hand — a practiced motion, familiar rather
+than new.
+BEAT 2 (5-10s): TENIOLA (1 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, warm, easy: TENIOLA (in elite British RP accent): "It's nothing, aunty. Please, don't worry
+yourself over it."
+BEAT 3 (10-15s): MRS. PARK (12 o'clock) — SPEAKING; only Mrs. Park speaks
+this line, taking it without any visible discomfort, already turning back
+to the stove: MRS. PARK: "You're too good to us, Teniola. God will bless
+you for it."
+Mood: generosity accepted as if it were simply owed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — Min-jun says nothing
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, bright clean
+lighting, handheld camera, shallow depth of field. INTERIOR — MIN-JUN'S
+FAMILY FLAT, YABA, kitchen, continuous scene. BLOCKING (fixed, restate):
+MIN-JUN at 8 o'clock at the table, MR. PARK at 9 o'clock beside him.
+CAMERA (overall): a slow push-in on Min-jun's face, alone, at the table.
+BEAT 1 (0-5s): CAMERA: medium shot, MIN-JUN, at the table, textbook open in
+front of him, his jaw tightening almost imperceptibly — he has heard this
+exact exchange before.
+BEAT 2 (5-10s): CAMERA: close-up, Min-jun turns a page of the textbook he
+isn't really reading, not looking up, not saying anything.
+BEAT 3 (10-15s): CAMERA: wide shot pulling back to include the whole warm,
+colorful kitchen — Mrs. Park humming at the stove, Mr. Park reading his
+paper, Teniola drying her hands — an ordinary, cheerful scene built on a
+quiet, one-sided arrangement nobody in the room but Min-jun and Teniola
+fully registers.
+Mood: complicity dressed up as silence. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT'S OWED" (Clips 20-24 | 4:45-6:00)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): MRS. PARK sits at 11
+o'clock on the sofa. TENIOLA sits at 1 o'clock, a full arm's length away,
+both facing each other, faces fully open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Our daughter-in-law will settle it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, bright clean
+white-painted walls, a colorful throw folded over the sofa's arm, warm
+afternoon light through a clean window, handheld camera, shallow depth of
+field. INTERIOR — MIN-JUN'S FAMILY FLAT, YABA, sitting room, a different
+day, later in the same four-year period, Min-jun out. BLOCKING (fixed,
+restate): MRS. PARK at 11 o'clock, TENIOLA at 1 o'clock.
+CAMERA (overall): a warm two-shot, settled and conversational.
+BEAT 1 (0-5s): CAMERA: medium shot. MRS. PARK, ankara-print house dress in
+warm tones, sits across from TENIOLA, who wears a simple sky-blue cotton
+blouse and dark trousers, her braids loose, her skin catching the warm
+light beautifully.
+BEAT 2 (5-10s): MRS. PARK (11 o'clock) — SPEAKING; only Mrs. Park speaks
+this line, conversational, not quite meeting her eyes: MRS. PARK: "I
+collected two boubous from Iya Blessing at the market last week — nothing
+extravagant. I told her not to worry, our daughter-in-law would settle it
+whenever she's around."
+BEAT 3 (10-15s): TENIOLA (1 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, a small warm laugh, though something flickers briefly behind her
+eyes: TENIOLA (in elite British RP accent): "I'm not quite your daughter-in-law yet, Aunty Park."
+Mood: presumption dressed up as affection. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Your three jobs"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, handheld
+camera, shallow depth of field. INTERIOR — MIN-JUN'S FAMILY FLAT, YABA,
+sitting room, continuous scene. BLOCKING (fixed, restate): MRS. PARK at 11
+o'clock, TENIOLA at 1 o'clock.
+CAMERA (overall): a close two-shot, warmer and more insistent.
+BEAT 1 (0-5s): MRS. PARK (11 o'clock) — SPEAKING; only Mrs. Park speaks
+this line, waving a hand, entirely unbothered: MRS. PARK: "Yet." (a beat,
+warmer, leaning in) "And while we're speaking of it — you're doing well
+for yourself, with your three jobs."
+BEAT 2 (5-10s): MRS. PARK (11 o'clock) — SPEAKING; only Mrs. Park
+continues: MRS. PARK: "A proper daughter-in-law contributes to the house
+regularly, not only when something runs out. It doesn't have to be much.
+Just something steady."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face, holding Mrs. Park's gaze
+a moment — composed, giving nothing away.
+Mood: a request escalating from a favor to an expectation. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The cover story
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, handheld
+camera holding still, shallow depth of field. INTERIOR — MIN-JUN'S FAMILY
+FLAT, YABA, sitting room, continuous scene. BLOCKING (fixed, restate):
+TENIOLA at 1 o'clock, MRS. PARK at 11 o'clock.
+CAMERA (overall): a slow, quiet close-up on Teniola alone.
+BEAT 1 (0-5s): CAMERA: close-up on TENIOLA, composed, her mind visibly
+elsewhere for a beat — the "three ordinary jobs" cover story she built for
+herself, sitting quietly between them, doing exactly what she built it to
+do.
+BEAT 2 (5-10s): TENIOLA (1 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, evenly, already reaching for her bag: TENIOLA (in elite British RP accent): "Of course, Aunty.
+I'll make sure of it."
+BEAT 3 (10-15s): CAMERA: close insert, she counts out more than was asked
+for and presses it into Mrs. Park's hand, along with enough, unprompted, to
+cover the boubous.
+Mood: a lie quietly funding the very people who never think to question it.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — Already moving on
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, handheld
+camera, shallow depth of field. INTERIOR — MIN-JUN'S FAMILY FLAT, YABA,
+sitting room, continuous scene. BLOCKING (fixed, restate): MRS. PARK at 11
+o'clock, TENIOLA at 1 o'clock.
+CAMERA (overall): a warm medium two-shot.
+BEAT 1 (0-5s): CAMERA: medium shot, MRS. PARK accepts the money as
+unremarkable, folding it away without a second glance.
+BEAT 2 (5-10s): MRS. PARK (11 o'clock) — SPEAKING; only Mrs. Park speaks
+this line, already moving on, bright and unbothered: MRS. PARK: "Now — let
+me tell you what I'm planning for the thanksgiving menu."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, nodding along, her smile warm
+and entirely convincing.
+Mood: the transaction absorbed instantly back into ordinary family warmth.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Alone for a moment
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, colorful, naturalistic domestic-drama style, handheld
+camera holding still, shallow depth of field. INTERIOR — MIN-JUN'S FAMILY
+FLAT, YABA, sitting room, continuous scene, Mrs. Park stepping into the
+kitchen.
+CAMERA (overall): a quiet, sustained close-up on Teniola alone.
+BEAT 1 (0-5s): CAMERA: close-up, TENIOLA alone for a few seconds, looking
+down at her own empty palm.
+BEAT 2 (5-10s): CAMERA: holding, her face flickering with something quiet
+and tired — not resentment, just the private cost of a lie that keeps
+being useful to everyone but her.
+BEAT 3 (10-15s): CAMERA: she draws a breath, resets her face into something
+warm, and rises to follow Mrs. Park back toward the kitchen.
+Mood: the private weight behind a smile nobody in this house ever
+questions. Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "THE FIRST WARNING" (Clips 25-29 | 6:00-7:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "And this is—?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool-toned corporate-drama style, floor-to-ceiling glass
+overlooking dusk Lagos skyline, ambient jazz, handheld camera, shallow depth
+of field. INTERIOR — GLASS-WALLED VICTORIA ISLAND OFFICE TOWER RECEPTION,
+evening.
+CAMERA (overall): a wide establishing shot, then a tightening two-shot as
+the hesitation lands.
+BEAT 1 (0-5s): CAMERA: wide shot. MIN-JUN, sharply fitted navy-blue suit,
+white shirt, no tie, stands with two unnamed WELL-DRESSED COLLEAGUES,
+introducing them to TENIOLA, who stands beside him in a simple elegant
+cream dress, her skin glowing beautifully, unremarkable in wardrobe only
+next to the sharper women nearby.
+BEAT 2 (5-10s): COLLEAGUE (unnamed, generic corporate attire) — SPEAKING;
+only the colleague speaks this line: COLLEAGUE: "And this is—?"
+BEAT 3 (10-15s): CAMERA: close on Min-jun — a visible half-second hesitation
+before he answers, eyes flicking briefly away from Teniola. MIN-JUN
+(SPEAKING; only Min-jun speaks): "Teni." Cut to Teniola's face: she felt
+the hesitation land before the word did.
+Mood: the smallest possible omission landing like a much bigger one.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — In the car
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool nighttime style, passing streetlights strobing through a car
+window, handheld camera, shallow depth of field. INTERIOR — a moving car,
+Victoria Island, night.
+CAMERA (overall): a static two-shot from the back seat's perspective,
+neither character looking at the other.
+BEAT 1 (0-5s): CAMERA: medium two-shot. TENIOLA, cream dress, stares out
+her window. Quiet, careful: TENIOLA (in elite British RP accent): "You forgot the word 'girlfriend' back
+there."
+BEAT 2 (5-10s): MIN-JUN, navy suit, jaw tight, not looking at her: MIN-JUN:
+"Don't start, Teni."
+BEAT 3 (10-15s): TENIOLA, voice smaller than she wants it to be: TENIOLA (in elite British RP accent):
+"I'm not starting anything. I'm asking."
+Mood: a quiet confrontation neither of them wants to fully have. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "Different circles"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool nighttime style, passing streetlights, handheld camera,
+shallow depth of field. INTERIOR — the moving car, continuous scene.
+CAMERA (overall): holds on Min-jun through his answer, then a slow push on
+Teniola's hands.
+BEAT 1 (0-5s): MIN-JUN, navy suit, finally, tired: MIN-JUN: "People in
+those circles are different."
+BEAT 2 (5-10s): TENIOLA, cream dress, her voice smaller: TENIOLA (in elite British RP accent):
+"Different how?"
+BEAT 3 (10-15s): CAMERA: he looks out the window instead of answering.
+Close insert on Teniola's hands in her lap, twisting slightly, feeling
+something she doesn't yet have a name for.
+Mood: an unanswered question that will matter enormously later. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — The rest of the ride
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool nighttime style, passing streetlights, handheld camera
+holding very still, shallow depth of field. INTERIOR — the moving car,
+continuous scene.
+CAMERA (overall): a static hold for the full clip, letting the silence do
+the work.
+BEAT 1 (0-5s): CAMERA: wide two-shot, both facing forward, not speaking.
+BEAT 2 (5-10s): CAMERA: holding, unmoving, streetlights passing rhythmically
+across both their faces.
+BEAT 3 (10-15s): CAMERA: slow push toward Teniola's face alone, her
+expression unreadable, tired.
+Mood: the silence itself as the scene's real content. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — Transition
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic transitional style, a hard cut from cool car interior to bright
+boutique daylight, handheld camera, shallow depth of field.
+CAMERA (overall): a hard cut on movement, car door closing into boutique
+door opening.
+BEAT 1 (0-5s): CAMERA: close on a car door closing at night.
+BEAT 2 (5-10s): CAMERA: hard cut to a boutique door opening in bright
+daylight, an entirely different tone and pace.
+BEAT 3 (10-15s): CAMERA: wide shot revealing the boutique interior,
+Teniola and Seo-yeon already inside, mid-laugh, easy and warm together.
+Mood: an abrupt tonal reset from private tension to public warmth.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 6 — "HER BEST FRIEND, HER FAMILY" (Clips 30-35 | 7:15-8:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "Its own full-time job"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright, minimalist boutique style, soft directional lighting,
+handheld camera, shallow depth of field. INTERIOR — VICTORIA ISLAND
+BOUTIQUE, day.
+CAMERA (overall): a warm, easy two-shot, camera moving gently WITH their
+browsing.
+BEAT 1 (0-5s): CAMERA: medium two-shot. SEO-YEON, fitted emerald-green silk
+shift dress, gold hoop earrings, holds up a dress, laughing.
+BEAT 2 (5-10s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line): "I
+swear, dating a wealthy man is its own full-time job."
+BEAT 3 (10-15s): TENIOLA, plain denim jacket over a crisp white tee, skin
+glowing under the boutique's soft light, laughs with her, genuinely fond:
+TENIOLA (in elite British RP accent): "You'd know."
+Mood: real, easy, unguarded friendship — important to feel genuine before
+it's betrayed later. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — The phone call begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright boutique style, soft lighting, handheld camera, shallow
+depth of field. INTERIOR — VICTORIA ISLAND BOUTIQUE, continuous scene.
+CAMERA (overall): follows Teniola stepping away as she answers her phone.
+BEAT 1 (0-5s): CAMERA: medium shot, Teniola's phone buzzes; screen reads
+"MUM." She steps a few paces away from Seo-yeon, who remains browsing,
+laughing at something on her own phone in the background.
+BEAT 2 (5-10s): TENIOLA, softer: TENIOLA (in elite British RP accent): "Mummy."
+BEAT 3 (10-15s): CAMERA: hard cut to INTERIOR — THE ADENUGA MANSION MORNING
+ROOM, IKOYI, sunlit, marble floors, a household staff member visible
+passing in the background. MRS. RONKE ADENUGA, elegant cream silk robe over
+a matching camisole, softly greying hair in a neat updo, sighs into her
+phone.
+Mood: a warm public moment intercut with the private, wealthy world Teniola
+is hiding. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — "Another man wants to marry you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, sunlit style, INTERIOR — THE ADENUGA MANSION MORNING ROOM,
+continuous scene, intercut with the boutique, handheld camera, shallow
+depth of field.
+CAMERA (overall): intercuts between two locations as both women speak.
+BEAT 1 (0-5s): MRS. RONKE ADENUGA (SPEAKING; only Ronke speaks this line):
+RONKE: "Your father wants you home."
+BEAT 2 (5-10s): CUT TO — TENIOLA, boutique, rolling her eyes, smiling:
+TENIOLA (in elite British RP accent): "Why. What has he done now."
+BEAT 3 (10-15s): CUT BACK TO — RONKE, morning room: RONKE: "Another man
+wants to marry you. A good one, apparently. Comes with land in three
+states."
+Mood: light, teasing family warmth. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — "Does he know who you are?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, sunlit style, intercutting between two locations, handheld
+camera, shallow depth of field.
+CAMERA (overall): the teasing tone shifts to real concern, marked by a
+slower push-in on Ronke.
+BEAT 1 (0-5s): TENIOLA, boutique, laughing: TENIOLA (in elite British RP accent): "Tell Daddy I'm
+already in love, thank you."
+BEAT 2 (5-10s): CUT TO — RONKE, morning room, her voice sharpening gently,
+real concern underneath: RONKE: "Teniola. Does this man know who you are?"
+BEAT 3 (10-15s): CUT TO — TENIOLA's smile fading slightly, glancing back
+through the boutique glass at Seo-yeon, still browsing, laughing at her own
+phone.
+Mood: the warmth cooling into something more serious underneath. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 34 | 8:15-8:30 — "Not yet."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright boutique style, soft lighting, handheld camera holding
+still, shallow depth of field. INTERIOR — VICTORIA ISLAND BOUTIQUE,
+continuous scene.
+CAMERA (overall): a slow, quiet push-in on Teniola's face alone.
+BEAT 1 (0-5s): CAMERA: close-up on Teniola, phone to her ear, her smile
+gone.
+BEAT 2 (5-10s): TENIOLA, quieter: TENIOLA (in elite British RP accent): "Not yet." A beat of something
+private crossing her face — not shame, but a tired, specific loneliness.
+BEAT 3 (10-15s): CAMERA: she exhales, physically resets her expression,
+puts the smile back on, and turns to walk back toward Seo-yeon.
+Mood: the private cost of hiding herself, paid quietly and alone. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 35 | 8:30-8:45 — Back to her friend
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic bright boutique style, soft lighting, handheld camera, shallow
+depth of field. INTERIOR — VICTORIA ISLAND BOUTIQUE, continuous scene.
+CAMERA (overall): a warm two-shot closing the scene, then a slow fade.
+BEAT 1 (0-5s): CAMERA: medium shot, Teniola rejoins Seo-yeon, who holds up
+a second dress, oblivious to anything having happened.
+BEAT 2 (5-10s): SEO-YEON, bright, easy: SEO-YEON: "This one, or the last
+one?" TENIOLA, matching her energy convincingly: TENIOLA (in elite British RP accent): "The last one.
+Obviously."
+BEAT 3 (10-15s): CAMERA: both women laughing together, genuinely warm on
+the surface — the camera lingers a beat too long on Teniola's eyes, which
+don't quite match her smile. Slow fade to black.
+Mood: real friendship built on a foundation Teniola knows is temporary.
+Duration: 15 seconds.
+
+================================================================================
+END OF PART 01 GROK CLIP PACK — 35 CLIPS, 8:45 TOTAL RUNTIME
+================================================================================

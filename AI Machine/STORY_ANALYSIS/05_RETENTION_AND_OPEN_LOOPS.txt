@@ -1,0 +1,592 @@
+================================================================================
+RETENTION & OPEN-LOOP MECHANICS ACROSS TWO MARVELLOUS.TV AI-DRAMA SERIES
+"Osita and His Girlfriend" (24 episode-files) x "The Hidden Passport" (20 episode-files)
+================================================================================
+
+SOURCE NOTE ON METHOD
+--------------------------------------------------------------------------------
+This synthesis is built from the per-episode RETENTION MAP and OPEN-LOOP MAP
+sections of the two prior forensic reconstructions:
+  01_OSITA_COMPLETE_SCRIPT.txt (24 episode-files, Episodes 1-20 plus four
+    "(EXTRA)" files that don't carry sequential main-line numbers)
+  02_HIDDEN_PASSPORT_COMPLETE_SCRIPT.txt (20 uploaded files, but only 17
+    distinct numbered/lettered episodes exist in the source text: 01, 02, 03,
+    03b, 04, 05, 05b, 07, 07b, 08, 09, 10, 11, 12, 13a, 13b, 14, 15, 16, 17 --
+    there is NO Episode 06 anywhere in the file, and the file ENDS at Episode
+    17. Whatever "20 episodes" means on the platform, it is not 20 sequential
+    numbered episodes in this transcript -- confirmed by direct line-number
+    grep of the episode headers: Ep01(13), Ep02(445), Ep03(965), Ep03b(1478),
+    Ep04(2097), Ep05(2653), Ep05b(3215), Ep07(3552), Ep07b(4114), Ep08(4573),
+    Ep09(5114), Ep10(5592), Ep11(6085), Ep12(6467), Ep13a(6638), Ep13b(7092),
+    Ep14(7680), Ep15(8071), Ep16(8198), Ep17(8572), file ends 8728.)
+Every claim below is cited to a specific episode/scene/timestamp as recorded
+in those reconstructions. Where the two source analysts flagged something as
+ambiguous, contradictory, or unresolved, that ambiguity is reported as-is --
+this file does not resolve puzzles the source material itself leaves open.
+
+
+================================================================================
+SECTION 1 -- PACING RHYTHM: HOW OFTEN DOES SOMETHING NEW HAPPEN?
+================================================================================
+
+1.1 THE BASELINE "COMFORT WINDOW"
+--------------------------------------------------------------------------------
+Across both series, a scene rarely sits still for more than roughly 60-90
+seconds before the show injects a location change, a status reversal, a new
+piece of withheld information, or a tonal swerve. This holds even though
+individual episode runtimes range widely (Osita: 5:26-11:47; Hidden Passport:
+5:26-11:40).
+
+OSITA -- concrete examples:
+- Episode 01 (8:38 runtime): the analyst's own retention map states the
+  comfort window explicitly: "never more than ~75-90 seconds without a
+  location change, status reversal, or new financial/identity info." The beat
+  list confirms it: 0:00 hook, 0:20 social risk escalates, 1:10 argument,
+  1:29 hard reversal, 2:05 false promise, 2:36 new problem, 3:23 status
+  reversal, 4:50 stakes named, 5:07 new problem, 6:05 behavior beat, 6:20
+  tonal break (song), 7:35 dramatic-irony peak, 8:29 cliffhanger -- 13 beats
+  in 518 seconds, average ~40 seconds/beat.
+- Episode 20 (finale, 9:26 runtime): 14 distinct beats across 566 seconds --
+  cold open (0:00), comic escalation (0:53), gut-punch reveal (1:40),
+  ticking-clock (2:24), new victim (3:33), long-awaited legal payoff (4:36),
+  comic-then-grim vignette (5:59), ticking-clock payoff (6:41), reflective
+  lull (7:17-7:59), tonal whiplash (7:59), title-card payoff (8:35), moral
+  voiceover/CTA (8:53), "THE END" card (9:19), rate/share CTA (9:22) --
+  average ~40 seconds/beat, sustained even in the finale.
+- Episode 19: eight beats across 8:30, ranging 25 seconds (the closing motor
+  park beat) to 100 seconds (the manager's comeuppance monologue, 3:36-4:47,
+  the single longest sustained beat found in the Osita sample -- notably,
+  this is the episode's designated "quotable/discussion-trigger" scene,
+  suggesting the show is willing to let ONLY its most shareable moments run
+  long).
+
+HIDDEN PASSPORT -- concrete examples:
+- Episode 01 (5:26 runtime, the shortest in the sample): 12 beats across 326
+  seconds, average ~27 seconds/beat -- the densest cadence measured in
+  either series, consistent with a premiere needing to hook fast.
+- Episode 08 (7:51 runtime): 8 beats across 471 seconds, average ~59
+  seconds/beat, including one 10-second UNEXPLAINED CUT in the audio itself
+  (100.94s-110.66s, flagged by the analyst as a literal edit artifact, not a
+  deliberate ellipsis) -- an extreme, almost accidental version of "don't let
+  the audience linger."
+- Episode 11 (10:24, the longest Hidden Passport episode sampled): still
+  swings a full location (car standoff -> Nigeria pastor scene) at the
+  6:44 mark and delivers a new object-reveal (Kyra finds the passport) at
+  9:45, only 39 seconds before the episode's final line.
+
+1.2 DOES THE COMFORT WINDOW DIFFER BETWEEN THE TWO SERIES?
+--------------------------------------------------------------------------------
+Not by much in raw cadence -- both hold to a roughly 30-90 second new-beat
+rhythm most of the time. The differences are in WHERE each show spends its
+longer beats:
+- Osita concentrates its longer (90-140 second) holds on COMIC or IRONY
+  set-pieces: the prison "cell boss" bravado scenes (Ep19 Scene 07, 98
+  seconds; Ep20 Scene 02, 47 seconds but structurally similar), Amanda's
+  mother's blessing monologue (Ep19 Scene 06, 100 seconds), the manager's
+  "receipts" comeuppance (Ep19 Scene 05, 71 seconds). These are explicitly
+  tagged by the analysts as "DISCUSSION TRIGGER" or "quotable" beats -- the
+  show slows down specifically at its most shareable/memeable moments, not
+  at its most plot-critical ones.
+- Hidden Passport concentrates its longer holds on ESCALATING CONFRONTATIONS
+  and REVEALS: the gunpoint hostage standoff (Ep13b, sustained ~2:52), the
+  extended three-way humiliation scene (Ep18-of-Osita-file is a different
+  series, but the Hidden Passport equivalent is Ep11's interrogation scene,
+  3:11-5:17 in the Osita numbering... to stay accurate: Hidden Passport's own
+  longest single sustained beat is the Ep16 native-doctor/plea-deal sequence,
+  which runs continuously from roughly 0:49 to 4:11, about 3.5 minutes,
+  because it is doing double duty as BOTH a plea negotiation AND the delayed
+  reveal of how Kyra became a criminal defendant).
+In short: Osita slows down for COMEDY/IRONY payoff; Hidden Passport slows
+down for INTERROGATION/REVEAL payoff. Both treat "slowing down" as a reward
+reserved for a beat the analysts flag as unusually high-value, not as a
+resting state.
+
+1.3 A CAVEAT THE EVIDENCE FORCES
+--------------------------------------------------------------------------------
+Multiple episodes stitch together content that reads as internally
+DISCONTINUOUS even within a single 7-9 minute file -- e.g., Osita Episode 12
+has "two consequences introduced before the first one settles" (resignation
+threat at 0:35, house-demolition threat at 2:17, before the resignation
+plotline is even resolved), and Hidden Passport Episode 17 is explicitly
+flagged by its own analyst as likely "splicing narratively-separate
+micro-drama segments into a single uploaded episode" (the Mama/Pastor John
+police-station scene has no connection to any other character in the
+episode and consumes over half its runtime). So some of the apparent
+"pacing rhythm" is not orchestrated escalation -- it is multiple unrelated
+vignettes glued together under one runtime, which incidentally PRODUCES the
+same fast-cadence effect as deliberate pacing would. This matters for
+Section 5's overall verdict.
+
+
+================================================================================
+SECTION 2 -- OPEN-LOOP CHAINS: HOW LOOPS ARE OPENED, CARRIED, AND (NOT) CLOSED
+================================================================================
+
+2.1 HOW LOOPS GET CREATED
+--------------------------------------------------------------------------------
+Both shows open loops the same three ways, repeatedly:
+(a) An unexplained cold open with no context (a majority of episodes in both
+    series open this way -- e.g., Osita Ep09-Extra: "In-media-res accusation
+    cold open, zero context"; Hidden Passport Ep08: "cold open -- David's
+    suicide attempt on a cliff, unexplained").
+(b) A character stating a plan or threat aloud with a deadline attached
+    ("7 days," Osita Ep06; "by tomorrow... deported," Hidden Passport Ep17;
+    "in two days," Hidden Passport Ep15's native-doctor visit).
+(c) A visual-only plant with no dialogue explanation (the green booklet shot
+    in Hidden Passport Ep03; the CV found wrapped in suya paper in Osita
+    Ep03's final shot).
+
+2.2 HOW LONG LOOPS STAY OPEN
+--------------------------------------------------------------------------------
+This varies enormously and is NOT tightly serialized:
+- Some loops resolve within the SAME episode (Osita Ep01: "Is Vincent
+  actually rich?" opened at 1:29, resolved by 3:23 of the same file).
+- Some loops resolve one episode later, cleanly (Osita: the CV wrapped in
+  suya, Ep03's final shot, is the literal cold open of Ep04).
+- Some loops span the entire analyzed run without resolving (Osita: "Vero's
+  real money source/Range Rover Velar" opened Ep01, still explicitly listed
+  as unresolved as of Ep11-Extra, i.e. across at least 11 files; Hidden
+  Passport: "the hidden passport's final custody status," opened Ep01, still
+  unresolved as of Ep17, the last episode in the file -- roughly 17 files).
+- At least one loop is explicitly answered, then RE-OPENED by a contradictory
+  later episode with no bridge (see 2.4 below).
+
+2.3 QUANTIFYING THE RESOLUTION SPLIT
+--------------------------------------------------------------------------------
+Counting every loop explicitly tracked as OPENED across the two source
+analyses (a combined sample of roughly 90-100 distinct tracked loops across
+both series -- not a claim that this is every loop the shows ever open, but
+every one the analysts flagged as a trackable open question), the rough
+split is:
+
+  ~25-30% resolved ON-SCREEN, cleanly, within the analyzed material
+    (example set: "Is Vincent rich?" Ep01; guard fired on-screen Ep06;
+    passport physically handed back to Kyra, Hidden Passport Ep07 Scene 08;
+    Vero's resignation, Osita Ep12; Angela's kidney refusal, Hidden Passport
+    Ep15; G-Wagon/Rolls-Royce theft folded into Osita's courtroom conviction,
+    Ep20).
+
+  ~20-25% resolved OFF-SCREEN or only CONFIRMED-AFTER-THE-FACT in a later
+    episode's dialogue, with no on-screen handover/mission/reveal scene ever
+    shown (example set: the anonymous "boss" who bailed Osita out of prison
+    for ₦750,000 in Ep10 is simply NAMED "Silas" in dialogue two episodes
+    later, Ep12-13, with zero reveal scene; Hidden Passport's family recovers
+    Kyra's passport from David sometime between Ep03b and Ep08 -- Steven's
+    line "you finally have it" (Ep08) is the ONLY on-screen evidence this
+    happened, and the actual handover mechanism/reasoning is never
+    dramatized in the episodes that reference it; Hidden Passport's entire
+    "eavesdrop under David's bed to learn his plans" mission (set up across
+    two full episodes, Ep03-03b) produces ZERO usable information --
+    explicitly flagged by the analyst as "a notable non-payoff" -- and the
+    only thing that DOES advance (Steven's arrest threat) is a side effect,
+    not the mission's actual goal).
+
+  ~45-50% simply DROPPED -- opened, then never mentioned again in any
+    episode either analyst read (example set, Osita: the Chief from Ep01,
+    Isabella "Ma" from Ep05, the original security guard's ultimatum, Vero's
+    rejected ex-boyfriend (referenced only in her own closing-monologue
+    narration, never dramatized), the stolen luggage from Ep19's opening
+    theft, the wrong-woman kidnapping/refund dispute from Ep11-Extra, the
+    "birthday party outcome" teased in Ep09-Extra, Amanda's brother in the
+    US who never appears even at the wedding he was meant to bless; example
+    set, Hidden Passport: Episode 06 itself is simply absent from the file;
+    Steven's ₦4,000,000 car debt (Ep07b) never resolved; the "sister/kidney"
+    accusation Papa makes against Kaira (Ep07b) never explained in any
+    later episode; Elizabeth's own backstory, explicitly deferred on-screen
+    ("perhaps that's something we'll talk about in our next session," Ep10)
+    and never actually paid off through Ep17; the Ep07 checkpoint
+    bag-search cold open, never explained; Emilia's fraud-partnership
+    conflict with Pastor John, introduced Ep12, never mentioned again).
+
+This 25/22/48 split (approximate, not exact) is itself a finding: on the
+evidence, these shows resolve well under half their open loops with any
+on-screen scene at all, and a near-majority are simply abandoned. The
+off-screen-resolution category is small but structurally important -- see
+2.4.
+
+2.4 THE OFF-SCREEN/MESSY-RESOLUTION PATTERN, SPECIFICALLY
+--------------------------------------------------------------------------------
+The task brief flagged this as notable, and the evidence supports it as a
+real, repeated device rather than a one-off:
+- Osita: the identity of Osita's benefactor/"boss" is withheld across Ep10
+  (paid ₦750,000, unnamed), only surfacing as a name ("my boss... withholds
+  my salary," Ep12) then explicitly "Silas" (Ep13) -- a three-episode delayed
+  reveal delivered entirely through passing dialogue, never a dedicated
+  reveal scene.
+- Osita finale: the courtroom conviction (Ep20) never clarifies whether it
+  happens before or after the wedding shown minutes later in the SAME
+  episode -- explicitly flagged by the analyst as "the single largest
+  structural ambiguity in the finale." A hard, numbers-heavy resolution
+  (75 years, ₦2.1 billion) is delivered, but its place in the timeline
+  relative to the show's other major event is never resolved, on-screen or
+  off.
+- Hidden Passport: David's passport handover to the family is confirmed to
+  have happened (Steven: "you finally have it," Ep08) with NO handover scene
+  -- and separately, a differently-numbered episode (Ep07) DOES show an
+  on-screen handover scene (David hands it back unconditionally, Scene 08).
+  The two can be read as the same event described once off-screen and once
+  on-screen, EXCEPT that Ep05/Ep05b both end with David vowing to destroy
+  the passport that same night with no one left to stop him -- a direct,
+  analyst-flagged contradiction the source material never reconciles.
+- Hidden Passport: the actual "shooting" incident that gets Kyra arrested
+  and prosecuted (referenced constantly from Ep13b onward: "the
+  confrontation," "the disturbance," "what I did") is NEVER dramatized in
+  any episode either analyst read. It is discussed in five separate later
+  episodes (13b, 14, 15, 16, 17) purely in retrospect. Its true origin (a
+  frame-up engineered by Kyra's own brother via a native doctor, paid
+  ₦50,000) is revealed in Ep16 -- but Kyra herself is never shown learning
+  this, so even the "reveal" is only ever addressed to the audience, not
+  dramatized as a confrontation between the characters involved.
+This is a consistent authorial choice, not an accident confined to one
+episode: expensive, hard-to-produce reveal scenes (a mission's actual
+result, a handover, a confrontation forcing a character to learn the truth)
+are routinely replaced with a single line of retrospective dialogue in a
+LATER episode, while cheap-to-produce spectacle (weddings, arrests, prison
+monologues, courtroom verdicts) gets full dramatized scenes.
+
+
+================================================================================
+SECTION 3 -- ESCALATION PATTERN: HOW STAKES CLIMB OVER A SEASON
+================================================================================
+
+3.1 OSITA'S ESCALATION CURVE -- STEADY RATCHET WITH ONE SHARP JUMP, THEN A LONG PLATEAU, THEN A FINALE SURGE
+--------------------------------------------------------------------------------
+Traced in first-appearance order across the full run:
+  Ep01    Rented-car/rented-clothes wealth performance (baseline con)
+  Ep02    Inflated fictional sums (2.5bn -> "5bn" -> "$6bn"); real stakes
+          attached (Vero told to quit her real job)
+  Ep03    A second, parallel con-man storyline; a restaurant dine-and-dash
+          financial scam; a rival schemer (Celine) introduced
+  Ep04    Real third-party documents (colleagues' CVs) weaponized; explicit
+          pregnancy-trap plan stated aloud; first "pack your bags, get out"
+          eviction stakes
+  Ep05    Mechanism fully exposed to a diagnosing character (Isabella)
+  Ep06    Bribed-security-guard scheme confirmed as a REPEATED system; first
+          hard ticking-clock ultimatum ("7 days")
+  Ep07    Fabricated biographical/legal history (a false university
+          disciplinary record) -- the lie now has invented documented depth
+  Ep08    Vero herself caught fabricating a story (turns a fridge dispute
+          into an alleged assault); a third parallel romantic target
+          cultivated
+  Ep09(EX) First named lawsuit threat ($1.5B) and first named fear of actual
+          imprisonment (Kirikiri, spoken in private panic)
+  Ep10(EX) FIRST ACTUAL ARREST on-screen (both Osita and an accomplice)
+  Ep11(EX) SHARPEST SINGLE JUMP IN THE SERIES: actual prison SENTENCE at
+          Kirikiri; a second criminal charge (grand theft, a stolen G-Wagon);
+          and a murder-for-hire contract (₦1,500,000 paid to "delete"
+          someone) -- four escalation tiers cleared in one file
+  Ep12-18 PLATEAU at "financial/legal jeopardy running in parallel on two
+          families": house demolitions (Ep12, Ep14 -- confirmed running on
+          BOTH Vero's and Celine's families simultaneously), a movie-prop-
+          money reveal (Ep13), a formal counterfeit-currency ARREST (Ep18-
+          Extra, upgrading from comic "movie prop" framing to real criminal
+          jeopardy), a child-targeted vehicle theft (Ep15), a ₦2.1 billion
+          debt demand from police (Ep17), a ₦900 million public megachurch
+          pledge exposure risk (Ep16), and -- a genuinely NEW severity tier
+          -- Celine's abortion consideration (Ep18, first explicit bodily/
+          medical stake)
+  Ep19    Total rock-bottom for Vero (robbed while sleeping rough, evicted
+          from her last hope of a job) intercut with an elder-sanctioned
+          wedding setup for a NEW mark (Amanda)
+  Ep20    FINALE SURGE: 75-year prison sentence + ₦2.1 billion restitution
+          (Osita, by his real name); Celine's womb permanently damaged by a
+          botched abortion; Vero sentenced to 10 years over an unpayable
+          loan, arrested in front of her own mother -- three hard, numbers-
+          heavy consequences delivered back-to-back, WHILE the wedding to
+          Amanda proceeds uninterrupted and unexposed in the same episode.
+
+Shape: a slow build (Ep01-08) into a hard four-tier jump (Ep11-Extra) into a
+long plateau where the SAME tier of stakes (imprisonment, large debts, house
+demolition) recurs across multiple victims rather than escalating further
+(Ep12-18), then one final surge that resolves the SIDE PLOTS with hard
+numbers while explicitly declining to resolve the CENTRAL deception (Amanda
+never learns the truth; the show substitutes a moral voiceover for a
+confrontation scene). The curve never resets to zero -- Osita's imprisonment
+becomes a running, "consequence-free" gag (explicitly flagged by the analyst
+at Ep19: "reconfirms Osita's serial imprisonment as an ongoing, seemingly
+consequence-free running state") rather than a permanent stop, which is what
+allows the plateau to keep recurring instead of ending the show early.
+
+3.2 HIDDEN PASSPORT'S ESCALATION CURVE -- OSCILLATING, NEVER RESETS TO A FINALE, ENDS MID-ARC
+--------------------------------------------------------------------------------
+  Ep01    Passport/visa/ticket hidden by David; a prior kidney donation
+          revealed as leverage (baseline)
+  Ep02    Kidney donation explicitly stated as leverage ("you have my
+          kidney and I have your passport")
+  Ep03    Police involvement first THREATENED (not yet acted on)
+  Ep03b   Police ACTUALLY CALLED; Steven arrested/near-charged (later
+          dropped as "a family matter," Ep04) -- a rare DE-escalation
+  Ep04    Sam/labor-trafficking-adjacent subplot introduced (passport
+          confiscation abroad, ICE threat, unpaid-maid framing) -- a wholly
+          NEW axis of exploitation layered onto the David plot
+  Ep05    A firearm appears on-screen for the first time; Kaira explicitly
+          plans to assassinate David that night ("delete my fiance")
+  Ep05b   Concealed "instrument," murder plot continues, police-evasion
+          planning
+  Ep07    DE-ESCALATION: David voluntarily, unconditionally returns the
+          passport on-screen -- directly contradicts Ep05/05b's "I will burn
+          it tonight" vow, unreconciled
+  Ep08    RE-ESCALATION IN A NEW ARENA: David's public suicide attempt
+          (highest personal-crisis stakes in the whole series); passport
+          reconfiscated by Sam in America under a false pretext; Kaira
+          states an explicit plan to have David imprisoned at Kirikiri on
+          her return
+  Ep09-11 Immigration/deportation threats harden ("ISIS"/ICE agents); a
+          fraudulent pastor demands ₦2,000,000; a car is used as a physical
+          weapon in a standoff; Sam's affair with Kaira is confirmed
+          outright to the audience
+  Ep13a-b SECOND SHARP JUMP: Kaira holds Sam at literal GUNPOINT ("my
+          passport or your life... say your last prayer"); police intervene;
+          Kaira collapses medically moments later (the first sign of what
+          becomes kidney failure); Angela is revealed as Sam's actual
+          immigration-marriage wife, recontextualizing the entire triangle
+  Ep14    SECOND kidney failure explicitly diagnosed -- direct undoing of
+          the founding sacrifice that started the whole series; Kaira
+          confirmed as an active criminal defendant (firearm/shooting case)
+  Ep15    Angela refuses to donate a kidney (a clean on-screen resolution of
+          ONE thread, but it deepens the larger medical crisis)
+  Ep16    DARKEST REVEAL: Kaira's own brother Steven paid a native doctor to
+          spiritually engineer the very crime that got her arrested,
+          purely to force her deportation for money -- but Kaira herself is
+          never shown learning this
+  Ep17    Formal divorce/custody litigation filed (Sam vs. Angela) -- the
+          one loop in the whole run that reaches something like a clean
+          endpoint; simultaneously, a NEW deportation deadline ("by
+          tomorrow") and an entirely new, unexplained cliffhanger (an
+          unnamed "she" arriving tomorrow for David's "surprise engagement")
+          are opened with NO resolution -- because Episode 17 is the LAST
+          episode in the source file. The season does not end; it stops.
+
+Shape: this is not a steady ratchet but a ZIGZAG -- it escalates (Ep03b),
+de-escalates (Ep04's charges dropped), re-escalates in a wholly different
+country/cast (Ep04-08), de-escalates again (Ep07's passport return), then
+re-escalates past its own prior ceiling twice more (Ep08's suicide attempt,
+Ep13b's gunpoint standoff) before pivoting into a family-betrayal reveal
+(Ep16) that recontextualizes earlier episodes rather than topping them in
+raw severity. Critically, unlike Osita, the available Hidden Passport
+material NEVER reaches a finale -- its analyst explicitly verifies this:
+Episode 17 "reads clearly as a MID-SEASON/MID-ARC episode, not a finale...
+every major thread it touches ends on an explicit, dated cliffhanger... and
+none of the four scenes reach a concluding resolution."
+
+3.3 COMPARISON
+--------------------------------------------------------------------------------
+Osita's curve is a comedy-of-consequences ratchet: stakes escalate mostly
+one-directionally, plateau by spreading the SAME severity of harm across
+more victims rather than inventing new severity tiers, and the season
+resolves (messily, selectively) with hard numbers in a dedicated finale.
+Hidden Passport's curve is more volatile and psychologically driven: it
+escalates and retreats on the SAME central relationship (the passport
+returns, then is stolen again by a different captor), invents a second,
+geographically separate storyline (America/Sam) to keep escalating once the
+Nigeria storyline plateaus, and -- at least within the material available --
+never resolves at all; it simply runs out of uploaded episodes mid-crisis.
+Both series treat imprisonment/police involvement as their signature
+"floor-raising" escalation device (Osita: Ep10-Extra's arrest, Ep11-Extra's
+sentencing, Ep18-Extra's counterfeit-currency arrest, Ep20's conviction;
+Hidden Passport: Ep03b's near-arrest, Ep13b's police standoff, Ep14's
+firearm case, Ep16's frame-up reveal), and both eventually attach a medical/
+bodily stake late in the run (Osita: Celine's abortion/womb damage, Ep18 and
+Ep20; Hidden Passport: Kaira's second kidney failure, Ep13b-14) as their
+final-act intensifier before the material available to either analyst runs
+out.
+
+
+================================================================================
+SECTION 4 -- THE "AND THEN WHAT?" TEST: TEN OPEN-LOOP CHAINS
+================================================================================
+
+1. OSITA -- "IS VINCENT ACTUALLY RICH?"
+   OPENED: Ep01, 1:29 (luxury-car reveal, dramatic irony established).
+   ANSWERED: same episode, 3:23 -- no, he's a mechanic's apprentice renting
+   the car; Chief humiliates him on-screen.
+   NEW LOOP CREATED: Vero's OWN unexplained money source (how is she
+   affording a Range Rover Velar/VIP Uber on a stated ₦150K salary?) --
+   opened Ep01, 2:36, and STILL explicitly listed as unresolved as of
+   Ep11-Extra. A cleanly-closed loop immediately spawns a structurally
+   identical open one about the other lead.
+
+2. OSITA -- THE LAUNDROMAT "ONE MORE CHANCE" ULTIMATUM
+   OPENED: Ep01, 5:07 (owner gives Osita a conditional final chance).
+   LEFT DORMANT for 8 files, then REACTIVATED: Ep09-Extra, escalated into a
+   named $1.5 billion lawsuit threat and explicit fear of Kirikiri prison.
+   ANSWERED: Ep10-Extra -- both Osita and the laundry proprietor are
+   formally ARRESTED on-screen.
+   NEW LOOP CREATED: the legal aftermath of the arrest is never shown, AND
+   it collides (off-screen, unremarked) with Celine's parallel belief that
+   she is pregnant and her plan to "break the news to Osita tomorrow" --
+   she never learns about the arrest in the material available.
+
+3. OSITA -- THE HITMAN CONTRACT ON CELINE
+   OPENED: Ep11-Extra, 8:45 -- Vero (per direct-address confirmation two
+   files later) pays ₦1,500,000 to have Celine "deleted."
+   BOTCHED: the hit squad kidnaps the WRONG WOMAN; the episode cuts off
+   mid-argument over a refund. DROPPED -- never mentioned again in any
+   subsequent episode either analyst read.
+   NEW LOOP CREATED (implicitly, never made explicit): the finale (Ep20)
+   introduces a ₦1,500,000 predatory loan that destroys Vero -- the exact
+   same figure. The analyst flags the match as "conspicuous but never
+   explicitly confirmed" -- the show plants what looks like a callback and
+   then declines to ever state it as one.
+
+4. OSITA -- THE UNNAMED "BOSS" WHO BAILS OSITA OUT
+   OPENED: Ep10-Extra -- an anonymous benefactor pays ₦750,000 to free
+   Osita from Kirikiri, structured as a salary-deduction debt.
+   ANSWERED OFF-SCREEN: by Ep12 he's "my boss, withholding my salary"; by
+   Ep13 he is named on-screen for the first time as Silas. No reveal scene
+   ever occurs -- the identity surfaces purely through passing dialogue
+   across three files.
+   NEW LOOP CREATED: Silas issues an absolute car-delivery ban "on pain of
+   instant dismissal" (Ep13) -- which itself becomes the vehicle for the
+   G-Wagon theft charge folded into Osita's 75-year sentence in the finale
+   (Ep20) -- one of the few genuinely long-arc, multi-episode payoffs in
+   either series.
+
+5. OSITA -- AMANDA'S MOTHER'S BLESSING
+   OPENED: Ep19, 4:47-6:27 -- the mother blesses the union and promises to
+   "involve the elders and agree on a suitable date," explicitly flagged by
+   the analyst as "the direct narrative permission-slip for the wedding
+   finale."
+   ANSWERED: Ep20 -- the wedding happens, on-screen, uncontested.
+   NEW LOOP CREATED: Amanda's brother in the US, invoked by the mother as
+   someone who "must be consulted" before the wedding date is set, is never
+   shown, never objects, and is never mentioned again -- a setup that
+   simply evaporates rather than resolving.
+
+6. HIDDEN PASSPORT -- THE UNDER-THE-BED EAVESDROPPING MISSION
+   OPENED: Ep03, 4:08-5:59 -- the family plans to hide Steven under David's
+   bed overnight to overhear his plans regarding the passport.
+   BOTCHED IN REAL TIME: Ep03b -- David discovers Steven almost immediately;
+   the "overhear a phone call" premise never happens at all. RESOLVED (if
+   that's the word) via the mission's total failure -- explicitly flagged
+   by the analyst as "a notable non-payoff."
+   NEW LOOP CREATED: the mission's actual, unrelated side effect (David
+   calling the police on Steven) becomes ITS OWN escalation thread --
+   Steven's arrest threat, resolved comedically one episode later (Ep04,
+   police decline to prosecute, "a family matter") -- a resolution to a
+   consequence of a mission that never delivered on its own goal.
+
+7. HIDDEN PASSPORT -- THE HIDDEN PASSPORT ITSELF
+   OPENED: Ep01 -- David hides Kaira's passport, visa, and ticket.
+   "ANSWERED" TWICE, CONTRADICTORILY: Ep05/05b end with David vowing to
+   destroy it that same night with no one left to stop him; a separately-
+   numbered Ep07 shows him calmly, unconditionally handing it back on-
+   screen. The two are never reconciled in any later episode.
+   NEW LOOP CREATED: the passport is confiscated AGAIN, by a different
+   captor (Sam, in America) in Ep08, under a false "second immigration
+   officer" pretext -- and its final custody status is never shown again
+   through Ep17, the last episode in the file. The founding maguffin of the
+   entire series is never given a final disposition in the material
+   available.
+
+8. HIDDEN PASSPORT -- DAVID'S SUICIDE ATTEMPT
+   OPENED: Ep08, 0:00 -- a public cliff-edge suicide attempt, David taken
+   into custody "for his own safety."
+   NEVER BRIDGED: Episodes 10, 13a, 14, and 17 all show David fully free,
+   in therapy-turned-romance with a new character (Elizabeth), then simply
+   affluent and happy, planning a "surprise engagement" -- with zero
+   on-screen acknowledgment of the suicide attempt or custody status in any
+   of those four episodes. Both analysts independently flag this as the
+   single biggest unreconciled continuity gap in the series.
+   NEW LOOP CREATED: by Ep17, the identity of the "she" arriving tomorrow
+   for David's surprise engagement is left as the single largest cliffhanger
+   in the available material -- and it is built entirely on top of a
+   relationship whose own continuity was never repaired.
+
+9. HIDDEN PASSPORT -- SAM'S MARRIAGE COVER STORY
+   OPENED: Ep08 -- Sam tells his wife Kaira is "the maid"/his "sister,"
+   maintaining the lie through Ep11.
+   EXPOSED: Ep13b -- at gunpoint, Kaira tells Angela directly that Sam has
+   been cheating; Angela reveals SHE is the one who legally saved Sam from
+   deportation via marriage, recontextualizing "the wife" as a second
+   victim rather than an obstacle.
+   RESOLVED (the one clean long-arc payoff in this series): Ep17 -- Angela
+   formally files for divorce and full custody, citing infidelity. Notably,
+   even this resolution is delivered only via a legal notice referenced in
+   dialogue, not a dramatized confrontation scene.
+
+10. HIDDEN PASSPORT -- KAIRA'S CRIMINAL CASE / "THE SHOOTING"
+    OPENED: implicitly between Ep12 and Ep13b -- an off-screen "disturbance"
+    leaves someone (implied Sam) shot, and Kaira is arrested.
+    NEVER DRAMATIZED: the actual shooting is discussed in five later
+    episodes (13b, 14, 15, 16, 17) purely in retrospect; it is never shown.
+    PARTIALLY ANSWERED: Ep16 reveals the arrest was engineered by Kaira's
+    own brother Steven, who paid a native doctor to spiritually manipulate
+    her into committing a deportable crime, purely for money.
+    NEW LOOP CREATED, UNRESOLVED AT FILE'S END: Kaira herself is never shown
+    learning this betrayal, and Ep17 (the last episode in the file) ends
+    with an explicit, dated deportation deadline ("find a donor by
+    tomorrow") layered on top of a legal case whose disposition is never
+    shown -- two compounding deadlines, neither one paid off, when the
+    material runs out.
+
+
+================================================================================
+SECTION 5 -- SYNTHESIS: DO THESE SHOWS RUN ON TIGHT PLOTTING, OR ON RAW
+ESCALATION AND UNANSWERED QUESTIONS?
+================================================================================
+
+The evidence does not support a tight-serialization theory, and the
+analysts' own repeated, independent flags (across five separate read-throughs
+by four different sub-analysts, none of whom coordinated with each other in
+advance) converge on the same picture from four directions:
+
+1. NAME/IDENTITY DRIFT IS CONSTANT, NOT OCCASIONAL. Osita's male lead is
+   addressed as "Vincent" to marks and "Osita" to insiders in a pattern that
+   is itself violated at least twice (Vero calls him "Osita" directly in
+   Ep09-Extra's closing line). Hidden Passport's female lead is spelled/
+   voiced as Kaira, Kyra, Kara, Cara, and Khaira -- sometimes three different
+   ways within a single episode's own transcript (Ep03, Ep09). A "Mother"
+   character ambiguity (at least two distinct maternal figures, both simply
+   "Mother"/"Mama," Hidden Passport Ep01 vs. Ep05) is never disambiguated.
+   Osita's "Amanda" and "Anita" share a near-verbatim identical backstory
+   (Ep08 vs. Ep11-Extra) that is flagged, never resolved.
+
+2. TIMELINES CONTRADICT EACH OTHER WITH NO BRIDGE. David is suicidal/in
+   custody in one episode and dating happily in the next four (Hidden
+   Passport). The passport is being burned tonight in one episode and calmly
+   returned in another (Hidden Passport). Osita is shown in three visually
+   distinct prison/court appearances within a SINGLE finale episode with no
+   attempt to reconcile the sequence (Ep20). Vero and Osita are shown broken
+   up with a hard eviction cliffhanger in one episode (Ep04) and warmly
+   cohabiting/engaged in the very next numbered episode (Ep05), with the gap
+   never narrated.
+
+3. EPISODE NUMBERING ITSELF DOES NOT MAP TO A CLEAN SEQUENCE. Osita has four
+   "(EXTRA)" files outside its main numbering, an end-card that reads
+   "EPISODE 6 SOONEST" on Episode 6 itself, and an archive file numbered "12"
+   that is internally titled "Episode 09" -- meaning the archive's own file
+   order does not match whatever internal episode count the show believes
+   itself to be on. Hidden Passport has no Episode 06 at all, two files both
+   labeled "Episode 5" with unrelated content, two files both labeled
+   "Episode 13" uploaded on consecutive days, two separate "Episode 11"s and
+   two separate "Episode 18"s, and three different episodes across the two
+   series recycling the exact same title ("The Rich Poor Man," used for
+   Osita Episodes 9, 15, 16, and 19 across the run).
+
+4. THE MOST EXPENSIVE-TO-STAGE RESOLUTIONS ARE ROUTINELY SKIPPED, NOT JUST
+   DELAYED. A mission's result (the bed stakeout), a handover (the passport,
+   the ₦750,000 benefactor's identity), and a confrontation that would force
+   a character to learn the truth (Amanda learning who she married; Kyra
+   learning her brother framed her) are consistently either narrated
+   after-the-fact in a single throwaway line, or never addressed at all.
+   Meanwhile, cheap, high-spectacle beats (a wedding processional, a prison
+   monologue, a courtroom verdict, a gunpoint standoff) always get a full
+   dramatized scene.
+
+TAKEN TOGETHER: these are not tightly plotted serials that occasionally slip
+on continuity. They are episodic escalation-delivery machines -- each file
+is optimized to (a) hook within seconds, (b) introduce a new piece of
+information or a new severity of consequence roughly every 30-90 seconds,
+(c) end on an unresolved question or unresolved threat, and (d) periodically
+cash in a HARD, numbers-heavy consequence (an arrest, a sentence, a
+diagnosis, a divorce filing) as a reward beat -- while treating internal
+continuity, character naming, and even episode numbering as effectively
+disposable. The open loop is the unit of production, not the plot arc: a
+viewer is never asked to remember exactly what happened three episodes ago,
+only to want to know what happens next. Given the resolution math in Section
+2.3 (well under half of tracked loops get any on-screen resolution at all),
+that appears to be a working assumption of the format, not an accident of
+it -- these shows retain audiences through the accumulation and periodic
+partial discharge of open questions and rising stakes, not through the
+audience's ability to track a coherent, internally consistent story.

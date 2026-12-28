@@ -1,0 +1,616 @@
+================================================================================
+EPISODE 03b (UNNUMBERED BONUS) — "Mission Under The Bed"
+Runtime: 08:08 | Series: The Hidden Passport (Marvellous.Tv)
+================================================================================
+
+NOTE ON NAMES/CONTINUITY: The fiancée is again rendered inconsistently by ASR
+("Cara," "Kara," "Kyra") — standardized here to KARA per the Episode 3
+convention. Her brother is again captioned/spoken as STEVEN (also heard as
+"Stephen"). The fiancé is never named on-screen this episode either, but is
+referred to by name TWICE by other characters ("call David," "have you called
+David") and matches the established "David" from Episodes 1–2 by build,
+wardrobe pattern (light-blue shirt at home, later a white dress shirt at the
+police station), and by his own account of events, which directly references
+Episode 3's toilet-hiding incident ("the first time they scattered my room").
+WARDROBE DRIFT FLAGGED: Papa appears in an all-white agbada here (was deep red
+in Episode 3) and Mama in a green lace/gele set (was royal blue in Episode 3);
+Kara wears a red top/black trousers in the night scenes and a green
+patterned blouse the following morning. Because this episode's family scene
+plausibly occurs the same night Episode 3 ended on, but with different
+wardrobe than Episode 3's closing send-off, this reads as the AI-generation
+continuity drift the analysis brief anticipated, not a deliberate costume
+change signal — flagged rather than smoothed over.
+
+## STORY PURPOSE
+This episode is the direct execution and immediate collapse of the plan
+Episode 3 ended on. It delivers on the "under the bed" premise literally
+(Steven is shown being hidden inside the wooden bed frame itself) but
+subverts the expected suspense engine almost immediately: instead of a
+tense all-night eavesdropping operation that slowly pays off with overheard
+information, David discovers Steven within what plays as minutes of the
+"midnight" time-skip, decides not to confront him, and instead engineers a
+trap — he changes the entrance key and locks both toilets overnight, then
+goes to the police rather than to work the next morning. The episode's real
+job is a tonal pivot from family-drama suspense into a farce of consequences
+(a man trapped in a house needing to defecate, a suspicious locksmith, a
+territorial landlord, and finally actual police) — while quietly deepening
+the stakes: this is no longer a private domestic dispute, it now involves
+law enforcement, and Steven faces the real prospect of arrest for something
+his family asked him to do.
+
+## OPENING HOOK
+FIRST 3 SECONDS: No recap, no title card. Hard cut straight into a woman in
+a red top (Kara) and a man in black (Steven) inside a bedroom at night,
+manipulating a bed frame — Kara says "lift up the wood so I can go inside"
+— immediately literalizing "hiding under the bed" as a physical mechanical
+act (lifting the slatted wooden bed base) rather than a metaphor.
+FIRST 5 SECONDS: "Put back the wood on the foam" — confirms this is an
+active concealment operation already in progress; the viewer has no idea
+whose room this is or why yet, but the specificity of "wood... foam" (bed
+frame components) signals meticulous, almost heist-like planning.
+FIRST 10 SECONDS: Kara explains the key logistics aloud — "I would have
+given you the key but the spare key with me can only unlock the main door
+from outside, I'll come back and open it for you in the morning" — this
+plants the episode's entire mechanical stakes (a one-way lock) in a single
+throwaway line before any confrontation has even happened.
+FIRST 15–30 SECONDS: Steven agrees ("okay"), and the scene hard-cuts to a
+completely different location — a bright, affluent living room where Papa
+is already mid-accusation: "Kyra, thank you for sacrificing your brother,
+your own brother, just so you can travel to America." The tonal whiplash
+from covert night-time infiltration to a bright daytime family argument
+forces the viewer to re-orient immediately, converting simple continuation-
+curiosity ("will it work?") into layered curiosity ("wait, when is this
+happening relative to that?").
+HOOK TYPE: Direct-continuation cold open (picking up literally where the
+previous episode's cliffhanger promised, with zero recap) combined with a
+hard intercut that immediately complicates the timeline. Because this is a
+sequel/continuation video rather than a new premiere, the hook's power
+comes from assumed viewer investment — anyone who saw Episode 3's ending
+is dropped straight into the mission already underway, which rewards
+series-loyal viewers with instant payoff instead of re-establishing stakes.
+
+---
+# SCENE 01 — The Setup: Hiding Steven Inside the Bed Frame
+TIME: 0:00–0:26 | LOCATION: David's bedroom (dark wood four-poster bed,
+matching nightstand, warm lamp lighting) — same room as Episode 3's search.
+CHARACTERS: Kara (red short-sleeve top, black trousers), Steven (black
+long-sleeve top and trousers).
+VISUAL ACTION: Kara and Steven are shown mid-task at the foot of the bed,
+lifting the wooden slatted base so Steven can position himself underneath
+it, then replacing the wood over the foam mattress to conceal him. They are
+alone in the house (David not yet home).
+DIALOGUE (verbatim): Kara: "Cara [sic — self-directed/ASR], lift up the wood
+so I can go inside." / "Put back the wood on the foam." / "I would have
+given you the key but the spare key with me can only unlock the main door
+from outside, I'll come back and open it for you in the morning. Please,
+come as early as possible once he leaves for work." Steven: "Okay."
+INFORMATION REVEALED: The literal mechanics of the hide (Steven goes inside
+the wooden bed frame itself, under the mattress foam); a critical technical
+constraint — Kara's spare key only works from outside the door, meaning
+once Steven is sealed in, he cannot let himself out and is entirely
+dependent on Kara returning the next morning.
+INFORMATION WITHHELD: Whether David is already home or still out; how long
+Steven will actually have to wait; whether the plan will work at all.
+EMOTIONAL BEAT: Businesslike, focused competence — no fear or hesitation
+shown yet, in contrast to how badly the night will go.
+REALISM BEAT: The mundane physical logistics (bed slats, foam, key
+direction) ground an inherently absurd premise in concrete, believable
+detail.
+DISCUSSION TRIGGER: none yet — pure procedural setup.
+RETENTION PURPOSE: Immediately answers "did they do it?" (yes) while opening
+a sharper, narrower question: will it work, and what happens if it doesn't,
+given Steven now literally cannot free himself alone.
+TRANSITION: Hard cut to a different, brightly lit living room — Papa
+mid-sentence.
+
+---
+# SCENE 02 — Family Argument: Papa's Fresh Objection
+TIME: 0:26–1:11 | LOCATION: An affluent living room (cream sofas, abstract
+gallery wall art, recessed ceiling lighting) — visually similar to but not
+identical in dressing to Episode 3's living room scene.
+CHARACTERS: Kara, Papa (white agbada/traditional outfit), Mama (green lace
+dress and matching gele).
+VISUAL ACTION: Papa stands over a seated/standing Kara and Mama, pointing
+accusingly; Kara reacts with visible shock and hurt; Mama eventually
+intervenes to shut the argument down.
+DIALOGUE (key lines, verbatim): Papa: "Kyra, thank you for sacrificing your
+brother, your own brother, just so you can travel to America." Kara: "Papa,
+what kind of statement is that? What do you mean by saying that she
+sacrificed her brother? Mother, please talk to Papa, I don't understand why
+he is saying this. Why would I sacrifice my own brother? ...Papa, the way
+you are talking, one would think that if she travels to America and things
+become better for this family, you will not benefit from it. I honestly
+don't understand you." Papa: "...That is the kind of benefit you are
+looking for. I am not interested, and do not count me as part of it." Kara:
+"Mama, why is Papa behaving like this now?" Mama: "Forget about him. Please
+let him say whatever he wants. We have our own plans to deal with."
+INFORMATION REVEALED: Papa's objection has sharpened since Episode 3 — he
+now frames the mission explicitly as endangering/"sacrificing" Steven, not
+just morally dubious in the abstract; he again explicitly disavows any
+personal benefit from the scheme ("do not count me as part of it"),
+consistent with his established role as the family's moral outlier across
+episodes 1 and 3. Mama again functions as the pragmatic force who simply
+overrides him rather than engaging.
+INFORMATION WITHHELD: Whether this argument happens the same night as Scene
+01 (implied, given the mission is already underway) or is a separate,
+earlier beat being intercut out of strict chronological order.
+EMOTIONAL BEAT: Kara's genuine hurt/confusion at being accused of
+"sacrificing" her brother, versus Papa's blunt, escalating moral alarm.
+REALISM BEAT: Papa's repeated refusal to be implicated ("do not count me as
+part of it") mirrors a very recognizable pattern of a family member wanting
+moral distance while remaining unable to stop the plan.
+DISCUSSION TRIGGER: Papa's word choice — "sacrificing your brother" —
+reframes the whole "hide under the bed" plan in much darker terms than the
+earlier episode's more adventurous framing, inviting viewers to debate
+whether the family is being reckless with Steven's safety and freedom.
+RETENTION PURPOSE: Re-raises the moral stakes right as the mission is
+already in motion, priming the viewer to watch for exactly the kind of
+danger Papa is warning about.
+TRANSITION: Hard cut to a different living space — a single man, relaxed,
+alone.
+
+---
+# SCENE 03 — David's Ordinary Evening (Oblivious)
+TIME: 1:11–1:41 | LOCATION: David's living room/kitchen (beige sectional
+sofa, open-plan kitchen visible behind him, briefcase on the floor).
+CHARACTERS: David (light blue dress shirt, black trousers) — alone.
+VISUAL ACTION: David sits back on his sofa, stretching, visibly at ease
+after what reads as a normal workday; he gets up toward the kitchen.
+DIALOGUE (verbatim): "I'm so hungry, let me get something to eat."
+INFORMATION REVEALED: David is going about a completely normal evening with
+no indication he suspects anything is wrong in his own house — dramatic
+irony, since the viewer already knows Steven is concealed in his bedroom.
+INFORMATION WITHHELD: Whether David will notice anything before going to
+bed.
+EMOTIONAL BEAT: Calm, mundane contentment — a deliberate contrast to the
+tension of the prior two scenes.
+REALISM BEAT: A single, throwaway line about being hungry is exactly the
+kind of unremarkable domestic beat that makes the coming collision land
+harder.
+DISCUSSION TRIGGER: none — a quiet beat before the escalation.
+RETENTION PURPOSE: Classic dramatic-irony pacing — the audience is made to
+wait through David's normal routine, heightening anticipation for when he
+finally goes to bed.
+TRANSITION: Music transition, then a title card.
+
+---
+# SCENE 04 — Time Skip: "12 A.M." Title Card
+TIME: 1:41–1:53 | LOCATION: n/a (title card over transition)
+VISUAL: Stylized on-screen text reading "12 A.M." followed by "midnight,"
+mirroring Episode 1's "a few moments later" device — an explicit,
+engineered time-skip announcement rather than a silent cut.
+RETENTION PURPOSE: Signals to the viewer that the dangerous window (the
+night Steven must survive undetected) has now begun, creating a mini
+countdown-clock frame for the following comedic sequence.
+TRANSITION: Cut to the bedroom, dark/night lighting.
+
+---
+# SCENE 05 — The Long Night: Comedic Ordeal Under the Bed
+TIME: 1:53–2:35 | LOCATION: David's bedroom, night.
+CHARACTERS: David (asleep in bed, visible only as a shape under the duvet),
+Steven (unseen, concealed under the bed frame).
+VISUAL ACTION: A held shot on David's duvet-covered sleeping form; the
+soundtrack is dominated entirely by exaggerated bodily-function sound
+effects (repeated farting noises, snoring, a raspberry/blown noise) layered
+over each other, implying Steven's physical discomfort inside the enclosed
+bed frame through the night.
+DIALOGUE: None — the scene is carried entirely by sound effects.
+INFORMATION REVEALED: The concealment is holding so far, but at a
+physically miserable cost to Steven (implied digestive distress from a
+long night in a cramped space) — setting up his later "I need to poo" crisis
+as a planted, not sudden, problem.
+INFORMATION WITHHELD: Whether David is aware of any of this yet.
+EMOTIONAL BEAT: Broad slapstick comedy — a deliberate tonal downshift from
+the tenser family-argument scenes.
+REALISM BEAT: None intended — this is pure exaggerated comic device, not a
+grounded beat.
+DISCUSSION TRIGGER: The sheer commitment to a scatological sound-effect
+gag is itself comment-bait ("did anyone else hear that").
+RETENTION PURPOSE: Uses comedy rather than suspense to sustain attention
+through the "waiting" portion of the night, while quietly planting the
+setup for Steven's later bathroom emergency.
+TRANSITION: David stirs.
+
+---
+# SCENE 06 — The Discovery: David Finds Steven
+TIME: 2:35–3:17 | LOCATION: Same bedroom.
+CHARACTERS: David (white tank top, black shorts — sleepwear) alone,
+addressing camera/himself; Steven implied under the bed, not shown.
+VISUAL ACTION: David sits up abruptly ("Is somebody here?"), gets out of
+bed, and is shown lifting the bed frame/mattress edge, reacting with
+shock; he then paces his living room, delivering a monologue directly to
+camera in the manner established for this character back in Episode 1.
+DIALOGUE (verbatim): "Is somebody here?" ... "What? Steven, hiding under my
+bed?" ... "So, Kyra brought her brother Steven here to hide under my bed.
+People can really be desperate. I can't even sleep in my own bed because
+that guy has been filling the room with his atomic thoughts [i.e., the
+flatulence]. I have no choice but to sleep on this couch because that room
+has been completely messed up. But in the morning, Stephen, I will teach
+you a lesson you will never forget. You'll never try something like this
+on anyone again in your life."
+INFORMATION REVEALED: David discovers Steven far sooner than the family's
+plan anticipated — the "gather intel via overheard phone calls" plan never
+gets the chance to unfold at all, since David never makes any call for
+Steven to overhear. David explicitly decides NOT to confront Steven
+directly and instead plans a "lesson" — the audience does not yet know what
+that lesson will be, but it is clearly punitive rather than merciful.
+INFORMATION WITHHELD: What exactly David's "lesson" will consist of (the
+changed locks/locked toilets are not spelled out yet — only inferred once
+the next scene reveals their effect).
+EMOTIONAL BEAT: Disbelief curdling into weary, contemptuous resolve — a
+direct echo of David's Episode 1 characterization (calm calculation
+following a discovered betrayal, rather than open confrontation).
+REALISM BEAT: His practical complaint (displaced to his own couch because
+of the smell) is a very grounded, almost comic detail that keeps the
+melodrama tethered to relatable domestic annoyance.
+DISCUSSION TRIGGER: The entire premise of the prior episode's plan — "he
+will overhear something useful" — is undercut here in a way viewers who
+remember Episode 3's setup will likely comment on ("the plan failed
+immediately").
+RETENTION PURPOSE: A major mid-episode swerve — converts the suspense
+question from "will he be caught?" (answered: yes, almost immediately) to
+"what will David do about it?" — a fresh, unresolved hook.
+TRANSITION: "Morning" — implied time skip.
+
+---
+# SCENE 07 — Morning: The Door Won't Open
+TIME: 3:17–4:05 | LOCATION: David's front entrance (exterior porch, dark
+wood door) and interior hallway (intercut).
+CHARACTERS: Kara (now in a green patterned blouse and black trousers,
+handbag), Steven (black hoodie and trousers, now dressed — visible only
+from inside near the door).
+VISUAL ACTION: Kara arrives at the exterior door and tries her spare key
+without success, calling through to Steven; intercut with Steven, now
+dressed, attempting the same door from inside, equally unable to open it.
+DIALOGUE (key lines, verbatim): Kara: "Steven, the door is not opening,
+what's going on?" Steven (through door): "What do you mean? ...What's going
+on? Wasn't it the same key we used to open this door last night?" Kara:
+"Yes, it's the same key, but I don't know what's happening now. It's not
+opening the door again." Steven: "Kara, please, is this a prank or what? I
+came here to help you look for your passport. I hope you're not playing a
+prank on me." Kara: "Why would I be playing a prank on you? I'm supposed to
+be on my way to work by now. I only came here to open the door so you can
+go home. Have your shower and take your food. ...This is strange. He has
+already woken up and left for work. So who changed the key, and when did
+he change it?" Steven: "I don't know, I don't have an answer to that
+question. Please Kara, try again, try, try, try."
+INFORMATION REVEALED: David has changed the entrance lock overnight without
+either of them noticing — the audience, having seen Scene 06, understands
+this is David's deliberate "lesson," but Kara and Steven are still
+genuinely confused, assuming David simply left for work as normal.
+INFORMATION WITHHELD: That David never actually went to work — this is
+withheld from Kara and Steven for the rest of the episode, sustaining
+dramatic irony.
+EMOTIONAL BEAT: Confusion tipping into real alarm — the comic "prank"
+accusation gives way to a shared, dawning realization that something is
+genuinely wrong.
+REALISM BEAT: The instinctive, almost involuntary repetition ("try, try,
+try") when a key that should work suddenly doesn't is a very true-to-life
+panic reflex.
+DISCUSSION TRIGGER: The dramatic irony gap (viewer knows David set this up
+deliberately; Kara and Steven think it's a malfunction) invites "just wait
+till they find out" commentary.
+RETENTION PURPOSE: Converts the mission's aftermath into a ticking-clock
+trap scenario — Steven is now physically locked inside David's house with
+no clear way out.
+TRANSITION: Continued dialogue, escalating toward the toilets.
+
+---
+# SCENE 08 — Both Toilets Locked: Suspicion Dawns
+TIME: 4:05–4:53 | LOCATION: Same door/hallway intercut.
+CHARACTERS: Kara, Steven (through the door).
+VISUAL ACTION: Same blocking continues — Kara outside, Steven's voice from
+inside, increasingly desperate.
+DIALOGUE (verbatim): "Don't use the toilet, please." / "Use the toilet
+inside." / "All the toilets are locked. Both toilets in this house are
+locked." Kara: "Wait, are you sure he didn't see you last night? Maybe he
+suspected that you were here, because the toilet door is always open. So
+why would he suddenly lock both toilets and change the entrance key?"
+Steven: "My father warned me before I came here. My father really warned
+me. God, please don't disappoint me." Kara: "Stop saying all these things.
+You are a man. Be a man and stay confident."
+INFORMATION REVEALED: Confirms the lockdown is total and deliberate (both
+toilets, not just the front door) — Kara begins to actively suspect David
+knows more than he's letting on, though she still doesn't have proof.
+Steven directly invokes Papa's earlier warning from this same episode,
+tying Scene 02's argument to the danger now materializing.
+INFORMATION WITHHELD: Still no confirmation that David has already gone to
+the police — this remains unknown to Kara/Steven for the rest of the
+episode.
+EMOTIONAL BEAT: Steven's fear becoming explicit and religious/superstitious
+("God, please don't disappoint me") against Kara's brisk, almost dismissive
+attempt to buck him up.
+REALISM BEAT: Kara's "be a man and stay confident" as a coping mechanism —
+deflecting fear with performative toughness — is a believable, if
+unhelpful, response under pressure.
+DISCUSSION TRIGGER: Steven directly quoting his father's earlier warning
+mid-crisis is a strong callback moment likely to be highlighted in
+comments as "he should have listened."
+RETENTION PURPOSE: Escalates the practical stakes (a trapped man in
+physical distress) alongside the emotional ones (fulfilled paternal
+warning), sustaining urgency without needing new plot information yet.
+TRANSITION: The pair pivot to problem-solving.
+
+---
+# SCENE 09 — The Desperate Wait and the Carpenter
+TIME: 4:53–5:47 | LOCATION: Same exterior porch, then a wider house exterior
+shot.
+CHARACTERS: Kara, Steven (through door, then alone once Kara leaves), a
+carpenter/locksmith (blue work shirt, tool in hand).
+VISUAL ACTION: Kara and Steven debate breaking the door versus involving
+the landlord; Kara exits to find a locksmith; a solo shot shows Steven
+alone, in visible physical distress; Kara returns with a carpenter carrying
+a claw-hammer-like tool, and negotiates urgently at the door while
+deflecting his questions.
+DIALOGUE (key lines, verbatim): "What do we do? Should I break the door or
+something? What about the neighbours and the landlord? I hope they are not
+close by." / "If there is nobody around, just break the door. The landlord
+is always at home — an old man, hardly goes out. Once he hears a hard hit
+on the door, he would definitely come around to find out what's going on."
+/ "Just go out there and bring a carpenter who can unlock the door from
+outside." Steven: "How, how am I going to poo now? I really want to poo, my
+tummy is disturbing me." (Kara having left) Steven, alone: "This is
+serious! I will die here before she comes back!" Kara (returning, to
+carpenter): "This is the door I want you to help me open." Carpenter: "Did
+you lose the key?" Kara: "No, I have the key, but it is no longer opening
+the door." Carpenter: "Are you the one who lives here?" Kara: "No, my
+fiancé does." Carpenter: "Have you called your fiancé...to ask him for the
+key?" Kara: "Can you just open this door? Let me pay you for your work and
+stop asking too many questions." Carpenter: "Madam, I can do this work but
+I'm honestly a little afraid. I don't understand what is going on here."
+INFORMATION REVEALED: Kara is now actively trying to break into her own
+fiancé's house via a hired locksmith without his knowledge or consent,
+escalating her legal/moral exposure considerably beyond Episode 3's simple
+snooping; the carpenter functions as a skeptical outside-observer character
+who voices exactly the suspicion the audience shares ("I don't understand
+what is going on here").
+INFORMATION WITHHELD: Whether the carpenter will actually go through with
+opening the door.
+EMOTIONAL BEAT: Steven's comic-but-genuine physical desperation (needing to
+defecate, alone, trapped) played for both laughs and real sympathy; Kara's
+mounting recklessness under pressure.
+REALISM BEAT: The carpenter's professional caution ("I'm honestly a little
+afraid") is a believable outside-perspective check on an increasingly
+irrational plan — a bystander who won't simply comply without questions.
+DISCUSSION TRIGGER: The audacity of hiring a locksmith to break into a
+partner's home without consent is a strong "would you do this" debate
+prompt, and Steven's toilet crisis is broad, shareable comedy.
+RETENTION PURPOSE: Introduces a new obstacle character (the carpenter) right
+as the previous obstacle (the locked door) seemed like it might be
+resolved, resetting tension rather than releasing it.
+TRANSITION: A new figure arrives — the landlord.
+
+---
+# SCENE 10 — The Landlord's Intervention
+TIME: 5:47–6:59 | LOCATION: Same exterior porch/entrance.
+CHARACTERS: Kara, the carpenter, Steven (voice from inside), a landlord
+(older man, light-colored formal suit).
+VISUAL ACTION: Steven's voice (with another comedic flatulence sound
+effect) begs from inside; the landlord arrives and physically inserts
+himself into the negotiation, increasingly stern; Kara pivots from pleading
+with the carpenter to pleading with the landlord.
+DIALOGUE (key lines, verbatim): Steven (inside): "...comfortable at all. I
+need to use the toilet, I need to go home and use the toilet. Please open
+this door now!" Kara: "My brother is inside this room, he's suffocating in
+there. Please open this door." Carpenter: "Madam, how did your brother get
+inside in the first place?" Landlord (arriving): "Oga carpenter, she will
+pay you your money, just open this door now. Open it! She will pay you! My
+dear." [to Kara] "It's not about the money, I need to understand how you
+entered this situation and why he cannot come out." Kara: "...please take
+this carpenter away, bring another carpenter, this one is [asking too many
+questions]." Landlord: "Hello! What is going on here? Why are you people
+trying to open that door?" Kara: "Oh, landlord, I forgot something inside,
+I just wanted to—" Landlord: "Have you called David to tell him you are
+here?" Kara: "No." Landlord: "You don't have any right to open this door
+because I did not rent this house to you, I rented it to David. If you
+want to open this door, call David." Carpenter: "Oga landlord, what is your
+business? He will open the door, I will take what I want and then he will
+fix the door back." Landlord: "Fine. Let me call David and tell him that
+you are here with a carpenter trying to open his door." Kara: "Ah! Oga
+landlord, please, please, please don't do that."
+INFORMATION REVEALED: The landlord is established as a real, external
+authority figure who knows David personally and refuses to let anyone but
+David authorize entry — this is the first character in the whole series
+who is neither family nor the couple themselves, adding a grounded,
+outside-the-drama voice of order. Kara's panic ("please don't do that")
+confirms she still does not want David to know what's really happening.
+INFORMATION WITHHELD: Whether the landlord actually calls David, and what
+David would say if reached (moot, since the story cuts away before this is
+resolved).
+EMOTIONAL BEAT: Escalating desperation (Kara) against calm, immovable
+authority (the landlord) — a classic "the walls are closing in" beat.
+REALISM BEAT: The landlord's insistence on due process ("I rented it to
+David, call David") is a very grounded, true-to-life property-owner
+response, refusing to be swayed by urgency or a cash offer.
+DISCUSSION TRIGGER: The landlord's blunt refusal to help without the actual
+tenant's consent is a satisfying, relatable "rules are rules" moment likely
+to be praised in comments.
+RETENTION PURPOSE: Raises the threat of exposure right to the boundary of
+actually happening (a call to David), then cuts away at the peak of tension
+rather than resolving it on screen.
+TRANSITION: Hard cut/intercut to a police station.
+
+---
+# SCENE 11 — The Reveal: David at the Police Station
+TIME: 6:59–7:59 | LOCATION: A police station front desk (motivational
+"Our Core Values" signage, two uniformed officers behind a counter).
+CHARACTERS: David (white long-sleeve dress shirt, dark trousers), two
+police officers.
+VISUAL ACTION: David stands at the counter, visibly agitated, gesturing as
+he recounts his account; the officers listen and take notes in a ledger.
+DIALOGUE (verbatim): "Officer, someone intruded into my room. I was
+sleeping in my room when I started hearing loud sounds from beneath my bed.
+When I woke up, I lifted the bed and saw someone sleeping comfortably
+underneath it. I pretended I didn't know he was there until this morning.
+Please, I want you to help me arrest him immediately." Officer: "How is
+that possible? How did he get into your room?" David: "Actually, officer,
+he is related to me. He is the elder brother of my fiancée, the woman I
+intend to marry. I don't know what they have been looking for in my house
+since yesterday. The first time they scattered my room. Then in the middle
+of the night I discovered him under my bed, because I pretended I didn't
+see him, because he was sleeping. But please, I want you to help me arrest
+him." Officer: "Are you sure he is still there?" David: "He should
+definitely still be there. I changed the key and locked everything up, so
+there is no need to worry about it. There is no way he could have left."
+Officer: "Alright, young man, let's move." David: "Yes officer, let's go
+and find out exactly what is happening. Let's move."
+INFORMATION REVEALED: David never went to work at all — he went straight to
+the police to report Steven and formally request an arrest. He explicitly
+connects this incident to Episode 3's toilet-hiding confrontation ("the
+first time they scattered my room"), confirming clean narrative continuity
+between the two episodes even amid the wardrobe drift noted earlier. A new
+concrete fact: Steven is confirmed as Kara's ELDER (older) brother. David's
+"lesson" from Scene 06 is now fully revealed as a coordinated legal trap,
+not an empty threat.
+INFORMATION WITHHELD: Whether the officers will actually arrest Steven,
+whether Kara/the family will talk their way out of it, and how this
+intersects with the still-unresolved passport mystery (untouched this
+entire episode).
+EMOTIONAL BEAT: David's controlled outrage playing as entirely justified to
+an outside authority — a marked escalation from his earlier private,
+smirking vengeance in Episodes 1 and 3 into public, institutional
+retaliation.
+REALISM BEAT: The officers' procedural questions ("how did he get into your
+room," "are you sure he is still there") mirror plausible real police
+intake dialogue, grounding the scene despite its dramatic function.
+DISCUSSION TRIGGER: This is the episode's central moral pivot point — David
+escalating from private tit-for-tat (hidden passport) to involving the
+police against his own future in-law is a strong "did he go too far" versus
+"he was completely justified" debate, especially given the explicit poll
+that follows.
+RETENTION PURPOSE: Delivers the episode's real twist — not a resolution of
+the passport mystery, but a total escalation of consequences, guaranteeing
+the audience needs a next episode to see whether Steven is actually
+arrested.
+TRANSITION: Cut to exterior.
+
+---
+# SCENE 12 — Ending: "Let's Move" and the Poll Card
+TIME: 7:59–8:08 | LOCATION: A public road outside residential apartment
+blocks.
+CHARACTERS: None visible in frame — a marked Nigerian police patrol van
+driving away from camera.
+VISUAL ACTION: A police van (lights visible on roof) pulls away down a
+street lined with apartment buildings, engine audibly revving; a bold
+yellow-text overlay appears: "Do You Support David For Involving The
+Police?"
+DIALOGUE: None (ambient engine sound only).
+INFORMATION REVEALED: Confirms the police are now actually en route to
+David's house with him, escalating the stakeout-gone-wrong into an
+imminent, literal arrest scenario.
+INFORMATION WITHHELD: Everything about the outcome — whether Steven is
+arrested, whether the family intervenes in time, whether David's
+involvement of police changes how Kara/the family view him, and the
+passport's location/status remain completely unresolved.
+EMOTIONAL BEAT: Cold, ominous anticipation — no character dialogue, just
+the visual fact of law enforcement in motion.
+REALISM BEAT: n/a — stylized closing device (poll card) rather than a
+grounded story beat.
+DISCUSSION TRIGGER: The explicit on-screen poll ("Do You Support David For
+Involving The Police?") is a direct, unmissable call to engagement,
+mirroring Episode 1's closing poll device exactly.
+RETENTION PURPOSE: A hard, literal cliffhanger (police already in transit)
+paired with an explicit engagement prompt — maximizes both anticipation for
+resolution and guaranteed comment activity regardless of which side a
+viewer takes.
+
+================================================================================
+RETENTION MAP — EPISODE 03b
+================================================================================
+0:00–0:26   Direct-continuation cold open — mission already in progress
+0:26–1:11   Family argument re-escalates moral stakes (Papa vs. Mama/Kara)
+1:11–1:41   Dramatic-irony calm (David's ordinary evening, oblivious)
+1:41–1:53   Engineered time-skip title card ("12 A.M.") — anticipation beat
+1:53–2:35   Comedic tension (sound-effects-only) sustains the "waiting" night
+2:35–3:17   Major swerve: discovery happens almost immediately; David's
+            private "lesson" decision (new open loop)
+3:17–4:05   Door-won't-open confusion — ticking-clock trap established
+4:05–4:53   Both toilets locked; suspicion + Papa's warning fulfilled
+4:53–5:47   Escalation to hiring a locksmith; Steven's physical crisis
+5:47–6:59   New obstacle character (landlord) raises exposure risk to its
+            peak, then cuts away unresolved
+6:59–7:59   Reveal: David never went to work — he went to police; full
+            motive/mechanism revealed to the audience only
+7:59–8:08   Hard cliffhanger (police in transit) + explicit poll card
+Pattern: continuation → re-escalation → false calm → swerve/reveal →
+trap-tightens → new obstacle → authority reveal → unresolved cliffhanger.
+Notably, this episode's central suspense engine is NOT "will they get
+caught" (resolved almost instantly, at roughly the 35% mark) but "what will
+the consequences be" — a structurally different retention strategy from
+Episode 3's slow-build toward a single confrontation.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 03b
+================================================================================
+1. WILL STEVEN BE ARRESTED? — The episode ends with police literally en
+   route; this is the terminal, unresolved cliffhanger.
+2. WAS ANYTHING LEARNED ABOUT THE PASSPORT? — No. The overnight
+   eavesdropping premise from Episode 3 never actually occurs; David never
+   makes a revealing phone call, and Steven is caught almost immediately.
+   The original passport mystery is completely untouched by this episode's
+   events — a notable non-payoff of Episode 3's specific plan.
+3. WHAT HAPPENS WHEN KARA/THE FAMILY LEARN DAVID WENT TO THE POLICE
+   INSTEAD OF WORK? — Kara still believes (as of the episode's end) that
+   David simply "left for work"; the reveal that he went to file a police
+   report is known only to the audience, a fresh dramatic-irony gap
+   carried into the next episode.
+4. WILL THE LANDLORD ACTUALLY CALL DAVID, OR HAS HE ALREADY DONE SO? — Left
+   ambiguous; the story cuts to the police station before this thread
+   resolves on screen.
+5. DOES DAVID NOW SUSPECT THE FAMILY IS SEARCHING FOR SOMETHING SPECIFIC
+   (I.E., DOES HE KNOW THEY'RE AFTER THE PASSPORT HE HID)? — His own
+   account to police ("I don't know what they have been looking for in my
+   house") suggests he still frames it as a mystery to the police, despite
+   the audience knowing he is the one who hid the passport in the first
+   place — his internal awareness/strategy here remains ambiguous.
+6. PAPA'S WARNING FULFILLED, BUT UNRESOLVED — Steven explicitly invokes his
+   father's warning ("my father warned me... God, please don't disappoint
+   me") mid-crisis; whether this becomes a point of family blame/conflict
+   once the arrest outcome is known is left open.
+7. CARRIED OVER FROM EPISODE 3 — the identity/circumstances of the kidney
+   donation and the still-unexplained "family situation in America" remain
+   completely untouched this episode.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 03b
+================================================================================
+- The literalization of "hiding under the bed" (inside the actual wooden bed
+  frame) as an opening image — a strong, specific visual hook.
+- The comedic sound-effects-only sequence depicting Steven's overnight
+  discomfort — broad, shareable slapstick.
+- The reveal that David caught Steven almost immediately, deflating the
+  prior episode's built-up suspense premise — likely to generate "that plan
+  failed instantly" commentary.
+- Steven's toilet crisis juxtaposed against real physical danger/legal
+  jeopardy — tonal whiplash that invites both laughter and sympathy.
+- The landlord's refusal to act without the actual tenant's consent — a
+  satisfying "rules matter" moment.
+- The explicit closing poll, "Do You Support David For Involving The
+  Police?" — designed specifically to split the audience and drive comments,
+  continuing the moral-debate structure established by Episode 1's poll.
+- Whether David going all the way to law enforcement (versus a private
+  reckoning) is proportionate revenge or a serious overreach against his
+  own future brother-in-law.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+Episode 03b ends on a hard, literal cliffhanger rather than a resolved
+beat: a marked police van is shown driving toward David's house with David
+inside it, having just filed a report requesting Steven's arrest for
+trespassing, while Kara — physically at the house with a locksmith and
+under the landlord's scrutiny — still has no idea David never went to work
+and is in fact leading police back to the scene. The passport mystery
+itself is entirely unresolved and untouched by this episode; instead, a
+new, more urgent crisis (Steven's possible arrest) has been layered on top
+of it. Any subsequent episode following this one chronologically would
+need to resolve: whether Steven is arrested or the family manages to
+extract him/talk their way out first, how Kara reacts upon learning David
+deliberately trapped and reported her brother rather than simply confronting
+them, whether this changes the family's approach to recovering the
+passport, and whether Papa's fulfilled warning ("anything that happens to
+my son, I will hold you responsible," from Episode 3) becomes an active
+point of blame against Kara. No new information about the passport's
+location, the kidney backstory, or "the family situation in America" is
+introduced in this episode, so those threads remain exactly where Episode
+3 left them.

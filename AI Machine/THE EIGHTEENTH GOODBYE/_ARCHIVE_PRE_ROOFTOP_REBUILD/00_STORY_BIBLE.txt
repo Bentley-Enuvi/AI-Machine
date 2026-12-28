@@ -1,0 +1,710 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — SERIES BIBLE
+Reconstructed from a source script via 12_SCRIPT_TRANSFORMATION_PROTOCOL.txt,
+using 09_MASTER_STORY_ENGINE.txt.
+================================================================================
+
+WHAT SURVIVED FROM THE SOURCE (the load-bearing core):
+- The number "18" as a title device and a running gag/wound.
+- Four women, four different explanations for romantic misfortune, meeting by
+  chance on the worst night of their lives.
+- The Okada-rider-secretly-building-a-tech-company reveal.
+- The "I won't take your money" loan-with-interest scene.
+- The generational-curse thread.
+
+WHAT DID NOT SURVIVE, AND WHY:
+- Western names (Vanessa Cole, Adrian, Elliot, Nathan Reed, Julian, Gabriel)
+  layered onto an otherwise fully Nigerian world — replaced with grounded
+  Nigerian names per Engine Component 10 (cultural specificity must be
+  non-swappable).
+- The closing narrator-voiceover that hands the audience its own moral
+  ("Clarissa discovered that being chosen... Mirabel learned that fear
+  should never...") — this is the exact device the 44-episode source
+  analysis flagged as the WEAKEST discussion mechanic found in either
+  series (Component 9, condition 3: the story must withhold its own
+  verdict). Replaced with in-scene private monologues and an unresolved
+  closing beat instead of a stated lesson.
+- The single, linear "everything resolves in order, tidily, one woman at a
+  time" structure — restructured so the four women's arcs interleave and
+  a genuine mirror map (Component 2) is activated: a rival suitor who
+  performs wealth he doesn't have, a family member complicit in the
+  original curse, and a hint that the betrayer has a repeating pattern.
+- Every relationship ending that resolves within the same scene it's
+  raised in — several are now deliberately delayed across multiple
+  episodes (Component 9, condition 5).
+
+
+================================================================================
+THE "WHAT IF?"
+================================================================================
+What if a woman's eighteenth failed relationship isn't proof she's the
+problem, or proof she's cursed — and she doesn't get to find out which
+until three total strangers, each with an equally inexplicable romantic
+wound, meet her by chance on the one night she'd decided to stop trying to
+find out?
+
+
+================================================================================
+CAST
+================================================================================
+BELLA COLE, 34 — brand manager at a Lagos FMCG firm. Independent, funny,
+armored. Eighteen relationships ended, most without a real explanation. Real
+salary/status is stated in specific naira terms across the season so her
+later choices (rejecting an "impressive" suitor, nearly missing a "modest"
+one) are legible, not just felt. [Schemer/protagonist slot — reframed:
+Bella is the one whose pattern the whole season interrogates, not a
+con-artist, but she occupies the "central figure whose deception/blind spot
+drives the plot" function — her blind spot is mistaking packaging for
+substance.]
+
+ADRIAN — relationship #18. Flees after a night terror he refuses to
+explain. Gone by Episode 2; his silence is the season's first open loop.
+
+ELIOT — courts Bella while already engaged elsewhere. His arc closes
+completely in Episode 04, confronted in person at his own apartment with
+his fiancée physically present; he does not appear in any later episode.
+[RETIRED per Fourteenth Calibration below: the earlier "not his first
+second option" mirror seed and its planned mid-season payoff were cut when
+Episode 04 was rebuilt — his story ends clean, not left open.]
+
+[CAST NOTE: Fiona's, Clarissa's and Precious's entries below were CORRECTED
+by the Sixteenth Calibration at the end of this bible — read that first.]
+
+FIONA BELLO, 36 — very dark-skinned, insecure about her looks all her life.
+Wanted to be a model; only fair-skinned girls were chosen. Hides under
+too-light makeup and wigs. Rejected in public by a Facebook match (Kingsley)
+who had only seen her filtered, skin-lightened photos.
+
+CLARISSA ETIM, ~30 — has the "spirit husband." Men who come close to her
+suffer mysterious misfortune; she ends good relationships over nothing; and
+whenever her destined husband (Dozie) is in the same place, terror drives
+her out just before he arrives. [The season never fully proves or disproves
+the spiritual reading — skeptics vs. believers.]
+
+PRECIOUS BALOGUN, 39 — the oldest of the four, and the one deliberate
+exception to the season's pattern of vindicated women. Never married, no
+husband, no children (Debo is DELETED — see Sixteenth Calibration). Came
+back from London with her own money and looks down on everyone; nobody
+wants to marry her because of her attitude. Precious believes, completely and sincerely, that
+she is the easiest woman in Lagos to love — warm, generous, "real," never
+fake with anybody. What the audience sees instead is genuinely toxic, not
+merely blunt: she is sharp-tongued with every man who tries, dismisses
+effort as insufficient before it's finished, refuses to cook or soften for
+anyone ("I am not anybody's cook"), cannot apologize without turning it
+into a grievance of her own, and treats her children's father's every
+shortcoming as proof men in general are useless — while never once
+examining her own share of why the relationship ended, or why, after seven
+years, he never once raised marriage either. She also has a specific social
+tell: she is chronically OUT OF PLACE — she reads a room wrong more often
+than not, says the sharp thing at the exact moment softness was called for,
+laughs a beat too loud at the wrong line, arrives overdressed or
+underdressed for what a gathering actually is, and generally carries herself
+like someone performing "the life of the party" in rooms that never asked
+for one. The group tolerates it more than enjoys it, and the show lets that
+discomfort show on the other three women's faces rather than smoothing it
+over.
+[DELIBERATE DEVIATION FROM THE OTHER THREE: Fiona, Clarissa, and (later)
+Bella are each eventually vindicated — the world, or their own fear, was
+the problem. Precious is the season's one case where the audience is meant
+to genuinely side with the men who left, for a while — and where growth,
+when it comes, is partial, hard-won, and never fully finished by the
+finale. This asymmetry is deliberate: four identical redemption arcs would
+flatten the season's central open question (is it a curse, or is it them?)
+into an easy "always the curse" answer, which the Engine's no-clean-verdict
+rule (Component 11) explicitly warns against.]
+
+CHUKA EZE — Okada rider around Bella's estate; actually a software
+engineer whose first startup collapsed. Building BRIDGEFI, a payments/
+inventory/micro-finance app for small Nigerian traders, alone, at night,
+for eight months, on almost nothing. Refuses Bella's money outright before
+finally accepting it as a real, interest-bearing loan.
+
+TOBECHUKWU "TOBE" ADIGWE — NEW CHARACTER. A polished, expensively-dressed
+suitor who begins courting Bella in parallel with Chuka. Everything Bella
+says she wants on paper. [Duplicate-template rival slot — the direct thematic
+mirror of the season's whole "packaging vs. substance" thesis: he is
+performing wealth he does not have, using rented signifiers, the same
+underlying mechanism the source-analysis project studied in a different
+series — never copied scene-for-scene, only the abstract technique reused.]
+
+PROPHET EMMANUEL "PROPHET EMMA" — NEW CHARACTER. A fee-charging prophet
+Mrs. Cole consults before the four women's own prayer breakthrough,
+extracting money and offering nothing real. [Fraudulent authority figure
+slot — sets up a direct, unstated contrast with the raw, unpaid, DIY prayer
+that actually produces a breakthrough.]
+
+AUNTY CHIOMA COLE — NEW CHARACTER. Mr. Chidi Cole's older sister. Present from
+early episodes as a mildly resentful, property-and-inheritance-minded
+relative. [Third-degree mirror slot — "someone inside the trusted family
+circle" — quietly implicated in the original family dispute behind the
+curse; this is a DELAYED reveal, seeded early, paid off mid-late season,
+and deliberately left morally unresolved: she is never fully forgiven or
+fully condemned on screen.]
+
+MR. CHIDI COLE — quiet, visibly guilty about "the old family matter" long before
+anyone explains it. [Moral-dissenter-adjacent: he knows something is wrong
+and says nothing for most of the season — his silence is its own open loop.]
+
+MRS. COLE — pragmatic, marriage-focused, pays Prophet Emma before trying
+anything else.
+
+FUNKE ADEBAYO — Bella's best friend and the season's skeptical outside
+witness; voices the "some of this doesn't need a spirit to explain it"
+position the show refuses to fully settle.
+
+DOZIE — Clarissa's eventual husband (the man who keeps arriving just after
+she flees). KINGSLEY OKAFOR — the Facebook match who humiliates Fiona when
+they finally meet.
+
+[DEBO BALOGUN — DELETED FROM THE SERIES (Sixteenth Calibration). His role
+in Precious's later arc passes to SEGUN ALADE, the billionaire she insulted
+for dressing plainly.]
+
+EMMANUEL "MANNY" OKOYE — NEW CHARACTER. A widowed single father Precious
+meets mid-season. Unlike every man before him, he does not vanish silently
+when her behavior turns sharp — he names it, plainly, to her face, and
+walks away instead of ghosting. [The catalyst for Precious's arc: the first
+person in the whole season who chooses honesty over disappearance.]
+
+
+================================================================================
+MIRROR MAP (Component 2 — all three variants activated)
+================================================================================
+(a) [RETIRED — see Fourteenth Calibration] SAME MECHANISM, SECOND TARGET
+    was originally planned here: Eliot's betrayal revealed mid-season not to
+    be his first, via a planted detail. Cut when Episode 04 was rebuilt
+    around an in-person fiancée confrontation that closes his arc for good;
+    no mid-season Eliot payoff exists anywhere in the season now.
+(b) SECOND PERSON, IDENTICAL SHAPE, COLDER MOTIVE: Tobe runs the season's
+    central deception mechanism (performed wealth via rented/borrowed
+    signifiers) directly opposite Chuka's real, unglamorous substance — this
+    is the season's thesis made structural, not just stated.
+(c) THIRD-DEGREE MIRROR, INSIDE THE TRUSTED CIRCLE: Aunty Chioma's
+    implication in the original family curse/dispute recasts a trusted
+    relative as a quiet author of Bella's suffering — for material, not
+    malicious, reasons (inheritance/property), mirroring the "control
+    disguised as care" pattern the source analysis found repeatedly.
+
+
+================================================================================
+ESCALATION SHAPE
+================================================================================
+Hybrid. Bella carries a Shape A steady ratchet across the full season
+(romantic wound -> job loss -> near-suicidal despair -> supernatural reveal
+-> deliverance -> a second false start with Tobe -> the real thing with
+Chuka -> the finale). Fiona and Clarissa each run a shorter Shape B
+escalate-then-resolve module nested inside the season. Precious runs a THIRD
+shape found nowhere else in the season: escalate, confront, PARTIALLY
+resolve — her module is deliberately left incomplete at the finale, per
+Component 11, so the season's closing note isn't "everyone gets fixed."
+
+
+================================================================================
+CULTURAL/ECONOMIC ANCHORS (kept specific and non-swappable throughout)
+================================================================================
+- Bella's real salary and cost-of-living figures stated early, so Tobe's
+  claimed wealth and Chuka's real poverty are both legible against it.
+- Prophet Emma's fee, stated in naira, contrasted with the free, unpaid
+  prayer week that actually works.
+- Chuka's exact loan figure (five million naira, "with interest") and the
+  exact repayment figure later.
+- The "introduction"-adjacent family-pressure dynamic (Mama's marriage
+  pressure, the cancelled-wedding backstory) kept as a real, recognizable
+  Nigerian family institution, not generic "mom wants grandkids" pressure.
+
+
+================================================================================
+DISCUSSION TRIGGERS SEEDED (Component 9 — none resolved same-scene)
+================================================================================
+- Is Bella's pattern a curse, or does she keep missing the real thing in
+  front of her because of how it's packaged? (never fully separated)
+- Was Eliot protecting Bella by staying silent, or protecting himself — and
+  does his own real, human excuse (he pursued her honestly, was genuinely
+  rejected, and drifted into a second commitment before she said yes) make
+  it more forgivable, or just better-dressed?
+- Is Fiona's "spirit husband" real, or is every man who's left her using it
+  as an excuse for his own failure to commit? (deliberately never settled)
+- Is Precious actually the common denominator in her own repeated
+  heartbreaks, and if so, does she deserve the same sympathy the other three
+  women get — or has the audience been trained by three vindication arcs in
+  a row to over-forgive a fourth woman who, this time, is genuinely at
+  fault? (the season's most deliberately divisive question — never fully
+  resolved; Manny's honesty cracks her, but the finale does not show a
+  finished woman)
+- Should Aunty Chioma be forgiven for something done out of family
+  resentment decades ago, and does intention matter if the harm was real?
+
+
+================================================================================
+CALIBRATION NOTE (added after producer review of Episodes 1-3) — SIGNATURE
+TRAITS AND HEIGHTENED DRAMA
+================================================================================
+Course-correction: the first draft under-used the "go big" half of the
+Engine in favor of restrained realism. Every major character now gets a
+SIGNATURE — an exaggerated, instantly recognizable trait or verbal tic
+specific and repeated enough that viewers can predict it before it happens.
+Predictability of THIS kind (not plot predictability) is what produces "ah,
+I knew she'd say that!" comments — it is a feature, not a subtlety failure.
+
+- Precious: keeps an actual running tally (out loud, or in her phone notes)
+  of "reasons men are weak," growing every time she appears — delivered
+  with total conviction, played for both comedy and, later, discomfort.
+  Signature line, used and varied across episodes: "I don't do fake."
+  Whenever a man does something kind, she has an exaggerated, cutting way of
+  finding it insufficient before it's even finished — audiences should be
+  able to see the setup and say the punchline before she does. FOURTH
+  CALIBRATION (added on producer note): Precious should read as genuinely
+  TOXIC, not merely blunt — her sharpness should land as actually corrosive
+  to the people around her, not just "too honest for polite company." She
+  should also be consistently OUT OF PLACE in almost every scene she's in —
+  misreading the room's mood, laughing too loud or too late, saying the cutting
+  thing exactly when softness was needed, showing up dressed for a different
+  occasion than the one happening. This should be visible and repeated enough
+  that a returning viewer can predict, before she opens her mouth, that
+  whatever she says next will be slightly wrong for the room.
+- FIONA: the "spirit husband" material is now a fully dramatized, visually
+  intense recurring mythology, not something described after the fact on a
+  phone call — a recurring cold-eyed shadow figure, a recurring line
+  ("SHE IS MINE"), and specifically a dramatized ATTACK-ON-APPETITE motif
+  (food turning to ash in her mouth, an invisible pressure at her throat
+  mid-meal) staged as a full, intense set-piece, not summarized.
+- CLARISSA: a running comic tic — narrates her own perceived flaws out loud
+  to her mirror using specific, silly self-invented nicknames — played for
+  broad comedy, contrasted hard against the real cruelty of Kingsley's
+  humiliation, which is now staged as a bigger, more theatrically public
+  scene, not a quiet dinner-table moment.
+- BELLA: "eighteen" becomes a marked, recognized number inside the story
+  itself, not just to the audience — coworkers, family, and randoms in her
+  orbit react to hearing the number with the exact "ah, see am, na wow"
+  disbelief real people would, so the in-story reaction mirrors and invites
+  the audience's own.
+- ELIOT / TOBE: each gets a recognizable tell — a specific phrase or
+  gesture that precedes their lie every time, so a returning viewer learns
+  to spot the con a beat before the character on screen does.
+
+SECOND CALIBRATION: the prayer-week transformation is the emotional heart
+of the season and must land as genuinely triumphant and cathartic — full
+emotional range required (tears, laughter, anger, disbelief), not just
+structural ambiguity. Ambiguity is reserved for specific FACTS (was it
+literally a spirit; will it return) — never for whether the transformation
+itself was real and earned.
+
+THIRD CALIBRATION: Fiona's, Clarissa's, and Precious's backstories are
+expanded into fully dramatized multi-scene sequences in their own right —
+shown through scenes, not summarized through dialogue at the waterside —
+so each plays like its own contained story, not a supporting anecdote.
+
+CALIBRATION STATUS (implemented): EP01-03 rewritten at heightened emotional
+volume. EP06's stray production note removed. EP07 (Fiona), EP08
+(Clarissa), and EP09 (Precious) expanded into full dramatized mini-movies
+per the Third Calibration — EP07 now includes the full "SHE IS MINE"
+mythology and a full restaurant attack-on-appetite set-piece; EP08 now
+includes the mirror-tic introduction and a bigger, public, theatrical
+Kingsley humiliation (the wedding voice-note scene). EP13 gained a new
+Day Seven capstone scene (Scene 03) delivering the prayer week's
+transformation as unguarded, unambiguous, joyful triumph, per the Second
+Calibration. EP04-06 and EP14-20 were reviewed against all three
+calibrations and already met them — no further changes were needed there.
+
+FIFTH CALIBRATION (producer correction): the character formerly named
+"Yetunde" is PRECIOUS BALOGUN throughout — renamed across every file. She
+was never married (like the other three women, she is unmarried); her two
+children are from a seven-year relationship with Debo that never became a
+marriage. Per the Fourth Calibration above, she reads as genuinely toxic
+and chronically out of place, not merely blunt. EP09 was fully rewritten
+under the new title "SHARP MOUTH" (replacing "She Doesn't Send") to be
+catchier and ruder — built around quotable, savage one-liners ("slow-
+motion disappointment," "too much for YOU," "background character")
+engineered to split the comment section between "she's iconic" and "she's
+exhausting," rather than the earlier, more measured pattern-reel structure.
+EP06, EP10-EP20 still use the earlier (renamed but not re-toned) Precious
+material — they carry the name change and the un-married correction, but
+have NOT yet had the "Sharp Mouth" rewrite's harder-edged, more quotable
+dialogue style applied. That remaining pass is pending producer sign-off
+on whether the EP09 rewrite hits the mark.
+
+SIXTH CALIBRATION (visual casting, producer-supplied reference photos):
+four principal names were also changed to match specific reference photos
+supplied for Grok video generation. CHIDI OKORO (Bella's relationship #18)
+is now ADRIAN — athletic build, deep-brown skin, closely cropped fade,
+full groomed black beard, small silver ear stud, tailored charcoal-grey
+suit, shown seated in a modern high-rise office at dusk. He is now SHOWN
+ON CAMERA (not "heard only") for every clip covering his call with Bella
+in Episode 1's Grok pack, intercut with her side of the conversation.
+ADAEZE NWOSU is now BELLA COLE — fuller hourglass build, warm light/fair
+skin, hazel-green eyes, long dark wavy hair (previously described as slim/
+deep-brown-skinned/almond-eyed/tightly curled — that description is
+superseded by the photo). SEVENTH CALIBRATION (producer correction): Bella
+is from a WEALTHY family background, not average or poor — her skin tone
+is light/fair (corrected from an earlier "caramel-tan" draft that was
+wrong), and every setting tied to her personally (her own apartment, her
+bedroom, her furniture) must read as beautiful, modern, and visibly
+expensive — a high-rise apartment in Lekki Phase 1 with floor-to-ceiling
+windows, marble/hardwood floors, designer furniture — never a "modest" or
+budget space. This is consistent with, and reinforced by, her father Mr.
+Chidi Cole's chief-level, personal-library visual (Sixth Calibration,
+below) — the whole Cole family reads as affluent, not merely comfortable.
+MAMA NWOSU is now MRS. COLE — refined and
+elegant, wears an elaborate champagne-gold gele and lace outfit for family
+occasions (previously described as plump with reading glasses on a beaded
+chain — superseded). PAPA NWOSU is now MR. CHIDI COLE — dignified, full
+grey beard, wears a traditional navy-and-gold aso-oke agbada with a coral
+bead necklace and carries a cane for formal/chief-at-home scenes
+(previously described as lean with a plain shirt — superseded). AUNTY
+CHIOMA NWOSU is now AUNTY CHIOMA COLE (surname only, no new photo
+supplied). EMEKA DURU is now ELIOT (producer instruction, unrelated to a
+casting photo this time — same pattern as Adrian/Cole below, another of
+the original source script's rejected Western names being reintroduced
+deliberately). NOTE: this reverses the project's own earlier documented
+principle ("WHAT DID NOT SURVIVE" section, above) that Western names
+layered onto the Nigerian world should be replaced with grounded Nigerian
+names — "Adrian" and a "Cole" surname were literally the ORIGINAL rejected
+Western names from the source script, and "Eliot"/"Elliot" was also on
+that original rejected list. This was flagged to the producer at the time
+for Adrian/Cole; the rename was kept anyway per explicit instruction, both
+then and again for Eliot, since these are deliberate producer choices, not
+drift. Only EP01's Grok clip pack currently reflects these
+updated visual descriptions — EP02 and EP03 (which also feature Adrian/
+Bella Cole) have the renamed text but have NOT yet had a Grok clip pack
+built, so the new appearance descriptions haven't been needed there yet.
+When Grok packs are built for other episodes, pull character appearance
+from this note (or from EP01_GROK_CLIP_PROMPTS.txt's Master Character
+Sheet) rather than the pre-photo descriptions.
+
+EIGHTH CALIBRATION (producer correction, family wealth aesthetic): every
+Cole family visual must "scream wealthy" — no average or modest household
+detail anywhere. The family home's location moved from Surulere (a
+respectable but non-elite Lagos neighborhood) to IKOYI, and the family
+dining room is now a full mansion-formal room: a gleaming mahogany table,
+fine gold-rimmed china, crystal glassware, polished silver cutlery, a
+crystal chandelier (not a plain ceiling fan), matching upholstered chairs
+(never mismatched), original art alongside formal family portraits,
+marble/dark hardwood floors, a uniformed household steward visible in the
+background, and a lavish, elaborately plated Sunday spread. Mrs. Cole's
+"ordinary day at home" outfit is now a well-tailored, visibly expensive
+Ankara buba (not a plain one), and Mr. Chidi Cole's "ordinary family-
+dinner" shirt is now a crisp, visibly expensive tailored traditional shirt
+with a gold wristwatch (not a plain shirt) — the wealthy look must hold in
+casual moments too, not just formal ones. Bella's own family-dinner outfit
+is now a designer Ankara-print silk wrap dress with fine gold jewelry
+(upgraded from a plain fitted blouse and jeans). This is currently
+reflected only in EP01_GROK_CLIP_PROMPTS.txt (Clips 19-26) and this bible
+note — apply the same "Ikoyi mansion, never modest" standard to any future
+Grok pack or rewritten episode touching the Cole family home.
+
+NINTH CALIBRATION (producer correction — NO ONE IS POOR): nobody in this
+series is depicted as poor, and no character's home reads as a poor or
+"modest/downscale" home, UNLESS that character's financial state is
+explicitly crucial to the drama. Bella Cole is the wealthiest of the cast.
+Everyone else can be less rich than Bella without being poor — comfortable,
+nice, well-kept, upscale in their own register — but never struggling,
+never "modest by contrast," never given a deliberately downscale home as a
+storytelling device. THE ONE EXPLICIT, PERMANENT EXCEPTION: CHUKA EZE. His
+humble economic origin (an okada rider secretly building BridgeFi from a
+small rented one-room apartment) is genuinely load-bearing to the season's
+"packaging vs. substance" thesis and the loan-with-interest scene, and must
+remain exactly as written — his poverty is real, deliberate, and never to
+be softened or removed. Everyone else who was drifted into a "modest" or
+downscale home during independent parallel generation has been corrected:
+Adrian's bedroom (was a "modest Yaba flat," now an upscale apartment
+matching his high-rise office); Precious's kitchen/living room (was
+"modest," now upscale — her chaos is emotional and interpersonal, never
+economic); Clarissa's bedroom, apartment, and childhood home (were
+"modest," now comfortable/nice — her wound is about beauty standards, not
+money); Debo's apartment (was "modest, plainly furnished," now
+comfortable and well-kept). Once Chuka becomes successful (post-Episode
+17/BridgeFi investment), he may dress and live more comfortably too, but
+his personal style stays deliberately understated by choice, not poverty —
+that understatement is a personality trait, not an economic marker. Apply
+this standard to every future episode's Grok pack and to any further
+revision of already-built ones.
+
+TENTH CALIBRATION (producer correction, from real Grok generation testing):
+two fixes confirmed after actually generating video from these prompts.
+(1) BELLA'S OFFICE WARDROBE: her fitted knee-length office dress is PEACH,
+not cream/beige — the earlier "cream or beige" description was too close
+to the exact nude/beige tone in her reference photo and read as her only
+ever wearing that one photo's outfit; peach is now her canonical office
+dress color (fixed in EP01 and EP02; apply to any future/rewritten episode
+featuring her office wardrobe). (2) PHONE-CALL LIP-SYNC BUG: when only one
+character is visible on screen during a phone call, Grok's video generator
+was found to lip-sync the ONE visible face to BOTH sides of the
+conversation — making the on-screen character appear to mouth the unseen
+caller's lines too. Every phone-call clip must now explicitly (a) label
+the unseen speaker's dialogue "(male V.O., audio-only)" or "(female V.O.,
+audio-only)" — never a bare "(V.O.)" — and (b) state directly in that
+beat's description that the on-screen character's mouth stays closed and
+does not move during the unseen caller's lines. This is now written into
+EP01_GROK_CLIP_PROMPTS.txt's "HOW TO USE THIS FILE" preamble as a
+CRITICAL RULE, and has been applied throughout EP01 and EP02. It has NOT
+yet been applied to EP03-EP20's already-built Grok packs — any phone-call
+or voice-over-only clip in those files (Eliot calls, Debo calls, Mrs. Cole
+calls, Manny calls, etc.) still needs this same audit and fix before
+generating video from it.
+
+ELEVENTH CALIBRATION (producer correction, from further real Grok
+generation testing): a THIRD, related bug — separate from the lip-sync
+issue above — was found in multi-person scenes (2+ characters visible on
+screen at once, no phone call involved). Even with each line correctly
+labeled by character name, Grok attributed a line to the wrong visible
+face (e.g. gave Adrian a question that was written for Obi, and had Obi's
+answer come out of Dami instead). The fix: every multi-person scene must
+fix each character to an explicit, unchanging position (e.g. "left to
+right: ADRIAN — DAMI — OBI"), restate that position next to the name every
+time the character is described or speaks (e.g. "OBI, the man on the
+RIGHT"), and mark each line "SPEAKING" with an explicit callout ruling out
+the other visible characters where confusion is likely (e.g. "only Adrian
+speaks this line, not Dami or Obi"). This is now written into
+EP01_GROK_CLIP_PROMPTS.txt's "HOW TO USE THIS FILE" preamble as a second
+CRITICAL RULE, and has been fully applied to EP02's "That Fine Girl" scene
+(Dami/Adrian/Obi). It has NOT yet been audited across the rest of EP01
+(e.g. the Cole family dinner table scene, which has three people visible
+at once and is a plausible candidate for the same bug) or any other
+completed episode's multi-person scenes — this still needs doing before
+those clips are generated.
+
+TWELFTH CALIBRATION (producer correction — pacing, hook, and structure
+rules for EVERY episode, going forward):
+(1) Every episode must open with a genuine hook in the first 0-3 seconds —
+something that stops a scrolling viewer immediately, not a slow
+establishing build.
+(2) Every ~10 seconds of screen time should deliver something new — a
+hook, an action beat, a reveal, a turn — constant forward motion rather
+than a scene coasting on atmosphere alone.
+(3) Every episode needs real location variety — not just two or three
+settings. EP02's original two-location draft was flagged as "not cool";
+the revised version uses six distinct locations across one episode
+(bedroom, rooftop café, rooftop lounge, apartment, restaurant, car) and
+that is now the standard to match, not the exception.
+(4) Every single episode must end on a cliffhanger — no soft, settled
+landings.
+(5) Use wordplay sometimes — a double meaning, a line that reads two ways
+at once — as a way to let a character say something sharper or funnier
+than a flat literal statement would (e.g. Bella's "I'm translating them"
+in response to Nnamdi's "you're twisting my words" — the same word,
+"words," reframed instead of denied).
+(6) THIS IS NOT A HORROR SERIES: Adrian's Scene 1 sleep-paralysis
+nightmare and Fiona's spirit-husband mythology are pre-existing,
+deliberately ambiguous psychological/spiritual open questions specific to
+those two characters' arcs — they are NOT license to introduce new horror-
+movie devices (jump-scare stingers, unexplained shadows, monster teases)
+onto other characters or threads. A "second shadow in the mirror" ending
+was drafted for Bella in EP02 and explicitly cut for this reason — replace
+any similarly-styled addition with a character-driven, relationship-based
+cliffhanger instead.
+Apply all six of these to every future episode built or revised from here
+on.
+
+FOURTEENTH CALIBRATION (producer correction — Episode 04 rebuilt, Eliot's
+arc closed clean): Episode 04 ("The Ring That Wasn't Hers") was rewritten
+in full. Changes: (1) Bella's heartbreak is now shown as real, unguarded
+crying at the moment of discovery, not stoic composure — the earlier draft
+under-played the emotional beat. (2) After the unanswered calls, Eliot tells
+her to "come and see for yourself" rather than explaining himself on the
+phone — this is what sends her to his apartment the same night. (3) NEW
+CHARACTER, TEMI ADEYEMI, Eliot's fiancée, is now physically present at his
+apartment when Bella arrives — the confrontation happens in front of her,
+she is sent to the bedroom by Eliot, and the private explanation that
+follows is between Bella and Eliot alone. (4) Eliot's explanation is now
+precisely chronological: he pursued Bella for months (consistent with
+Episode 03's "The List of No"), was genuinely rejected, met Temi during that
+period, became engaged to her before Bella ever said yes, and felt unable to
+extract himself once both women had said yes. (5) The old FOLA (neighbor)
+character and "the one from before" scene are REMOVED ENTIRELY — replaced
+by Temi's presence, which accomplishes the same "he's done this kind of
+thing before" doubt more directly, without needing a mid-season payoff.
+(6) ELIOT'S ARC NOW CLOSES COMPLETELY IN EPISODE 04. He does not appear on
+screen in any later episode. The Mirror Map (a) thread and its planned
+mid-season "not his first" reveal are retired (see the Cast list and Mirror
+Map section, above, both marked RETIRED). Episode 20's closing dialogue and
+EP15/EP17's passing references to Eliot remain as pure retrospective
+dialogue from Bella — those are not new appearances and require no change.
+(7) A new closing beat has Bella finally breaking down in tears, alone in
+her car, once she is no longer being watched by anyone — this is the
+episode's real emotional release, deliberately withheld until she's alone.
+
+FIFTEENTH CALIBRATION (producer correction — wardrobe variety extended to
+the full cast, not just Bella): the existing photo-lock and wardrobe-variety
+principle (vary outfits per scene/day, never let a character read as owning
+one outfit) now explicitly applies to EVERY character, not only Bella.
+Specifically: Bella's soft oversized grey/faded-pink at-home t-shirt-and-
+jogger-shorts loungewear, reused as her default "at home" look since Episode
+01, is RETIRED after Episode 04's opening scene (her final appearance in it).
+From Episode 05 onward, whenever Bella is shown at home, she should wear a
+different cute, feminine, colorful loungewear or home outfit — varied by
+scene and by day, never repeating this exact grey/pink tee-and-shorts
+combination again. This same variety standard applies going forward to every
+other recurring character's "default"/at-home or repeated-occasion outfit
+across the series (Fiona, Clarissa, Precious, Mrs. Cole, Mr. Chidi Cole,
+Funke, Chuka, Tobe, etc.) — a character's locked physical appearance (face,
+build, signature tell) stays fixed per the photo-lock rule, but their
+clothing should change with the scene and occasion the way a real wardrobe
+would, rather than reading as a single costume reused for the whole season.
+Apply this to any future episode's Grok pack and to any revision pass over
+already-built ones.
+
+================================================================================
+SIXTEENTH CALIBRATION (producer correction — EP06 ONWARD REBUILT: ROOFTOP,
+FLASHBACK STORYTELLING, CHARACTER BACKSTORIES CORRECTED, BRIGHT MULTI-ANGLE
+CAMERA). THIS OVERRIDES EVERY EARLIER NOTE IT CONTRADICTS, INCLUDING THE
+CAST LIST ABOVE.
+================================================================================
+(1) SETTING. The four women meet on a ROOFTOP, not a waterside. THE ROOFTOP:
+the open rooftop terrace of a 30-storey residential/hotel tower in Victoria
+Island, Lagos, late night — grey stone tiles and wooden decking, a waist-
+high frameless glass safety railing along the edge, tall potted palms, a
+long teak bench and a few white outdoor lounge chairs, a closed rooftop bar
+counter with its shutters down. The whole terrace is BRIGHTLY and crisply
+lit by white LED floodlights and white light strips under the railing — no
+dim, warm, grainy look. All around: the glittering Lagos skyline (the lit
+Lekki-Ikoyi Link Bridge, Eko Atlantic towers, the lagoon reflecting city
+lights). All four women came up here ALONE, as strangers, on the same night,
+for the same unspoken reason. Once seated together, they tell their stories
+one after another, the same night, continuously across EP06-EP09.
+
+(2) STORYTELLING = FLASHBACK, NEVER NARRATION. When a woman begins her story,
+the camera pushes fast into an extreme close-up of her face/eyes, a quick
+bright white flash-frame, and we are INSIDE her past — fully dramatized
+scenes, with the flashback characters speaking to each other, on location,
+in daylight or brightly lit interiors. No voice-over narration over the
+flashback. Her story plays as a run of experiences, one after another,
+until it is finished. Then a match-cut from her flashback face back to her
+present-day face on the rooftop, and she closes with a version of "That's
+my own story." The others then react naturally, the way real Lagos women
+would ("Ahn ahn!", "God forbid!", "Chai!", jokes, anger on her behalf,
+awkward silence when the story is Precious's). Then the next woman goes.
+Order: Bella (short recap montage, EP06) — Clarissa (EP07) — Fiona (EP08) —
+Precious (EP09). This same rule applies to EVERY later episode: whenever a
+character recounts a past event (a dream, a family history, an old
+encounter), it is SHOWN as a scene, not told.
+
+(3) CORRECTED BACKSTORIES (supersede everything earlier in this bible):
+- CLARISSA ETIM is the one with the SPIRIT HUSBAND (not Fiona). Three
+  patterns, all dramatized: (a) any man who comes close to her suffers
+  mysterious misfortune (accidents, losses, sickness) soon after; (b) even
+  when everything is going perfectly, she suddenly gets upset over nothing
+  and ends the relationship, then cannot explain to herself why; (c) when
+  the man she is actually meant to marry (DOZIE) is in the same place, she
+  is seized by a terror that she will die if she doesn't leave that instant
+  — and the moment she leaves, Dozie walks in to the exact spot she just
+  vacated. Only the audience sees this; she never knows. The recurring
+  whisper "SHE IS MINE" and the cold presence belong to her thread now.
+  Her deliverance is EP12; the first time she STAYS and Dozie reaches her
+  is the EP13 closing beat; the proposal is EP14.
+- FIONA BELLO is the one insecure about her looks (not Clarissa). Very dark
+  skin. Wanted to be a model; casting only picked fair-skinned girls.
+  Nobody ever told her she was beautiful. She hides her face under
+  mismatched too-light foundation, heavy contour and wigs, trying hard to
+  be accepted. She met KINGSLEY OKAFOR on Facebook using a heavily filtered,
+  skin-lightened profile photo; when he finally came to meet her, he
+  rejected her with nasty remarks in public and left. Her breakthrough
+  ("Fearfully and wonderfully made") is EP13. She gets no husband arc; her
+  vindication is being seen and chosen as she is (a campaign that wants her
+  skin exactly as it is), and finally believing it.
+- PRECIOUS BALOGUN: NEVER MARRIED, NO HUSBAND, NO CHILDREN, NO DEBO. DEBO
+  BALOGUN AND THE CHILDREN ARE DELETED FROM THE SERIES ENTIRELY. She
+  returned to Lagos from London after twelve years, with real money of her
+  own. She insults and looks down on everybody — porters, waiters, and
+  every man who approaches her, especially men with less money than her.
+  Nobody wants to marry her because of her attitude; nobody stays close.
+  She sees nothing wrong with herself. Dramatized encounters: a decent man
+  dismissed for his salary and his car; SEGUN ALADE, a billionaire she
+  insults because he is dressed plainly, who later turns out to be the
+  chairman of the Alade Group — she begs, and it means nothing to him; and
+  the man who overlooks her character and asks for her number, but while
+  she is typing it he sees her face briefly as a MONSTER'S face and runs
+  for his life — she, not understanding, insults him and declares "men
+  don't know what is good for them." (Kept brief and ambiguous — only he
+  sees it, never explained.) She keeps her phone-notes tally "REASONS MEN
+  ARE WEAK" and her signature line "I don't do fake." Segun Alade replaces
+  Debo in the later arc: EP14's car-mirror line and EP17's unexpected
+  vindication now belong to Segun. Manny remains her catalyst.
+- BELLA's story is already known from EP01-05; on the rooftop she tells it
+  as a fast flashback montage (EP06) rather than at full length.
+
+(4) CAMERA AND LOOK (every Grok clip, every episode from EP06 on):
+- BRIGHT, not warm. High-key, crisp, clean, vivid natural color, sharp
+  focus. No "warm amber," no "grainy low-light," no candlelit dimness. Night
+  scenes are brightly lit by the location's own white light sources.
+- EVERY 15-second clip contains AT LEAST THREE distinct camera angles
+  (written as SHOT 1 / SHOT 2 / SHOT 3 / SHOT 4 inside the clip).
+- Cut close to every important detail: a handshake gets an insert on the
+  hands; a chat gets an insert on the phone screen with the exact message
+  text readable; a ring, a letter, a price tag, a car key — all get inserts.
+- Close-ups on emotion and on REACTIONS (the listener's face is as
+  important as the speaker's).
+- Social-media pacing: no slow push-ins, no long holds, no "nothing
+  happens" beats. Something new every few seconds.
+- The Grok CRITICAL RULES from EP01 still apply everywhere: phone calls
+  label unseen callers "(male/female V.O., audio-only)" and state the
+  visible character's mouth stays closed; multi-person scenes fix every
+  character to a stated left-to-right position, restated each time they
+  speak, with SPEAKING callouts.
+
+(5) WARDROBE AND HAIR. On the rooftop night (EP06-EP09, one continuous
+night) each woman keeps her one rooftop outfit. In every flashback and every
+later episode, each woman wears a different outfit AND a different hairstyle
+suited to that time, place and occasion, and each flashback names her
+apartment/location specifically. Faces, builds and voices stay locked.
+
+(6) CANONICAL CHARACTER SHEET — ROOFTOP-ERA (use verbatim in Grok packs):
+BELLA COLE, 34 — unchanged from EP01 (fuller hourglass build, 5'6", warm
+light fair skin, high cheekbones, large hazel-green eyes, long dark brown
+softly wavy hair with subtle balayage; jaw-sets-before-tears tell; clear
+Lagos alto, husky surprised laugh). Rooftop outfit: oversized cream knit
+cardigan over a fitted white camisole, dark jeans, white sneakers, hair
+loose and wind-blown, no jewelry except a thin gold bracelet.
+CLARISSA ETIM, ~30 — soft curvy build, 5'4", warm brown skin, round open
+expressive face, deep natural dimples, a small gap in her front teeth,
+pretty in an easy way men notice immediately. Tell: her palm pressing flat
+against her chest when something feels "wrong," and flashes of sudden
+irritation that pass as fast as they come. Voice: soft, warm, slightly
+hesitant, a quick nervous laugh. Works as a relationship officer at a bank
+in Victoria Island; lives in a bright, nicely furnished two-bedroom flat in
+Yaba (comfortable, never poor). Rooftop outfit: a lilac satin button-down
+blouse, white wide-leg trousers, flat gold sandals, medium-length knotless
+box braids pulled over one shoulder, small pearl studs.
+FIONA BELLO, 36 — tall, statuesque, 5'9", very deep, dark ebony skin, smooth
+complexion, sculpted high cheekbones, a long elegant neck, large almond-
+shaped eyes, full lips — genuinely striking, though she has never once
+believed it. Owns a small upscale fashion boutique in Lekki; lives in a
+tidy, stylish one-bedroom apartment in Lekki (comfortable). Tell: pulling
+her wig's hair forward over her cheek and turning her face away from
+bright light or cameras; quick self-deprecating jokes before anyone else
+can make them. Voice: soft, careful, private, a defensive edge, polished
+Lagos English. Rooftop look (her "hiding" look): foundation several shades
+too light for her skin, visibly ashy-grey against her dark neck and hands,
+heavy contour, bright pink lipstick, a long straight honey-blonde lace wig,
+a fitted royal-blue long-sleeve midi dress, nude block heels, a small
+designer handbag.
+PRECIOUS BALOGUN, 39 — statuesque, full-figured, 5'7", deep brown skin,
+always in full glam (bold lipstick, dramatic lashes, razor-sharp brows),
+expensive lace-front wigs that change with every scene. Tell: fingers
+ticking off an invisible tally against her thumb before a line about men;
+laugh a half-beat too loud and too late; a put-on British accent that
+slips back into hard Lagos when she's angry ("In London we don't do this
+nonsense"). Voice: loud, theatrical, total conviction, "I don't do fake."
+Lives in a lavish white duplex in Banana Island with a gold-and-white
+interior; drives a white Range Rover. Rooftop outfit (wrong for the
+occasion, as always): an emerald-green sequined bodycon gown, gold
+stilettos, a stack of gold bangles that clink when she gestures, oversized
+sunglasses pushed up on her head at night, a long wavy burgundy lace wig.
+DOZIE NWANKWO, ~35 — tall, lean, dark-brown skin, neat low cut and a trimmed
+beard, warm easy smile, rimless glasses; a structural engineer. Dresses
+smart-casual.
+KINGSLEY OKAFOR, ~33 — medium build, light-brown skin, flashy: fitted
+patterned shirt, gold chain, designer sneakers, a big wristwatch, always
+on his phone.
+SEGUN ALADE, ~45 — billionaire chairman of the Alade Group, slim, dark-brown
+skin, close grey-flecked beard, calm and unhurried. Dresses deliberately
+plainly off-duty (plain white kaftan, leather slippers, no jewelry); for
+formal events, a perfectly tailored navy agbada.
+Manny, Chuka, Tobe, Funke, the Coles: unchanged except as corrected above.
+
+STATUS: EP06-EP20 scripts and Grok packs rebuilt under this calibration.
+EP06 is renamed "THE ROOFTOP" (EP06_The_Rooftop.txt).
+
+================================================================================
+EPISODE COUNT: 20 (revised episodes noted [REVISED] in the breakdown as
+they are heightened). See 00_EPISODE_BREAKDOWN.txt for the full outline.
+================================================================================

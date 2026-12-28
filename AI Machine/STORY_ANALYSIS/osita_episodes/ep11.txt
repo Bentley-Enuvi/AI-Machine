@@ -1,0 +1,632 @@
+================================================================================
+EPISODE 11 — "MEETING HER MOTHER"
+Runtime: 09:18 | File: 14 - Episode 11 - Meeting Her Mother [1030021333229272].mp4
+================================================================================
+
+## STORY PURPOSE
+This episode does two things simultaneously, cross-cut against each other for
+dramatic irony: (1) it escalates the "Vincent"/wealth-con lie to its most
+absurd tier yet — Osita is shown in a family living room, being received as
+"in-law" by an older woman, claiming to have personally invented the
+technology behind Tesla and sold it to Elon Musk for $10 billion, and pledging
+to build an international airport and an oil refinery inside his fiancée's
+home village for the wedding, before pivoting into a classic advance-fee/
+bank-account-upgrade scam to extract a further 200 million Naira from the
+family — and (2) it pays off the previously-teased murder-for-hire subplot:
+Vero (the official girlfriend/fiancée per the story bible), heard alone in a
+separate location, is confirmed via direct address ("Hello Vero...") to be
+the one who paid 1,500,000 Naira to have Celine killed because Celine is
+pregnant by Osita and "will completely take over his life." The episode ends
+on a cliffhanger: the hit squad kidnaps and is about to execute the wrong
+woman, and Vero has to fight with them over a refund instead.
+IMPORTANT CONTINUITY NOTE: the pregnant woman being celebrated by "her
+mother" throughout this episode is NOT Vero — dialogue and Vero's own
+jealous monologue ("Celine is carrying his child... she is the biggest
+obstacle") make clear the pregnant woman meeting the mother is Celine. The
+episode title is therefore a bit of a misdirection/double meaning: viewers
+who know Vero as the "main" girlfriend may assume "her mother" = Vero's
+mother; it is actually Celine's mother. This is reported as observed, not
+assumed — flagged per instructions rather than smoothed over.
+
+## OPENING HOOK
+The episode opens cold, mid-scene, with no establishing shot or title card:
+a man (Osita) is already handing a woman (later established as Celine) a
+kraft envelope, saying "Baby, surprise babe, what's inside, open it, okay?"
+She reacts "Jesus," then says "Babe, are you not happy that I'm pregnant for
+you?" — and within the first 12 seconds an older woman in red addresses him
+directly as "my in-law." The viewer is dropped into an already-in-progress,
+high-stakes domestic scene (a pregnancy reveal to a parent) with zero
+context on who these three people are or how they relate. This works
+psychologically because: (a) it exploits curiosity-gap — the viewer must
+reverse-engineer the relationships from the dialogue in real time; (b) for
+returning viewers of the series, "Osita" + "pregnant" + "meeting a mother"
+immediately triggers pattern-recognition against the ongoing con/love-triangle
+arc, creating anticipation for how the lie will escalate this time; (c) the
+withheld information (which woman is this — Vero or Celine?) is deliberately
+ambiguous long enough to create a small continuity puzzle that isn't resolved
+until Vero's voice is heard, alone, in a separate scene about ninety seconds
+later. There is no time to hesitate and scroll away because the hook front-
+loads a taboo/dramatic subject (pregnancy outside marriage, meeting the
+in-laws) in the very first line of audio.
+
+FIRST 3 SECONDS: "Baby surprise babe what's inside open it okay?" — envelope
+handed over, no visual establishing shot, straight into action.
+FIRST 5 SECONDS: Her reaction "Jesus," implying the envelope's contents (or
+the moment itself) are overwhelming/emotional.
+FIRST 10 SECONDS: "Babe, are you not happy that I'm pregnant for you?" / "Of
+course I am." — the taboo/high-stakes subject (pregnancy) is named explicitly.
+FIRST 15-30 SECONDS: The older woman in red addresses Osita as "my in-law,"
+says her daughter has "already told me a lot about you," blesses the
+pregnancy, and mentions that "the elders and the Umunna [kindred/extended
+family, Igbo term] are already aware... waiting to receive you" — establishing
+in a few lines that this is a full traditional-marriage-track family
+introduction, raising the stakes far beyond a casual visit.
+HOOK TYPE: Cold-open domestic reveal / in-media-res family-announcement hook,
+reliant on a deliberately withheld identity puzzle (whose girlfriend is this?)
+and a taboo social hook (unmarried pregnancy revealed to a parent).
+
+---
+# SCENE 01 — The Envelope Reveal
+TIME: 00:00–00:31
+LOCATION: A beige-toned living room with a black front door, patterned
+curtains, and a framed floral still-life on the wall; a low wood coffee
+table with a small potted plant sits between two brown sofas.
+CHARACTERS: Osita (black long-sleeve shirt, layered gold chains, glasses),
+an unnamed young woman in a white halter-neck gown with braided hair
+(referred to below as "Celine" based on later dialogue), an older woman in
+a red-and-gold patterned dress with a gold necklace (her mother).
+VISUAL ACTION: Osita and the young woman stand together, both holding a
+kraft-paper envelope, smiling; they sit; the mother watches from an armchair
+beside them.
+DIALOGUE: "Baby surprise babe what's inside open it okay?" / "Jesus." /
+"Babe, are you not happy that I'm pregnant for you?" / "Of course I am." /
+Mother: "My in-law, you are welcome. My daughter has already told me a lot
+about you. I am truly happy that she is carrying your child. Congratulations
+to both of you. You should also know that the elders and the Umunna are
+already aware of everything. They are waiting to receive you whenever you
+are ready. We are all happy, and we are praying that everything goes well."
+INFORMATION REVEALED: A pregnancy has just been announced/confirmed within
+the family; the mother already knows Osita by reputation ("told me a lot
+about you") and already considers him a son-in-law; the extended family
+("elders and Umunna") is already aware and waiting for a formal reception.
+INFORMATION WITHHELD: The young woman's name is never stated in this scene;
+the viewer does not yet know this is Celine rather than Vero — a deliberate
+ambiguity given the show's ongoing love-triangle.
+EMOTIONAL BEAT: Warmth, celebration, familial belonging — presented entirely
+sincerely, no visual sign yet that this is a con.
+REALISM BEAT: The Igbo term "Umunna" (kindred/extended family) and the
+"traditional elders waiting to receive you" line ground this in real
+Nigerian marriage-introduction customs.
+DISCUSSION TRIGGER: Which girlfriend is this? (For anyone tracking the
+Vero/Celine rivalry, an immediate guessing game.)
+RETENTION PURPOSE: Opens on an intimate, high-stakes family moment with a
+withheld identity, forcing continued watching to resolve the ambiguity.
+TRANSITION: Direct continuation into wedding-planning talk, same scene.
+
+---
+# SCENE 02 — The Guest List Fantasy
+TIME: 00:35–01:52
+LOCATION: Same living room.
+CHARACTERS: Osita, Celine, mother.
+VISUAL ACTION: Osita gestures expansively while seated, holding the same
+envelope; mother and Celine listen, increasingly rapt.
+DIALOGUE: Celine asks which musicians he's inviting, adding "I don't want to
+see [artist name, transcribed "Ozona" — likely an ASR mishearing of a real
+Nigerian musician's name] performing at our wedding." Osita: "Not at all, I
+want only the biggest artist[s] in the world... First of all, your pregnancy
+is a blessing to my life... However, marriage is something I do not want us
+to rush... the kind of personalities that will attend our wedding cannot be
+invited at short notice. For instance, [you can't] simply call Elon Musk
+today... for someone like President Donald Trump to attend, for President
+Ibrahim Traoré to honor the occasion, we have to give them enough notice...
+As for Ibrahim Traoré, he is my personal friend... like [Femi] Otedola, Ned
+Nwoko, Aliko Dangote... those are the [set] I move with regularly. So I
+believe the best thing to do is for me to speak with your elders. Together
+we will choose a wedding date that will be convenient for these great men
+from Nigeria and around the world... that way everyone we invite will have
+enough time to prepare and honor us with their presence."
+INFORMATION REVEALED: Osita's wealth-lie has escalated to naming Trump, Elon
+Musk, and Burkina Faso's president Ibrahim Traoré as personal
+acquaintances/wedding guests, alongside real Nigerian billionaires (Dangote,
+Otedola) and businessman Ned Nwoko as his "regular" social circle.
+INFORMATION WITHHELD: No pushback or verification is ever attempted by the
+family — total credulity, a running joke/tension the show relies on.
+EMOTIONAL BEAT: Escalating awe/excitement from Celine and the mother.
+REALISM BEAT: The specific real-world names (Trump, Musk, Traoré, Dangote,
+Otedola, Ned Nwoko) ground the absurdity in recognizable references rather
+than generic "rich people," which is part of the comedic engine of the show.
+DISCUSSION TRIGGER: The sheer scale of the lie invites viewer disbelief/
+comment ("how do they not catch this").
+RETENTION PURPOSE: Comedic escalation keeps raising the stakes of "how far
+will this lie go," a core hook of the whole series.
+TRANSITION: Hard cut to a different location — Vero, alone.
+
+---
+# SCENE 03 — Vero's Confession to Herself
+TIME: 01:52–02:23
+LOCATION: A warmly-lit, gold-toned lounge/living room (different, more
+opulent set — likely Vero's home), evening lighting, gold decorative pillows.
+CHARACTERS: Vero (lilac/mauve silk slip nightgown, long wavy loose hair —
+visually distinct from Celine's braided style), alone, on her phone.
+VISUAL ACTION: Vero sits on a cream sofa, visibly agitated, phone to her ear,
+gesturing with her free hand.
+DIALOGUE: "Wait! I paid those people 1,500,000 Naira to get [Celine,
+transcribed "ceiling"] out of my way. Until now they have not given me any
+feedback. They have not told me whether the job has been done or not.
+[Celine, transcribed "Selling"/"Selena"] is overtaking me at an alarming
+speed. I need to secure every opportunity available to me — like [Osita,
+transcribed "Oceeta"] — and keep him to myself. I must remove every obstacle
+standing in my way. And right now, [Celine] is the biggest obstacle. She is
+carrying his child. If I delay any further, she will completely take over
+his life."
+INFORMATION REVEALED: MAJOR — Vero (not Celine, contrary to how the prior
+story-bible summary had framed the murder-for-hire plot) is the one who paid
+1.5 million Naira to have Celine killed, motivated by jealousy over Celine's
+pregnancy. This directly engages open loop (F)/(O) and re-frames the
+"target photo captioned Celine" ambiguity from earlier episodes: Celine
+appears to be the actual, intended target after all, and the schemer paying
+for the hit is Vero.
+INFORMATION WITHHELD: Whether the hit squad has succeeded is left open —
+"until now they have not given me any feedback."
+EMOTIONAL BEAT: Anxiety, jealousy, barely-controlled panic.
+REALISM BEAT: The specific, exact Naira figure (1,500,000) and her irritation
+at a lack of "feedback" mirror how a transactional, almost businesslike
+tone is used for a criminal conspiracy — a dark comedic register consistent
+with the show's tone.
+DISCUSSION TRIGGER: Confirms/complicates a running "who wants who dead"
+mystery from earlier episodes — likely to generate comment-section debate
+about whether this contradicts what viewers thought they knew.
+RETENTION PURPOSE: A tonal gear-shift from comedic wealth-fantasy to genuine
+thriller stakes, resetting viewer attention.
+TRANSITION: Hard cut back to the living room scene.
+
+---
+# SCENE 04 — The Tesla Lie
+TIME: 02:23–03:05
+LOCATION: Mother's living room (Scene 01/02 set).
+CHARACTERS: Osita, Celine, mother.
+VISUAL ACTION: Mother reacts with visible shock (eyes wide, hand to chest);
+Osita leans in, gesturing casually as if recounting an everyday memory.
+DIALOGUE: Mother: "Wait, did I just hear you mention Elon Musk? Are you
+saying you actually know Elon Musk personally?" Osita: "Know him? Mama,
+before Elon Musk became known for electric vehicles, electric mobility was
+already one of my dreams. I was planning how to introduce electric vehicle
+technology into Nigeria on a large scale... [in a] meeting we discussed
+several technological ideas. One particular concept interested him greatly.
+After our discussions, he decided to acquire that idea from me. The concept
+later became part of what the world now knows today through Tesla. He
+compensated me handsomely for it... US$10 billion." Mother: "My God... I
+have never heard anything like this before."
+INFORMATION REVEALED: The single most extreme lie of the episode — Osita
+now claims to be the uncredited originator of Tesla's core technology,
+personally paid $10 billion by Elon Musk.
+INFORMATION WITHHELD: None — this is presented at full, played-straight
+absurdity with no hedge.
+EMOTIONAL BEAT: Mother's disbelief tips into full, unquestioning awe.
+REALISM BEAT: None intended — this is the show's signature "the lie is now
+too big to be believed but the character believes it anyway" comedic beat.
+DISCUSSION TRIGGER: A quotable, meme-able line ("before Elon Musk became
+known for electric vehicles...") likely designed for clip-sharing/comments.
+RETENTION PURPOSE: Peak absurdity beat mid-episode to re-hook attention
+after the tonal detour into the murder plot.
+TRANSITION: Hard cut to Vero again.
+
+---
+# SCENE 05 — Vero Calls the Hit Squad
+TIME: 03:05–03:23
+LOCATION: Same gold-toned lounge as Scene 03 (implied — no new frame
+grabbed exactly on this beat, inferred from continuity and phone-call
+staging matching Scene 03/09).
+CHARACTERS: Vero (voice), unnamed hit-squad leader (voice, phone).
+VISUAL ACTION: Not separately captured on a frame grab in this window;
+inferred to continue the Scene 03 setup (phone to ear, same location) based
+on transcript continuity — flagged as inferred rather than directly observed.
+DIALOGUE: Vero: "I already walked away from my previous relationship. Now
+this one is slipping away because another woman is competing with me, no?
+I need to call them and find out exactly what is going on. Hello, what is
+going on? You people have not given me any updates so far." Hit-squad
+leader: "Vero, we are still working on it. Your job will be done today, as
+I am speaking with you."
+INFORMATION REVEALED: Direct address confirms the caller's name is
+"Vero," removing any doubt about who Scene 03's speaker was. Also implies a
+"previous relationship" she "walked away from" — a possible allusion to the
+"rejected ex-boyfriend" character noted in the story bible, though not
+explicitly named here.
+INFORMATION WITHHELD: The hit squad's identity/backstory; how she found
+them.
+EMOTIONAL BEAT: Escalating impatience and desperation.
+REALISM BEAT: "Your job will be done today" — flatly transactional criminal
+dialogue.
+DISCUSSION TRIGGER: The "previous relationship I walked away from" line is a
+loose thread that could tie to the unnamed rejected ex-boyfriend seen in a
+prior episode's lounge scene.
+RETENTION PURPOSE: Builds ticking-clock urgency — "today" — ahead of the
+episode's climax.
+TRANSITION: Hard cut back to the living room.
+
+---
+# SCENE 06 — Mother Probes the Pregnancy
+TIME: 03:23–03:47
+LOCATION: Mother's living room.
+CHARACTERS: Osita, Celine, mother.
+VISUAL ACTION: Celine reacts with an excited, fist-pumping celebratory
+gesture; mother speaks earnestly, hand near her chest.
+DIALOGUE: Mother: "...you were angry with me, I knew that one day you would
+understand, mama, were you truly angry with [Celine] because she became
+pregnant for me?" [dialogue appears reconstructed/overlapping in the
+transcript around this point] "...Of course I was. Which mother would be
+happy to hear that her daughter became pregnant before marriage? Every
+mother wishes to see her daughter get married first before starting a
+family."
+INFORMATION REVEALED: The mother had been privately upset about the
+premarital pregnancy despite her earlier warm welcome — a moment of
+grounded, realistic parental ambivalence underneath the comedic wealth-con
+plot.
+INFORMATION WITHHELD: Whether this ambivalence resurfaces later.
+EMOTIONAL BEAT: A brief note of real family tension/honesty amid the
+absurdity.
+REALISM BEAT: A believable, non-exaggerated parental sentiment — the most
+"real" beat in an otherwise cartoonish scene.
+DISCUSSION TRIGGER: Relatable-parent commentary bait ("every mother wishes to
+see her daughter married first").
+RETENTION PURPOSE: A brief tonal grounding beat before returning to the
+hit-squad thread.
+TRANSITION: Hard cut to the hitmen.
+
+---
+# SCENE 07 — The Stakeout
+TIME: 03:47–04:03 (visual continues through the 04:00–04:45 frame window)
+LOCATION: Outdoors, on foot, near a black SUV, overcast daylight, low
+residential buildings and power lines in the background.
+CHARACTERS: Three armed men in black polos/trousers, visibly carrying
+assault rifles (AK-pattern), one on his phone.
+VISUAL ACTION: The men stand near the SUV; the central figure holds a phone
+to his ear with a tense, aggressive expression.
+DIALOGUE: "Do not miss the target, no loose ends." / "You can trust us."
+/ "This is already the third day. Your assignment is not an easy one because
+we have been following her closely. However, it appears she has either not
+been coming out regularly... or she has been using different routes."
+INFORMATION REVEALED: The hit squad has been surveilling a target (presumed
+Celine) for three days without success; visually confirms they are heavily
+armed professionals, not opportunists.
+INFORMATION WITHHELD: The target's identity is not named on-screen in this
+scene (only implied by continuity from Scene 03/05).
+EMOTIONAL BEAT: Menace, professional tension.
+REALISM BEAT: The banal, procedural language of surveillance ("she has
+either not been coming out regularly, or has been using different routes")
+plays the assassination plot with a straight, businesslike tone.
+DISCUSSION TRIGGER: Visual shock value of assault rifles in broad daylight
+on an ordinary street — a jarring tonal contrast to the rest of the episode.
+RETENTION PURPOSE: Raises stakes/tension via a literal ticking-clock threat
+running parallel to the comedic A-plot.
+TRANSITION: Hard cut back to the living room.
+
+---
+# SCENE 08 — The Airport & Refinery Pitch
+TIME: 04:03–06:23 (includes an intercut voiceover fragment ~05:23–05:41)
+LOCATION: Mother's living room (with what appears to be a second, more
+ornate gold-and-cream-paneled section of the same house used for some
+close-up coverage — flagged as possibly just an alternate camera angle/room
+rather than a confirmed separate location).
+CHARACTERS: Osita, Celine, mother.
+VISUAL ACTION: Osita gestures with growing enthusiasm; mother reacts with
+open-mouthed astonishment and hand gestures; close-ups alternate between all
+three faces.
+DIALOGUE: Discussion of "50 cows... perhaps 100 cows" for the wedding feast;
+mother says it "will become the talk of the entire states"; Osita pivots to
+asking about "a wide expanse of land" in the village, revealing his real
+plan is "constructing an airport... inside our village... a standard
+international airport" so that Musk, Trump, and Traoré's "private jets will
+land directly in your village" and "luxury vehicles will receive them at
+the airport and drive them straight across to the wedding venue." Mother:
+"Can you now see the kind of blessing that has entered this family because
+of me [him]? I told you I would bring honor to this family." At this point
+the transcript contains an abrupt intercut fragment that reads as a
+different phone call bleeding into the same audio bed: "The moment she
+comes out, get the job done. There is nothing to worry about." / "Bye." /
+"Bye." / "Good. Today will be a good day... be your final day of competing
+with me. This competition must come to an end. It is time for me to secure
+what belongs to me." — this reads as Vero's voice/plotline continuing to
+intercut across the wealth-pitch scene (an editing choice rather than a
+new visual location; flagged as inferred, not independently confirmed by a
+frame grab, since no new location frame appears exactly here). Mother then
+asks: "But after the wedding, would our airport still remain in our
+village?" Osita: "Mama, the airport is not only for the wedding. The wedding
+is simply the beginning. I have much bigger plans. I intend to establish
+industries in this community. One of them is a refinery. Nigeria should not
+have only one major refinery... another world-class refinery can also be
+established here. The airport [will] make transportation easier. Equipment,
+engineers, international investors, raw materials, everything can arrive
+directly through the airport. That project alone will create thousands of
+jobs for your people." Mother: "Mommy, I honestly feel like fainting. This
+good news is becoming so much for me."
+INFORMATION REVEALED: The wealth-lie has now escalated past a single event
+(the wedding) into a fabricated permanent infrastructure project (an
+international airport and oil refinery) for an entire village — the largest-
+scale lie in the show's history per the consolidated story bible.
+INFORMATION WITHHELD: No cost, timeline, or verification is ever given or
+questioned.
+EMOTIONAL BEAT: Total, escalating credulous joy from the family; grim
+determination from Vero's intercut voice.
+REALISM BEAT: Real Nigerian infrastructure concerns (Nigeria's single major
+refinery, job creation, land in the village) are used to make the fantasy
+sound almost plausible/aspirational to characters who want to believe it.
+DISCUSSION TRIGGER: "Would you fall for this?" — the sheer scale invites
+audience commentary and disbelief.
+RETENTION PURPOSE: The episode's biggest single escalation beat, designed as
+its "shareable" moment; the intercut with Vero's voice sustains dramatic
+irony and reminds the viewer of the parallel threat.
+TRANSITION: Hard cut to the hitmen.
+
+---
+# SCENE 09 — "She's the One"
+TIME: 06:23–06:40 (dramatic music cue)
+LOCATION: Outdoors, street level, near vehicles.
+CHARACTERS: The three armed hitmen.
+VISUAL ACTION: The men move quickly toward a black SUV/vehicle; dramatic
+music sting plays.
+DIALOGUE: "Guys, she's the one, she's inside that car... Follow up!"
+INFORMATION REVEALED: The stakeout has produced a positive ID — "she's the
+one" — setting up the abduction.
+INFORMATION WITHHELD: Whether the identification is actually correct (this
+becomes the episode's central twist later).
+EMOTIONAL BEAT: Sudden urgency/action beat.
+REALISM BEAT: None — pure thriller-genre staging (music sting, running).
+DISCUSSION TRIGGER: Sets up the "is this really her?" tension explicitly
+paid off in Scene 12.
+RETENTION PURPOSE: Injects a burst of physical action/pace into an otherwise
+dialogue-heavy episode.
+TRANSITION: Hard cut back to the living room.
+
+---
+# SCENE 10 — The 200-Million-Naira Bank Scam
+TIME: 06:40–07:53
+LOCATION: Mother's living room.
+CHARACTERS: Osita, Celine, mother.
+VISUAL ACTION: Celine speaks animatedly, hands clasped; Osita gestures
+explaining a plan; mother nods along.
+DIALOGUE: Celine: "I think we should begin preparing immediately. I want to
+start buying things for the wedding... about 50 million Naira for [prep]."
+Mother: "My daughter, 50 million Naira will not even be enough — completely
+[bump it] to 100 million... After all, this is not an ordinary wedding, this
+is the wedding of a billionaire's family. Preparation should match the
+occasion. My son, what do you think?" Osita: "Honestly, asking me for 50
+million almost sounds like an insult. I will transfer 200 million Naira
+instead. Yes — however, before I send the money, I want you to visit your
+bank first. Ask the bank officials whether your account is going to be a
+good account capable of receiving 200 million Naira at once. If it is not,
+they will advise you on how to upgrade it... [with the] necessary
+documentation first. When the account has been upgraded, call me
+immediately. 100 million Naira will be for your... personal preparations.
+The remaining 100 million should be taken to the village. Share gifts to
+the elders, assist anyone who needs... financial support. Let everybody know
+that joy has arrived in the family. I want the entire community to
+celebrate with you." Mother: "Did you hear that? I told you! Can you now see
+the blessing that I have brought into this family?"
+INFORMATION REVEALED: Osita pivots the scene from pure fantasy into an
+actionable scam mechanism — instructing the family to go through a bank
+"account upgrade" process (a real-world advance-fee-fraud technique, where
+victims are made to pay upgrade/documentation fees before a promised large
+transfer that never arrives) before he'll "send" 200 million Naira. This
+directly echoes/resurfaces the CV/visa-scam mechanic flagged in the story
+bible (open loop C), now aimed at a new set of victims (Celine's family)
+rather than Vero's.
+INFORMATION WITHHELD: What the "upgrade" process will actually cost the
+family, and whether any money will ever change hands.
+EMOTIONAL BEAT: Family euphoria at the promised windfall.
+REALISM BEAT: The "upgrade your account to receive a large transfer" ruse
+is a real, well-documented scam pattern, giving the audience concrete
+grounds to recognize the danger the family can't see.
+DISCUSSION TRIGGER: Viewers who recognize the scam pattern are likely to
+comment/warn ("this is exactly how they get you").
+RETENTION PURPOSE: Converts abstract wealth-fantasy into a concrete,
+suspenseful "will they fall for it" mechanism just before the act break.
+TRANSITION: Sound-bridge cut (tires screeching) to the abduction.
+
+---
+# SCENE 11 — The Snatch
+TIME: 07:53–08:05
+LOCATION: A wide, empty two-lane road lined with houses and utility poles —
+daylight, suburban/exurban setting.
+CHARACTERS: Two men in black, a woman in a red off-shoulder gown, a red car
+and a black SUV/pickup-style vehicle both parked with doors open.
+VISUAL ACTION: The woman is pulled/escorted between the two vehicles by the
+men, appearing distressed; sound effects of tires screeching and fire
+crackling underscore the moment (the fire sound is not visually explained
+by any frame captured — flagged as an unexplained SFX cue, possibly a
+stock transition sound rather than a literal fire).
+DIALOGUE: None captured in this window beyond ambient SFX.
+INFORMATION REVEALED: The abduction referenced in Scene 09 has now
+happened — a woman in red has been taken.
+INFORMATION WITHHELD: Her identity (deliberately, for the twist in Scene 12).
+EMOTIONAL BEAT: Sudden, jarring violence/tension against the daylight,
+mundane suburban backdrop.
+REALISM BEAT: None emphasized — stylized, dramatic staging.
+DISCUSSION TRIGGER: The visual alone (a woman in an evening gown being
+grabbed on an ordinary residential street) is striking enough to prompt
+comment.
+RETENTION PURPOSE: A visceral, wordless action beat right at the point
+maximum tension has built, priming the audience for the confrontation scene
+that follows.
+TRANSITION: Hard cut to an abandoned, ruined building.
+
+---
+# SCENE 12 — Wrong Target
+TIME: 08:05–09:13
+LOCATION: The interior of a derelict, roofless concrete structure (bare
+pillars, overgrown vegetation visible through open windows) — daylight.
+CHARACTERS: Three armed hitmen, the captive woman in red (braided ponytail,
+distinct from both Celine's loose braids and Vero's wavy hair — described
+only as an unnamed captive), Vero (voice only, via video call).
+VISUAL ACTION: The captive sits on a low concrete block/log while the men
+stand over her with rifles; one man holds a phone up to her face; she
+pleads with raised hands; later he shows the phone to camera-facing the
+woman as if displaying a reference photo for comparison.
+DIALOGUE: Hit-squad leader (to himself/team): "Oh God, [let me] call Vero
+now and ask her exactly what she wants. Let's finish this assignment now."
+[to captive] "Shut up! Shut your mouth!" [on phone] "Hello Vero, we have her
+here. Please confirm you want us to finish her now." Vero: "Switch the
+phone to a video call first. Let me confirm she's the right person." [phone
+turned to show captive] "Can you see her?" Vero: "...is this— she's not the
+one! Where did you find this woman? You told me you were professional. Now
+you've brought the wrong person." Hit-squad leader: "Listen, whether she's
+the one or not, the money you paid has covered only one assignment." Vero:
+"Never! I've already paid you." Leader: "Your mistake is your
+responsibility. Your assignment is over." Vero: "Then refund my money!"
+Leader: "You must return every [kobo — transcribed "cobble"]. Do you hear
+me?" [episode cuts off here, mid-argument]
+INFORMATION REVEALED: The hit squad kidnapped the WRONG WOMAN — not Celine.
+The real target is still alive and unaware (she is shown, in Scene 10,
+still happily planning her wedding). Vero's murder plot has failed due to a
+mistaken-identity error by the hired killers, and she is now in a financial/
+power dispute with them over a refund, with the hit squad refusing
+responsibility and insisting the "assignment" (and her money) is forfeit.
+INFORMATION WITHHELD: The captive woman's identity and fate are never
+revealed — the episode cuts off mid-confrontation with no resolution.
+Whether Vero will attempt another hit, get a refund, or be exposed is left
+completely open.
+EMOTIONAL BEAT: Panic and helplessness (captive), cold professional menace
+(hitmen), fury and desperation (Vero).
+REALISM BEAT: The blunt transactional dispute over a botched "assignment"
+and "no refunds" policy plays the criminal underworld with a darkly comic,
+almost customer-service-complaint tone consistent with the show's register.
+DISCUSSION TRIGGER: Who is the kidnapped woman? Will she survive? Will the
+hit squad go after Celine again? This is the episode's biggest cliffhanger.
+RETENTION PURPOSE: Ends the episode on a hard, unresolved cliffhanger
+specifically engineered to demand a next-episode watch.
+TRANSITION: Hard cut to closing card.
+
+---
+# SCENE 13 — Closing Direct-Address Card
+TIME: 09:13–09:18
+LOCATION: The same gold-toned lounge as Scene 03/09 (Vero's home).
+CHARACTERS: Vero, alone.
+VISUAL ACTION: Vero, still in the lilac nightgown, sits and speaks toward
+camera; on-screen text overlay reads: "Do You Pray To Have An In-Law Like
+Osita?"
+DIALOGUE: Not fully captured/transcribed in this final beat (overlaps with
+end of Scene 12's audio in the SRT); the on-screen text functions as the
+actual message of this beat.
+INFORMATION REVEALED: None narratively — this is a direct-to-audience
+rhetorical/engagement prompt, not a story beat.
+INFORMATION WITHHELD: N/A.
+EMOTIONAL BEAT: Wry, audience-facing commentary tone, breaking from the
+cliffhanger's tension into a lighter closing address.
+REALISM BEAT: N/A — a marketing/engagement device.
+DISCUSSION TRIGGER: The text card is an explicit, direct engagement-bait
+question designed to prompt comments ("no!"/"God forbid"/etc.) — a
+recurring closing device on this channel.
+RETENTION PURPOSE: Converts a mid-argument cliffhanger into a comment-bait
+call-to-action, encouraging engagement even though the plot itself is left
+unresolved.
+TRANSITION: End of episode.
+
+================================================================================
+RETENTION MAP — EPISODE 11
+================================================================================
+00:00 — Cold open on an unexplained pregnancy reveal (identity-withholding hook).
+00:12 — "My in-law" — stakes named explicitly within 12 seconds.
+00:35–01:52 — Escalating celebrity/billionaire guest-list fantasy (comedic escalation engine).
+01:52 — Hard tonal pivot: first reveal of the murder-for-hire plot via Vero's solo monologue.
+02:23 — Peak absurdity beat: the Tesla/Elon Musk $10B lie.
+03:05 — Ticking-clock line: "your job will be done today."
+03:47 — Genre-jarring visual: armed men with assault rifles in daylight.
+04:03–06:23 — Second, larger escalation: fake international airport + oil refinery for an entire village; intercut with Vero's menacing voiceover for dramatic irony.
+06:23 — Action sting: "she's the one... follow up!"
+06:40–07:53 — Concrete scam mechanism introduced (the 200M "bank account upgrade" ruse) — converts fantasy into "will they fall for it" suspense.
+07:53 — Sound-bridge abduction (tires screeching) — visceral action beat.
+08:05–09:13 — Climactic confrontation/twist: wrong woman kidnapped, refund dispute, cut off mid-argument.
+09:13 — Direct-address engagement-bait text card as the final beat, softening the cliffhanger into a comment prompt.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 11
+================================================================================
+TOUCHED / MAJOR DEVELOPMENT:
+- (F) Celine's pregnancy scheme — heavily featured; she and her mother are
+  the focus of the entire wealth-con A-plot this episode.
+- (O) The murder-for-hire ambiguity — significantly advanced/re-framed. This
+  episode establishes via direct address ("Hello Vero") that VERO is the one
+  who paid 1.5M Naira to have Celine killed. This is a notable clarification/
+  possible contradiction versus the consolidated story bible's summary, which
+  had attributed the 1.5M hit payment to Celine with an ambiguous
+  "captioned Celine" target photo. Flagged as a genuine continuity tension
+  rather than resolved — it's possible the bible's earlier framing was itself
+  an artifact of ambiguous prior-episode content, and this episode is the
+  actual clarifying one; it's also possible the show is simply inconsistent
+  across episodes as previously observed. Not force-resolved here.
+- (C) Vero's CV/visa scam mechanic — recurs in new form: Osita runs the same
+  "upgrade your account to receive a large transfer" advance-fee scam
+  technique on Celine's mother/family, rather than on Vero. Not the same
+  named scam, but the same fraud template flagged as recurring.
+- (B) Vincent's master lie — recurs/escalates, but redirected: this episode's
+  wealth escalation (Tesla, airport, refinery) is delivered to Celine's
+  family, not to Vero directly. Vero is not shown receiving new lies this
+  episode; she is entirely occupied with her own murder plot subplot.
+
+NOT TOUCHED THIS EPISODE: (D) the Chief reporting Osita; (E) the boss's
+suspicion/G-Wagon theft charge (though a black SUV appears in the hitmen's
+scenes, no dialogue ties it to the stolen G-Wagon plot — flagged as a visual
+echo only, not confirmed); (H) the guard/mansion humiliation plot; (I)
+Isabella; (J) the Amanda/Anita puzzle (neither character appears); (L) the
+imprisonment timeline (Osita is shown fully free and active, no reference to
+Kirikiri or any arrest); (M) whether Celine learns of any arrest; (N) the
+G-Wagon theft charge explicitly; (P) whether Vero resigns her job; (Q) the
+mansion birthday party; (R) Vero's rejected ex-boyfriend (though Vero's line
+"I already walked away from my previous relationship" may allude to him,
+never named or shown).
+
+NEW OPEN LOOPS INTRODUCED THIS EPISODE:
+- Who is the woman kidnapped by mistake in the red dress? What happens to
+  her — is she released, or does the hit squad "finish" her anyway despite
+  being paid for only "one assignment"?
+- Will Vero get any refund from the hit squad, or will this dispute escalate
+  against her?
+- Will the hit squad make a second attempt on the real target (Celine), now
+  that they've been told they grabbed the wrong person?
+- Will Celine's family actually go through with the bank "account upgrade"
+  step of Osita's new scam, and what happens when the promised 200 million
+  Naira never arrives?
+- Will the fabricated village airport/refinery plan ever be referenced again
+  or exposed as fiction?
+- Naming ambiguity: Vero's monologue refers to Osita by what is transcribed
+  as "Oceeta" (phonetically much closer to "Osita" — his real name — than to
+  "Vincent," his established alias with these women per the story bible).
+  Does this mean Vero already knows his real name at this point in the
+  timeline, or is this simply the show/transcription using his real name
+  irrespective of in-scene alias consistency? Flagged, not resolved.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 11
+================================================================================
+- "Would you fall for this?" bait around the Tesla/Elon Musk and airport/
+  refinery lies — the episode's most shareable, meme-able content.
+- The explicit "bank account upgrade" scam mechanism is realistic enough to
+  prompt viewers to comment recognizing/warning about the real-world fraud
+  pattern.
+- The reveal that Vero (not Celine) is the one who ordered the hit is a
+  direct rug-pull likely to spark comment-section debate/disagreement about
+  who the "real villain" of the show is.
+- The wrong-woman kidnapping cliffhanger is left entirely unresolved,
+  explicitly built to drive comments speculating on her identity and fate.
+- The closing on-screen text card ("Do You Pray To Have An In-Law Like
+  Osita?") is a direct, unambiguous engagement-bait question aimed squarely
+  at generating comments.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on two explicitly unresolved threads that a following
+episode would most plausibly need to address: (1) the fate of the
+mistakenly-kidnapped woman in red, and whether the hit squad makes a second
+attempt at the real target (Celine), and (2) the fallout of Vero's refund
+dispute with the hit squad — does she pay again, does the hit squad turn on
+her, or does this expose her scheme? Separately, the audience is left
+waiting to see whether Celine's mother/family actually attempt the "bank
+account upgrade" step of Osita's new 200-million-Naira scam, which would be
+a natural next-episode scam-payoff beat matching the show's established
+pattern of eventually revealing consequences of these financial promises (as
+with the CV/visa scam in earlier episodes). No visual or dialogue reference
+to Osita's imprisonment, the boss's suspicions, the Chief, Isabella, the
+guard/mansion plot, or the Amanda/Anita characters appears in this episode,
+so those loops remain exactly where the story bible left them — dormant,
+not advanced.

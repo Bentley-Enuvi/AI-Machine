@@ -1,0 +1,448 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 14 "THE MIRROR PRECIOUS WON'T LOOK INTO"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: BRIGHT, NETFLIX-STANDARD, STEADY CAMERA,
+4 ANGLES PER CLIP, RECOLLECTIONS SHOWN AS FLASHBACK]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP14_The_Mirror_Precious_Wont_Look_Into.txt.
+  This file is the Grok production version only.
+- Grok does not remember earlier prompts. Every clip is fully self-
+  sufficient: every visible character's face, skin, hair, makeup and full
+  outfit, and the named location, are repeated in full every time, on
+  purpose.
+- PICTURE RULE — NETFLIX STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, high-key, crisp, clean natural colour. The
+  rooftop at night is flooded with white LED floodlights and white fairy
+  lights. Flashbacks are bright daylight interiors. The car at night is lit
+  by the bright white lights of the Link Bridge and white LED streetlights.
+  Never warm, amber, golden-glow, grainy, dim, moody or candlelit.
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld. Every clip has four angles (SHOT 1-4) with timings and
+  hard cuts; inserts on every important detail (blindfold, lift panel,
+  ring box, earring, napkin, business card, phone note); cuts to the
+  listener's reaction. No slow push-ins, no dead holds.
+- RECOLLECTION RULE: nobody narrates the past. A fast, smooth, steady
+  1-second zoom into the teller's eyes opens the flashback; the past is
+  acted on location; at the end we return to the teller's present-day face
+  and ZOOM OUT; the listeners react out loud.
+- SKIN-TONE RULE (fixed): Bella very light fair (the lightest) — Clarissa
+  light fair-honey — Precious smooth caramel — Fiona very deep dark ebony
+  (the only dark-skinned woman). Never describe any other woman as dark-
+  skinned.
+- CRITICAL RULE — PHONE / ONE FACE: no phone calls in this episode; the
+  phone in the car is dictation only (Precious's own voice).
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN: each multi-person clip states
+  POSITIONS left to right, restates the position beside every name, and
+  marks each line SPEAKING with the others ruled out.
+- Generate IN ORDER, 1 through 28. Paste one "GROK PROMPT" block per
+  generation. Total runtime: 28 x 15s = 7:00.
+
+================================================================================
+MASTER CHARACTER SHEET — EPISODE 14 (the night of the proposal)
+================================================================================
+
+CLARISSA ETIM, ~30 — Nigerian woman, soft curvy build, 5'4", light fair-
+honey skin, round open expressive face, deep dimples, a small gap in her
+front teeth. TONIGHT (she thinks it is "a work thing"): a pale sky-blue
+fitted long-sleeve wrap midi dress, nude block heels, medium-length
+knotless box braids swept up into a neat high bun, small pearl stud
+earrings, soft natural makeup with pink lip gloss. Tell: palm pressed flat
+against her chest. VOICE: soft, slightly hesitant, a quick nervous laugh
+that tonight turns into a full laugh-sob.
+
+DOZIE NWANKWO, ~35 — Nigerian man, tall, lean, dark-brown skin, neat low
+cut, trimmed beard, rimless glasses; a structural engineer. TONIGHT: a
+fitted ivory linen suit over an open-collar light-blue shirt, brown leather
+loafers, a silver watch. Calm hands. VOICE: steady tenor, sincere, says
+exactly what he means.
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest woman on screen), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage pulled
+into a sleek high ponytail. TONIGHT: a fitted champagne-silver satin slip
+midi dress, diamond stud earrings, a thin gold bracelet, nude pointed
+heels. Tell: jaw sets, chin lifts, before tears. VOICE: clear Lagos alto,
+short husky laugh.
+
+FIONA BELLO, 36 — Nigerian woman, tall, statuesque, 5'9", very deep dark
+ebony skin, sculpted cheekbones, long elegant neck, large almond eyes, full
+lips. HER NEW, TRUE LOOK (after her EP13 breakthrough): NO wig — her own
+natural black hair in a short, sculpted tapered afro; makeup that MATCHES
+her real skin — a seamless deep-ebony base that matches her neck, ears and
+hands perfectly, bronze-gold shimmer on the lids, soft black liner, groomed
+natural brows, glossy plum lipstick. TONIGHT: a one-shoulder fuchsia-pink
+satin midi dress, bold gold statement earrings, strappy gold heels. She
+holds her chin up and turns her face TOWARD the light now; she answers
+back. VOICE: soft but sure, a new dry wit.
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth caramel skin, full glam (bold wine-red lipstick, dramatic lashes,
+razor-sharp brows). TONIGHT (overdressed, as always): a floor-length
+metallic silver sequined gown with a thigh-high slit and white feathered
+shoulders, silver stilettos, diamond chandelier earrings, a stack of gold
+bangles, a long straight jet-black middle-part lace-front wig. Tell:
+fingers tick an invisible tally; laugh a half-beat too loud. VOICE: loud,
+theatrical; a put-on British accent that slips into hard Lagos when angry.
+
+EMMANUEL "MANNY" OKOYE, late 30s — Nigerian man, tall (6'1"), solid steady
+build, deep espresso-brown skin, low-cut hair with a few grey strands at
+the temples, full groomed beard lightly greying at the chin, steady brown
+eyes that hold eye contact. A widower (three years), father of Ada, 9;
+works with Dozie. TONIGHT: an open-collar pale-blue linen shirt, sleeves
+rolled to the forearm, dark navy tailored trousers, a brown leather-strap
+watch, a plain silver band on his RIGHT hand that he turns with his thumb
+when things get serious. Tell: tilts his head and goes quiet for a beat
+before saying something honest. VOICE: steady baritone, unhurried, never
+cruel.
+
+ADAEZE — Clarissa's colleague, late 20s, Nigerian woman, light-brown skin,
+sleek low bun, a navy trouser suit, a mischievous held-back grin.
+
+SAMUEL — young Nigerian waiter, ~22, slim, medium-brown skin, neat low cut,
+crisp white shirt, black waistcoat, black bow tie, a gold name badge
+reading "SAMUEL." VOICE: young, frightened, apologetic.
+
+FLASHBACK-ONLY (Dozie's memory, Precious's memory):
+- CLARISSA AT THE WEDDING: coral-pink lace aso-ebi buba and iro, a tall
+  coral gele, gold drop earrings plus one pearl stud visible, box braids
+  tucked under the gele.
+- TOLU — Clarissa's friend at the wedding, light-brown skin, the same coral
+  lace aso-ebi and coral gele.
+- DOZIE AT THE WEDDING: a grey embroidered senator kaftan and trousers,
+  rimless glasses.
+- CLARISSA AT CHURCH: a lemon-yellow Ankara peplum blouse and fitted
+  skirt, a matching yellow headwrap, gold hoops.
+- CLARISSA'S AUNTY — 50s, light-brown skin, a purple lace blouse and
+  wrapper with a matching gele.
+- DOZIE AT CHURCH: a crisp white kaftan and trousers, rimless glasses.
+- CLARISSA AT THE ENGAGEMENT PARTY: a soft peach chiffon midi dress, box
+  braids loose over one shoulder.
+- DOZIE AT THE ENGAGEMENT PARTY: a navy polo shirt, beige chinos, rimless
+  glasses.
+- SEGUN ALADE, ~45 — billionaire chairman of the Alade Group, slim, dark-
+  brown skin, close grey-flecked beard, calm and unhurried; at the gala a
+  perfectly tailored navy agbada with gold embroidery and a matching navy
+  fila cap.
+- PRECIOUS AT THE GALA: a red off-shoulder satin gown, a short platinum-
+  blonde pixie wig, full glam, mascara running.
+
+================================================================================
+RECURRING SETTING — THE IKOYI HOTEL ROOFTOP GARDEN (Clips 3-22)
+================================================================================
+The rooftop garden terrace of a luxury hotel in Ikoyi, Lagos, Saturday
+night. Teak decking and white stone tiles, a frameless glass railing, walls
+and arches of fresh white roses, white lounge sofas, tall potted palms, a
+large projection screen on a white frame, a brightly lit glass bar counter
+along one side with high chrome stools. Brilliantly lit by white LED
+floodlights and thousands of tiny white fairy lights strung overhead.
+Behind: the lit cables of the Lekki-Ikoyi Link Bridge, the Lagos skyline,
+the lagoon reflecting city lights. About fifty well-dressed guests.
+LOOK: bright, crisp, high-key, clean whites, vivid colour — never dim.
+AMBIENT: light rooftop breeze, guests' chatter, glasses clinking, a
+saxophonist who starts after the "yes."
+
+RECURRING SETTING — PRECIOUS'S WHITE RANGE ROVER (Clips 24-28)
+Interior: cream leather seats, gold trim, a phone on a dashboard mount, a
+fold-down vanity mirror in the sun visor. Night, driving across the Lekki-
+Ikoyi Link Bridge (cables lit bright white), then stopped at a red light
+on a wide Banana Island road lined with white LED streetlights that flood
+the cabin with clean light. LOOK: bright and crisp — never moody.
+
+================================================================================
+SCENE 1 — "THE BLINDFOLD" (Clips 1-2 | 0:00-0:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "If this is a surprise audit..."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (tripod or
+gimbal, no handheld shake), fast social-media editing, four distinct
+angles with hard cuts, no slow push-ins, no dead holds.
+LOCATION: INTERIOR — a glass-and-polished-brass lift inside a luxury hotel
+in Ikoyi, Lagos, night; bright white ceiling panel light, mirrored back
+wall, a brass floor-number panel.
+POSITIONS: CLARISSA on the LEFT, ADAEZE on the RIGHT, facing each other.
+SHOT 1 (0-3s) — EXTREME CLOSE-UP INSERT: two hands pulling a white silk
+scarf tight and knotting it over a woman's eyes; box braids in a high bun
+behind it.
+SHOT 2 (3-8s) — MEDIUM TWO-SHOT: CLARISSA ETIM (LEFT), ~30, Nigerian woman
+— soft curvy build, light fair-honey skin, round open face, deep dimples,
+small gap in her front teeth, box braids in a neat high bun, small pearl
+studs, pink lip gloss, a pale sky-blue fitted long-sleeve wrap midi dress,
+nude block heels — blindfolded, hands raised uncertainly. ADAEZE (RIGHT),
+late 20s, Nigerian woman, light-brown skin, sleek low bun, navy trouser
+suit, finishing the knot. SPEAKING, only Clarissa (LEFT), not Adaeze:
+CLARISSA: "Adaeze, if this is a surprise audit, I'm resigning on the
+spot."
+SHOT 3 (8-11s) — CLOSE-UP on ADAEZE (RIGHT) biting back a huge grin.
+SPEAKING, only Adaeze (RIGHT): ADAEZE: "Madam, it's a work thing. Trust
+me."
+SHOT 4 (11-15s) — INSERT: the brass floor panel, numbers lighting up one
+after another: 18... 19... 20.
+AUDIO: the soft hum of the lift, a light chime per floor.
+Mood: playful suspense — the audience knows; she doesn't.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Different department."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (no handheld
+shake), fast editing, four distinct angles with hard cuts, no slow push-
+ins.
+LOCATION: INTERIOR — the same glass-and-brass lift in a luxury Ikoyi hotel,
+night, bright white ceiling light, mirrored back wall, brass floor panel.
+POSITIONS: CLARISSA on the LEFT, ADAEZE on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on CLARISSA ETIM (LEFT) — light fair-honey
+skin, dimples, white silk blindfold over her eyes, box braids in a high
+bun, pearl studs, pale sky-blue wrap midi dress. SPEAKING, only Clarissa,
+not Adaeze: CLARISSA: "Which work thing needs a blindfold? Are we robbing
+the bank?"
+SHOT 2 (4-7s) — CLOSE-UP INSERT: Clarissa's hand pressing flat against her
+chest over the sky-blue fabric. SPEAKING, only Clarissa: CLARISSA: "My
+chest is doing that thing again."
+SHOT 3 (7-11s) — CLOSE-UP on ADAEZE (RIGHT) — light-brown skin, sleek low
+bun, navy trouser suit — leaning in. SPEAKING, only Adaeze, not Clarissa:
+ADAEZE: "That's not a spirit. That's excitement. Different department."
+SHOT 4 (11-15s) — WIDE from inside the lift: DING — the brass panel reads
+ROOFTOP (insert flash), the doors slide open onto a blaze of white fairy
+lights and white roses; Adaeze guides blindfolded Clarissa forward by the
+elbow.
+AUDIO: lift ding, doors opening, a wave of hushed voices outside.
+Mood: comic nerves turning into anticipation. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THREE WOMEN BEHIND THE ROSES" (Clips 3-5 | 0:30-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Original copy, no photocopy."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (no handheld
+shake), fast editing, four distinct angles with hard cuts, no slow push-
+ins.
+LOCATION: EXTERIOR — the rooftop garden terrace of a luxury hotel in Ikoyi,
+Lagos, night, brilliantly lit by white LED floodlights and thousands of
+white fairy lights; a tall wall of fresh white roses, teak decking, the lit
+Lekki-Ikoyi Link Bridge behind.
+POSITIONS: crouched behind the rose wall, LEFT to RIGHT: PRECIOUS — FIONA —
+BELLA.
+SHOT 1 (0-3s) — WIDE from the side: three glamorous women crouched behind
+a wall of white roses, peeking through the flowers toward the lift.
+SHOT 2 (3-7s) — CLOSE-UP on BELLA COLE (RIGHT), 34, Nigerian woman — very
+light fair skin, hazel-green eyes, long dark brown wavy hair in a sleek
+high ponytail, diamond studs, fitted champagne-silver satin slip midi
+dress — turning, seeing Fiona under the light, eyes widening. SPEAKING,
+only Bella (RIGHT), not Fiona or Precious, whispering: BELLA: "Fiona. Look
+at you."
+SHOT 3 (7-12s) — CLOSE-UP on FIONA BELLO (CENTRE), 36, Nigerian woman —
+very deep dark ebony skin, sculpted cheekbones, long neck, large almond
+eyes, her own natural black hair in a short sculpted tapered afro, no wig,
+a seamless deep-ebony foundation that matches her neck and hands exactly,
+bronze-gold shimmer on the lids, glossy plum lipstick, bold gold statement
+earrings, one-shoulder fuchsia-pink satin midi dress — lifting her chin
+INTO the white light, a small proud smile. SPEAKING, only Fiona (CENTRE):
+FIONA: "Like myself. Finally. Original copy, no photocopy."
+SHOT 4 (12-15s) — INSERT: Fiona's hand resting openly on her own cheek —
+the skin of her hand and face the exact same deep ebony, no mismatch.
+AUDIO: hushed guest chatter, breeze through the roses.
+Mood: pride, quiet triumph. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Casper foundation"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean colour, steady camera (no handheld shake),
+fast editing, four distinct angles with hard cuts, no dead holds.
+LOCATION: EXTERIOR — the rooftop garden of a luxury Ikoyi hotel, night,
+white LED floodlights and white fairy lights, a wall of white roses, teak
+decking, Lagos skyline behind.
+POSITIONS: crouched behind the rose wall, LEFT to RIGHT: PRECIOUS — FIONA —
+BELLA.
+SHOT 1 (0-5s) — MEDIUM CLOSE-UP on PRECIOUS BALOGUN (LEFT), 39, Nigerian
+woman — statuesque, full-figured, smooth caramel skin, bold wine-red
+lipstick, dramatic lashes, razor-sharp brows, long straight jet-black
+middle-part lace wig, diamond chandelier earrings, a floor-length metallic
+silver sequined gown with white feathered shoulders, gold bangles —
+squinting at Fiona. SPEAKING, only Precious (LEFT), not Fiona or Bella,
+loud whisper: PRECIOUS: "Without the Casper foundation? Who are you? I
+nearly asked you for your ID."
+SHOT 2 (5-10s) — CLOSE-UP on FIONA BELLO (CENTRE) — very deep dark ebony
+skin, short natural tapered afro, matching deep-ebony base, plum lips,
+fuchsia one-shoulder dress — NOT looking down, turning to face Precious
+with a dry smile. SPEAKING, only Fiona (CENTRE): FIONA: "And I nearly
+asked you if you came for a wedding or a boxing match. Look at your
+shoulders."
+SHOT 3 (10-12s) — CLOSE-UP on BELLA (RIGHT) — very light fair skin, sleek
+high ponytail, champagne-silver dress — both hands over her mouth,
+stifling a laugh.
+SHOT 4 (12-15s) — INSERT: Precious's manicured hands indignantly fluffing
+the white feathers on her silver sequined shoulders.
+AUDIO: stifled laughter, feathers rustling, bangles clinking.
+Mood: comedy — Fiona answering back for the first time. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "These roses are giving funeral."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean colour, steady camera (no handheld shake),
+fast editing, four distinct angles with hard cuts.
+LOCATION: EXTERIOR — the rooftop garden of a luxury Ikoyi hotel, night,
+white floodlights and fairy lights, walls of white roses, teak decking, a
+large white projection screen, the Link Bridge lit behind.
+POSITIONS: LEFT to RIGHT: PRECIOUS — FIONA — BELLA behind the rose wall; a
+DECORATOR walks past on the far LEFT.
+SHOT 1 (0-5s) — MEDIUM SHOT: a young woman DECORATOR (light-brown skin,
+black polo shirt with a florist's logo, hair in a neat puff) walks past
+carrying a vase of white roses. PRECIOUS (LEFT) — caramel skin, jet-black
+straight wig, silver sequined feathered gown — calls out, NOT whispering.
+SPEAKING, only Precious: PRECIOUS: "Excuse me — these roses are giving
+funeral. Who chose white? Is somebody dying?"
+SHOT 2 (5-8s) — CLOSE-UP on the decorator's face falling, stung; she walks
+off quickly.
+SHOT 3 (8-11s) — CLOSE-UP on BELLA (RIGHT) — very light fair skin, sleek
+ponytail, champagne-silver dress — hissing. SPEAKING, only Bella, not
+Precious or Fiona: BELLA: "Precious! Somebody is getting ENGAGED. Shh!"
+Beside her, FIONA (CENTRE, short afro, fuchsia dress) shakes her head.
+SHOT 4 (11-15s) — WIDE through the roses: across the terrace, ADAEZE (navy
+trouser suit) leads blindfolded CLARISSA (sky-blue wrap dress, high-bun box
+braids) out onto the bright decking; fifty guests fall silent and turn.
+INSERT flash within the shot: Precious's fingers ticking an invisible
+tally against her thumb.
+AUDIO: chatter dropping to a hush, heels on decking.
+Mood: rude comedy tipping into held breath. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE THIRD TIME, YOU STAYED" (Clips 6-16 | 1:15-4:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The blindfold comes off
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (dolly or
+gimbal, no handheld shake), fast editing, four distinct angles with hard
+cuts, no slow push-ins.
+LOCATION: EXTERIOR — the rooftop garden terrace of a luxury hotel in Ikoyi,
+Lagos, night, brilliantly lit by white LED floodlights and thousands of
+white fairy lights; arches of white roses, teak decking, a large white
+projection screen, fifty guests, the lit Lekki-Ikoyi Link Bridge behind.
+POSITIONS: CLARISSA on the LEFT, DOZIE on the RIGHT, three metres apart.
+SHOT 1 (0-3s) — EXTREME CLOSE-UP INSERT: fingers untying the white silk
+scarf; it falls away from Clarissa's eyes.
+SHOT 2 (3-7s) — CLOSE-UP on CLARISSA ETIM (LEFT) — light fair-honey skin,
+dimples, gap-toothed mouth falling open, box braids in a high bun, pearl
+studs, pale sky-blue wrap midi dress — blinking into the white light, hand
+flying to her mouth. SPEAKING, only Clarissa (LEFT), not Dozie: CLARISSA:
+"Dozie... what is this?"
+SHOT 3 (7-11s) — MEDIUM SHOT on DOZIE NWANKWO (RIGHT), ~35, Nigerian man —
+tall, lean, dark-brown skin, neat low cut, trimmed beard, rimless glasses,
+fitted ivory linen suit, open-collar light-blue shirt, brown loafers —
+standing very still under the roses, a small smile. SPEAKING, only Dozie
+(RIGHT): DOZIE: "A work thing."
+SHOT 4 (11-15s) — WIDE REVERSE over Dozie's shoulder: the whole bright
+rooftop of guests bursting into laughter and applause; Clarissa in the
+centre, both hands over her face.
+AUDIO: laughter, applause, breeze.
+Mood: overwhelming surprise. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The photos / "come up to say hello"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean natural colour, steady camera (no handheld
+shake), fast editing, four distinct angles with hard cuts.
+LOCATION: EXTERIOR — the rooftop garden of a luxury Ikoyi hotel, night,
+white LED floodlights and fairy lights, white roses, a large projection
+screen, Lagos skyline behind.
+POSITIONS: CLARISSA on the LEFT, DOZIE on the RIGHT, the screen behind
+them.
+SHOT 1 (0-5s) — INSERTS on the projection screen, three unfiltered photos
+in fast cuts: Clarissa (light fair-honey skin, dimples) laughing in a
+yellow hard hat on a bright construction site; Clarissa biting suya with
+pepper on her lip; Clarissa asleep on Dozie's shoulder in the back of a
+car in traffic.
+SHOT 2 (5-9s) — CLOSE-UP on CLARISSA (LEFT) — light fair-honey skin, tears
+running, box braids in a high bun, pearl studs, sky-blue wrap dress.
+SPEAKING, only Clarissa, not Dozie: CLARISSA: "The last time I stood on a
+rooftop at night, I came up to say goodbye. To everything."
+SHOT 3 (9-13s) — CLOSE-UP on DOZIE (RIGHT) — dark-brown skin, trimmed
+beard, rimless glasses, ivory linen suit — gentle. SPEAKING, only Dozie:
+DOZIE: "I know. So I thought the next time, you should come up to say
+hello."
+SHOT 4 (13-15s) — REACTION CLOSE-UP: BELLA (very light fair skin, sleek
+ponytail, champagne-silver dress) among the guests, jaw set, chin lifting,
+eyes filling.
+AUDIO: a collective "awww" from the guests, breeze.
+Mood: tender, cathartic. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Twice I walked into a room you had just run out of."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+high-key lighting, crisp clean colour, steady camera (dolly/gimbal, no
+handheld shake), fast editing, four distinct angles with hard cuts; one
+fast smooth 1-second zoom (not a slow push-in).
+LOCATION: EXTERIOR — the rooftop garden of a luxury Ikoyi hotel, night,
+white LED floodlights and white fairy lights, arches of white roses, teak
+decking, the lit Link Bridge behind.
+POSITIONS: CLARISSA on the LEFT, DOZIE on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM TWO-SHOT: DOZIE NWANKWO (RIGHT) — tall, lean, dark-
+brown skin, trimmed beard, rimless glasses, ivory linen suit, light-blue
+open-collar shirt — steps closer to CLARISSA (LEFT) — light fair-honey
+skin, dimples, box braids high bun, sky-blue wrap dress.
+SHOT 2 (4-9s) — CLOSE-UP on DOZIE (RIGHT). SPEAKING, only Dozie, not
+Clarissa: DOZIE: "Twice I walked into a room you had just run out of."
+SHOT 3 (9-11s) — REACTION CLOSE-UP on CLARISSA (LEFT): confusion, her palm
+drifting to her chest.
+SHOT 4 (11-15s) — FAST, SMOOTH, STEADY 1-SECOND ZOOM into an extreme close-
+up of Dozie's eyes behind the rimless glasses, the white fairy lights
+reflected in the lenses — then a crisp bright white flash-frame (the
+doorway into his memory).
+AUDIO: breeze; a light percussive sting on the white flash.
+Mood: a secret about to be shown. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — FLASHBACK: the wedding — she runs
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium Nollywood drama, sharp 4K detail, bright
+daylight high-key lighting, crisp vivid colour, steady camera (gimbal
+tracking, no handheld shake), fast editing, four distinct angles with hard
+cuts. No narration.
+LOCATION: INTERIOR — a bright white-and-gold wedding reception hall in
+Lekki, Lagos, afternoon; crystal chandeliers, round tables with white linen
+and gold chargers, a tall white wedding cake on a stage, daylight pouring
+through tall windows, guests in coral aso-ebi dancing.
+POSITIONS: CLARISSA on the LEFT, her friend TOLU on the RIGHT, seated at a
+round table.
+SHOT 1 (0-3s) — MEDIUM SHOT: CLARISSA ETIM (LEFT) — light fair-honey skin,
+dimples, a coral-pink lace aso-ebi buba and iro, a tall coral gele, gold
+drop earrings, a small pearl stud — laughing at the table — then her face
+drops; her palm slams flat against her chest.
+SHOT 2 (3-7s) — CLOSE-UP on Clarissa: terror, eyes darting to the door,
+breathing fast, standing so abruptly her chair scrapes.
+SHOT 3 (7-11s) — TWO-SHOT: TOLU (RIGHT) — light-brown skin, the same coral
+lace aso-ebi and coral gele — grabbing Clarissa's wrist. SPEAKING, only
+Tolu (RIGHT), not Clarissa: TOLU: "Clarissa, where are you going? They
+haven't even cut the cake!"
+SHOT 4 (11-15s) — WIDE TRACKING SHOT: Clarissa tears her wrist free and
+runs between the dancing guests toward the bright exit doors, her gele
+tilting; INSERT flash — a tiny pearl stud falls from her ear onto her
+chair seat.
+AUDIO: live highlife band, a chair scrape, the crowd's chatter.
+Mood: sudden, unexplained panic. Duration: 15 seconds.

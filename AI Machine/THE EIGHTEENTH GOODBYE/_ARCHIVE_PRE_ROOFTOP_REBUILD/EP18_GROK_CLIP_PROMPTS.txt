@@ -1,0 +1,476 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 18 "THE LOAN"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 18, built only for
+  feeding into Grok's video generator. The original screenplay file
+  (EP18_The_Loan.txt) is untouched and remains the source of truth for
+  story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room ten clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 11. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 11 clips x 15 seconds = 2 minutes 45 seconds. This
+  episode is a single, tightly-written two-hander scene — genuinely short by
+  design, not padded to match the longer episodes' clip counts.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- CONTINUITY NOTE: Bella Cole's appearance below is copied verbatim from
+  EP01_GROK_CLIP_PROMPTS.txt's Master Character Sheet — reuse it exactly.
+  Chuka Eze has NO prior Grok clip pack to draw from (EP17's has not yet
+  been built), so his physical description below is newly established here,
+  built from the story bible and his screenplay appearances (the okada rider
+  around Bella's estate, secretly building BRIDGEFI alone at night). Once
+  established, reuse Chuka's description below verbatim in every future
+  episode's Grok pack, exactly the way Bella's and Adrian's are reused.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes. FOR THIS EPISODE (visiting
+Chuka's home, off-duty and comfortable): she wears a fitted, soft blush-pink
+cotton T-shirt tucked into high-waisted light-denim jeans, small gold hoop
+earrings, a delicate thin gold bracelet, and flat tan sandals — visibly
+expensive-but-understated casualwear, deliberately plainer than her office
+or family-dinner looks, the outfit of a woman comfortable enough with a man
+to dress down around him. Her hair is loose and wavy, no styling effort
+beyond the everyday. Her hands are expressive — she gestures when arguing,
+goes still when moved. Signature physical tell: when she is genuinely moved
+rather than performing a reaction, her jaw sets hard first, chin lifting
+slightly, before her face softens — she fights composure before she yields
+it. VOICE: clear alto range, unmistakably Lagos-Nigerian English — rhythmic,
+quick consonants, rising pitch on rhetorical questions, capable of turning
+from a rapid-fire tease into a quiet, sincere register inside the same
+breath. When she laughs for real (not performed), it's a short, surprised,
+slightly husky bark, cut off fast, like she didn't mean to let it out.
+
+CHUKA EZE, mid-30s — A Nigerian man of lean, wiry, quietly athletic build
+(years of riding an okada through Lagos traffic have kept him fit despite a
+thin frame — visible forearm muscle, no bulk), medium-dark brown skin, short
+low-cut natural hair, a light, closely trimmed beard/stubble line, warm,
+alert, unhurried eyes that watch a room fully before he speaks. His hands
+are calloused and rough-palmed from gripping motorcycle handlebars all day
+— a detail the camera should catch at least once whenever his hands are in
+frame. AT HOME (this episode, evening, not working): he wears a plain,
+slightly faded but clean fitted grey T-shirt and dark jersey jogger shorts,
+bare feet or cheap rubber slippers kicked off nearby, no jewelry, no watch —
+nothing performed, nothing borrowed. (For continuity in other episodes: when
+riding, he wears a scratched, well-used motorcycle helmet and a faded
+reflective safety vest over a plain collared shirt.) His posture is relaxed
+but grounded, weight settled, unhurried — a man who has learned to be
+economical with effort because he has so little to spare. VOICE: warm, low,
+unhurried tenor-baritone, plainspoken, quiet confidence rather than swagger,
+dry understated humor, Lagos-Nigerian accent — softer, more working-class
+and grounded in cadence than Adrian's clipped formality — speaks slowly when
+it matters, drops the humor entirely and holds eye contact when he's being
+completely serious.
+
+RECURRING SETTING — CHUKA'S APARTMENT: A small, single-room bedsit in a
+modest, unglamorous residential block off the Lekki-Epe expressway corridor
+— his home is deliberately the visual opposite of Bella's Lekki Phase 1
+high-rise. Bare or thinly whitewashed walls with a few hairline cracks, one
+small window fitted with a mosquito-net curtain rather than gauzy drapes, a
+narrow single bed against one wall with a plain sheet pulled neat and tight
+(the bed of someone with almost nothing but discipline), a small scuffed
+plastic table doubling as a desk that holds an open laptop, a tangle of
+phone-charger cables, and a stack of handwritten notebooks full of code
+sketches and trader interview notes. His motorcycle helmet and faded
+reflective safety vest hang from a nail by the door. A single warm-toned
+bare bulb or one small desk lamp provides the room's only light — no
+overhead fixture, no chandelier, nothing borrowed from wealth. A
+worn but clean small rug covers part of a bare cement or cracked-linoleum
+floor. A modest two-burner gas cooker sits in a kitchenette corner, a pot
+and two plates washed and stacked. Despite the poverty of the space, it
+reads as cared-for, deliberate, disciplined — not squalid, not pitied — the
+home of a man quietly building something out of almost nothing. Visual
+grade: warmer, dimmer, slightly grainier and more intimate than any Bella
+Cole location seen so far — the show's visual argument for substance over
+packaging made literal in the production design itself.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos night sounds through the thin window — a
+far-off generator hum, the occasional okada engine passing, crickets —
+never the hushed, insulated quiet of Bella's own apartment; the room itself
+is close and a little echo-less, no music, just the two of them breathing
+and talking. Silence between lines is a deliberate tool here, matching the
+scene's tenderness rather than escalating danger.
+
+================================================================================
+SCENE 1 — "HOW MUCH" (Clips 1-10 | 0:00-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Answer the question."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light
+(a single warm-toned bulb, no overhead fixture), soft handheld camera held
+close and steady, shallow depth of field, single continuous interior
+location, opening already mid-conversation — no establishing pleasantries.
+CAMERA (overall): a close, patient medium two-shot for the whole clip,
+favoring faces over the room — this scene lives in proximity, not scale.
+BEAT 1 (0-5s): CAMERA: medium two-shot, both faces visible, close together.
+INTERIOR — Chuka's small, single-room bedsit apartment: bare whitewashed
+walls, a narrow neatly-made single bed, a small plastic table holding an
+open laptop and tangled charger cables, a motorcycle helmet and faded
+reflective vest hanging from a nail by the door, one warm bare bulb lighting
+the room, a mosquito-net curtain over the single window, evening, distant
+generator hum and the occasional okada engine outside. BELLA COLE, a
+34-year-old Nigerian woman — fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose past her shoulders, wearing a fitted soft blush-pink cotton T-shirt
+tucked into high-waisted light-denim jeans, small gold hoop earrings, flat
+tan sandals — sits close beside CHUKA EZE on the edge of his narrow bed,
+already mid-question, direct and unhurried, clear Lagos-Nigerian alto:
+BELLA: "How much do you actually need to finish this properly?"
+BEAT 2 (5-10s): CAMERA: same medium two-shot, holding, no cut. CHUKA EZE, a
+Nigerian man in his mid-30s — lean, wiry, quietly athletic build, medium-
+dark brown skin, short low-cut natural hair, light trimmed beard, warm
+unhurried eyes, calloused hands from years of gripping motorcycle handlebars
+— wearing a plain, slightly faded grey T-shirt and dark jersey jogger
+shorts, bare feet — shifts, visibly wary, leaning back a little, a small
+guarded smile: CHUKA (wary): "Why are you asking?"
+BEAT 3 (10-15s): CAMERA: pushes in very slightly on Bella's face, still
+close, unhurried. BELLA holds his gaze steadily, refusing to be deflected,
+voice calm and firm: BELLA: "Answer the question." A short beat of silence
+follows, Chuka opening his mouth as if to protest.
+Mood: warm, teasing-but-serious intimacy — an argument already in progress
+between two people who trust each other. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "About five million."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera held close, shallow depth of field, single continuous
+interior location.
+CAMERA (overall): stays in close medium two-shot throughout, letting the
+hesitation before the number play out in real time without cutting away.
+BEAT 1 (0-5s): CAMERA: close medium two-shot, unmoving. INTERIOR — same
+small single-room bedsit apartment: bare walls, narrow bed, small plastic
+table with an open laptop, motorcycle helmet on its nail by the door, one
+warm bare bulb, mosquito-net curtain, evening, distant generator hum. CHUKA
+EZE — mid-30s, lean wiry build, medium-dark brown skin, short low-cut
+natural hair, light trimmed beard, calloused hands, plain faded grey T-shirt
+and dark jersey jogger shorts — starts to deflect, half-standing off the
+bed: CHUKA: "Bella—" BELLA COLE — 34-year-old Nigerian woman, fuller
+hourglass build, warm light, fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose, fitted blush-pink cotton
+T-shirt and high-waisted jeans — cuts him off flatly, not raising her voice:
+BELLA: "How much?"
+BEAT 2 (5-10s): CAMERA: same static close two-shot. Chuka sits back down
+slowly, exhaling, rubbing the back of his neck with one calloused hand — a
+visible tell of reluctance — before finally answering, voice low and
+measured: CHUKA (finally): "About five million would make a real
+difference."
+BEAT 3 (10-15s): CAMERA: holds the same close two-shot, no movement,
+letting the specificity land. Chuka continues, counting off gently on his
+fingers, a small rueful half-smile: CHUKA: "Server costs, a proper security
+audit, enough runway to pitch investors without looking desperate." Bella
+watches him closely, not interrupting, her expression unreadable but
+attentive.
+Mood: quiet reluctant honesty — a private number finally spoken out loud
+after visible resistance. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "You didn't even think about it."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera held close, shallow depth of field, single continuous
+interior location.
+CAMERA (overall): a quick, warm shot/reverse-shot rhythm for the first two
+beats, then settling back to the two-shot for the punchline — comic timing
+carried by the cutting, not by movement.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella. INTERIOR — same small
+single-room bedsit apartment, warm bare-bulb light, evening, distant
+generator hum through the mosquito-netted window. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose,
+fitted blush-pink cotton T-shirt and high-waisted jeans — says it simply,
+without drama, no hesitation at all: BELLA: "I'll give it to you."
+BEAT 2 (5-10s): CAMERA: hard cut to a medium close-up on Chuka, mirroring
+Bella's framing. CHUKA EZE — mid-30s, lean wiry build, medium-dark brown
+skin, short low-cut natural hair, light trimmed beard, calloused hands,
+plain faded grey T-shirt and dark jersey jogger shorts — answers instantly,
+no pause at all, flat and immediate: CHUKA (immediate): "No."
+BEAT 3 (10-15s): CAMERA: pulls back to the close medium two-shot for the
+punchline. Bella lets out a short, surprised, almost-laughing exhale,
+shaking her head slightly, eyebrows raised: BELLA (almost laughing): "You
+didn't even think about it." Chuka holds his ground, unbothered by her
+teasing, arms loosely crossed.
+Mood: warm comic beat riding straight on top of a real refusal — funny and
+sincere at once. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "I'm not taking five million naira from my girlfriend."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera held close, shallow depth of field, single continuous
+interior location.
+CAMERA (overall): close medium two-shot throughout, static, letting a
+volley of short lines land back-to-back without any cutting energy — the
+stillness underlines how settled Chuka's answer already is.
+BEAT 1 (0-5s): CAMERA: close medium two-shot, both faces visible, static.
+INTERIOR — same small single-room bedsit apartment, warm bare-bulb light,
+evening. CHUKA EZE — mid-30s, lean wiry build, medium-dark brown skin,
+short low-cut natural hair, light trimmed beard, calloused hands, plain
+faded grey T-shirt and dark jersey jogger shorts — meets her eyes fully now,
+voice calm but firm, no anger in it: CHUKA: "I don't need to think about
+it. I'm not taking five million naira from my girlfriend."
+BEAT 2 (5-10s): CAMERA: same static two-shot, no movement. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose, fitted blush-pink cotton T-shirt and high-waisted jeans — presses
+gently, not combative, just plain: BELLA: "You need it." CHUKA (quiet,
+immediate): "I do."
+BEAT 3 (10-15s): CAMERA: still the same static close two-shot, holding.
+BELLA: "And I can afford it." CHUKA (small, warm, rueful smile, holding her
+gaze): "I know you can." A beat of stillness between them, neither one
+backing down, but nothing hostile in it either.
+Mood: a gentle standoff — two people who respect each other refusing to
+budge, warmth underneath every line. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "I didn't come into your life because you have money."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera slowing and tightening across the clip, shallow depth of
+field, single continuous interior location.
+CAMERA (overall): a slow push-in on Chuka across the whole clip, medium
+two-shot narrowing to a close-up exactly as his real reason surfaces — the
+one moment of camera movement in an otherwise still scene, reserved for
+the line that matters most.
+BEAT 1 (0-5s): CAMERA: medium two-shot, push-in just beginning. INTERIOR —
+same small single-room bedsit apartment, warm bare-bulb light, evening,
+near-total quiet apart from the distant generator hum. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose, fitted blush-pink cotton T-shirt and high-waisted jeans — asks it
+plainly, no longer teasing: BELLA: "So what's the actual problem?"
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a medium close-up on Chuka.
+CHUKA EZE — mid-30s, lean wiry build, medium-dark brown skin, short low-cut
+natural hair, light trimmed beard, calloused hands, plain faded grey
+T-shirt — meets her eyes fully, completely serious, all humor gone from his
+face: CHUKA (meeting her eyes, completely serious): "I didn't come into
+your life because you have money, Bella."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up on Chuka's
+face exactly as the line lands. CHUKA (quiet, unguarded): "I don't ever
+want to lie in bed at 2 a.m. wondering whether you're asking yourself if
+that's the real reason I'm still here." A long beat of silence follows —
+this lands harder than either of them expected, and the camera holds on
+his face without cutting.
+Mood: the scene's emotional center — sincerity landing without a trace of
+performance. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The pause / "What if it's a loan?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera held very still, shallow depth of field, single continuous
+interior location.
+CAMERA (overall): holds a still close two-shot for the silence, then a
+gentle, slow cut to Bella alone for her softer answer — minimal movement,
+letting the quiet do the work.
+BEAT 1 (0-5s): CAMERA: close two-shot, both faces held in frame, completely
+static. INTERIOR — same small single-room bedsit apartment, warm bare-bulb
+light, evening, near-total silence. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair loose, fitted
+blush-pink cotton T-shirt and high-waisted jeans — sits with the silence,
+her earlier teasing energy fully gone, watching Chuka's face soften something
+in her own. CHUKA EZE — mid-30s, lean wiry build, medium-dark brown skin,
+short low-cut natural hair, light trimmed beard — holds her gaze, not
+looking away, letting his own words sit in the room.
+BEAT 2 (5-10s): CAMERA: slow cut to a medium close-up on Bella alone. Her
+jaw sets briefly, chin lifting slightly — her tell for being genuinely
+moved — before her voice comes out quieter than before: BELLA (quieter):
+"What if it's a loan?"
+BEAT 3 (10-15s): CAMERA: cut to a matching medium close-up on Chuka, same
+framing as Bella's shot. CHUKA, cautious but visibly considering it for
+the first time, brow lifting slightly: CHUKA: "A real loan?" BELLA (off-
+camera, immediate, warm): "Yes."
+Mood: the pivot — sincerity giving way to an actual solution, tenderness
+still intact. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "With interest?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera held close, shallow depth of field, single continuous
+interior location.
+CAMERA (overall): quick, warm shot/reverse-shot rhythm across the whole
+clip, matching the fast back-and-forth of the negotiation itself.
+BEAT 1 (0-5s): CAMERA: medium close-up on Chuka. INTERIOR — same small
+single-room bedsit apartment, warm bare-bulb light, evening. CHUKA EZE —
+mid-30s, lean wiry build, medium-dark brown skin, short low-cut natural
+hair, light trimmed beard, calloused hands, plain faded grey T-shirt —
+asks, half-serious now, testing the idea: CHUKA: "I pay you back?" Cut to
+BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build, warm
+light, fair skin, high cheekbones, large expressive hazel-green eyes, long
+dark wavy hair loose, fitted blush-pink cotton T-shirt — answering simply:
+BELLA: "Yes."
+BEAT 2 (5-10s): CAMERA: cut back to medium close-up on Chuka, a small,
+testing smile beginning at the corner of his mouth. CHUKA: "With
+interest?"
+BEAT 3 (10-15s): CAMERA: cut to a medium close-up on Bella, catching the
+exact moment she starts laughing. Bella lets out a real, surprised, husky
+half-laugh, shaking her head: BELLA (laughing now): "Now you're being
+dramatic."
+Mood: playful negotiation, warmth and comedy fully restored after the heavy
+beat that preceded it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Fine. Interest."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera held close, shallow depth of field, single continuous
+interior location.
+CAMERA (overall): close two-shot for the whole clip, static, letting the
+small gesture of the offered hand read clearly without any cutting.
+BEAT 1 (0-5s): CAMERA: medium close-up on Chuka, firm and playful at once.
+INTERIOR — same small single-room bedsit apartment, warm bare-bulb light,
+evening. CHUKA EZE — mid-30s, lean wiry build, medium-dark brown skin,
+short low-cut natural hair, light trimmed beard, calloused hands, plain
+faded grey T-shirt — holds his ground, mock-serious: CHUKA: "Then I'm not
+taking it."
+BEAT 2 (5-10s): CAMERA: cut to Bella, still laughing, waving a hand in
+surrender. BELLA COLE — 34-year-old Nigerian woman, fuller hourglass build,
+warm light, fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair loose, fitted blush-pink cotton T-shirt — gives in,
+still laughing: BELLA (still laughing): "Fine. Interest."
+BEAT 3 (10-15s): CAMERA: pulls back to a close two-shot, static, framing
+both of their hands clearly in the lower half of frame. Chuka holds out his
+calloused hand toward her, a small, genuine smile now, sealing it: CHUKA:
+"Deal?" Bella looks down at his offered hand, then back up at his face,
+smiling.
+Mood: the negotiation resolving into genuine agreement, tenderness winning
+out over pride. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The handshake becomes a hug
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera drifting very slightly closer, shallow depth of field,
+single continuous interior location.
+CAMERA (overall): a close two-shot throughout, gently tightening as the
+handshake turns into an embrace — the one warm physical beat of the whole
+scene, and the camera should stay close enough to feel it, not wide enough
+to make it small.
+BEAT 1 (0-5s): CAMERA: close two-shot on both their hands and faces
+together. INTERIOR — same small single-room bedsit apartment, warm
+bare-bulb light, evening, quiet apart from the distant generator hum
+outside the mosquito-netted window. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair loose, fitted
+blush-pink cotton T-shirt and high-waisted jeans — reaches out and shakes
+CHUKA EZE's — mid-30s, lean wiry build, medium-dark brown skin, short
+low-cut natural hair, light trimmed beard, calloused hands, plain faded
+grey T-shirt — offered hand firmly, both smiling.
+BEAT 2 (5-10s): CAMERA: drifts slightly closer as he pulls her hand toward
+him instead of releasing it, drawing her into a hug. Chuka wraps both arms
+around her, pulling her close against his chest, her arms coming up around
+him in return, both of them settling into the embrace.
+BEAT 3 (10-15s): CAMERA: holds close on the embrace, static now. CHUKA
+(quiet, into her hair, a warm exhale of a laugh in his voice): "You're
+crazy." BELLA (muffled, into his chest, smiling): "You're welcome."
+Mood: tender, warm, quietly triumphant — the emotional peak of the scene,
+intimate rather than showy. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Just build."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light,
+handheld camera holding very still, shallow depth of field, single
+continuous interior location.
+CAMERA (overall): a slow, static close two-shot for the whole clip, holding
+on the embrace without cutting — the scene's final image should feel
+settled and unhurried, not rushed toward the next beat.
+BEAT 1 (0-5s): CAMERA: close two-shot, static, both still embracing.
+INTERIOR — same small single-room bedsit apartment, warm bare-bulb light,
+evening, quiet apart from the distant generator hum. CHUKA EZE — mid-30s,
+lean wiry build, medium-dark brown skin, short low-cut natural hair, light
+trimmed beard, calloused hands, plain faded grey T-shirt and dark jersey
+jogger shorts — still holding BELLA COLE — 34-year-old Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose, fitted blush-pink
+cotton T-shirt and high-waisted jeans — close against him, speaks quietly
+over her head, voice thick with intent: CHUKA: "I'll pay you back more
+than this."
+BEAT 2 (5-10s): CAMERA: holds the same static close two-shot, no movement.
+Bella pulls back just enough to look up at his face, her expression warm
+and certain, no doubt in it at all: BELLA: "Just build."
+BEAT 3 (10-15s): CAMERA: remains static, close, letting the moment breathe
+without a cut. They settle back into the embrace, her head resting against
+his chest again, his chin resting lightly on top of her head, both of them
+still and calm in the warm bare-bulb light, the distant Lagos night sounds
+continuing outside the window.
+Mood: quiet, settled tenderness — the scene closing on trust rather than
+triumph. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THREE MONTHS LATER" (Clip 11 | 2:30-2:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Text-card transition
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm, dim, intimate lamp light
+slowly fading to black, handheld camera easing to stillness, shallow depth
+of field, single continuous interior location dissolving to a title card.
+CAMERA (overall): a slow pull-back and fade across the whole clip, wide
+static shot of the room settling into darkness, then a plain on-screen text
+card — the visual opposite of the close intimacy in every prior clip,
+marking a clean time-jump rather than another emotional beat.
+BEAT 1 (0-5s): CAMERA: slow pull-back to a wide static shot of the small
+single-room bedsit apartment — bare walls, the narrow bed, the small
+plastic table with the laptop now closed, the motorcycle helmet and faded
+reflective vest hanging by the door, one warm bare bulb glowing. CHUKA EZE
+and BELLA COLE remain seated together on the edge of the bed in a loose,
+comfortable embrace, small and quiet within the wide frame, no dialogue.
+BEAT 2 (5-10s): CAMERA: continues the slow pull-back, the warm bulb light
+gradually dimming toward black, the two of them fading into silhouette
+as the room darkens, the distant generator hum and okada engine sounds
+fading out with the image.
+BEAT 3 (10-15s): CAMERA: holds on full black for the text card. Plain white
+on-screen text fades in against the black, centered, simple serif font,
+no music, just a soft ambient hush: "Three months later..." Hold on the
+text card to the end of the clip.
+Mood: a clean, quiet time-jump — closing this episode's warmth without
+rushing straight into what comes next. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 18 GROK CLIP PACK — 11 CLIPS, 2:45 TOTAL RUNTIME
+================================================================================
+Note on runtime: this episode's screenplay (EP18_The_Loan.txt) is a single,
+short, tightly-written two-hander scene plus a one-line time-skip card — far
+shorter than Episode 1's multi-scene structure. The clip count above was
+sized to the actual content rather than padded to match a longer episode's
+clip total, per the brief for this episode.
+================================================================================

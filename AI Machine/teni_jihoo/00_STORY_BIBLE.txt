@@ -1,0 +1,600 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — SERIES BIBLE (VERSION 3)
+Supersedes v2. The v2 files are archived in old_structure_v2/ as salvage
+reference only (settings, wardrobe ideas, good lines) — they are NOT canon.
+This document and the PART MAP below are authoritative.
+================================================================================
+
+WHAT CHANGED IN VERSION 3, AND WHY
+--------------------------------------------------------------------------------
+1. PACING. v2 played like a slow soap opera: long grief scenes, quiet
+   introspection, a heroine who mostly absorbed cruelty, and the first real
+   payoff ~50 minutes in. This is a SOCIAL MEDIA drama. The audience scrolls
+   away the moment nothing is happening. v3 keeps 11 long parts (~8-9 min
+   each) but every part is rebuilt around constant forward motion.
+2. THE MIN-JUN HOUSE SCENE IS GONE. Teniola never goes to the Park family
+   home to be humiliated, and she is never made to serve Seo-yeon food.
+   The family humiliation now happens AFTER the breakup is complete, in a
+   PUBLIC venue (see PART 03).
+3. THE AUDIENCE LEARNS SHE IS AN HEIRESS IN PART 01 — the characters don't.
+   Dramatic irony turns every insult into anticipation ("they have no idea").
+4. TENIOLA FIGHTS BACK. She is hurt, and it shows — but she is never a
+   doormat. She slaps Min-jun in Part 02. She delivers exit lines that
+   land. Her tears are real, but they are never her only response.
+5. THE ROMANCE IS REBUILT for real chemistry (see ROMANCE DOCTRINE).
+6. KANG JI-HOON'S LOOK HAS CHANGED (see CAST) — muscular, Greek-god-meets-
+   Korean, hazel-blue eyes. This supersedes every earlier description.
+7. CAMERA LANGUAGE IS REBUILT for the Grok clip packs (see CAMERA
+   DOCTRINE). One static angle per clip is banned.
+
+================================================================================
+PACING DOCTRINE (every part, every scene)
+================================================================================
+- HOOK IN THE FIRST 15 SECONDS of every part: open mid-action, mid-argument,
+  mid-shock. Never open on scenery, a mood, or someone thinking.
+- SOMETHING HAPPENS EVERY 60-90 SECONDS: a reveal, a threat, a slap, a
+  twist, a romantic jolt, a villain move, a reversal. If a stretch of 90
+  seconds has none of these, cut it or compress it.
+- NO SCENE IS "ABOUT" A FEELING ALONE. Grief, loneliness, longing are shown
+  INSIDE scenes where something is also happening (she cries while
+  something is being done to her, or while she is doing something).
+- BACKSTORY IS FLASH-CUTS, NOT SCENES. The six years of sacrifice appear as
+  2-5 second flash inserts punched into present-day confrontations (e.g.,
+  Min-jun says "I built my career" → FLASH: Teni paying his tuition).
+- SMALL PAYBACK EVERY PART: the villains must lose something — even a
+  small face-slap — in every single part, building to bigger ones.
+- EVERY PART ENDS ON A CLIFFHANGER: a door opening, a call, a name, a
+  threat, a kiss interrupted, "…she's WHO?"
+- EMOTION STAYS HUMAN AND HEARTFELT: pace is fast, but the big emotional
+  beats (the restaurant, the rain, the parents' arrival, the confession)
+  still get real breath — measured in seconds of close-up on faces, not
+  minutes of empty scene.
+
+================================================================================
+CAMERA DOCTRINE — FOR EVERY GROK CLIP (NON-NEGOTIABLE)
+================================================================================
+The v2 clip packs mostly held ONE camera angle per beat and rarely showed
+anyone reacting. That is why they felt flat. From v3:
+
+1. EVERY 15-SECOND CLIP HAS 4-6 DISTINCT SHOTS, written as a numbered SHOT
+   LIST with timecodes (e.g. SHOT 1 (0-3s), SHOT 2 (3-5s) ...). Never fewer
+   than 4. No single shot longer than 5 seconds unless it is a deliberate
+   slow push-in on a face at a peak emotional moment (max one per clip).
+2. EVERY CLIP WITH 2+ PEOPLE INCLUDES AT LEAST TWO REACTION SHOTS — the
+   face of someone who is LISTENING, WATCHING, or BEING HIT by what just
+   happened. When a line lands, we CUT TO THE PERSON IT LANDS ON.
+3. EVERY SHOT NAMES: shot size (extreme close-up / close-up / medium close-
+   up / medium / wide / extreme wide), angle (eye-level / low-angle /
+   high-angle / over-the-shoulder / POV / Dutch tilt / overhead), and
+   movement (static / slow push-in / pull-back / whip-pan / handheld drift /
+   tracking / orbit / crash zoom / rack focus).
+4. EVERY SHOT OF A FACE NAMES A MICRO-EXPRESSION, not just an emotion:
+   eyes glistening then spilling, a swallow, jaw clenching, nostrils
+   flaring, lips parting, a blink that holds too long, a trembling chin, a
+   forced smile cracking, pupils flicking between two people, a breath
+   caught and held.
+5. USE INSERTS: hands (tightening on a glass, trembling on a bangle, almost
+   touching), objects (the watch on the floor, the phone screen, the ring),
+   feet (stepping back, heels stopping). At least one insert every 2 clips.
+6. USE THE FULL ANGLE VOCABULARY across a scene: low-angle for power
+   (Chief Adenuga's entrance, Ji-hoon), high-angle for humiliation (Teni
+   alone in the rain), over-the-shoulder for confrontation, POV for
+   discovery (Teni seeing the kiss through glass), orbit for romance,
+   crash zoom for shocks, rack focus to shift attention between two faces,
+   slow motion (state it) for peak moments (the wine pour, the slap, the
+   dropped glass).
+7. ROMANCE SHOTS: extreme close-ups of eyes meeting, of lips, of hands
+   almost touching then touching; shallow focus with the world blurred
+   out; slow orbit around the couple; over-the-shoulder shots where the
+   foreground shoulder is out of focus and the other face is sharp.
+8. EVERY CLIP ENDS ON THE STRONGEST IMAGE — usually a reaction close-up —
+   so the cut to the next clip lands.
+9. Still keep: fixed clock-position BLOCKING restated every clip, full
+   character descriptions repeated every clip, one speaker per line with
+   "(SPEAKING; only X speaks this line)", Mood line, Duration line.
+
+GOLD-STANDARD CLIP FORMAT (copy this structure exactly):
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Say it."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic moody night-interior style, warm amber practical lighting, shallow
+depth of field, anamorphic lens flare, subtle handheld energy. INTERIOR —
+LUMIÈRE RESTAURANT PRIVATE DINING ROOM, Victoria Island, Lagos, night.
+BLOCKING (fixed, restate): TENIOLA stands at 6 o'clock by the glass door.
+MIN-JUN stands at 12 o'clock behind the table. SEO-YEON sits at 2 o'clock.
+Teniola and Min-jun a full table's length apart, all three faces open to
+camera.
+CHARACTERS: [full canonical description + this part's wardrobe for each
+person in frame, repeated in full]
+SHOT LIST:
+SHOT 1 (0-3s): medium close-up, eye-level, slow push-in on TENIOLA — chin
+lifted, eyes glistening but steady, jaw set. TENIOLA (SPEAKING; only
+Teniola speaks this line, low, shaking): "Say it."
+SHOT 2 (3-5s): reaction close-up, SEO-YEON — her eyes drop to her
+glass, a guilty swallow, fingers tightening on the stem.
+SHOT 3 (5-9s): over-the-shoulder from behind Teniola (her braids soft and
+out of focus in the foreground), MIN-JUN sharp in the background, he
+exhales, finally meets her eyes. MIN-JUN (SPEAKING; only Min-jun speaks
+this line, flat, tired): "You don't come from anything, Teni."
+SHOT 4 (9-12s): extreme close-up, TENIOLA's eyes — one tear spills and
+tracks down her cheek; she does not blink.
+SHOT 5 (12-15s): insert, low angle at floor level — the engraved gold
+watch lying face-up on the marble, "FOUR YEARS. STILL YOU." catching the
+candlelight, slow rack focus up to Teniola's hand trembling at her side.
+SOUND: restaurant hush, a fork set down somewhere, her unsteady breath.
+Mood: the exact second love turns into evidence. Duration: 15 seconds.
+--------------------------------------------------------------------------------
+
+================================================================================
+ROMANCE DOCTRINE — TENIOLA & JI-HOON (real chemistry, slow burn, then fire)
+================================================================================
+Ji-hoon is the cold CEO. The chemistry comes from the ice cracking ONLY for
+her, in small, precise, unmistakable ways — and from Teniola being the one
+person who is not afraid of him and makes him almost smile.
+RULES:
+- BANTER FIRST. Their dialogue is quick, dry, and funny. She teases; he
+  answers with deadpan honesty that accidentally reveals he cares.
+- HE NOTICES EVERYTHING. He remembers details she mentioned once. He acts
+  on them without comment. He never says "I care." He just does it.
+- PROXIMITY AND TOUCH ARE EARNED AND ESCALATE: a handkerchief (P04) →
+  his hand at the small of her back steering her past a crowd (P05) →
+  his jacket around her wine-soaked shoulders (P06) → wiping wine from her
+  collarbone with the same handkerchief (P06) → publicly taking her hand
+  (P08) → a near-kiss interrupted (P08) → the first kiss (P09) → the
+  confession on his knees (P10) → the wedding kiss (P11).
+- THE LOOK: in every shared scene, include at least one moment where he
+  looks at her when she isn't looking — and one where she catches him.
+- PROTECTIVE, NOT POSSESSIVE: he defends her in public; in private he asks
+  what she wants. He never overrides her choices.
+- SHE AFFECTS HIM PHYSICALLY: his jaw tightens, his breath stops, his
+  hand flexes at his side, his ears redden, he looks away first.
+- HE AFFECTS HER TOO: heat in her cheeks for the right reason now; she
+  bites back a smile; she forgets what she was saying.
+- ONE ROMANTIC SET-PIECE PER PART FROM P04 ON (listed in the PART MAP).
+- Keep all intimacy tasteful: charged glances, touch, kisses, forehead
+  touches, falling asleep on his shoulder. No explicit content.
+
+================================================================================
+CAST — CANONICAL PHYSICAL DESCRIPTIONS (supersede ALL earlier descriptions)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian heiress, sole daughter of Adenuga
+Global Holdings. Lives quietly in Lagos under her plain first name to find
+out who will love her without her surname. PHYSICAL (reference photo is the
+exact canonical face):
+  - SKIN: fair, luminous light golden-honey skin with a warm, dewy glow —
+    always radiant on camera. NEVER dark-skinned or caramel-brown.
+  - HEIGHT: 5'6" (168cm); often in nude strappy stiletto heels.
+  - BODY: slim-thick hourglass figure — small defined waist, full bust,
+    wide rounded hips, full curvy backside, full thighs, long toned legs,
+    slender arms, delicate hands. Graceful, upright posture.
+  - FACE: soft heart-shaped oval face, high rounded cheekbones, softly
+    defined jaw, small chin, small straight nose with a gently rounded tip,
+    softly arched full dark brows, a tiny beauty mark on her left cheek
+    just below the eye, full soft lips in glossy nude-pink, a small closed-
+    lip half-smile as her resting expression.
+  - EYES: large almond-shaped striking hazel-green eyes (gold-green with a
+    darker ring), long thick dark lashes.
+  - HAIR: extremely long honey-blonde/caramel knotless box braids with dark
+    roots, crisp center part, softly laid baby hairs, loose past her waist
+    by default.
+  - SIGNATURE JEWELRY: small diamond studs and a dainty gold chain with a
+    tiny heart pendant.
+  - TELL: under humiliation, heat rises up her neck into her face, her
+    breathing goes shallow, her hand tightens around whatever she holds.
+  - VOICE: elite, polished British Received Pronunciation (RP) English —
+    crisp, upper-class, beautifully enunciated London/Oxbridge diction,
+    warm and clear, NEVER a Nigerian or American accent. Quick and witty in
+    private; cutting and calm when she fights back.
+  - Hidden-identity wardrobe (P01-P05): quiet, unbranded, flattering,
+    colorful — never poor-looking. From the Ball (P06) on: visible couture,
+    no repeats.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, born and raised in
+Lagos, Executive Director and future Chairman of Kang Group. PHYSICAL (NEW,
+CANONICAL — supersedes every "tall, lean, grey-blue eyes" description):
+  - BUILD: 6'2" (188cm), powerfully muscular athletic build — broad
+    shoulders, a sculpted chest, thick defined arms, a tapered waist; a
+    physique like a classical Greek marble statue, obvious even under a
+    tailored suit.
+  - FACE: a striking fusion of an ancient Greek god and a Korean leading
+    man — a strong straight classical nose, high chiseled cheekbones, a
+    sharp sculpted jaw, full well-defined lips, smooth light-golden skin,
+    Korean-shaped eyes set under straight dark brows.
+  - EYES: arresting hazel-blue eyes — warm hazel-gold around the pupil
+    melting into clear blue at the outer ring; startling in close-up.
+  - HAIR: thick dark tousled hair worn slightly long, falling across his
+    forehead, unstructured.
+  - PRESENCE: intense, still, magnetic — rooms quiet when he walks in.
+    Rarely smiles; when he does, it is small and devastating.
+  - WARDROBE: fitted all-black by default (black suit, black shirt open at
+    the collar); vary cut/fabric scene to scene. Breaks from black only for
+    formal/cultural occasions (the registry wedding, the real wedding).
+  - VOICE: low, unhurried, dry, deadpan; control cracks only for her.
+
+PARK MIN-JUN, 26 — Korean-Nigerian investment manager, born and raised in
+Lagos, Teniola's boyfriend of six years. Tall (6'1"), lean-athletic build,
+black hair in a soft side part, dark brown eyes, a clean, polished, softly
+handsome, "trustworthy" face. Sharp navy/charcoal suits once risen; humble
+clothing only in flash-cuts. Ambitious, charming, status-hungry, ashamed of
+the woman who built him.
+
+THE PARK FAMILY — average, comfortable (never poor) Yaba family.
+MRS. PARK, mid-50s, warm round face, greying hair, fond of bright ankara and
+aso-oke; took Teniola's money for years calling her "our daughter-in-law."
+MR. PARK, late 50s, mild civil servant, cruel only through "reasonable"
+silence ("A man must marry forward. Not backward."). PARK JI-WOO, 19, high
+black ponytail, cropped hoodies, long acrylic nails, phone always filming.
+
+HAN SEO-YEON, 23 — Korean-Nigerian, Teniola's best friend. Tall (5'7"),
+long dark wavy hair worn loose, a bright confident face, fitted black or
+dark sleek dresses, delicate gold jewelry, designer handbag (vary scene to
+scene). A flicker of "hidden envy" in early scenes. Her father's company
+secretly depends on Adenuga Global.
+
+YOON HAE-RIN, 27 — Korean-Nigerian socialite, Ji-hoon's former fiancée.
+Tall (5'9"), long dark hair with soft face-framing bangs, sharp elegant
+features, fitted black gowns and diamonds formally. Range: controlled/
+superior → restrained jealousy → wounded pride → obsession → breaking.
+
+CHOI YUNA, 26 — socialite in Hae-rin's circle. Dark loose wavy hair, fitted
+tweed or structured designer dresses in dark colors, gold jewelry, 5'7".
+Default expression: subtle smug superiority.
+
+MADAM KANG ("HALMEONI"), 70 — Ji-hoon's grandmother. Silver-white hair in an
+elegant short updo, black-and-gold embroidered traditional robes, 5'5".
+Formidable, funny, mischievous, fiercely loyal to Teniola from the first
+meeting because Teniola answers her honestly.
+
+CHIEF GBADE ADENUGA — Teniola's father, founder/chairman of Adenuga Global.
+Tall (6'2"), commanding build, closely cropped greying hair, neatly trimmed
+grey beard. Cream embroidered agbada with red pocket square and gold-and-
+red pendant (formal); navy pinstripe three-piece (corporate). Deep,
+resonant, unhurried voice.
+
+MRS. RONKE ADENUGA — Teniola's mother. Wavy dark-blonde-highlighted hair
+worn loose, warm expressive face; beaded cream-and-gold lace kaftan gown
+(formal), softer elegant pieces at home. Warm, teasing, steel underneath.
+
+CHAIRMAN KANG — Ji-hoon's father. Tall, silver-white hair, stern bearing,
+charcoal three-piece suits.
+MRS. KANG — Ji-hoon's mother. Elegant dark hair in a neat updo; cream
+blouse-and-skirt at home; black tweed jacket with pearl buttons and pearls
+formally.
+MR. HAN — Seo-yeon's father, owner of Han Logistics Nigeria.
+UNCLE DELE — NEW. Head of the Adenuga family's personal security, 50s,
+broad, calm, grey-flecked beard, dark suit, earpiece. Appears whenever the
+audience is shown Teniola's hidden world.
+
+================================================================================
+WORLD-BUILDING — THE KOREAN-NIGERIAN COMMUNITY OF LAGOS (unchanged)
+================================================================================
+The Kang, Yoon, Han, Choi and Park families are part of a multi-generational
+Korean-Nigerian community in Lagos — fully Nigerian, treated by everyone as
+Nigerian elites. The story's cruelty axis is CLASS/WEALTH and later
+LEGITIMACY/JEALOUSY, never nationality or race.
+
+================================================================================
+WARDROBE & VISUAL RULES (unchanged in spirit)
+================================================================================
+0. NO VISUAL POVERTY-CODING, ever. Modest settings are described with
+   positive color/cleanliness/brightness language (clean warm-white walls,
+   colorful fabrics, tidy, warm light). Never "bare," "worn," "faded,"
+   "grainy." Teniola is radiant/luminous in every appearance.
+1. Every character except the Parks (in flash-cuts only) reads as wealthy.
+2. Teniola's hidden-identity wardrobe runs P01-P05; couture from P06 on.
+3. NO REPEATED OUTFITS across the film except within one continuous scene.
+   To avoid collisions between parts, each part owns a COLOR LANE for
+   Teniola's looks: P01 coral/yellow/sky-blue; P02 soft lilac & white;
+   P03 mint green & cream; P04 rust orange; P05 butter yellow & denim;
+   P06 pale blush (arrival) → emerald couture (after reveal); P07 ivory &
+   gold; P08 deep burgundy; P09 midnight blue & silver; P10 dove grey &
+   black; P11 wedding white/gold + a red Yoruba reception look.
+4. NO PREGNANCY, NO MISCARRIAGE, NO CAR ACCIDENT, NO HOSPITALS anywhere.
+
+================================================================================
+THE BALL — EXACT MECHANICS (PART 06; the centerpiece; unchanged core)
+================================================================================
+- An elite Lagos charity ball. NOT an Adenuga event; nobody expects the
+  Adenugas to be connected to anyone in this circle.
+- Teniola arrives ALONE (Ji-hoon delayed by a Kang Group board crisis he
+  drops the second he hears). She is undefended when it starts.
+- Seo-yeon, Hae-rin and Min-jun converge together — a three-against-one
+  ambush — plus Choi Yuna and onlookers filming.
+- Teniola fights back verbally FIRST (she lands one cutting line about
+  Seo-yeon's father's company) — which is what provokes Seo-yeon to pour
+  the wine. Slow motion. The room gasps.
+- Teniola cries — genuinely — and turns to leave.
+- CHIEF ADENUGA (O.S.): "Who exactly is telling my daughter where she
+  belongs?" — a separate beat — MRS. RONKE ADENUGA: "And who poured wine
+  on my daughter?"
+- Two-stage shock: recognition of THE Adenugas; then realizing "daughter"
+  means Teniola. Mr. Han goes grey. Min-jun drops his glass (slow motion).
+- Teniola: "Since everybody wanted to meet the Adenuga heiress… Hello.
+  Teniola Adenuga."
+- JI-HOON ARRIVES, crossing the ballroom in a straight line; takes off his
+  jacket and puts it around her wine-soaked shoulders. "Did I miss
+  something?" / "Only my public execution." / "Who?" / Min-jun: "And you
+  are—" / "Her husband."
+- She reappears in emerald couture before the part ends.
+- This is the longest part (most clips).
+- LOCKED BALL WARDROBE (identical in the P01 cold open and P06):
+  TENIOLA (arrival): a simple pale blush-pink satin slip gown with thin
+  straps, floor-length, no logos; her gold heart pendant and diamond studs;
+  braids loose past her waist; nude strappy heels. The RED WINE stains the
+  blush satin across the bodice.
+  TENIOLA (after reveal, P06 only): an emerald-green silk couture gown,
+  sculpted off-shoulder bodice, a thigh-high slit, emerald drop earrings,
+  braids swept over one shoulder.
+  SEO-YEON: fitted black velvet one-shoulder gown, gold cuff, gold hoops.
+  HAE-RIN: black strapless column gown, a diamond collar necklace.
+  MIN-JUN: charcoal tuxedo, black bow tie.
+  CHOI YUNA: structured dark-green tweed cocktail dress, gold chains.
+  CHIEF ADENUGA: cream embroidered agbada, red pocket square, gold-and-red
+  pendant, cream fila cap. RONKE: beaded cream-and-gold lace kaftan gown.
+  MR. HAN: black tuxedo. JI-HOON: black tuxedo, black shirt open at collar.
+  SETTING: THE EKO GRAND BALLROOM, Victoria Island — crystal chandeliers,
+  gold-and-ivory décor, a string quartet, white-gloved waiters.
+
+================================================================================
+PART MAP — 11 PARTS, ~8-9 MINUTES EACH (~32-36 clips of 15s per part; the
+Ball ~40). Each entry lists scenes in order, the payback, the romance beat
+(from P04), and the cliffhanger.
+================================================================================
+
+PART 01 — "THE ROOM THAT WASN'T HERS"
+  1. COLD OPEN (the Ball, tease): the circle of mockery, Hae-rin's line, the
+     wine pour in slow motion, Teniola's tears, the two parents' lines, every
+     face freezing — HARD CUT TO BLACK. Title. SUPER: SIX MONTHS EARLIER.
+  2. "FOUR YEARS": Teniola, glowing, picks up the engraved anniversary watch
+     ("FOUR YEARS. STILL YOU.") from a jeweller — intercut with 2-5s FLASH-
+     CUTS of six years of sacrifice (tuition paid on her laptop, nursing
+     Mrs. Park through a fever at home at 2 a.m., screaming at his
+     graduation, tying his tie before his first interview). Fast, warm.
+  3. "JUST TENI": Min-jun's corporate reception. A colleague asks "And this
+     is—?" Half-second hesitation: "Teni." Not girlfriend. In the car she
+     calls it out; he snaps "People in those circles are different."
+  4. THE AUDIENCE LEARNS: Teniola alone on a quiet street after the car
+     drops her. A black Maybach glides up. UNCLE DELE steps out: "Your
+     father asks when you are coming home, Miss Adenuga." Teniola: "When
+     someone loves me for nothing." She waves the car away. (The audience
+     now knows. No character does.)
+  5. HER BEST FRIEND: boutique with Seo-yeon — warm, funny — Seo-yeon's
+     "hidden envy" glance at Teniola's reflection. Mum calls (intercut with
+     the Ikoyi mansion): "Does this man know who you are?" "Not yet."
+     Seo-yeon overhears only "…he doesn't know yet" and misreads it.
+  6. CLIFFHANGER: That night Teniola calls Min-jun to plan the anniversary
+     dinner — it rings out. CUT TO: a car park, Min-jun's phone buzzing
+     "TENI ❤" face-down on a dashboard while he kisses Seo-yeon.
+  PAYBACK: none yet — the cold open promises it.
+
+PART 02 — "THREE MONTHS"
+  1. Open on the kiss from P01's cliffhanger continuing — then Min-jun
+     answering Teniola's next call with Seo-yeon's lipstick on his collar:
+     "Work, babe. Long night."
+  2. THE SIGNS (fast, 60-90s): cancelled dinners, a new cologne, Seo-yeon
+     suddenly "too busy," Min-jun flinching when Teniola touches his phone.
+  3. THE OCCASION: Seo-yeon texts "Dinner tomorrow? I miss you." Teniola
+     decides to surprise Min-jun after, watch in her bag.
+  4. THE RESTAURANT: she arrives early, sees them kissing through the glass
+     (POV). The watch box drops; the watch slides face-up. "How long?"
+     "HOW LONG?!" "Three months." Seo-yeon's shame turns defensive. Min-jun's
+     ugliest lines ("You don't come from anything… You helped me survive my
+     old life. She belongs in my new one.") — each line intercut with a
+     flash-cut of what Teniola gave him.
+  5. PAYBACK: TENIOLA SLAPS MIN-JUN. The whole restaurant hears it. Then,
+     to Seo-yeon, quietly: "Enjoy him. I've already paid for everything
+     he's wearing." She leaves the watch on the floor and walks out.
+  6. THE RAIN: she holds it together to the car park — then breaks
+     completely inside her car, rain hammering the roof. Real, raw, long
+     close-ups (this is the one big grief beat; ~45-60s).
+  7. CLIFFHANGER: her phone lights up — MRS. PARK: "Teniola, come to
+     Min-jun's celebration at The Orchid House on Saturday. Wear something
+     decent. And bring the family bangle." She thinks it's reconciliation.
+  NOTE: NO pregnancy, NO baby shoes. Motivation = anniversary alone.
+
+PART 03 — "SPONSOR IS NOT FAMILY" (replaces "After Him"; no Park-house scene)
+  1. Teniola arrives at THE ORCHID HOUSE, an upscale Ikoyi event garden —
+     fairy lights, 60+ guests, a live highlife band — hoping for an apology.
+     She walks in and sees the banner: "MIN-JUN ♥ SEO-YEON — WELCOME TO
+     THE FAMILY." It is their introduction/engagement party. She was
+     invited to be humiliated.
+  2. THE PUBLIC HUMILIATION (in front of all the guests, never at the Park
+     house, never serving food): Mrs. Park announces her to the crowd as
+     "the girl who sponsored my son's school fees — let us thank her";
+     mocking applause. Mrs. Park demands the bangle; it sticks on Teniola's
+     knuckles; nobody helps; Mrs. Park slides it onto Seo-yeon's wrist.
+     Ji-woo livestreams. Mr. Park: "A man must marry forward. Not backward."
+     Mrs. Park: "Sponsor is not family!" Min-jun says nothing — then
+     "Don't make this ugly, Teni."
+  3. TENIOLA HITS BACK (payback): voice shaking but clear, to the whole
+     garden: "I paid for his degree. His Master's. His first suit. The
+     aso-oke you're wearing, Aunty. You didn't lose a sponsor today. You
+     lost the only person in this family who ever gave without counting."
+     A few guests stop laughing. One claps once, then stops. She walks out
+     with her head up.
+  4. OUTSIDE, THE RAIN: the moment she's past the gate she breaks. Ji-woo's
+     post goes live ("WHEN THE SPONSOR DOESN'T KNOW IT'S OVER 😂"),
+     Seo-yeon likes it. Then — Uncle Dele's umbrella appears over her. The
+     Maybach. Ji-woo, filming from the gate, zooms in, sees only a black
+     car: "She called an Uber to cry in." Laughter.
+  5. HER MOTHER: in the car, Ronke is already inside the Maybach, having
+     driven over herself. Teniola collapses into her arms. "Promise you
+     won't tell Daddy. Not yet." Ronke, steel: "…Not yet."
+  6. THE LAST QUESTION (fast): café, Teniola returns nothing — she asks
+     Min-jun one thing: "If you'd known I had money, would any of this be
+     different?" He doesn't answer fast enough. "Thank you. For answering."
+  7. CLIFFHANGER: a bank letter — to close their joint account both
+     signatures are required at the Ikoyi Registry, Monday, 10 a.m. Min-jun
+     texts: "I'll be there. Seo-yeon's coming too."
+
+PART 04 — "FORTY-NINE MINUTES"
+  1. OPEN ON THE JILTING: the Ikoyi Registry ceremonial hall — Hae-rin walks
+     in and publicly abandons Ji-hoon in front of both families. Ring box in
+     his palm. The room frozen. Ji-hoon dismisses everyone. (Reaction shots
+     of every family member.)
+  2. DOWNSTAIRS: Teniola signing the account closure. Min-jun and Seo-yeon
+     arrive late, arm in arm, the bangle on Seo-yeon's wrist. They mock her
+     for being alone. Seo-yeon: "Honestly, Teni — who would marry you now?"
+  3. THE GARDEN BENCH: Teniola escapes to the registry garden, fighting
+     tears. Ji-hoon, on the same bench in his grey wedding suit. The
+     handkerchief. "Do I look that terrible?" "Yes." Her first laugh since
+     the restaurant. ROMANCE SET-PIECE: two strangers trading their worst
+     days in rapid, funny, raw lines; he looks at her while she talks; she
+     catches him.
+  4. PAYBACK + PROPOSAL: Min-jun and Seo-yeon pass the garden, and Seo-yeon
+     repeats loudly, "Who'd marry her now?" Ji-hoon stands: "I would."
+     Everyone freezes. Teniola, stunned, then: "Your bride ran away. My
+     groom upgraded. Let's disappoint everybody efficiently." He offers his
+     hand. Min-jun's face — a crash zoom.
+  5. THE CERTIFICATE: the registrar: "How long have you known each other?"
+     "Forty-seven minutes." "Forty-nine." "You counted?" "Accuracy matters."
+     They sign. Min-jun and Seo-yeon watching from the doorway, stunned.
+  6. CLIFFHANGER: outside — "Teniola Adenuga." He stops. "…Adenuga?" "Kang
+     Ji-hoon?" "Oh no." "Agreed." Both phones ring at once: DAD / FATHER.
+
+PART 05 — "THE CONTRACT"
+  1. Open mid-chaos: both phones still ringing; they answer at the same time
+     — split-screen parental meltdowns.
+  2. THE KANG FAMILY MEETS HER: Chairman Kang cold, Mrs. Kang warm, MADAM
+     KANG testing her — Teniola answers honestly, Madam Kang laughs and
+     takes her side forever ("Finally. One who doesn't flatter me.").
+     Chairman Kang: "For the first time in your life, an impulsive decision
+     I approve of."
+  3. THE ADENUGAS MEET HIM: Chief Adenuga circles Ji-hoon. "You married my
+     daughter after knowing her one hour?" "Forty-nine minutes." Teniola
+     closes her eyes; her father roars with laughter.
+  4. THE CONTRACT: one year, separate bedrooms, no emotional expectations,
+     quiet divorce. His condition: "While you're my wife, nobody disrespects
+     you." "Very CEO of you." "I'm serious."
+  5. ROMANCE SET-PIECE — 2 A.M. KITCHEN: she can't sleep, finds him in the
+     kitchen shirtless under an open black shirt, cooking ramyeon. She
+     teaches him to add pepper; he tears up at the heat; she laughs; he
+     almost smiles. She mentions the video Ji-woo posted. He says nothing —
+     CUT TO: next morning, the video is gone from every platform, and
+     Ji-woo's account suspended. He never mentions it.
+  6. QUIET CARE, FAST (a 45-second montage, not a scene): house warmer the
+     morning after she said it was cold; cases of her favorite Nigerian tea;
+     a blanket placed over her asleep on the sofa; "I can buy these things
+     myself." "Then consider me annoying you for free."
+  7. PAYBACK: Min-jun's company loses a Kang Group pitch the same week —
+     nobody tells him why.
+  8. CLIFFHANGER: an invitation to the Lagos Heritage Charity Ball. Ji-hoon
+     is called into an emergency board session — "Go ahead. I'll be twenty
+     minutes behind you." Across town, Seo-yeon gets the guest list: Teni's
+     name is on it. She calls Hae-rin: "You'll want to see this."
+
+PART 06 — "THE BALL" (centerpiece; longest part; mechanics above)
+  1. Teniola arrives alone in pale blush. Whispers. Choi Yuna spots her.
+  2. Seo-yeon, Hae-rin and Min-jun converge. Escalating three-way ambush.
+  3. Teniola hits back first, calmly, about Seo-yeon's father's company.
+  4. The wine. Slow motion. The gasp. Teniola cries in front of the room.
+  5. The two parental lines. The room's two-stage shock. Mr. Han grey.
+  6. "Hello. Teniola Adenuga." Min-jun's glass shatters.
+  7. Seo-yeon learns 60% of her father's business is Adenuga contracts.
+     Min-jun: "Why didn't you tell me?" "Because I wanted to know whether
+     you could love a woman you believed had nothing. Now I know."
+  8. JI-HOON ARRIVES. Jacket around her shoulders. "Her husband."
+  9. ROMANCE SET-PIECE — THE CAR: he wipes wine from her collarbone with
+     the same handkerchief from the registry. "You cried in front of them."
+     "I did." "Next time, cry in front of me." Their faces very close.
+  10. CLIFFHANGER: she re-enters the ballroom in emerald couture on his arm
+     — every head turns — and across the room Hae-rin whispers to Yuna:
+     "He'll tire of her. And I'll make sure of it."
+
+PART 07 — "WHAT MY NAME CAN DO"
+  1. Open: the morning headlines; Min-jun's phone exploding.
+  2. Min-jun dumps Seo-yeon to chase Teniola. Seo-yeon slaps him: "You made
+     exactly the same decision twice."
+  3. The Parks arrive at the Adenuga gates with gifts; Mrs. Park on her
+     knees; she returns the bangle; Teniola declines it: "Keep it. It was
+     always the only thing in that house that was really yours to give."
+  4. Min-jun ambushes her with flowers outside Adenuga Global. "Six years
+     can't mean nothing." "They taught me what never to accept again." "He
+     doesn't know you like I do." JI-HOON (behind him): "Fortunately."
+  5. Business consequences: Min-jun storms Ji-hoon's boardroom; the due-
+     diligence file (misused confidential information). "My wife didn't
+     destroy your career. You did."
+  6. Seo-yeon's family fallout — Mr. Han's contract under review; Seo-yeon
+     realizes what she threw away.
+  7. ROMANCE SET-PIECE: rooftop, night — he teaches her the Korean phrase
+     his grandmother taught him; she teaches him a Yoruba one; their hands
+     touch on the railing and neither moves away.
+  8. CLIFFHANGER: Hae-rin walks into Kang Group, heels clicking, and opens
+     Ji-hoon's office door without knocking.
+
+PART 08 — "NOT HIS WORLD"
+  1. Hae-rin in the office; Teniola on his couch eating lunch. "Who is she?"
+     "My wife." "Your what?" "The word hasn't changed."
+  2. Hae-rin allies with Choi Yuna; the socialite circle corners Teniola at
+     an exclusive event — LEGITIMACY snobbery (she "bought" her way in with
+     a stunt marriage; no lineage alliance), Hae-rin's raw jealousy under
+     it. Teniola parries every line.
+  3. Ji-hoon hears; at the next event he confronts Hae-rin in front of the
+     circle: "You abandoned me. She didn't." Takes Teniola's hand — the
+     first public claim, by choice.
+  4. ROMANCE SET-PIECE: a balcony after the event — she thanks him; he says
+     he didn't do it for her; she calls his bluff; foreheads nearly touch;
+     the near-kiss — interrupted by Madam Kang barging in, delighted.
+  5. CLIFFHANGER: Hae-rin and Seo-yeon meet. "You hate her too." A folder
+     of photos slides across a table.
+
+PART 09 — "ENOUGH"
+  1. The tabloid storm: "CONTRACT DYNASTY? Adenuga heiress & Kang heir in
+     cynical merger marriage." Reporters mob her outside a hotel.
+  2. Ji-hoon cuts through security. Reporter: "How much have you spent on
+     your wife?" "Not enough."
+  3. In the car: "You don't like me at all." "Correct." "You're terrible at
+     proving it."
+  4. THE FRAMED BRACELET at a charity gala: Yuna plants a diamond bracelet
+     in Teniola's bag; security; whispers; Hae-rin "Teniola…?" Ji-hoon:
+     "Play the cameras. Every camera." Footage exposes Yuna. "Anyone else
+     interested in humiliating my wife tonight? Good."
+  5. Outside, Hae-rin: "Tell her this marriage means nothing!" He cannot say
+     it. He walks away. Teniola realizes.
+  6. ROMANCE SET-PIECE — THE FIRST KISS: in the rain outside the gala, she
+     follows him. "Why couldn't you say it?" He turns. "Because it isn't
+     true." The kiss.
+  7. CLIFFHANGER: Hae-rin, alone in her car, opens a photo on her phone —
+     the signed one-year contract.
+
+PART 10 — "ELEVEN DAYS"
+  1. The leak: "KANG MARRIAGE WAS A CONTRACT." Teniola humiliated publicly
+     again, assumes he'll let her go, packs quietly.
+  2. Ji-hoon comes home to an empty room — the cold CEO panics. Calls; no
+     answer. Mrs. Kang: "You love her." Madam Kang: "Then why are you still
+     standing in my house?"
+  3. THE STEPS (the emotional climax — give it breath): he finds her on the
+     registry steps where they met. "Come home." "Your company—" "I don't
+     care." He kneels — the man who kneels for no one. The confession (the
+     warm house, the tea, the songs that make her cry, "I have to remind
+     myself prison would be inconvenient," "This hasn't been a contract for
+     a very long time. I love you.").
+  4. Hae-rin's final defeat: "You were supposed to marry me." "I was
+     supposed to sign papers with you. I married her. You left. She
+     stayed."
+  5. Seo-yeon's apology: "You didn't owe the heiress respect. You owed the
+     woman you called your friend respect."
+  6. CLIFFHANGER: Ji-hoon, on one knee again — this time with a ring. "Marry
+     me. Properly. With everyone watching."
+
+PART 11 — "THE REAL WEDDING"
+  1. Two houses, one morning — both families preparing, Madam Kang and Mrs.
+     Ronke Adenuga conspiring together.
+  2. The ceremony blending Yoruba and Korean traditions (the bowing, the
+     spraying, the fathers' words).
+  3. The toast; the first dance; Min-jun seen once outside the gates,
+     glimpsed and forgotten.
+  4. "There are technically eleven days remaining." "So?" "Request denied."
+     The kiss.
+  5. Final voiceover (from "full story"), final wide image.
+
+================================================================================
+FILES PER PART
+================================================================================
+PARTxx_<Title>.txt              — the screenplay (source of truth for story,
+                                  dialogue, wardrobe, settings).
+PARTxx_GROK_CLIP_PROMPTS.txt    — the Grok 15-second clip pack, built to the
+                                  CAMERA DOCTRINE and GOLD-STANDARD format.
+================================================================================

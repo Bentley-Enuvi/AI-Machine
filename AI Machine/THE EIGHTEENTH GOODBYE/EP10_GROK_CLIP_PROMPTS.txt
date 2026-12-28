@@ -1,0 +1,502 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 10 "SEVEN DAYS"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REBUILT — SEVENTEENTH CALIBRATION: BRIGHT, STEADY CAMERA, 4 ANGLES PER CLIP,
+FLASHBACK/DREAM SHOWN NOT TOLD, FULL WARDROBE EVERY CLIP]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Source of truth for story/dialogue: EP10_Seven_Days.txt. This file is the
+  Grok production version only.
+- Grok does not remember earlier prompts. Every clip below is fully self-
+  sufficient: every character's face, skin tone, outfit, hair, makeup and
+  the named location are written out in full every time, on purpose.
+- PICTURE RULE — NETFLIX STANDARD, ALWAYS BRIGHT: premium streaming-drama
+  quality, sharp 4K detail, clean professional lighting, rich natural
+  colour, high-key and crisp. Daytime is bright daylight; night interiors
+  are brightly lit by white ceiling lights and white cove lighting. Never
+  describe any shot as warm, amber, golden-glow, grainy, dim, moody or
+  candlelit.
+- CAMERA RULE — STEADY CAMERA ONLY: tripod, dolly, slider or gimbal. No
+  shaky handheld. Every clip has 3-4 SHOTS with timings and hard cuts.
+  Inserts on every important detail (phone screens with readable text,
+  hands, food, spilled water, the whiteboard). Cut to the LISTENER'S
+  reaction as often as to the speaker. No slow push-ins, no dead holds —
+  every clip has action.
+- SKIN-TONE RULE (fixed, lightest to darkest): BELLA very light fair (the
+  lightest) — CLARISSA light fair-honey — PRECIOUS smooth caramel — FIONA
+  very deep dark ebony. Fiona is the ONLY dark-skinned woman on screen; every
+  other woman, including extras, is light-brown or lighter.
+- FIONA'S MAKEUP RULE: her weird "lightening" makeup and cheap wig change in
+  every scene and are described in full in every clip she appears in. It
+  should look odd and try-hard, never classy.
+- DREAM RULE: Clarissa's dream is SHOWN, never narrated. ENTER: a fast (1-2
+  second), smooth, steady zoom into her sleeping face. INSIDE: acted scene
+  on location, people speaking to each other, bright. EXIT: hard cut back to
+  an extreme close-up of her face, then the camera ZOOMS OUT to the room.
+  Then the others react out loud.
+- CRITICAL RULE — PHONE CALLS / ONE FACE ON SCREEN: the unseen caller is
+  labelled "(female V.O., audio-only)" and the visible character's mouth is
+  stated to stay CLOSED and still during the caller's lines.
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN: every multi-person clip states
+  fixed LEFT-to-RIGHT positions; the position is restated next to each name;
+  every spoken line is marked SPEAKING with the other visible people ruled
+  out. In the living room and at the dining table the four women are always,
+  LEFT to RIGHT: PRECIOUS — FIONA — BELLA — CLARISSA.
+- Generate IN ORDER, 1 through 28. Paste one "GROK PROMPT" block per
+  generation. Total runtime: 28 x 15s = 7:00.
+
+================================================================================
+MASTER CHARACTER SHEET — EPISODE 10 (PRAYER WEEK, DAY THREE)
+================================================================================
+
+BELLA COLE, 34 — Nigerian woman, fuller hourglass build, 5'6", very light
+fair skin (the lightest of the four women), high cheekbones, large hazel-
+green eyes, long dark brown softly wavy hair with subtle balayage. Tell: jaw
+sets hard, chin lifts, before tears. Voice: clear Lagos alto; short husky
+surprised laugh. Fasting: no makeup, tired eyes, still beautiful.
+  6 A.M. KITCHEN: coral satin pajama set (short-sleeve button top, long
+  trousers), hair in a loose high bun, barefoot.
+  MARKET: pastel mint linen shirt-dress, white sneakers, tortoiseshell
+  sunglasses, hair in a low ponytail, small gold hoops.
+  PRAYER NIGHT / SLEEP: flowing lavender kaftan with silver embroidery at
+  the neckline, hair loose over her shoulders, barefoot.
+
+FIONA BELLO, 36 — Nigerian woman, tall, statuesque, 5'9", very deep dark
+ebony skin, sculpted cheekbones, long neck, large almond eyes, full lips —
+striking underneath it all, though she has never once believed it. Tell:
+pulls the wig's hair over her cheek, turns her face from light and cameras,
+eyes to the floor, one-word answers. Voice: soft, careful, a defensive edge.
+  6 A.M. KITCHEN: bubblegum-pink oversized T-shirt printed "SAVAGE" in gold
+  letters, lime-green leggings, fluffy yellow slippers; MAKEUP: foundation
+  four shades too light, ashy-grey against her dark neck and ears, orange
+  concealer patches under her eyes, brows drawn thick and square; WIG: short
+  ginger bob with a visible lace edge.
+  MARKET: purple-and-orange Ankara jumpsuit under a sequined denim jacket,
+  red sneakers, a stack of beaded bracelets, a leopard-print bum bag;
+  MAKEUP: chalky white setting powder all over, two bright pink blusher
+  circles on her cheeks, glitter-green eyeshadow, frosted lilac lipstick,
+  her dark neck and hands untouched; WIG: platinum-blonde curly wig with a
+  visible lace edge.
+  PRAYER NIGHT / SLEEP: turquoise satin maxi dress with a clashing mustard-
+  yellow scarf knotted at the neck, big gold hoop earrings; MAKEUP:
+  foundation too light ending in a hard line at the jaw, brows drawn too
+  high, bright blue eyeshadow, pale pink lipstick overlined in dark brown
+  liner; WIG: long straight burgundy wig with a visible lace edge.
+
+CLARISSA ETIM, ~30 — Nigerian woman, soft curvy build, 5'4", light fair-
+honey skin, round open expressive face, deep dimples, small gap in her front
+teeth, medium-length knotless box braids. Tell: palm pressed flat to her
+chest when something feels wrong. Voice: soft, slightly hesitant, a quick
+nervous laugh.
+  6 A.M. KITCHEN: white cotton nightdress with small blue flowers, braids
+  piled in a high bun, barefoot.
+  PRAYER NIGHT / SLEEP: sky-blue Ankara maxi skirt, fitted white T-shirt,
+  braids loose over one shoulder, small pearl studs.
+
+PRECIOUS BALOGUN, 39 — Nigerian woman, statuesque, full-figured, 5'7",
+smooth caramel skin, always in full glam (bold wine-red lipstick, dramatic
+lashes, razor-sharp brows), a different expensive lace-front wig every
+scene. Tell: fingers tick an invisible tally against her thumb; laugh a
+half-beat too loud. Voice: loud, theatrical; put-on British accent slipping
+into hard Lagos pidgin. Always dressed wrong for the occasion.
+  6 A.M. KITCHEN: gold silk robe with feathered cuffs over gold satin
+  pajamas, gold mules; WIG: sleek jet-black chin-length bob.
+  BANANA ISLAND: hot-pink power suit with gold buttons, a white silk
+  camisole, gold pointed heels, oversized white sunglasses; WIG: long
+  platinum-blonde straight wig.
+  GATE / PRAYER NIGHT: silver sequined wide-leg jumpsuit, a white faux-fur
+  stole, diamond drop earrings, stack of gold bangles; WIG: big voluminous
+  curly honey-blonde wig.
+  SLEEP: red satin nightgown with feathered cuffs, a leopard-print silk eye
+  mask pushed up on her forehead, the curly honey-blonde wig still perfect,
+  full glam still on.
+
+SUPPORTING (this episode):
+- MAMA IYABO — fruit seller, Nigerian woman, 50s, plump, light-brown skin,
+  a bright yellow-and-green Ankara buba and wrapper, a matching head-tie, a
+  money pouch at her waist, a big laugh.
+- THE LITTLE GIRL — Nigerian girl, about six, light-brown skin, two puffs of
+  hair with red bobbles, a blue-and-white checked school uniform.
+- HER MOTHER — Nigerian woman, 30s, light-brown skin, a navy office skirt
+  suit, a braided ponytail, a handbag on her arm.
+- MARY — Precious's housekeeper, Nigerian woman, early 20s, slim, light-
+  brown skin, cornrows, a neat grey housekeeper's dress with a white apron.
+- TOLU — Precious's friend in London, heard only: (female V.O., audio-only),
+  a loud Nigerian-British voice.
+- MR. MUSA — estate security guard, Nigerian man, 50s, lean, medium-brown
+  skin, grey moustache, a crisp navy security uniform with a peaked cap, a
+  clipboard.
+- THE ELDEST KINSMAN (dream) — Nigerian man, 70s, deep-brown skin, white
+  beard, a red chieftaincy cap, a black-and-white patterned Igbo isiagu
+  top over a black wrapper, holding a folded document.
+- THE COUSIN (dream) — Nigerian man, 40s, stocky, medium-brown skin, a black
+  kaftan, a black cap, furious.
+- YOUNG CHIDI COLE (dream) — Nigerian man, 28, tall, lean, deep-brown skin,
+  a short black beard, a black senator kaftan with a black-and-gold beaded
+  cap, very still, eyes down.
+- THE VEILED WOMAN (dream) — a Nigerian woman whose face is NEVER seen: a
+  black lace mourning blouse and wrapper, a black lace shawl drawn over her
+  head and across her face; only her light-brown hands are visible, bare of
+  jewellery.
+
+================================================================================
+RECURRING SETTINGS
+================================================================================
+BELLA'S APARTMENT — a luxury high-rise apartment in Lekki Phase 1, Lagos:
+floor-to-ceiling windows onto the Lagos skyline and the lagoon, polished
+white marble floors, a big cream designer rug, a low curved cream sofa,
+abstract art on white walls, a kitchen with a white marble island, matte-
+gold fittings, a double-door steel fridge with a whiteboard on it, a walk-in
+pantry; a dining area with a long white-oak table and designer chairs. For
+the prayer week a woven prayer mat is laid over the rug, sofa cushions are
+on the floor, four Bibles and four water glasses. Morning: flooded with
+bright white daylight. Night: brightly lit by white ceiling lights and
+white cove lighting, the lit skyline beyond the glass. Never dim.
+
+THE NKWO COMPOUND (dream, December 1989) — the Cole family compound in
+Nkwo, Anambra State: a big two-storey white family house with green louvred
+windows and a wide veranda, a sand courtyard swept in neat lines, a big
+mango tree, white canopies from a burial ceremony, rows of red upholstered
+chairs, an easel holding a large framed portrait of an old chief draped in
+black ribbon. Bright noon sun, crystal-clear air, vivid colour; the very
+edges of frame softly glowing white, like a memory.
+
+================================================================================
+SCENE 1 — "IT'S NOT FOOD, IT'S SNACKS" (Clips 1-2 | 0:00-0:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Caught in the pantry
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key morning daylight, crisp clean vivid natural colour, steady camera
+(tripod and gimbal, no shaky handheld), four distinct angles with hard
+cuts, fast social-media pacing, no slow push-ins.
+LOCATION: INTERIOR — the walk-in pantry off the white marble kitchen of
+Bella's luxury high-rise apartment in Lekki Phase 1, Lagos, 6:05 a.m.;
+shelves of neatly labelled jars and snack packs, bright morning light from
+the kitchen's floor-to-ceiling windows falling through the half-open pantry
+door.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a manicured hand with long wine-red nails
+tearing open a pack of chin-chin; crumbs spilling onto a gold silk sleeve
+with feathered cuffs.
+SHOT 2 (3-7s) — MEDIUM SHOT, low angle: PRECIOUS BALOGUN, 39, Nigerian
+woman — statuesque, full-figured, smooth caramel skin, full glam (bold wine-
+red lipstick, dramatic lashes, razor-sharp brows), a sleek jet-black chin-
+length bob wig; a gold silk robe with feathered cuffs over gold satin
+pajamas, gold mules — crouched on the pantry floor, stuffing chin-chin into
+her mouth, cheeks full, eyes darting to the door.
+SHOT 3 (7-10s) — CLOSE-UP: the pantry light switch flicks on; the bulb
+blazes white.
+SHOT 4 (10-15s) — MEDIUM SHOT from inside the pantry toward the door:
+CLARISSA ETIM, ~30, Nigerian woman — soft curvy build, light fair-honey
+skin, round expressive face, deep dimples, small gap in her front teeth,
+knotless box braids piled in a high bun; a white cotton nightdress with
+small blue flowers, barefoot — stands in the doorway, arms folded, one
+eyebrow up. SPEAKING, only Clarissa: CLARISSA: "Precious. Day three. We said
+no food till six p.m." Precious freezes mid-chew; her mouth stays full and
+closed while Clarissa speaks.
+AUDIO: crunching, the click of the light switch, a fridge hum.
+Mood: caught-in-the-act comedy. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "God sees my heart, not my stomach."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key morning daylight, crisp clean vivid colour, steady camera (dolly
+and tripod, no shaky handheld), four angles with hard cuts, fast pacing.
+LOCATION: INTERIOR — the bright white marble kitchen of Bella's luxury
+high-rise apartment in Lekki Phase 1, Lagos, 6:06 a.m.: white marble
+island, matte-gold taps, a double-door steel fridge with a whiteboard on
+its door, floor-to-ceiling windows full of morning sky.
+POSITIONS (left to right in SHOT 3): PRECIOUS — CLARISSA — BELLA — FIONA.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on PRECIOUS BALOGUN (LEFT) — smooth caramel
+skin, full glam, wine-red lipstick, sleek jet-black bob wig, gold silk robe
+with feathered cuffs — standing up out of the pantry, brushing crumbs off
+her robe with total dignity, the chin-chin pack still in her hand.
+SPEAKING, only Precious: PRECIOUS: "It's not food. It's snacks. God sees my
+heart, not my stomach."
+SHOT 2 (4-7s) — CLOSE-UP on BELLA COLE (third from left) — very light fair
+skin, hazel-green eyes, long dark wavy hair in a loose high bun, no makeup,
+a coral satin pajama set, holding an empty mug — staring at the pack.
+SPEAKING, only Bella: BELLA: "Is that my chin-chin? From my mother?"
+SHOT 3 (7-11s) — WIDE SHOT of the kitchen, all four: PRECIOUS (LEFT, gold
+robe, jet-black bob) lifts her chin; CLARISSA (second, light fair-honey
+skin, flowered white nightdress, braids in a high bun) with arms folded;
+BELLA (third, coral pajamas); FIONA BELLO (RIGHT) — tall, very deep dark
+ebony skin, a bubblegum-pink oversized T-shirt printed "SAVAGE" in gold,
+lime-green leggings, fluffy yellow slippers; foundation four shades too
+light, ashy-grey against her dark neck and ears, orange concealer patches
+under her eyes, brows drawn thick and square, a short ginger bob wig with a
+visible lace edge — fully made up at six in the morning. SPEAKING, only
+Precious, British accent: PRECIOUS: "In London we call this blood sugar
+management." Then SPEAKING, only Fiona, almost a whisper, eyes on the
+floor: FIONA: "...We are in Lekki."
+SHOT 4 (11-15s) — CLOSE-UP: Clarissa (second from left) snorts with
+laughter, a hand over her gap-toothed smile; Precious (LEFT) points at
+Fiona (RIGHT) and sweeps toward the door — and Bella (third) plucks the
+chin-chin pack out of her hand as she passes, without a word. Insert: the
+pack in Bella's hand.
+AUDIO: Clarissa's snort, rustle of the pack, fridge hum.
+Mood: morning comedy between women who are becoming friends. Duration: 15
+seconds.
+
+================================================================================
+SCENE 2 — DAY ONE, DAY TWO (Clip 3 | 0:30-0:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The whiteboard and the first two days
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key lighting, crisp clean vivid colour, steady camera (tripod and
+slider, no shaky handheld), fast montage of four shots with hard cuts and
+bold white on-screen text cards, social-media pacing.
+LOCATION: INTERIOR — Bella's luxury high-rise apartment in Lekki Phase 1,
+Lagos: her white marble kitchen, the marble-and-brushed-steel lobby of her
+tower, and her bright living room with floor-to-ceiling windows.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: the whiteboard on the steel fridge door, in
+blue marker: "7 DAYS. NO PROPHET. NO FEE. FAST TILL 6PM. NOBODY HIDES."
+Four columns of ticks under the names BELLA, FIONA, CLARISSA, PRECIOUS. A
+hand with a blue marker (very light fair skin, coral satin sleeve — Bella)
+rubs out Precious's tick and draws a big question mark.
+SHOT 2 (3-7s) — WIDE SHOT, the tower lobby, white on-screen text "DAY 1":
+CLARISSA (light fair-honey skin, box braids down, a yellow sundress) wheels
+one small bag; FIONA (very deep dark ebony skin, a clashing red-and-purple
+tracksuit, too-light ashy foundation, a short black wig with a visible lace
+edge) carries one backpack; then PRECIOUS (smooth caramel skin, full glam, a
+long red wig, a white trouser suit) strides in behind a uniformed driver
+pushing a luggage trolley with THREE Louis Vuitton suitcases. BELLA (very
+light fair skin, long wavy hair, a white linen jumpsuit) stares. SPEAKING,
+only Precious: PRECIOUS: "It's seven days. I have seven moods."
+SHOT 3 (7-11s) — WIDE SHOT, the bright living room, text "DAY 2": the four
+women kneeling far apart on the rug; FIONA's stomach growls loudly in the
+silence; CLARISSA gets the giggles, shoulders shaking; BELLA tries to stay
+serious and fails, biting her lip.
+SHOT 4 (11-15s) — MEDIUM SHOT, text "DAY 2 — NIGHT": PRECIOUS asleep
+sitting up against the sofa, mouth open, snoring, lashes perfect; CLARISSA
+leans in and snaps a photo on her phone (insert: the phone screen, the
+photo taken); BELLA laughs silently into a cushion. Hard cut to the
+whiteboard: "DAY 3" circled in red marker.
+AUDIO: suitcase wheels on marble, a loud stomach growl, a snore, a camera
+click, a bright percussive sting on each text card.
+Mood: fast, funny, affectionate. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "WHY IS THAT AUNTY'S FACE WHITE?" (Clips 4-6 | 0:45-1:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Sweet like first love"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+Lagos morning sunlight, crisp clean vivid colour, steady camera (gimbal
+tracking and tripod, no shaky handheld), four angles with hard cuts, fast
+pacing.
+LOCATION: EXTERIOR — the open-air fruit and vegetable market in Lekki
+Phase 1, Lagos, 9:20 a.m.: rows of wooden stalls under red-and-white and
+blue-and-yellow striped umbrellas, pyramids of oranges, pawpaw, pineapples
+and watermelons, shoppers passing, bright blue sky.
+POSITIONS: MAMA IYABO behind the stall on the LEFT; BELLA in front of the
+stall in the CENTRE; FIONA a few steps behind on the RIGHT.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a machete slicing a ripe pawpaw open, bright
+orange flesh and black seeds.
+SHOT 2 (3-7s) — MEDIUM SHOT on MAMA IYABO (LEFT) — Nigerian woman, 50s,
+plump, light-brown skin, a bright yellow-and-green Ankara buba and wrapper
+with matching head-tie, a money pouch at her waist — holding up the pawpaw
+half. SPEAKING, only Mama Iyabo: MAMA IYABO: "Fine aunty! Come, come! My
+pawpaw is sweet like first love!"
+SHOT 3 (7-11s) — MEDIUM CLOSE-UP on BELLA COLE (CENTRE) — very light fair
+skin, hazel-green eyes, long dark wavy hair in a low ponytail, tortoiseshell
+sunglasses pushed up on her head, a pastel mint linen shirt-dress, white
+sneakers, small gold hoops — laughing. SPEAKING, only Bella: BELLA: "First
+love was not sweet, mama. Give me the second one." Then SPEAKING, only Mama
+Iyabo (LEFT), cackling: MAMA IYABO: "Ehen! The second one is the one that
+stays!"
+SHOT 4 (11-15s) — MEDIUM SHOT on FIONA BELLO (RIGHT) — tall, very deep dark
+ebony skin; a purple-and-orange Ankara jumpsuit under a sequined denim
+jacket, red sneakers, a stack of beaded bracelets, a leopard-print bum bag;
+chalky white setting powder all over her face, two bright pink blusher
+circles, glitter-green eyeshadow, frosted lilac lipstick, her dark neck and
+hands untouched; a platinum-blonde curly wig with a visible lace edge —
+choosing oranges with her head down, pulling the curly wig forward over her
+cheek against the sun. She does not speak.
+AUDIO: market chatter, a hawker calling "Pure water!", the machete's thunk.
+Mood: bright, lively, funny. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The little girl
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+Lagos morning sunlight, crisp clean colour, steady camera (tripod and
+slider, no shaky handheld), four angles with hard cuts, cut to reactions.
+LOCATION: EXTERIOR — the fruit stall at the open-air market in Lekki Phase
+1, Lagos, 9:21 a.m., striped umbrellas, pyramids of oranges and pineapples,
+bright sun.
+POSITIONS: the LITTLE GIRL and her MOTHER on the LEFT; FIONA in the CENTRE
+at the orange pyramid; BELLA on the RIGHT by the pawpaw.
+SHOT 1 (0-4s) — LOW-ANGLE MEDIUM SHOT at a child's height: the LITTLE GIRL
+(LEFT) — Nigerian girl, about six, light-brown skin, two puffs of hair with
+red bobbles, a blue-and-white checked school uniform — holding the hand of
+her MOTHER (Nigerian woman, 30s, light-brown skin, navy office skirt suit,
+braided ponytail) — stops and stares straight up.
+SHOT 2 (4-7s) — POV SHOT from the girl, looking up: FIONA BELLO (CENTRE) —
+very deep dark ebony skin; chalky white powder on her face, two bright pink
+blusher circles, glitter-green eyeshadow, frosted lilac lipstick, a
+platinum-blonde curly wig with a visible lace edge; a purple-and-orange
+Ankara jumpsuit and sequined denim jacket — the white face sharply
+different from her dark neck.
+SHOT 3 (7-10s) — CLOSE-UP on the little girl (LEFT), innocent, loud.
+SPEAKING, only the little girl: LITTLE GIRL: "Mummy... why is that aunty's
+face white and her neck black?"
+SHOT 4 (10-15s) — FAST REACTION CUTS: the mother (LEFT) yanking the girl
+close, mortified — SPEAKING, only the mother: MOTHER: "Sorry! Sorry, ma.
+Children don't have sense." — then BELLA (RIGHT: very light fair skin, mint
+linen shirt-dress, low ponytail) turning sharply; then CLOSE-UP INSERT on
+Fiona's dark hand, beaded bracelets on the wrist, tightening on an orange
+until it gives and juice runs between her fingers.
+AUDIO: the market goes quiet around the stall; a far-off okada horn.
+Mood: a child's innocent question landing like a slap. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "I don't care." / The mirror in the car
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+daylight, crisp clean colour, steady camera (tripod and car-mounted rig, no
+shaky handheld), four angles with hard cuts, emotional close-ups.
+LOCATION: EXTERIOR then INTERIOR — the fruit stall at the Lekki Phase 1
+market, then inside Bella's white Mercedes G-Wagon parked beside the
+market, cream leather seats, bright sun through the windscreen, 9:23 a.m.
+POSITIONS (SHOTS 1-2): MAMA IYABO LEFT behind the stall, FIONA RIGHT.
+(SHOTS 3-4, in the car): BELLA in the driver's seat on the LEFT of frame,
+FIONA in the passenger seat on the RIGHT.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on FIONA BELLO (RIGHT) — very deep dark
+ebony skin, chalky white powder, two pink blusher circles, glitter-green
+eyeshadow, frosted lilac lipstick, platinum-blonde curly wig with visible
+lace edge, purple-and-orange Ankara jumpsuit, sequined denim jacket — a
+tight, too-fast smile. SPEAKING, only Fiona: FIONA: "It's fine. Children
+talk anyhow jare. I don't care."
+SHOT 2 (4-7s) — CLOSE-UP on MAMA IYABO (LEFT) — plump, light-brown skin,
+yellow-and-green Ankara buba and head-tie — looking at Fiona with kindness.
+SPEAKING, only Mama Iyabo, gently: MAMA IYABO: "My daughter, the cloth that
+fits you, you don't need to pull it."
+SHOT 3 (7-11s) — INSIDE THE CAR, CLOSE-UP INSERT: the passenger sun-visor
+mirror flipped down; Fiona's dark hand dabbing MORE chalky white powder
+over her face with a puff, fast, the hand trembling.
+SHOT 4 (11-15s) — TWO-SHOT across the front seats: BELLA COLE (LEFT) — very
+light fair skin, hazel-green eyes, low ponytail, mint linen shirt-dress —
+reaches over and gently puts her hand over Fiona's hand, stopping the puff
+mid-air. Insert on the two hands, very light fair over deep dark ebony.
+FIONA (RIGHT) stares straight ahead; one tear slides down; she wipes it
+before it falls. SPEAKING, only Fiona, one word: FIONA: "Drive." Bella's
+mouth stays closed.
+AUDIO: market noise muffled by the car door closing, the air-conditioning
+hum, the engine starting.
+Mood: tender, painful, unspoken. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — BANANA ISLAND (Clips 7-9 | 1:30-2:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Is this how they fold things in your village?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key midday daylight, crisp clean vivid colour, steady camera (dolly and
+tripod, no shaky handheld), four angles with hard cuts, fast pacing.
+LOCATION: INTERIOR — the walk-in dressing room of Precious's lavish white
+duplex on Banana Island, Lagos, 1:10 p.m.: white lacquered wardrobes, lit
+glass shelves lined with wigs on white mannequin heads, a crystal
+chandelier, a tufted white pouf, sunlight pouring through a tall window.
+POSITIONS: PRECIOUS on the LEFT, MARY on the RIGHT.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a lilac Versace gown folded into a sloppy
+square, held out in two young hands.
+SHOT 2 (3-7s) — MEDIUM SHOT on PRECIOUS BALOGUN (LEFT) — smooth caramel
+skin, full glam, bold wine-red lipstick, a long platinum-blonde straight
+wig; a hot-pink power suit with gold buttons over a white silk camisole,
+gold pointed heels, oversized white sunglasses on her head — lifting the
+gown with two fingers like something dead. SPEAKING, only Precious:
+PRECIOUS: "Mary. What is this?"
+SHOT 3 (7-10s) — CLOSE-UP on MARY (RIGHT) — Nigerian woman, early 20s, slim,
+light-brown skin, cornrows, a neat grey housekeeper's dress with a white
+apron — eyes down, frightened. SPEAKING, only Mary: MARY: "Ma, it is your
+gown, ma. I folded it."
+SHOT 4 (10-15s) — MEDIUM CLOSE-UP on Precious (LEFT), leaning in. SPEAKING,
+only Precious: PRECIOUS: "You folded a Versace like pure water sachet. Is
+this how they fold things in your village? Sorry is not a skill. Go and
+watch YouTube." Mary (RIGHT) backs out of the room, lips pressed shut.
+AUDIO: heels on marble, the soft thump of the gown dropped on the pouf.
+Mood: casual cruelty to someone who did nothing wrong — rage bait.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The London call
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key daylight, crisp clean colour, steady camera (tripod and slider, no
+shaky handheld), four angles with hard cuts.
+LOCATION: INTERIOR — the double-height gold-and-white living room of
+Precious's lavish duplex on Banana Island, Lagos, 1:12 p.m.: a curved white
+marble staircase, a huge crystal chandelier, white leather sofas with gold
+cushions, tall windows full of bright sky and palm trees.
+ONLY ONE PERSON ON SCREEN: PRECIOUS. The caller TOLU is heard only.
+SHOT 1 (0-3s) — CLOSE-UP INSERT: a gold-cased phone on a glass table,
+ringing, the screen reading "TOLU LONDON — incoming call".
+SHOT 2 (3-7s) — MEDIUM SHOT: PRECIOUS BALOGUN — smooth caramel skin, full
+glam, long platinum-blonde straight wig, hot-pink power suit with gold
+buttons, gold pointed heels — drops onto the white sofa and taps speaker.
+TOLU (female V.O., audio-only): "Babe! Where have you been? Three days, no
+Instagram story!" — during Tolu's line Precious's mouth stays CLOSED and
+still; she only smirks. Then SPEAKING, only Precious, British accent:
+PRECIOUS: "Darling, I'm on a prayer retreat."
+SHOT 3 (7-11s) — CLOSE-UP on Precious, mouth CLOSED, eyebrows up, while
+TOLU (female V.O., audio-only): "YOU? Praying for what?" Then SPEAKING,
+only Precious, ticking fingers against her thumb: PRECIOUS: "Not for me,
+obviously. I'm helping three broken women. One has eighteen ex-boyfriends.
+One paints her face like a photocopy that ran out of toner."
+SHOT 4 (11-15s) — LOW ANGLE, Precious leaning back, one gold heel up on the
+cushion. SPEAKING, only Precious: PRECIOUS: "And one — her husband lives
+under the sea." Insert: the phone on the table as TOLU (female V.O.,
+audio-only) screams with laughter; Precious's lips stay closed, smug.
+AUDIO: ringtone, speakerphone laughter, the chandelier's faint tinkle.
+Mood: mocking the women who are praying for her — infuriating. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Somebody has to be the standard." / Entry 28
+--------------------------------------------------------------------------------
+GROK PROMPT:
+STYLE: Netflix-standard premium streaming drama, sharp 4K detail, bright
+high-key daylight, crisp clean colour, steady camera (tripod and gimbal, no
+shaky handheld), four angles with hard cuts.
+LOCATION: INTERIOR then EXTERIOR — the gold-and-white living room of
+Precious's duplex on Banana Island, Lagos, then her paved driveway with
+manicured hedges and a white Range Rover, 1:14 p.m., bright sun.
+ONLY ONE PERSON ON SCREEN: PRECIOUS. The caller TOLU is heard only.
+SHOT 1 (0-4s) — MEDIUM CLOSE-UP on PRECIOUS BALOGUN — smooth caramel skin,
+full glam, long platinum-blonde straight wig, hot-pink power suit with gold
+buttons — mouth CLOSED while TOLU (female V.O., audio-only): "And you?"
+Then SPEAKING, only Precious: PRECIOUS: "Me? I'm there for moral support.
+Somebody has to be the standard." She ends the call.
+SHOT 2 (4-9s) — CLOSE-UP INSERT on the phone screen, the Notes app open,
+title "REASONS MEN ARE WEAK"; a wine-red nail types: "28. None of them can
+fold a gown." She pauses, deletes "them," types "men," smiles.
+SHOT 3 (9-12s) — MEDIUM SHOT: Precious sweeps out of the front door past
+MARY (Nigerian woman, early 20s, light-brown skin, cornrows, grey
+housekeeper's dress, white apron), who holds the door with her eyes down.
+Precious doesn't look at her.
+SHOT 4 (12-15s) — CLOSE-UP INSERT: a gold heel on the Range Rover's pedal;
+the engine roars; the white Range Rover pulls out of the gates.
+AUDIO: keyboard taps, heels on marble, the engine roar.
+Mood: smug, unaware. Duration: 15 seconds.

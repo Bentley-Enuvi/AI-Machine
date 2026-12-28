@@ -1,0 +1,366 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — SERIES BIBLE (VERSION 2)
+Supersedes the v1 bible after producer-supplied reference photos arrived and
+the reveal was moved earlier in the story. Parts 03-13 from v1 have been
+archived to old_structure_v1/ for salvage reference — DO NOT treat them as
+current canon; this document and the new PART MAP below are authoritative.
+================================================================================
+
+WHAT CHANGED IN THIS VERSION, AND WHY
+--------------------------------------------------------------------------------
+1. REFERENCE PHOTOS HAVE ARRIVED for most principal characters. Every
+   physical description below is now CANONICAL and supersedes every
+   placeholder description in Parts 01-02 and in the archived v1 parts.
+   Parts 01-02 need a physical-description pass to match; every part from
+   03 onward must use these descriptions from the start.
+2. AGE CORRECTIONS (from the reference sheets): Teniola is 23 (not 27).
+   Min-jun is 26 (not 30). Seo-yeon is 23 (not 27). Hae-rin stays 27. Mr.
+   Adenuga is tall (6'2"), not average build.
+3. NO PREGNANCY, NO MISCARRIAGE, NO CAR ACCIDENT, AND TENIOLA IS NEVER IN
+   A HOSPITAL (not as a patient, not as a visitor — the old "sitting by
+   Min-jun's mother's hospital bed" beat is now nursing her through a fever
+   at home). This entire subplot is removed. Teniola's devastation after discovering the affair comes purely
+   from the betrayal itself — that is enough, and it must be given full,
+   real emotional weight without needing a pregnancy loss to justify it.
+4. THE REVEAL MOVES MUCH EARLIER. Instead of staying hidden until a late
+   Adenuga Global gala, Teniola's identity is revealed at a ball almost
+   immediately after her courthouse marriage to Ji-hoon (new PART 06, "The
+   Ball") — full mechanics specified below. Everything from that point
+   onward is restructured to flow from an EARLY reveal rather than a late
+   one. See the new PART MAP.
+5. TWO NEW CHARACTERS, from reference photos: CHOI YUNA (a wealthy socialite
+   in Hae-rin's circle) and MADAM KANG (Ji-hoon's grandmother — "Halmeoni,"
+   comic wisdom, fiercely loyal to Teniola from the start).
+6. OPENING: the film still opens on a dramatic cold-open tease (per the
+   Twelfth-Calibration-style pacing rule: hook immediately, never a slow
+   build) — the tease is now drawn from the Ball scene itself (wine poured,
+   the parents' arrival, the reveal), which then cuts to "SIX YEARS
+   EARLIER" and the story plays forward until it reaches and passes that
+   same moment for real.
+
+================================================================================
+CAST — CANONICAL PHYSICAL DESCRIPTIONS (from reference photos, supersedes ALL
+earlier placeholder descriptions in every file)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian heiress, sole daughter of Adenuga
+Global Holdings. PHYSICAL (from reference photos — the single close-up
+portrait is the EXACT canonical face; the turnaround sheet is canonical for
+body, height and proportions):
+  - SKIN: fair, luminous light golden-honey skin with a warm, dewy glow —
+    always radiant on camera. NEVER describe her as dark-skinned or
+    caramel-brown.
+  - HEIGHT: 5'6" (168cm); she often wears nude strappy stiletto heels that
+    bring her closer to 5'10".
+  - BODY: slim-thick hourglass figure — a small, defined waist, full bust,
+    wide rounded hips and a full, curvy backside, full thighs, long toned
+    legs, slender arms and delicate hands. Graceful, upright posture.
+  - FACE (exact, from the single portrait): a soft heart-shaped oval face,
+    high rounded cheekbones, a softly defined jaw and small chin, a small
+    straight nose with a gently rounded tip, softly arched full dark brows,
+    a tiny beauty mark on her left cheek just below the eye, full soft lips
+    usually in a glossy nude-pink, a small closed-lip half-smile as her
+    resting expression.
+  - EYES: large, almond-shaped, striking hazel-green eyes (gold-green with a
+    darker ring), long thick dark lashes.
+  - HAIR: extremely long honey-blonde/caramel knotless box braids with dark
+    roots, a crisp center part, softly laid baby hairs at the edges, worn
+    loose past her waist as her default look.
+  - SIGNATURE JEWELRY: small diamond stud earrings and a dainty gold chain
+    with a tiny heart pendant.
+Elegant bearing. In her hidden-identity phase she wears
+quieter, still-flattering but unbranded clothing (a cream satin robe/wrap
+top is an established casual-at-home look); once revealed, she wears
+visibly couture pieces (e.g. a fitted cream satin wrap mini dress with
+statement heels for a polished look) — no repeats scene to scene. Signature
+tell: when humiliated, heat visibly rises up her neck into her face, her
+breathing goes shallow, her hand tightens around whatever she's holding.
+VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, quick and confident in private,
+noticeably smaller and more careful in rooms where she feels unwelcome.
+
+PARK MIN-JUN, 26 — Korean-Nigerian investment manager, born and raised in
+Lagos, Teniola's ex-boyfriend of six years. PHYSICAL (from reference
+photo): tall (6'1"/185cm), lean-athletic build, black hair styled in a
+soft side part, dark brown eyes, a clean, polished, approachable, "softly
+handsome, trustworthy" face — the kind that makes strangers like him
+instantly. Wardrobe: sharp, well-tailored corporate suits (navy/charcoal)
+as his default professional look once risen; genuinely humble clothing
+only in the pre-rise flashback material. PERSONALITY (per reference sheet):
+ambitious, intelligent, disciplined, charming, status-conscious — success
+made him more guarded and status-conscious, not less kind on the surface.
+
+THE PARK FAMILY — Min-jun's average, comfortable (never poor) family in
+Yaba. MRS. PARK, mid-50s, warm round face, greying hair; took Teniola's
+money for years calling her "our daughter-in-law," then turns on her the
+moment Min-jun lands Seo-yeon (PART 03); remorseful by PART 07. MR. PARK,
+late 50s, mild civil servant, cruel only through "reasonable" silence and
+one line ("A man must marry forward. Not backward."). PARK JI-WOO, 19,
+Min-jun's younger sister — high black ponytail, cropped hoodies, long
+acrylic nails, phone always filming; posts Teniola's humiliation online.
+
+HAN SEO-YEON, 23 — Korean-Nigerian, Teniola's best friend, born and raised
+in Lagos. PHYSICAL (from reference photo): tall (5'7"), long dark wavy
+hair worn loose, a bright, confident face, favors fitted black or dark
+sleek dresses with delicate gold jewelry and a designer handbag as her
+default going-out look — vary the exact cut/color scene to scene, never an
+exact repeat. Expression range per reference sheet includes a "hidden envy"
+look worth using in early scenes as a visual tell before her betrayal is
+revealed.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, born and raised in
+Lagos, Executive Director and future Chairman of Kang Group. PHYSICAL (from
+reference photo): tall, lean build, dark tousled hair worn slightly long
+and unstructured, striking light grey-blue eyes, sharp jaw, an intense,
+moody, magnetic presence — "some men just exist differently." Wardrobe:
+almost exclusively fitted all-black (black suit, black shirt open at the
+collar) as his default signature look — vary the cut/fabric scene to scene
+within that dark palette, and let him break from all-black only for
+specific formal/cultural occasions (the wedding). Rarely smiles; women
+pursue him constantly; he ignores them. Until Teniola.
+
+YOON HAE-RIN, 27 — Korean-Nigerian socialite, Ji-hoon's former fiancée.
+PHYSICAL (from reference photo): tall (5'9"), long dark hair with soft
+face-framing bangs, sharp elegant features, favors fitted black gowns with
+delicate diamond jewelry for formal occasions — vary the cut/style scene to
+scene. Expression range per reference sheet: controlled/superior,
+restrained jealousy, wounded pride, obsession/intensity, hurt/breaking —
+use this full range across her arc rather than static coldness throughout.
+
+CHOI YUNA, 26 — NEW CHARACTER, from reference photo. A wealthy Korean-
+Nigerian socialite in Hae-rin's circle, based in Lagos, educated at a
+women's university with a major in fashion business. PHYSICAL: dark hair
+worn loose and wavy, favors fitted tweed or structured designer dresses in
+dark colors with gold jewelry and a designer handbag, 5'7" (170cm).
+Signature: a "subtle smug expression" — superior, elitist, judgmental —
+worn almost by default; she rarely needs to raise her voice to be cutting.
+[Story function: one of Hae-rin's socialite circle, present in the "Not His
+World" humiliation scene and any other socialite-circle scene.]
+
+MADAM KANG (GRANDMOTHER KANG), 70 — NEW CHARACTER, from reference photo.
+Ji-hoon's paternal grandmother — "Halmeoni." PHYSICAL: silver-white hair in
+an elegant short updo, favors formal black-and-gold embroidered traditional
+robes for family occasions, 5'5", a commanding but warm presence.
+PERSONALITY (per reference sheet): formidable, funny, fiercely loyal —
+commanding/disapproving on the surface, but warm, affectionate, mischievous,
+and protective underneath, especially of Teniola from their very first
+meeting (per the original draft's beat: she likes Teniola specifically
+because Teniola answers her honestly instead of flattering her). [Story
+function: comic wisdom, and the one Kang family member who is instantly,
+unconditionally on Teniola's side — appears in PART 05's family-reaction
+scene and can recur at any later family scene, including the wedding.]
+
+CHIEF GBADE ADENUGA — Teniola's father, founder/chairman of Adenuga Global
+Holdings. PHYSICAL (from reference photo, using the visual reference
+supplied): tall (6'2"), commanding build, closely cropped greying hair, a
+neatly trimmed grey beard, dignified bearing. Wardrobe: a cream embroidered
+traditional agbada with a red pocket square and a gold-and-red pendant for
+formal/cultural occasions; a tailored navy pinstripe three-piece suit for
+corporate/Western settings. VOICE: deep, resonant, unhurried — a presence
+that quiets a room before he raises his voice at all.
+
+MRS. RONKE ADENUGA — Teniola's mother. PHYSICAL (from reference photo):
+elegant, wavy dark-blonde-highlighted hair worn loose, warm expressive
+face. Wardrobe: an intricately beaded cream-and-gold lace kaftan gown for
+formal occasions; softer, still-elegant pieces for at-home scenes. VOICE:
+warm, teasing, with real steel underneath when she's worried or protective.
+
+CHAIRMAN KANG — Ji-hoon's father, patriarch of the Kang family.
+
+MRS. KANG — Ji-hoon's mother. PHYSICAL (from reference photo): elegant
+dark hair in a neat updo, poised bearing. Wardrobe: a cream long-sleeve
+blouse-and-skirt set for at-home/family scenes; a black tweed jacket with
+pearl buttons and a pearl necklace for more formal occasions.
+
+MR. HAN — Seo-yeon's father, owner of Han Logistics Nigeria — visibly
+horrified once his company's dependency on Adenuga Global contracts becomes
+public in front of his own daughter, at the Ball (PART 06).
+
+================================================================================
+WORLD-BUILDING NOTE — THE KOREAN-NIGERIAN COMMUNITY OF LAGOS (unchanged from
+v1, still fully in effect)
+================================================================================
+The Kang, Yoon, Han, Choi, and Park families are part of a real, multi-
+generational Korean-Nigerian community in Lagos — descendants of Korean
+traders and industrialists who arrived decades ago, fully naturalized and
+integrated, holding Nigerian citizenship and identity as primary. Every
+character in the story treats them as Nigerian elites, full stop. This
+means the story's cruelty axis is CLASS/WEALTH, never nationality or race
+— see the note below on how this axis shifts once the reveal moves early.
+
+================================================================================
+IMPORTANT SHIFT — WHAT "CLASS CRUELTY" MEANS AFTER AN EARLY REVEAL
+================================================================================
+In v1, Hae-rin's and others' cruelty toward Teniola was "you're poor/no-
+name, you don't belong here." Because the reveal now happens almost
+immediately after the marriage (PART 06), that specific cruelty only has a
+brief window to exist (PART 01's flashback material, PART 02-05) before
+everyone knows exactly who she is. From PART 07 onward, recontextualize:
+- Min-jun and his family's arc becomes GROVELING/REGRET — they no longer
+  look down on her; they are desperate to get back into her favor now that
+  they know what they lost, and Teniola's power in these scenes comes from
+  calm, total refusal, not from hiding.
+- Hae-rin's and Choi Yuna's cruelty (PART 08, "Not His World") is no longer
+  about Teniola being poor — she's known to be an Adenuga by this point.
+  Recontextualize their snobbery as OLD-MONEY-VS-NEW-ALLIANCE and PERSONAL
+  JEALOUSY: Hae-rin's circle looks down on Teniola as an outsider who
+  "bought" her way into Ji-hoon's world through a sudden marriage, not a
+  bloodline/decades-long family alliance the way a "proper" Kang match
+  would have been — snobbery about LEGITIMACY and belonging-by-lineage, not
+  about money at all, layered under Hae-rin's raw personal jealousy over
+  losing Ji-hoon. This preserves real classist cruelty (a form of it every
+  reader will recognize — old money looking down on new arrivals) without
+  requiring anyone to still believe Teniola is poor.
+- The press-scandal beat (PART 09) is no longer "gold-digger from nothing"
+  — reframe it as tabloids speculating the marriage is a cynical corporate-
+  merger arrangement between two dynasties, with Teniola cast as either a
+  calculating heiress or a pawn, either way stripping her of agency in the
+  public narrative — this preserves the "reporters shouting invasive
+  questions, Ji-hoon shutting it down" beat's function.
+
+================================================================================
+WARDROBE RULES (unchanged in spirit from v1, restated for clarity)
+================================================================================
+0. VISUAL POVERTY-CODING IS NEVER ALLOWED, even for Min-jun's family. They
+   are an AVERAGE, comfortable working family — not poor, not wretched.
+   Their home (and Teniola's own hidden-identity wardrobe, PARTS 01-05) must
+   always be described with explicit, positive color/cleanliness/brightness
+   language: clean warm-white or lightly-painted walls, colorful fabrics
+   (patterned cloth, warm-toned clothing), tidy and well-kept, good natural
+   or warm lamp light. NEVER describe a modest setting using only negative-
+   default words like "bare," "worn," "low-wattage," "faded," or "grainy" —
+   Grok fills that gap with drab poverty visuals on its own. Teniola's own
+   skin and beauty must be called out as radiant/luminous in every single
+   appearance, including her plainest hidden-identity looks — modest
+   clothing, never modest beauty.
+1. NO ONE IS POOR, except Min-jun and his immediate family, and only in
+   their PRE-RISE state (university-era flashback material in PART 01) —
+   and even then, "poor" means average/modest, per Rule 0, never destitute.
+2. EVERY OTHER CHARACTER reads as wealthy from their first appearance.
+3. TENIOLA'S HIDDEN-IDENTITY WARDROBE applies only through PART 05 (she
+   dresses modestly by choice, never poor-looking). At the Ball (PART 06),
+   the instant she's revealed, her wardrobe permanently shifts to visibly
+   couture, statement-level fashion for the rest of the film.
+4. NO REPEATED OUTFITS for any wealthy character across the whole film,
+   with the single deliberate exception of the SAME outfit within a single
+   continuous night/scene (e.g., what she wears arriving at the Ball is
+   what she's still wearing when her parents arrive minutes later in the
+   same scene — that's continuity, not a violation).
+5. These reference-photo descriptions are now canonical. Parts 01-02 need
+   updating to match (in progress). Every part from 03 onward must use
+   these descriptions from first draft, not placeholders.
+
+================================================================================
+TONE / HUMANIZATION DIRECTIVE (unchanged from v1 — still fully in effect)
+================================================================================
+Every major emotional beat gets full, real, felt emotional range. Real
+crying, shaking hands, a flushed face, a suffocating silence, a phone
+quietly filming. Humiliation scenes must land as genuinely humiliating —
+longer, crueler, witnessed by more people, with real fallout shown — before
+any wit or rescue arrives. The Ball scene (PART 06) is now the single most
+important humiliation set-piece in the film and must be given maximum space
+and weight: this is where Seo-yeon pours wine on Teniola, where she is
+reduced to tears in front of a crowd, and where her parents' arrival must
+land as a genuine, seismic shock to everyone present — not a quick
+gotcha, a slow-building reversal of power in the room.
+
+================================================================================
+THE BALL SCENE — EXACT MECHANICS (PART 06, "THE BALL") — the film's central
+set-piece, replacing the old late-film gala reveal
+================================================================================
+- Setting: an elite Lagos ball/gala, attended by Lagos high society —
+  NOT explicitly branded as an "Adenuga Global" event this time (Teniola's
+  parents are simply attendees among the elite, not hosts announcing an
+  expansion) — this is closer to a general high-society charity ball or
+  similar, which makes her parents' unannounced arrival and the shock of
+  recognition land harder, since nobody was expecting the Adenugas to be
+  connected to anyone in this specific circle.
+- Teniola attends with Ji-hoon (freshly married, still in the "one-year
+  contract" phase) — OR arrives separately and is found there; either
+  works, writer's choice, but Ji-hoon should NOT be present for the initial
+  cruelty (he arrives partway through/after, as established in v1's
+  pattern, so Teniola is undefended when it starts).
+- Seo-yeon, Hae-rin, and Min-jun are ALL THREE present and converge on her,
+  telling her she doesn't belong, escalating together (not one at a time in
+  isolation) — this is a three-against-one ambush.
+- Seo-yeon pours a glass of wine on Teniola — a specific, physically
+  humiliating act, not just words. This must be shown landing with real
+  shock and shame, not brushed past quickly.
+- Teniola cries — genuinely, in front of the room. She starts to leave.
+- Her parents arrive (unannounced, not expected by anyone at this event).
+  CHIEF ADENUGA's line on arrival: some version of "Who exactly is telling
+  my daughter where she belongs?" MRS. RONKE ADENUGA's line: some version
+  of "And who poured wine on my daughter?" — both lines should land as
+  separate, distinct beats, not rushed together.
+- The room's shock is twofold and sequential: first, recognition that these
+  are THE Adenugas (a name everyone in this room already knows and
+  respects/fears); second, the much bigger shock of realizing "daughter"
+  means Teniola — nobody in this circle, including Seo-yeon (whose own
+  father's company depends on Adenuga Global contracts) knew.
+- Aftermath in the same scene/immediately after: Min-jun's visible physical
+  shock (a dropped glass, per the v1 pattern, still works here); Seo-yeon's
+  realization about her own father's business exposure; the beginning of
+  Teniola's wardrobe transformation (she can be seen changing into or later
+  reappearing in her first couture look before the part ends, or this can
+  carry into PART 07's opening).
+- This scene should run LONG relative to other parts — it is the film's
+  centerpiece and deserves the most clip-count of any single part.
+
+================================================================================
+REVISED PART MAP (12 parts, ~8-9 minutes each, ~100-110 min total runtime)
+================================================================================
+PART 01 — "The Room That Wasn't Hers" — cold open (tease drawn from the Ball:
+  the mockery, the wine, the parents' two lines, cut to black) + SIX YEARS
+  EARLIER + the sacrifice montage + the first warning ("just Teni") + the
+  best-friend/family-call scene. [EXISTING FILE — needs a physical-
+  description/age update pass, and the cold open needs the wine-pour + Mrs.
+  Adenuga's line added.]
+PART 02 — "Three Months" — the affair begins; the restaurant discovery and
+  confrontation; Min-jun's ugliest lines land in full. NO PREGNANCY — her
+  devastation is from the betrayal alone. [EXISTING FILE — needs the
+  pregnancy/baby-shoes material removed and replaced with an equivalent-
+  weight non-pregnancy motivation for the restaurant visit.]
+PART 03 — "After Him" — NEW. The raw aftermath of the betrayal: real grief,
+  isolation, then "THE FAMILY TABLE" — Min-jun's family (Mrs. Park, Mr.
+  Park, younger sister Park Ji-woo, 19) summon Teniola to Sunday lunch and
+  humiliate her in front of Seo-yeon: she is made to serve her own food, it
+  is rejected, she is called a "sponsor," the family bangle is taken off her
+  wrist and slid onto Seo-yeon's, her monthly money is taken from her bag as
+  "rent," her belongings are thrown into the rain before the whole compound,
+  Min-jun bolts the door, and Ji-woo posts the video. Then her mother's
+  visit (Ronke promises not to tell Chief Adenuga "yet"), and a final closure
+  scene with Min-jun (no accident, no ultrasound, no hospital) where Teniola
+  ends things for good and walks away whole enough to be able to meet
+  someone new soon after. Payoff: PART 07, Mrs. Park returns the bangle in
+  remorse and Teniola declines it.
+PART 04 — "Forty-Nine Minutes" — the courthouse/registry meeting (Teniola
+  there for an ordinary, unremarkable reason — not medical/pregnancy-
+  related), Hae-rin abandoning Ji-hoon at the altar-equivalent, the
+  impulsive proposal, the marriage, the mutual-surname reveal.
+PART 05 — "The Contract" — both families' reactions (INCLUDE Madam Kang's
+  scene — she likes Teniola immediately for her honesty), the one-year
+  agreement terms, Ji-hoon quietly spoiling her without naming it as care.
+PART 06 — "The Ball" — THE reveal, per the exact mechanics specified above.
+  The film's centerpiece; give it the most space of any part.
+PART 07 — "What My Name Can Do" — Min-jun and his family groveling/begging
+  Teniola back; Seo-yeon's world and family business fallout; business
+  consequences for Min-jun; Teniola's calm, total refusal.
+PART 08 — "Not His World" — Hae-rin's circle (including Choi Yuna) target
+  Teniola with RECONTEXTUALIZED old-money/legitimacy snobbery (not poverty-
+  based — she's known to be rich now); Ji-hoon publicly defends her and
+  claims her hand by choice for the first time.
+PART 09 — "Enough" — the press-scandal beat reframed as "cynical corporate
+  merger" tabloid speculation; the framed bracelet-theft gala set-piece;
+  Ji-hoon losing his temper and formally cutting Hae-rin off.
+PART 10 — "Eleven Days" — Hae-rin leaks the one-year-contract detail;
+  Teniola leaves; Ji-hoon's panic; the courthouse-steps confession (the
+  film's unhurried emotional climax); Hae-rin's final defeat; Seo-yeon's
+  genuine apology.
+PART 11 — "The Real Wedding" — the full Nigerian-Korean wedding blending
+  both families' traditions, the "eleven days remaining" callback, the
+  closing voiceover, final image.
+
+NOTE: this is 11 numbered parts, one fewer than v1's 13, since removing the
+pregnancy subplot freed up space that the Ball scene's expanded centerpiece
+treatment absorbs. Do not force a 12th part if the material doesn't need
+it — pacing over padding.
+================================================================================

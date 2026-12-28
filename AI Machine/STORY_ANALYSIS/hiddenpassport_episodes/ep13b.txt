@@ -1,0 +1,585 @@
+================================================================================
+EPISODE 13b (Aug 29 upload) — "The Hidden Passport Episode 13"
+Runtime: 08:49 | Series: The Hidden Passport
+================================================================================
+
+## STORY PURPOSE
+
+This is NOT a duplicate of the Aug 28 "Episode 13" file (which a parallel agent
+is analyzing) — the content here is a complete, self-contained episode with a
+full three-act structure: (1) a gunpoint confrontation in America between
+Kyra, Sammy, and Sammy's wife Angela that ends in police intervention and
+Kyra's collapse; (2) a cut back to Nigeria where Steven, his fiancée Choma,
+and the Mother argue over wedding-gown money and try (and fail) to reach
+Kyra by phone; and (3) a satirical subplot exposing "Pastor John" as a
+money-extracting fraud, capped by Papa (Kyra's father) confronting the pastor
+directly and demanding his wife's money back. All three threads resolve or
+advance cleanly within this single file's runtime, and the transcript reads
+as continuous, non-repeating content start to finish — nothing here repeats
+verbatim material that would mark it as a re-upload of the same cut. Whether
+it is truly "the same episode 13" as the Aug 28 file under a different edit,
+or a distinct episode that was mislabeled/renumbered, cannot be settled
+without seeing that other file's transcript — flagged here for reconciliation
+rather than resolved.
+
+Structurally, the episode's job is to (a) pay off the "Kayla Set To Expose
+Sammy" / "Sammy Pays Kyra With Her Own Coin" arc teased in the bible by
+having Kyra literally hold Sammy at gunpoint and force the double-life
+secret into the open in front of his wife, (b) escalate the Nigeria-side
+money pressure on Kyra (now ₦45-50 million, up from the ₦20-30 million
+range noted earlier) while planting dramatic irony — the family has no idea
+Kyra is currently in a hostage standoff/hospitalized, and unable to receive
+their calls — and (c) undercut the family's blind faith in "Pastor John,"
+whose fabricated prophecies about Kyra's American "success" are shown
+onscreen to be manufactured nonsense, followed immediately by Papa (the
+established moral-dissenter character) arriving to expose and threaten him.
+
+## OPENING HOOK
+
+The episode opens with no establishing shot, no context, and no title card
+of its own — straight into a woman's voice, mid-sentence, issuing an
+ultimatum: "Sammy, my passport or your life." The contact sheet's first
+frame (0:24) shows three people already mid-scene in a living room: a man
+in a dark polo caught gesturing, a woman in a navy dress with her arm
+raised, and an older woman in a rust/red dress seated nearby — i.e., we are
+dropped into the confrontation already in progress, weapon presumably
+already drawn (the gun itself isn't visible in the wide-angle contact
+sheet frames, but is confirmed repeatedly by dialogue: "drop the pistol,"
+"drop it," "drop the weapon now").
+
+What the viewer sees first: an ordinary domestic-looking living room and
+three well-dressed people, completely mismatched with the violence of the
+opening line. Why it's unusual: the show has, per the bible, established
+Kyra as a victim figure (exploited maid, confiscated passport, broke,
+domestically trapped) — hearing her issue a life-or-death threat inverts
+the power dynamic the audience has been trained to expect. The question
+that enters the viewer's mind: has Kyra actually gone this far, and who is
+the third woman (Angela) who clearly doesn't know what's happening yet?
+What's withheld: how Kyra got a gun, how long she's been planning this,
+and what "your life" actually means in an AI-drama that has previously
+used suicide-attempt and confiscation storylines rather than lethal
+violence. A viewer would hesitate to scroll away because the sentence is a
+complete tonal escalation of the entire established premise in six words,
+delivered as if mid-crisis.
+
+HOOK TYPE: cold-open in medias res / weapon-reveal hook (drops the viewer
+into the middle of a life-threatening standoff with zero setup, forcing the
+viewer to reconstruct "how did we get here" from dialogue alone).
+
+---
+# SCENE 01 — The Standoff Begins
+TIME: 0:00–0:39
+LOCATION: Interior living room, American home (Sammy & Angela's house) —
+matching contact-sheet frames at 0:24 and 1:06/1:48, a mid-size sofa/coffee-
+table living room with warm lighting.
+CHARACTERS: Kyra (navy-blue dress, holding pistol), Sammy (dark polo /
+later light polo), Angela (rust-red dress — Sammy's wife, previously
+referred to in the bible only as "his wife," here visually and narratively
+confirmed as a named character).
+VISUAL ACTION: Kyra stands, weapon leveled at Sammy. Angela, seated,
+reacts with confusion, physically caught between the two. Sammy has his
+hands partially raised.
+DIALOGUE (key lines):
+- Kyra: "Sammy, my passport or your life."
+- Sammy: "Kyra, is that a joke? Drop that pistol right now."
+- Kyra: "I wouldn't like to repeat myself again. My passport now or your
+  life now."
+- Angela: "What is going on Kyra? Where did you get that from? Drop it!
+  Drop it Kyra!"
+- Kyra to Angela: "Angela, stay out of this. This is beyond you. You don't
+  know what is going on here. It is too late Angela. Every secret will be
+  exposed here and now. Sammy is not my brother. We are not sibling. Sammy
+  is my ex."
+- Sammy (talking over her): "She's just playing. She's my sister."
+- Kyra: "If you lie right now, I might take the two of you."
+- Angela: "Is this part of the African drama you people are rehearsing? Or
+  is this a prank? What is going on here?"
+- Kyra: "You want to confirm whether it's a prank or not? Now you can
+  confirm this is not a drama rehearsal. Tell your husband to give me my
+  passport now."
+- Angela: "Sammy, what passport is she talking about?"
+INFORMATION REVEALED: Kyra has a weapon and is willing to use it; the
+"brother/sister" cover story is a lie (confirmed on-screen, not just
+implied as the bible summarized); Angela had no idea any of this was
+happening — the cover story worked on her completely until this moment.
+INFORMATION WITHHELD: where/how Kyra obtained the gun; what "your life"
+literally threatens to do; whether this is bluff or real intent.
+EMOTIONAL BEAT: Kyra's controlled fury vs. Angela's disorientation vs.
+Sammy's panic — three distinct emotional registers colliding in one room.
+REALISM BEAT: Angela's instinct to ask if it's "a prank" or "rehearsed
+African drama" is a strange, self-aware line — a normal person's actual
+first reaction to sudden violence is often disbelief, and the show plays
+that instead of jumping straight to horror.
+DISCUSSION TRIGGER: viewers likely react strongly to Kyra "finally" getting
+armed/aggressive after several episodes of being victimized — a reversal
+moment.
+RETENTION PURPOSE: forces the viewer to keep watching to find out whether
+the gun is real, whether Angela believes Kyra, and what "expose everything"
+will reveal next.
+TRANSITION: hard continuation, no cut — Kyra pivots into full backstory
+reveal.
+
+---
+# SCENE 02 — The Truth Angela Never Knew
+TIME: 0:39–1:23
+LOCATION: same living room.
+CHARACTERS: Kyra, Sammy, Angela.
+VISUAL ACTION: Kyra keeps the weapon trained on Sammy while delivering an
+extended monologue directly to Angela; Sammy pleads, hands still raised;
+Angela's posture shifts from confusion toward horror as the layers unfold.
+Contact-sheet frame at 1:06 shows Angela standing over the seated pair,
+visibly confronting them mid-reveal ("never to call you sweetheart or
+anything like that").
+DIALOGUE (key lines, Kyra to Angela/Sammy):
+- "But you forgot that I scattered my whole family for nothing. My
+  marriage was supposed to happen. You never told me you were married. You
+  concealed it from me. I thought I was coming to meet you so that we
+  could get married in America. You promised me marriage."
+- "I arrived here only for you to tell me never to call you baby. Never to
+  call you sweetheart or anything like that. You told me you had a woman
+  at home. You told me you were married. You told me you had children."
+- "Sammy, you're cheating on me after everything I did for you? When you
+  came to America, you were about to be deported. I intervened. I saved
+  you from deportation."
+- Sammy: "Please baby. I can explain."
+- Angela (interjecting, to Sammy): "We got married. I gave you a green
+  card. We have beautiful children together. And you went back to your
+  ex. You were cheating on me?"
+- Kyra (cutting them both off): "Shut up with your explanation. Shut up.
+  You know what? Kair fire him."
+- Angela: "I am not going to fire him because you said so. But I need my
+  passport here and now."
+INFORMATION REVEALED: Sammy's full backstory — he faced deportation, and
+it was Angela (not Kyra) who "saved" him, married him, and gave him a
+green card; Kyra's own history — she believed she was coming to America to
+marry Sammy, was barred from any intimacy/pet names on arrival, and only
+then learned he was married with children (this refines/complicates the
+bible's "reconciled ex" framing — it now appears Angela is the one who
+rescued Sammy from deportation via marriage, a layer the bible hadn't
+captured). Also: Angela is herself an employer of some kind ("fire him" —
+implying Sammy works for or under Angela in some capacity, or this is a
+verbal slip/mistranscription of "fire him" as in dismiss/get rid of him
+from the situation).
+INFORMATION WITHHELD: what exactly Kyra "did for him" that she references
+("after everything I did for you") — not specified beyond the general
+domestic-labor/relationship history established in prior episodes.
+EMOTIONAL BEAT: Angela's turn from confusion to betrayal is the scene's
+real engine — the audience watches a second victim discover she's also
+been lied to, in real time.
+REALISM BEAT: Angela's demand ("I need my passport here and now") layered
+right after her own betrayal reveal shows two wronged women's priorities
+diverging — Angela is processing infidelity while Kyra stays laser-focused
+on the passport, underlining how singularly Kyra's whole arc has been
+reduced to that one document.
+DISCUSSION TRIGGER: the reveal that Angela — not Kyra — is the one who
+legally saved Sammy from deportation complicates who is the "real" victim
+in the love triangle.
+RETENTION PURPOSE: mid-scene plot twist (Angela's own history with Sammy)
+that keeps recontextualizing the standoff every few lines.
+TRANSITION: Kyra escalates from talk to action, ordering Sammy to move.
+
+---
+# SCENE 03 — Fetch My Passport
+TIME: 1:23–2:12
+LOCATION: same living room.
+CHARACTERS: Kyra, Sammy, Angela.
+VISUAL ACTION: Kyra orders Sammy up at gunpoint; contact-sheet frame at
+2:36 shows Sammy standing with hands raised in a light polo/shorts, Angela
+gesturing beside him — consistent with "count of three, stand up... keep
+your hands up... don't look back."
+DIALOGUE (key lines):
+- Kyra: "Sammy, at the count of three, stand up. Go inside and bring out
+  my passport. And when you're going inside, keep your hands up. Don't
+  look back. Stand up now."
+- Sammy: "Kyra, please don't do this. Kyra, we are all Nigerians. What
+  were you gaining? Do you want to waste the life of a fellow Nigerian?"
+- Kyra: "My grandfather died two years ago. When you go there, send my
+  well to him." [implying she nearly shot/threatened lethal intent, framed
+  as dark gallows humor]
+- Sammy: "Please, please, please, I will. Please, I will bring the
+  passport."
+- Kyra: "Where did you get this from?" [unclear referent — possibly Sammy
+  asking where Kyra got the gun, restated]
+- Sammy: "The passport is not here... I kept it in my friend's house. Let
+  me go and bring it."
+- Kyra: "You kept it in your friend's house. So you want to drive out and
+  call the police on me, right?"
+- Sammy: "I promise I will not call the police. I will bring the passport
+  and give it to you. I swear with my life."
+- Kyra: "If I call the police, in fact, if you come back again, just fire
+  me. Such an opportunity does not come twice. Here and now. Say your last
+  prayer."
+INFORMATION REVEALED: Sammy has hidden Kyra's passport off-site (at "my
+friend's house"), not in the home — meaning she still doesn't have it in
+hand even at gunpoint; this is the episode's version of the recurring
+"hidden passport" motif — Sammy, not David, is the one currently
+withholding it, and it's stashed a third-party location that Kyra can't
+verify.
+INFORMATION WITHHELD: whether Sammy is lying about the passport's location
+to buy time, or telling the truth.
+EMOTIONAL BEAT: Sammy's terror escalates into genuine pleading ("say your
+last prayer" is the closest the scene comes to an explicit kill threat).
+REALISM BEAT: the confused, garbled dialogue here ("where did you get this
+from" repeated, unclear pronoun antecedents) reads as either a genuinely
+chaotic, talked-over improvised scene or a transcription/edit artifact —
+flagged rather than smoothed over.
+DISCUSSION TRIGGER: whether Kyra would actually pull the trigger — the
+show holds this ambiguous right up to the police interruption.
+RETENTION PURPOSE: builds toward a life-or-death cliff before cutting away
+to the arrival of police.
+TRANSITION: Angela begs, then police voices enter the scene.
+
+---
+# SCENE 04 — Police Intervention and Collapse
+TIME: 2:12–2:52
+LOCATION: same living room, transitioning to a hospital/transport corridor.
+CHARACTERS: Kyra, Sammy, Angela, unnamed police officers.
+VISUAL ACTION: contact-sheet frame at 3:18 shows a stark shift — a
+hospital or precinct corridor with two people on gurneys being wheeled by
+uniformed police escorts, a jarring cut from the intimate living room to an
+institutional space.
+DIALOGUE (key lines):
+- Angela: "Kyra, please forgive him. He is my husband. We have children
+  together. Please, Kyra, drop it. Drop your hand, Kyra. Please, drop it."
+- Police (offscreen, entering): "Drop the weapon now. Drop it now. Put
+  your hands at the back... Put your hands behind your back."
+- Kyra: "Okay, okay."
+- Narration/description line in transcript: "She collapsed. Call the
+  ambulance."
+- Transcript inserts a time-skip marker: "A few moments later."
+INFORMATION REVEALED: the standoff ends without gunfire — police arrive,
+Kyra complies, and then physically collapses (implying a medical event,
+possibly connected to her established kidney-transplant history from
+David's donation, though this is not stated explicitly here — flagged as
+an open question rather than assumed).
+INFORMATION WITHHELD: whether Kyra is arrested, hospitalized, or both;
+whether she ever got the passport; what becomes of Sammy and Angela's
+marriage after this exposure; the cause of her collapse.
+EMOTIONAL BEAT: release of tension via institutional intervention rather
+than violence — a de-escalation that nonetheless ends in a medical
+emergency, denying the viewer a clean resolution.
+REALISM BEAT: Angela begging for her cheating husband's life despite
+just having learned of his affair is a believable, messy human reaction —
+self-preservation of the family unit over personal vindication.
+DISCUSSION TRIGGER: "did Kyra get shot / arrested / collapse from stress
+or something medical?" — genuinely unresolved by the episode.
+RETENTION PURPOSE: classic unresolved-cliffhanger structure — the
+audience doesn't get to see what happens to Kyra next; the episode simply
+cuts to Nigeria.
+TRANSITION: hard cut via the transcript's own "A few moments later" marker
+— but this marker introduces the NEXT scene's Nigeria plotline, not a
+continuation of the hospital thread, leaving the collapse entirely
+unresolved within this episode.
+
+---
+# SCENE 05 — The Wedding Gown Must Be American
+TIME: 2:52–5:00
+LOCATION: Nigeria, a home living room — contact-sheet frames at 4:00 and
+4:48 show a different, brighter, more traditionally-decorated room: a woman
+in a dark green dress (Choma), an older woman in a rust/orange dress with
+a white head wrap (the Mother), and a man in a white traditional outfit
+(Steven) seated together.
+CHARACTERS: Steven, Choma (his fiancée), Mother.
+VISUAL ACTION: an argument in progress over wedding costs; Choma pushes
+back hard on using a Nigerian gown.
+DIALOGUE (key lines):
+- Choma: "Stephen, if the wedding gown is not an American wedding gown,
+  there will be no wedding."
+- Steven: "Can't we use a Nigerian wedding gown?"
+- Choma: "Stephen, what are you talking about? Can you just listen to
+  yourself? All my friends who got married had grand white weddings and
+  elaborate traditional marriages... For heaven's sake, look at how Choma
+  did her own wedding. Look at Choma and Davido's wedding. Their wedding
+  was massive. They invited everybody. And my name is Choma too. Is it a
+  crime if my own wedding looks expensive? After all, your sister Kyra has
+  the money. She doesn't even need to send cash. Let her buy the wedding
+  gown in America and wear belle to Nigeria. Then I will use it for the
+  wedding."
+- Mother: "Stephen, I think she's right. We'll speak to Kyra to buy the
+  wedding gown and help her with belle to Nigeria. Wedding is once in a
+  lifetime. With the kind of money Kyra has now, a wedding gown is nothing
+  to her."
+- Choma: "Momma, thank you. You're a very good mother-in-law. Momma, I
+  love you. I love you exactly the same way I love my own mother."
+- Steven: "Momma, I understand what you're saying. I'm just trying to cut
+  costs a little."
+- Mother: "Pastor John says Kyra has money. There is no cost to cut. When
+  we need the money, she will send it. Just don't worry."
+- Choma: "Momma, thank God you're saying the right thing. She has money,
+  so let her send the money."
+- Steven: "Momma, you know that puppyment [instalment payment] I made for
+  the car. I need to complete the payment so I can collect the car. So
+  what I'm trying to say is when Kyra sends the money for the wedding
+  gown, I could divide it into two. Use half to complete the car payment
+  and the other half for the wedding gown."
+- Choma: "Please, my wedding comes first before anything else."
+- Steven: "No problem. What about the other things we need for the
+  wedding?"
+- Mother: "Momma, the fact is that with the way everything is going, we
+  need about 45 million for this wedding." [line attribution garbled in
+  transcript between Steven/Mother]
+- Choma: "Will that be enough? With the kind of money Kyra has, she should
+  make it 50 million."
+- Mother: "You know what? Just call Kyra. Let's discuss it with her."
+- Phone system voice: "The number you are trying to call is currently
+  switched off. Please try again later."
+- Mother: "We'll call her later."
+INFORMATION REVEALED: the wedding budget demand has escalated to
+₦45-50 million (up from the ₦20-30 million range referenced in the bible);
+Steven is siphoning part of the requested "wedding" money toward his own
+car payment, revealing the money demands are not purely about the wedding;
+the family's total unawareness that Kyra is currently unreachable because
+of the gunpoint crisis/collapse just depicted.
+INFORMATION WITHHELD: whether Kyra can or will ever send this money; the
+family has zero knowledge of what's actually happening to her.
+EMOTIONAL BEAT: comic-tragic dissonance — the audience, having just watched
+Kyra nearly get shot/arrested/collapse, now watches her family casually
+plan to extract ₦50 million from her "success," entirely oblivious.
+REALISM BEAT: Steven's transparent attempt to fold his car payment into
+the "wedding money" request is a very true-to-life piece of family
+financial manipulation — small, petty, and specific.
+DISCUSSION TRIGGER: viewers likely react to the family's greed/obliviousness
+as darkly comic given what Kyra is actually going through.
+RETENTION PURPOSE: dramatic irony sustains tension across the cut —
+viewers know something the characters don't, which is a strong pull to
+keep watching for the moment the truth reaches them.
+TRANSITION: Mother's unwavering faith in "Pastor John" bridges directly
+into the pastor subplot.
+
+---
+# SCENE 06 — Mother's Faith (Bridge)
+TIME: 5:00–5:22
+LOCATION: same Nigeria living room.
+CHARACTERS: Mother (addressing Choma/Steven, referred to as "Chiyoma" in
+one line — possibly a mishearing/alternate rendering of Choma).
+DIALOGUE (key lines):
+- Mother: "Don't be silly, Chiyoma. That girl has become a very big person
+  in America. She succeeded. America favored her. God opened so many
+  doors for her. Pastor John's prayers walked in her life. Her testimony is
+  won in a million."
+INFORMATION REVEALED: the family's belief in Kyra's "success" is explicitly
+credited to Pastor John's prayers/prophecy — setting up direct dramatic
+irony with the following scene, which shows Pastor John's prophetic
+"gift" being fabricated in real time for an unrelated client.
+EMOTIONAL BEAT: misplaced maternal pride/faith, heightening the gap between
+family perception and Kyra's actual circumstances.
+DISCUSSION TRIGGER: sets up the audience to specifically distrust Pastor
+John right before he's shown operating.
+RETENTION PURPOSE: functions as a hinge line connecting two otherwise
+separate plotlines (Nigeria family drama -> pastor exposure).
+TRANSITION: straight cut to Pastor John's office.
+
+---
+# SCENE 07 — Pastor John's Office: The Manufactured Prophecy
+TIME: 5:22–7:00
+LOCATION: a church/ministry office — contact-sheet frames at 5:30, 6:18,
+7:00 show two men seated across a desk lined with framed certificates/
+documents on the wall, one in full clerical/pastoral dress, the other an
+older bald man in a plain outfit.
+CHARACTERS: Pastor John, an unnamed male visitor/client (bald, older,
+never named in this excerpt).
+VISUAL ACTION: a consultation scene — the visitor explains his problem,
+Pastor John performs an escalating, fabricated spiritual "vision."
+DIALOGUE (key lines):
+- Pastor John: "What do you want the Lord to do for you?"
+- Visitor: "Pastor, I don't know what to do. At this my age, Pastor, I am
+  not married. I am single. When I was making money, I didn't think about
+  marriage. I thought I would remain young forever. So I was busy living
+  my life and flexing. For now that I am old, no one wants to marry me.
+  Help me find out why I did not get married when I was making money."
+- Pastor John: "You have come to the right place. While you were speaking
+  just now in the realm of the spirit, I saw an old woman. She was holding
+  pieces of paper and a black evil pen. Those papers were not ordinary
+  papers. They were evil papers. With that evil pen, she wrote your name
+  on those papers. When you were 25 years old, she took those papers and
+  threw them into her shrine, declaring that you would never get married
+  and would never have children. That is why you did not get married. That
+  woman died a few years ago, but the particular charm she performed with
+  your name is still active. So it is not that women don't want to marry
+  you. There is something blocking you. I can see a cage, a cobweb
+  covering your face in the spiritual realm. Whenever a woman who likes
+  you sees you, those spiritual cobwebs will make her suddenly dislike
+  you. You need prayers. Let me pray for you and remove those cobwebs from
+  your face. Then, when a woman who loves you sees you, she will love you
+  and you will get married."
+- Visitor: "Do you really think I will still get married at this my age?
+  Just look at how old I am."
+- Pastor John: "If you keep two million on this table, I will pray for you
+  from now on to tomorrow and you will marry a girl of 18 years. Girls
+  between 18 and 21 will be fighting to marry you. Then you will know the
+  power of this ministry. The God I serve is a testimony giving God. When
+  you step your leg into this ministry, you must testify." [breaks into
+  glossolalia] "Rabbi Shanda Kravasantalabarake. Papa, joy is coming. I see
+  a beautiful lady waving her hand at you. She is saying I will love you
+  forever for better or for worse. And I see her giving birth to twins for
+  you. Just pray... and that lady will come into your life."
+- Visitor: "Pastor, what is your name again?"
+- Pastor John: "I am Pastor John. The only man called by God in the whole
+  of Nigeria."
+- Visitor: "Wow."
+INFORMATION REVEALED: Pastor John's methodology is shown explicitly on
+screen as a scripted, escalating con — vague "vision," monetized "cure"
+(₦2 million), and grandiose self-branding. This directly discredits the
+"prophecies" the Mother credited for Kyra's supposed American success.
+INFORMATION WITHHELD: whether this visitor pays; his name is never given.
+EMOTIONAL BEAT: dark comedy — the visitor's gullible "Wow" lands as the
+scene's punchline.
+REALISM BEAT: the specific, absurd escalation (18-year-old brides, twins,
+"the only man called by God in the whole of Nigeria") satirizes a very
+recognizable prosperity-gospel/fake-prophet archetype in Nigerian media.
+DISCUSSION TRIGGER: strong comedic/social commentary hook — likely to
+generate viewer comments about real-life fake pastors.
+RETENTION PURPOSE: the con-artist reveal primes the audience to expect
+Pastor John's comeuppance, which arrives immediately in the next scene.
+TRANSITION: Papa enters mid-flow, without transition marker in the
+transcript — an abrupt scene-break within the same location.
+
+---
+# SCENE 08 — Papa Confronts the Fake Prophet
+TIME: 7:00–8:49 (end of file)
+LOCATION: same pastoral office — contact-sheet frames at 7:42 and 8:30 show
+an older, grey/white-bearded man in a white agbada-style outfit leaning
+forward across the desk toward Pastor John, replacing the earlier unnamed
+visitor.
+CHARACTERS: Papa (Kyra's father), Pastor John.
+DIALOGUE (key lines):
+- Papa: "So this is how you have been deceiving and brainwashing my wife
+  and taking her money, right?"
+- Pastor John: "Papa, what do you mean by that?"
+- Papa: "My wife has been coming to this ministry and you have been taking
+  a lot of money from her. That is why I came here. I wanted to confirm
+  whether all these prophecies she has been telling me about are actually
+  true. I wanted to know whether you really see anything in the spiritual
+  realm or you are just making everything up. For your information, I am
+  married. I have children. I am not single and I am not looking for a
+  wife. So Pastor, why have you been deceiving my wife?"
+- Pastor John: "So Papa, you left your house and came here to put God to
+  the test. You want to test the man of God?"
+- Papa: "Pastor, if you say one more word, I will design your face with a
+  slap. Now, all the money my wife gave you, I want it back."
+- Pastor John: "Who is your wife?"
+- Papa: "My wife is the mother of Kara [Kyra]. The one who traveled to
+  America. I knew those prayers did not do anything. I know she has spent
+  over one million [naira] in this ministry. Gather all the money and give
+  it back to me now. Otherwise, I walk outside and tell everybody that you
+  are a fake prophet."
+- Pastor John: "Papa, Papa, why are you doing this? Can I have some time?
+  Please Papa, don't expose me. Please come back tomorrow. Please come
+  back tomorrow and I will give you the money."
+- Papa: "I am not just coming back tomorrow. I am coming back with the
+  police. Either you give me the money or I will have you arrested."
+- Pastor John (muttering to himself, transcript trails off): "This man
+  just wants to sc[atter] up business for me. This fake pastor thing I am
+  doing is opening doors for me. Why would this man be this? Stop on."
+  [transcript ends here — "Stop on" reads as either a cut-off word, an
+  editing artifact, or possibly "stop it" mis-transcribed; the file simply
+  ends mid-thought at 526.15s against a stated duration of 529.49s]
+INFORMATION REVEALED: Papa confirms directly that this is the same
+Pastor John the Mother has been consulting about Kyra; confirms Papa's
+established bible role as the family's moral skeptic; confirms the
+Mother has spent over ₦1 million at this ministry already, a fresh,
+concrete number not previously stated. Pastor John, alone at the end,
+admits to himself (in an aside the other characters don't hear) that the
+"fake pastor" act is a deliberate business, and worries Papa threatens to
+"scatter" it.
+INFORMATION WITHHELD: whether Papa actually gets the money back; whether
+the police are called; whether Pastor John flees or persists; and — since
+the file cuts off — the note the pastor uses to end the "prayer" for the
+first visitor's payment is never resolved either.
+EMOTIONAL BEAT: Papa's righteous anger, escalating to a specific violence
+threat ("I will design your face with a slap"), followed by Pastor John's
+private, unguarded confession that this is all a knowing racket.
+REALISM BEAT: Pastor John's break to an aside where he admits the con to
+himself is a strong, specific writing choice — it removes any ambiguity
+that this could be a "real" spiritual gift and confirms it as intentional
+fraud, letting the audience see behind the curtain the other characters
+don't get.
+DISCUSSION TRIGGER: "will Papa actually get the money back?" / "is this
+pastor going to be arrested or con someone else next episode?"
+RETENTION PURPOSE: ends on an unresolved threat (police) and an abrupt,
+literal mid-sentence cutoff — as strong and unambiguous an open loop as
+the format allows, effectively forcing a next-episode watch to see the
+outcome.
+TRANSITION: none — file ends.
+
+================================================================================
+RETENTION MAP — EPISODE 13b
+================================================================================
+0:00       Cold-open gunpoint hook: "Sammy, my passport or your life."
+0:39–1:23  Escalating dual-betrayal reveal (Sammy's affair AND Angela's own
+           deportation-marriage backstory) — keeps recontextualizing itself.
+1:23–2:12  Life-or-death tension ramp: "say your last prayer."
+2:12–2:52  De-escalation via police arrival + sudden medical collapse —
+           cliffhanger cut with zero resolution.
+2:52–5:00  Dramatic-irony pivot: family casually demanding ₦45-50M from a
+           woman the audience just watched collapse/get detained.
+5:00–5:22  Bridge line crediting "Pastor John" — primes distrust.
+5:22–7:00  Con-artist "prophecy" scene played for dark comedy — payoff of
+           the bridge line's dramatic irony.
+7:00–8:49  Papa's confrontation escalates to a threatened assault and a
+           threatened police report, then cuts off mid-scene/mid-sentence —
+           the hardest possible stop for a returning-viewer hook.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 13b
+================================================================================
+1. Did Kyra ever get her passport back from Sammy before police arrived?
+   (Unresolved — Sammy claimed it was at "my friend's house," never
+   produced on screen.)
+2. What happens to Kyra medically/legally after her collapse and the
+   police "hands behind your back" instruction — is she arrested,
+   hospitalized, or both? (Unresolved; contact sheet shows a gurney/police
+   corridor but no outcome is narrated.)
+3. What becomes of Sammy and Angela's marriage now that the affair and the
+   fake "sister" story are exposed to Angela directly? (Unresolved.)
+4. Will Kyra's family ever learn what's actually happening to her in
+   America, especially given they can't reach her by phone right when this
+   crisis is unfolding? (Open dramatic irony, actively unresolved.)
+5. Will Steven and Choma get the ₦45-50 million wedding money, and will
+   Steven succeed in diverting half of it to his car payment? (Unresolved.)
+6. Will Papa recover his wife's money from Pastor John, and will he follow
+   through on the threat to bring police? (Unresolved — scene cuts off
+   mid-confrontation.)
+7. Literal transcript-level loop: the episode's final line is cut off
+   mid-sentence ("Stop on."), which is either a genuine narrative
+   cliffhanger or a file/edit artifact — flagged, not resolved.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 13b
+================================================================================
+- Kyra pulling a gun on Sammy is a major escalation from her established
+  "victim" characterization — likely to spark comments debating whether
+  she's justified or has "become the villain."
+- The revelation that Angela (not Kyra) is the one who legally saved Sammy
+  from deportation adds a sympathetic dimension to a character who could
+  otherwise be a simple "wronged wife" — complicates viewer alignment.
+- The family's ₦45-50 million wedding demand, including Steven's attempt to
+  fold in his personal car payment, invites comments about real-life family
+  financial exploitation.
+- The Pastor John "fake prophet" scene is written as broad, recognizable
+  satire (fabricated visions, ₦2 million "cure," self-declared "only man
+  called by God in Nigeria") — strong bait for comment-section engagement
+  about real prosperity-gospel figures.
+- Papa's direct confrontation and threatened violence against a "man of
+  God" is a values-clash moment (is it justified to threaten a pastor?)
+  likely to divide commenters.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on two simultaneous unresolved threads with no bridging
+scene: (1) Kyra's fate after collapsing in a police-involved standoff in
+America is completely unaddressed after the mid-episode cut to Nigeria —
+the next episode would need to either return to that hospital/police
+outcome or reveal it secondhand through the family; and (2) Papa's
+confrontation with Pastor John is cut off before any resolution — whether
+he gets the refund, whether police are actually summoned, and whether the
+Mother learns her spiritual advisor is a confirmed fraud are all pending.
+Given the bible's noted episode-title pattern ("Sammy Pays Kyra With Her
+Own Coin"), this episode plausibly IS or directly precedes that titled
+beat — the gunpoint reversal here reads as Kyra's active revenge action
+against Sammy, matching a "coin" theme of turning his own deception back
+on him. No explicit next-episode teaser or "to be continued" card appears
+in this transcript; the connection is inferred purely from the two hanging
+plot threads and the still-unresolved money/passport/exposure arcs
+established across the series bible.

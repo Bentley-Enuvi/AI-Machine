@@ -1,0 +1,1137 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 07 "THE HUSBAND NOBODY CAN SEE"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 7, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP07_The_Husband_Nobody_Can_See.txt) is untouched and remains the source of
+  truth for story/dialogue/character. Scene order, dialogue, and story beats
+  below match that screenplay exactly — nothing has been added, cut, or
+  reordered; this file only adds camera, lighting, sound, and staging detail
+  on top of it.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room twenty clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 29. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 29 clips x 15 seconds = 7 minutes 15 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- SPECIAL NOTE ON THE SUPERNATURAL MATERIAL: the entity referred to below as
+  THE PRESENCE / THE VOICE must NEVER be resolved into a clear face at any
+  point in any clip — every prompt describing it explicitly instructs Grok to
+  keep it a shape/density/silhouette only. This is a deliberate, permanent
+  rule for the character, not an oversight to fix later. Its line ("She is
+  mine") must always be described as a doubled/layered cold voice, never a
+  single clean voice — repeat that instruction every time it speaks.
+- Fiona Bello is introduced for the first time in this episode's Grok pack
+  (Episode 06 has no Grok pack yet). Her physical/voice description below is
+  now CANONICAL for the rest of the series — pull from this file, not from
+  memory, when building any later episode featuring her. The same applies to
+  Clarissa Etim and Precious Balogun, who also receive their first canonical
+  visual/voice descriptions in this file's closing waterside scene, ahead of
+  their own episodes (08 and 09).
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+FIONA BELLO, 36 — a Nigerian woman of tall, slender, statuesque build,
+roughly 5'9", rich, deep-brown skin with a smooth, luminous complexion, an
+oval face with high, elegant cheekbones and large, almond-shaped dark-brown
+eyes that carry a practiced composure — the look of a woman used to being
+watched and admired, and used to hiding what's underneath it. Her hair is
+worn sleek and straight, usually styled in a glossy shoulder-length bob or
+pulled back into a severe, polished low bun, occasionally in long,
+waist-length braids for more formal occasions — always immaculate, never a
+hair out of place, as though visible disorder is something she cannot
+afford. She dresses with expensive, understated elegance: fitted
+knee-length sheath dresses in deep jewel tones (emerald, wine, deep
+sapphire) for dates and evenings out, tailored blazers and silk blouses
+with matching trousers for business travel, delicate gold jewelry — a thin
+gold chain resting at her throat, small gold hoop or stud earrings, a slim
+gold wristwatch — never loud, always deliberate. Signature physical tell:
+whenever the subject of the men who've left her comes up, or whenever fear
+creeps in underneath her composure, her hand rises unconsciously to her
+own throat or to the gold chain resting there, fingers pressing lightly
+against her collarbone as if reassuring herself she can still breathe — a
+small, private gesture that becomes devastating once the audience
+understands, in this episode's restaurant scene, exactly what it means.
+VOICE: a cultured, controlled alto, softer and more measured than Bella's
+quick rhythms, careful, precise diction with a faint polish of
+international schooling laid over a clear Lagos-Nigerian base — she speaks
+like a woman choosing every word before she lets it out. Her composure is
+real, not performed, which is what makes its cracks so visible: a
+fractional tremor entering an otherwise even voice, a held breath before a
+hard sentence, a laugh that starts warm and dies too fast.
+
+THE PRESENCE / THE VOICE — the unseen entity behind the "spirit husband"
+mythology, appearing identically, without variation, every single time it
+appears across the episode: NEVER a clear figure, always a gathering
+density — the suggestion of broad shoulders and a tall, looming silhouette,
+never sharper or more detailed than that, always positioned at the foot of
+a bed or the far end of a table, never approaching closer, never fully
+lit, never resolving into a face under any circumstance — Grok must keep
+this shape ambiguous in every clip it appears in. Every appearance carries
+an identical, non-negotiable set of visual cues: the ambient temperature
+visibly dropping (breath fogging faintly and visibly in the cold, even in
+tropical Lagos/Abuja heat), a nearby warm practical light source (a
+bedside lamp, a candle) flickering once or twice before either dying
+completely or holding at a sickly, dim amber, and a pressurized hush
+swallowing all ambient sound just before or during its presence, before
+sound rushes back in too loud. VOICE: when it speaks, it delivers only
+ever the same two words — "She is mine" — in a cold, doubled/layered
+register, as though two voices (one low, one slightly higher, half a beat
+out of sync with each other) are speaking in unison, mixed with a faint
+metallic reverb, never raised, never hurried, and always final.
+
+TUNDE — a former boyfriend of Fiona's, late 20s at the time of this
+flashback (three years before the present day). A Nigerian man of average,
+unremarkable build, roughly 5'8", medium-brown skin, a short, low-cut
+natural haircut, no beard, an ordinary, open face that reads as easily
+frightened rather than hardened. In his one scene he is shown at home,
+alone, late at night, sitting on the edge of his own unmade bed in a
+plain white cotton singlet and grey jersey shorts, the room lit by a
+single dim bedside lamp against otherwise dark walls, phone gripped hard
+in one visibly shaking hand, knuckles pale with the grip. VOICE: an
+ordinary Lagos-Nigerian tenor cracking under real fear — his voice starts
+almost accusatory, hardens briefly into anger, then breaks down into a
+raw, unguarded shake by the end of the call, several words catching
+audibly in his throat.
+
+OBINNA — a former boyfriend of Fiona's, mid-to-late 20s at the time of
+this flashback (eight months after Tunde). A Nigerian man of solid,
+athletic build, roughly 5'10", warm brown skin, short natural hair kept
+neat, a light, well-groomed mustache, an earnest, open face. In the
+hotel-room flashback he is shown first asleep and then rigid with
+paralysis, wearing a plain white cotton undershirt, hotel bedsheets pulled
+to his waist; the morning after, he wears the previous night's dress
+shirt un-tucked and half-open, sleeves rolled to the forearm, sitting on
+the edge of the hotel bed. Signature physical tell (this scene only): when
+anxious or choosing his words carefully, he cracks the knuckles of one
+hand against his own palm. VOICE: a warm, steady Lagos-Nigerian baritone
+under ordinary circumstances, which is exactly what makes its breakdown
+into a shaken, urgent hush during and after the paralysis so unsettling —
+the morning after, he speaks slowly and deliberately, choosing each word
+like it might detonate something.
+
+DAVID — Fiona's present-day date, early-to-mid 30s. A Nigerian man of
+tall, athletic-lean build, roughly 6'0", deep-brown skin, short tapered
+hair with a crisp, clean line-up, a warm, easy, genuine smile. Dressed for
+a first date at an upscale restaurant in a fitted navy blazer over an
+open-collar white dress shirt, no tie, a slim silver wristwatch,
+understated cologne-fresh polish — the look of a man sincerely trying to
+make a good impression rather than perform wealth. Signature physical
+tell: when sincere or complimenting her, he touches two fingers briefly to
+his own chest over his heart; when alarmed (as in the centerpiece scene),
+that same warmth curdles instantly into wide-eyed, half-risen concern, a
+cloth napkin balled tight in one fist. VOICE: a warm, unhurried
+Lagos-Nigerian baritone, easy conversational rhythm, genuinely charmed
+rather than performing charm — which is exactly what makes his alarmed,
+stammering concern in the centerpiece scene land as real rather than
+melodramatic.
+
+BELLA COLE, 34 (reused canonical description, Episode 01's Master
+Character Sheet) — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large,
+expressive hazel-green eyes that do most of her emoting before her mouth
+catches up. Her hair is long, dark brown, softly wavy with subtle lighter
+balayage highlights, usually worn loose and voluminous past her
+shoulders. For this episode's waterside night scene, dressed for a casual
+night out rather than home or office: a relaxed, flowy midi dress in a
+muted rust-orange tone, a light open cardigan pulled around her shoulders
+against the night breeze, flat sandals, small gold hoop earrings, hair
+loose and slightly wind-tousled. Signature physical tell: when she is
+about to cry, her jaw sets hard first, chin lifting slightly, before the
+tears actually come — she fights it visibly before she loses. VOICE:
+clear alto range, unmistakably Lagos-Nigerian English — rhythmic, quick
+consonants, rising pitch on rhetorical questions, capable of a rapid-fire
+scold sliding straight into a cracked, quiet whisper inside the same
+breath.
+
+CLARISSA ETIM, ~30 (new canonical description, first full appearance
+ahead of her own Episode 08) — a Nigerian woman of soft, curvy build,
+roughly 5'4", warm brown skin, a round, gentle face with soft features
+and warm, worried dark-brown eyes that dart toward mirrors and reflective
+surfaces before quickly looking away again. Her hair is natural, worn in
+a modest, medium-length twist-out or simple braided style, rarely styled
+elaborately. She dresses to blend in rather than stand out: at the
+waterside she wears a loose, slightly oversized grey cardigan over a
+plain t-shirt and jeans, flat comfortable shoes, no makeup beyond a
+little lip gloss, her arms often crossed protectively over her middle.
+Signature physical tell: a constant, small self-consciousness — tugging
+her own sleeve down over her hand, smoothing her hair flat, angling her
+body slightly away from direct eye contact even mid-conversation. VOICE:
+soft-spoken, gentle, a warm Lagos-Nigerian accent pitched slightly higher
+and quicker than the other women's, frequently trailing into a mumbled,
+self-deprecating aside under her own breath, a small nervous laugh that
+escapes even when nothing is funny.
+
+PRECIOUS BALOGUN, 39 (new canonical description, first full appearance
+ahead of her own Episode 09) — a Nigerian woman of curvy, statuesque
+build, roughly 5'7", rich, dark-brown skin, a striking, dramatic face
+with bold, sharply arched brows and a full, expressive mouth built for a
+cutting one-liner. Her hair is worn in a glossy, elaborate style — long,
+flowing braids or a sleek, salon-fresh wig — always camera-ready no
+matter the setting. She is chronically overdressed for wherever she
+actually is: at the late-night waterside she wears a fitted bodycon dress
+and full heels, complete makeup, layered gold jewelry — a look built for
+a party that isn't happening, the visual shorthand for a woman
+permanently, slightly out of place. Signature physical tell: she sucks
+her teeth (a sharp, audible "kss") a half-second before delivering a
+cutting remark, and punctuates her own verdicts with a slow, unhurried
+head-tilt, chin lifted, arms crossed, daring anyone to disagree. VOICE:
+brash, loud, blunt cadence, sentences landing like verdicts rather than
+conversation, a hard edge under the Lagos-Nigerian accent that the other
+women's voices don't carry.
+
+================================================================================
+RECURRING SETTINGS
+================================================================================
+
+FIONA'S APARTMENT (flashback, three years before the present day): a
+stylish, adult, single-professional's apartment in Victoria Island,
+Lagos — cooler, more minimalist and monochrome than Bella's warm
+family-money aesthetic: charcoal-grey and white furnishings, a single
+reading lamp casting a small warm pool of light against otherwise dim,
+moody blue-grey nighttime tones, a floor-to-ceiling window showing a
+distant sliver of city light, a neat, sparsely decorated bedroom. Visual
+grade: cool, desaturated, slightly clinical compared to the rest of the
+season's warmth — Fiona's solitude made visible in the color palette
+itself.
+
+HOTEL ROOM, ABUJA (flashback, eight months later, a business trip): an
+upscale but generic business-hotel room — heavy blackout curtains drawn
+against the night, beige-and-brown neutral decor, a single nightstand
+lamp with a warm practical bulb (the scene's key prop — this exact lamp
+flickers and dies), a wide hotel bed with white sheets, a suitcase open
+on a luggage rack in the corner. Visual grade: warm amber lamp-light
+pooling against near-total darkness elsewhere in the room — the specific
+visual vocabulary of the supernatural motif plays out here: visible
+temperature-drop breath fog, the lamp's flicker-and-die, a hush that
+swallows ambient sound.
+
+THE RESTAURANT (present day, weeks before the waterside): a crowded,
+upscale Lagos restaurant — white tablecloths, low warm candlelight at
+every table, soft golden pendant lighting overhead, a low ambient hum of
+other diners' conversation and cutlery, a soft afrobeat-lounge track
+underneath. Fiona and David's table is dressed beautifully: a small vase
+of fresh flowers, a full plate of jollof rice and grilled fish, wine
+glasses, candlelight flattering both their faces. Visual grade: warm,
+golden, romantic — intensifying and curdling into something wrong
+specifically through lighting drops and sound design rather than any
+change in the room's actual decor, so the horror reads as something
+happening TO the moment, not a change of set.
+
+THE WATERSIDE (present day, continuous with Episode 06's timeline): a
+quiet waterside recreation area on the outskirts of Lagos, late at
+night — a wooden bench near a low concrete railing, dark water beyond it
+catching scattered points of distant light, a scattering of dim overhead
+lamps casting small warm pools against the surrounding dark, the
+occasional far-off boat horn. Visual grade: cool moonlit blues against
+small warm pockets of lamplight, a hushed, intimate nighttime palette very
+different from the bright wealth of the Cole mansion or the warm glamour
+of the restaurant — four women, exposed and unguarded, in the dark.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos night sounds (soft traffic hum, insects,
+occasional far-off music) under the flashback and present-day exterior-
+adjacent scenes; near-total hush in Fiona's apartment and the Abuja hotel
+room outside of dialogue, broken deliberately by the supernatural motif's
+specific sound cues — a sudden temperature-drop hush, a lamp's faint
+electrical flicker-hum, the doubled/layered "She is mine" line always
+mixed with a faint cold reverb and a two-voices-overlapping treatment,
+never a single clean voice. The restaurant carries a warm, busy low hum
+of other diners, clinking cutlery, and soft lounge music that ducks out
+into a pressurized silence at the centerpiece's peak before rushing back
+too loud. The waterside carries water lapping softly, distant insects,
+and an occasional boat horn, otherwise hushed.
+
+================================================================================
+SCENE 1 — "YOU HAVE A HUSBAND" (Clips 1-6 | 0:00-1:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Cold open: mid-accusation
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-domestic-drama style, cool naturalistic
+night lighting, soft handheld camera drift, shallow depth of field,
+intercutting between two locations within the same clip.
+CAMERA (overall): opens already mid-conversation, no establishing calm —
+the cold open drops the viewer straight into an accusation already in
+progress, matching the screenplay's own "open mid-accusation" hook.
+BEAT 1 (0-5s): CAMERA: medium shot, static, on Tunde. INTERIOR — a plain,
+ordinary Lagos bedroom at night, single dim bedside lamp against dark
+walls, three years before the present day. TUNDE, a Nigerian man of
+average build, medium-brown skin, short low-cut natural hair, no beard,
+sits on the edge of his own unmade bed in a plain white cotton singlet
+and grey jersey shorts, phone gripped hard in one visibly shaking hand,
+knuckles pale — speaks first, voice cracking with barely-restrained
+anger, ordinary Lagos-Nigerian tenor: TUNDE: "You lied to me."
+BEAT 2 (5-10s): CUT TO — INTERIOR, FIONA'S APARTMENT, Victoria Island,
+Lagos, cool moody blue-grey night tones, a single reading lamp's small
+warm pool of light, floor-to-ceiling window showing a distant sliver of
+city light. FIONA BELLO, a 36-year-old Nigerian woman — tall, slender,
+statuesque build, rich deep-brown skin, oval face, high cheekbones,
+large almond-shaped dark-brown eyes, hair in a glossy shoulder-length
+bob, wearing a fitted emerald sheath dress with a thin gold chain at her
+throat — sits on the edge of her bed, phone to her ear, expression
+genuinely confused, controlled cultured alto: FIONA: "About what?"
+BEAT 3 (10-15s): CUT BACK — Tunde, same room, voice hardening: TUNDE:
+"You are married." Hold on Fiona's face as a short, disbelieving laugh
+escapes her: FIONA (a short laugh): "Excuse me?"
+Mood: an ordinary night curdling instantly into something neither of them
+can yet name — confusion first, dread not far behind. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "The man who came into my room"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-domestic-drama style, cool naturalistic
+night lighting, handheld camera drift, shallow depth of field,
+intercutting between two locations.
+CAMERA (overall): steady intercutting, camera holding a beat longer on
+each face than in Clip 1 as the fear starts to outweigh the confusion.
+BEAT 1 (0-5s): CAMERA: medium close-up on Tunde. INTERIOR, same plain
+Lagos bedroom, single dim bedside lamp, three years before the present
+day. TUNDE — average build, medium-brown skin, short low-cut natural
+hair, no beard, plain white cotton singlet, grey jersey shorts, phone
+gripped hard, knuckles pale — voice flat and certain: TUNDE: "You heard
+me." CUT TO — Fiona in her Victoria Island apartment, cool blue-grey
+night tones, single reading lamp, FIONA BELLO — tall statuesque build,
+rich deep-brown skin, glossy shoulder-length bob, fitted emerald sheath
+dress, thin gold chain at her throat — leaning forward, controlled alto
+sharpening: FIONA: "To who? Tunde, who am I supposed to be married to?"
+BEAT 2 (5-10s): CAMERA: push in on Tunde, his voice now shaking, close to
+tears. TUNDE (voice shaking, close to tears): "The man who came into my
+room last night."
+BEAT 3 (10-15s): CAMERA: cut to a tight close-up on Fiona as her earlier
+laugh visibly dies in her throat, her hand rising unconsciously to the
+gold chain at her own throat — her signature tell. FIONA (the laugh gone,
+quiet now): "What man?"
+Mood: the confusion is gone entirely now — real fear entering both sides
+of the call. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "The room went cold"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-domestic-drama style, cool naturalistic
+night lighting, handheld camera drift, shallow depth of field,
+intercutting between two locations.
+CAMERA (overall): holds on Tunde for the entire first half of the clip
+without cutting away, letting his fear build uninterrupted before
+returning to Fiona.
+BEAT 1 (0-5s): CAMERA: medium close-up on Tunde, static. INTERIOR, same
+plain Lagos bedroom, single dim bedside lamp. TUNDE — average build,
+medium-brown skin, short low-cut natural hair, no beard, plain white
+cotton singlet, grey jersey shorts, phone gripped hard, knuckles pale —
+voice rising, raw with remembered fear: TUNDE: "He was standing at the
+foot of my bed."
+BEAT 2 (5-10s): CAMERA: same static close-up, no cut. TUNDE (voice
+climbing, breathless): "Cold — the room went COLD, Fiona, in the middle
+of the harmattan heat, and I couldn't move, I couldn't even scream—"
+BEAT 3 (10-15s): CUT TO — Fiona in her Victoria Island apartment, cool
+blue-grey tones, single reading lamp. FIONA BELLO — tall statuesque
+build, rich deep-brown skin, glossy shoulder-length bob, fitted emerald
+sheath dress, gold chain at her throat — leans back slightly, trying to
+rationalize it away, voice gentle but strained: FIONA: "Tunde, you're
+scaring yourself over a dream—"
+Mood: the first full articulation of the mythology — cold, paralysis, a
+shape at the foot of the bed — landing as real terror rather than a story
+being told. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "SHE IS MINE" (first utterance, reported)
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-domestic-drama style, cool naturalistic
+night lighting dimming slightly further for tension, handheld camera
+holding very still, shallow depth of field, intercutting between two
+locations.
+CAMERA (overall): locked-down stillness on Tunde for the shout, then a
+long, ringing silence held on Fiona before she speaks — the stillness
+itself is what sells the weight of the line.
+BEAT 1 (0-5s): CAMERA: tight close-up on Tunde, camera unmoving. INTERIOR,
+same plain Lagos bedroom, single dim bedside lamp now flickering faintly.
+TUNDE — average build, medium-brown skin, short low-cut natural hair, no
+beard, plain white cotton singlet, grey jersey shorts, phone gripped hard,
+knuckles pale, voice breaking into a raw shout: TUNDE (shouting, raw):
+"HE SPOKE! He said 'SHE IS MINE.' Twice. Clear as I'm hearing you now."
+BEAT 2 (5-10s): CAMERA: same tight close-up, unmoving. TUNDE (voice
+dropping, hollow): "Then he told me never to come near you again." A
+long, ringing silence follows on both ends of the call.
+BEAT 3 (10-15s): CUT TO — Fiona in her Victoria Island apartment, cool
+blue-grey tones, single reading lamp. FIONA BELLO — tall statuesque
+build, rich deep-brown skin, glossy shoulder-length bob, fitted emerald
+sheath dress, gold chain at her throat, hand pressed against it — face
+gone still, voice quiet and flat: FIONA: "This isn't funny."
+Mood: the recurring line lands for the first time, the humor fully gone,
+dread now the only register left. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The line goes dead
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-domestic-drama style, cool naturalistic
+night lighting, handheld camera holding still, shallow depth of field,
+intercutting between two locations for the final beat of the call.
+CAMERA (overall): a single cut from Tunde's final line to Fiona, then no
+further cuts for the rest of the clip — the stillness after is the point.
+BEAT 1 (0-5s): CAMERA: medium close-up on Tunde, static. INTERIOR, same
+plain Lagos bedroom, single dim bedside lamp. TUNDE — average build,
+medium-brown skin, short low-cut natural hair, no beard, plain white
+cotton singlet, grey jersey shorts, phone gripped hard — voice breaking
+down fully now, quiet and defeated: TUNDE: "I am not joking. Look — I'm
+sorry. I can't. I just can't." He ends the call himself, lowering the
+phone slowly, not looking satisfied, only frightened.
+BEAT 2 (5-10s): CUT TO — Fiona in her Victoria Island apartment, cool
+blue-grey tones, single reading lamp. FIONA BELLO — tall statuesque
+build, rich deep-brown skin, glossy shoulder-length bob, fitted emerald
+sheath dress, gold chain at her throat — remains frozen, phone still
+raised to her ear even though the call has ended, no sound from the
+speaker now, her face entirely slack.
+BEAT 3 (10-15s): CAMERA: slow, silent push-in to a close-up on her face.
+Her eyes stay fixed on nothing in particular, her hand rising to the gold
+chain at her throat — her signature tell — as the first crack of real
+fear shows through her composure.
+Mood: the private, silent second shock, just before the full weight of it
+lands. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "Eight months later"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-domestic-drama style, cool naturalistic
+lighting shifting to a text-card transition, then to bright, sharp
+daylight, slow deliberate camera movement, shallow depth of field.
+CAMERA (overall): a slow dissolve/match-cut structure across the full
+clip — held stillness, then a title card, then movement into the next
+location, mirroring how Episode 01 used a match-cut to bridge scenes.
+BEAT 1 (0-5s): CAMERA: static wide shot, held still. INTERIOR, FIONA'S
+APARTMENT, Victoria Island, cool blue-grey pre-dawn light beginning to
+touch the window. FIONA BELLO — tall statuesque build, rich deep-brown
+skin, glossy shoulder-length bob, fitted emerald sheath dress now slightly
+rumpled from a sleepless night — sits motionless by the window, phone
+long since set down. On-screen text fades in over the image, clean white
+serif lettering against the dim room: "EIGHT MONTHS LATER."
+BEAT 2 (5-10s): CAMERA: slow dissolve to a new location — a busy Lagos
+domestic airport departure hall, bright fluorescent daylight, a low
+crowd hum. Fiona, now dressed for business travel in a tailored charcoal
+blazer and matching trousers, silk blouse, hair pulled back into a
+severe, polished low bun, small gold stud earrings, wheels a compact
+suitcase briskly through the terminal, composed and sharp, no visible
+trace of the earlier fear.
+BEAT 3 (10-15s): CAMERA: match-cut/dissolve continuing, arriving at a
+hotel corridor door. Fiona swipes a keycard, the lock clicks green, and
+she pushes open the door to reveal the edge of an upscale hotel room
+beyond — heavy curtains, warm lamp-light — as the on-screen text card
+fades out completely.
+Mood: composure reasserting itself over unresolved dread, carrying the
+story forward into a new city and a new man. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — THE SECOND MAN (Clips 7-12 | 1:30-3:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — Late night, the cold begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, warm amber lamp-light
+pooling against near-total darkness, slow, deliberate camera holding
+almost entirely still, shallow depth of field, no dialogue this clip.
+CAMERA (overall): a single, unmoving wide shot for the whole clip — total
+stillness so the first, subtle wrongness (breath fogging with no open
+window) reads as uncanny rather than staged.
+BEAT 1 (0-5s): CAMERA: wide static shot of the hotel room. INTERIOR,
+upscale business HOTEL ROOM, ABUJA — heavy blackout curtains drawn, a
+single nightstand lamp with a warm practical bulb, a wide bed with white
+sheets, a suitcase open on a luggage rack, late night. FIONA BELLO, a
+36-year-old Nigerian woman — tall, slender, statuesque build, rich
+deep-brown skin, glossy shoulder-length bob now loose across the pillow,
+wearing simple grey silk pajamas — sleeps peacefully beside OBINNA, a
+Nigerian man of solid athletic build, warm brown skin, short neat natural
+hair, light groomed mustache, wearing a plain white cotton undershirt,
+sheets pulled to his waist, also asleep.
+BEAT 2 (5-10s): CAMERA: same static wide shot, unmoving. The air in the
+room begins, subtly, to change — a faint, cold mist starts to form near
+the ceiling, barely visible, though no window or vent is open anywhere in
+the frame.
+BEAT 3 (10-15s): CAMERA: same wide shot, holding. Obinna's breath, faint
+but unmistakable, begins to fog visibly in the cold as he sleeps — a
+detail the camera lingers on directly, deliberate and eerie, in a room
+where nothing should be cold at all.
+Mood: quiet, uncanny dread building through stillness alone, no music
+sting, letting the wrongness announce itself slowly. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The lamp flickers
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, the room's single
+warm lamp beginning to fail, camera holding still with one small, sharp
+push-in timed to the flicker, shallow depth of field, no dialogue.
+CAMERA (overall): static except for one deliberate, slow push-in toward
+the nightstand lamp exactly as it flickers — the only camera movement in
+the clip, reserved for the visual's key prop.
+BEAT 1 (0-5s): CAMERA: wide static shot, same HOTEL ROOM, ABUJA, heavy
+blackout curtains, warm nightstand lamp, wide bed, both FIONA BELLO —
+tall statuesque build, rich deep-brown skin, glossy shoulder-length bob,
+grey silk pajamas — and OBINNA — solid athletic build, warm brown skin,
+short neat hair, groomed mustache, white cotton undershirt — still
+asleep, the cold mist near the ceiling now slightly denser.
+BEAT 2 (5-10s): CAMERA: slow push-in toward the nightstand lamp. The lamp
+flickers once, then twice, its warm light guttering unnaturally, before
+holding at a sickly, dim amber far weaker than before.
+BEAT 3 (10-15s): CAMERA: push-in completing, framing both the dim lamp
+and Obinna's face together. Obinna's eyes snap open suddenly in the
+gloom, wide and alert, though the rest of his body has not moved at all.
+Mood: the visual grammar of the haunting establishing itself precisely —
+cold, then light failure, then waking — before the paralysis proper
+begins. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Paralysis
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, sickly dim amber
+lamp-light, camera pushing in tight and slow on Obinna's face and neck,
+shallow depth of field, no dialogue, this clip is entirely physical
+performance.
+CAMERA (overall): one continuous slow push-in across the whole clip,
+medium shot to extreme close-up on Obinna's straining neck and face — the
+tightening frame mirrors his own tightening paralysis.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in just beginning. INTERIOR, same
+HOTEL ROOM, ABUJA, sickly dim amber lamp-light, heavy curtains, wide bed.
+OBINNA — solid athletic build, warm brown skin, short neat natural hair,
+light groomed mustache, plain white cotton undershirt, sheets at his
+waist — lies rigid, eyes wide open, staring straight ahead, his whole
+body visibly locked in place.
+BEAT 2 (5-10s): CAMERA: push-in continues, now a tight close-up on his
+neck and jaw. The cords of his neck stand out sharply under the strain of
+trying, and failing, to move; his mouth works soundlessly, trying and
+failing to open into a scream.
+BEAT 3 (10-15s): CAMERA: push-in arrives at an extreme close-up on his
+straining eyes. FIONA BELLO — tall statuesque build, rich deep-brown
+skin, glossy shoulder-length bob, grey silk pajamas — remains completely
+undisturbed and asleep beside him throughout, unaware of anything
+happening.
+Mood: full-intensity physical horror, staged as genuinely frightening
+rather than implied — per the project's explicit calibration for this
+material. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The shape at the foot of the bed
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, sickly dim amber
+lamp-light collapsing toward darkness, camera holding very still on a
+wide shot, shallow depth of field, no dialogue.
+CAMERA (overall): a single locked-off wide shot for the entire clip,
+deliberately never cutting closer to the shape itself — distance is what
+keeps it unresolved.
+BEAT 1 (0-5s): CAMERA: wide static shot, foot of the bed in frame.
+INTERIOR, same HOTEL ROOM, ABUJA, sickly dim amber light, heavy curtains,
+cold visible in the air. At the foot of the bed, a shape begins to
+gather — not a man, a density, wearing only the suggestion of broad
+shoulders and a tall, looming silhouette, nothing more specific than
+that, never resolving into a face.
+BEAT 2 (5-10s): CAMERA: same wide static shot, unmoving. The shape holds
+its position at the foot of the bed, motionless, as OBINNA — solid
+athletic build, warm brown skin, short neat natural hair, groomed
+mustache, white cotton undershirt — remains rigid and paralyzed in the
+foreground, staring directly at it, unable to move or scream.
+BEAT 3 (10-15s): CAMERA: same wide static shot, holding, the whole frame
+now colder and darker still. FIONA BELLO — tall statuesque build, rich
+deep-brown skin, glossy shoulder-length bob, grey silk pajamas — remains
+asleep and undisturbed in the same bed, entirely unaware of the shape
+standing at its foot.
+Mood: the mythology's central image fully staged for the first time,
+deliberately unresolved and deliberately terrifying. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "She is mine"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, the room's lamp
+dying completely into near-total darkness before flickering back, camera
+holding still, shallow depth of field.
+CAMERA (overall): static wide shot for the first two beats, then a single
+sharp cut to a close-up on Obinna's gasping face for the release — the one
+camera cut in this clip reserved for the shock.
+BEAT 1 (0-5s): CAMERA: wide static shot, same framing as the previous
+clip. INTERIOR, same HOTEL ROOM, ABUJA, the shape still gathered at the
+foot of the bed, OBINNA — solid athletic build, warm brown skin, short
+neat hair, groomed mustache, white cotton undershirt — still paralyzed,
+staring at it. A cold, doubled/layered voice — two voices, one low, one
+slightly higher, half a beat out of sync, faint metallic reverb —
+speaks, unhurried and final: THE PRESENCE (V.O., cold, doubled): "She is
+mine."
+BEAT 2 (5-10s): CAMERA: same wide static shot. The nightstand lamp dies
+completely, the room plunging into near-total darkness; the only sound is
+Obinna's strangled, gasping breath as the paralysis finally releases him.
+BEAT 3 (10-15s): CAMERA: hard cut to a close-up on Obinna's face. The
+lamp flickers back on half a second later, warm and ordinary again, the
+cold mist gone, the shape gone entirely — the room looking completely
+normal, as if nothing happened at all.
+Mood: the mythology's recurring line delivered at full, unsettling
+intensity, then an abrupt return to normalcy that somehow makes it worse.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — Staring in the dark
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-drama style, the room now warm and
+ordinary again, camera holding very still, shallow depth of field, no
+dialogue.
+CAMERA (overall): a single unmoving medium shot for the whole clip — the
+stillness underlines how alone Obinna now is with what he just witnessed.
+BEAT 1 (0-5s): CAMERA: medium static shot. INTERIOR, same HOTEL ROOM,
+ABUJA, warm ordinary lamp-light restored, heavy curtains, wide bed.
+OBINNA — solid athletic build, warm brown skin, short neat natural hair,
+light groomed mustache, plain white cotton undershirt — sits up slowly,
+breathing still ragged, staring at the empty space at the foot of the bed
+where the shape had stood.
+BEAT 2 (5-10s): CAMERA: same static medium shot. He turns slowly to look
+at FIONA BELLO — tall statuesque build, rich deep-brown skin, glossy
+shoulder-length bob, grey silk pajamas — still asleep beside him,
+completely undisturbed and unaware of what just happened inches away
+from her.
+BEAT 3 (10-15s): CAMERA: same static shot, holding to the end of the
+clip. Obinna continues staring at her in the dark, his face a mixture of
+fear and disbelief, saying nothing, for a long, long moment before the
+clip ends.
+Mood: the quiet, private aftermath — a man alone with a truth he cannot
+yet say out loud. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — THE SECOND MAN LEAVES (Clips 13-15 | 3:00-3:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "What's following you?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright morning daylight through
+the hotel curtains now partly drawn open, handheld camera drift, shallow
+depth of field. INTERIOR, same HOTEL ROOM, ABUJA, now morning, ordinary
+warm daylight replacing the previous night's dim amber.
+CAMERA (overall): a slow, tense two-shot holding both faces in frame for
+most of the clip, favoring reaction over action.
+BEAT 1 (0-5s): CAMERA: medium two-shot. FIONA BELLO, a 36-year-old
+Nigerian woman — tall, slender, statuesque build, rich deep-brown skin,
+glossy shoulder-length bob now slightly mussed from sleep, grey silk
+pajamas — sits up, noticing OBINNA — solid athletic build, warm brown
+skin, short neat natural hair, groomed mustache, previous night's dress
+shirt now un-tucked and half-open, sleeves rolled — staring at her,
+unmoving. FIONA: "You've been staring at me since I woke up. What?" OBINNA
+(quiet, shaken, choosing every word): "Fiona. I need you to answer me
+honestly."
+BEAT 2 (5-10s): CAMERA: push in slightly on Fiona. FIONA (controlled
+alto, cautious): "Okay." OBINNA (still quiet): "Do you know what's
+following you?"
+BEAT 3 (10-15s): CAMERA: tight close-up on Fiona's face, going still, her
+hand rising to the gold chain at her throat — her signature tell. FIONA
+(going still): "Why are you asking me that."
+Mood: a fragile morning-after calm cracking instantly at the first
+question. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "I felt it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright ordinary morning
+daylight, handheld camera drift, shallow depth of field. INTERIOR, same
+HOTEL ROOM, ABUJA, morning.
+CAMERA (overall): a fast back-and-forth cutting rhythm between the two
+faces, mirroring the argument's rising speed.
+BEAT 1 (0-5s): CAMERA: medium close-up on Obinna, camera pushing in
+slightly as he speaks with urgency. OBINNA — solid athletic build, warm
+brown skin, short neat natural hair, groomed mustache, un-tucked
+half-open dress shirt — voice urgent and certain: OBINNA: "Because I saw
+it. I FELT it, Fiona, it was not a dream, I have never been more awake in
+my life—"
+BEAT 2 (5-10s): CAMERA: cut to a tight close-up on Fiona, voice rising,
+panic under the anger. FIONA BELLO — tall statuesque build, rich
+deep-brown skin, glossy shoulder-length bob, grey silk pajamas — FIONA
+(voice rising, panicked): "Don't. Don't do this to me too."
+BEAT 3 (10-15s): CAMERA: cut back to Obinna, holding steady, his voice
+firm but not cruel. OBINNA: "I'm not doing anything TO you, I'm telling
+you what happened in this room while you were lying right there—"
+Mood: two people who both believe they're telling the truth, colliding
+without either one backing down. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "You people always find something else"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright ordinary morning
+daylight, handheld camera drift, shallow depth of field. INTERIOR, same
+HOTEL ROOM, ABUJA, morning.
+CAMERA (overall): tracks Fiona's fast, agitated movement across the room
+gathering her things, then holds on Obinna alone once she's gone —
+movement giving way to stillness.
+BEAT 1 (0-5s): CAMERA: medium shot, handheld, tracking Fiona as she rises
+and moves fast. FIONA BELLO — tall statuesque build, rich deep-brown
+skin, glossy shoulder-length bob, grey silk pajamas — stands, gathering
+her things quickly, hands visibly shaking, voice sharp and defensive:
+FIONA: "You people always find something else to blame instead of just
+saying you don't want me!"
+BEAT 2 (5-10s): CAMERA: following Obinna to the door, handheld, urgent.
+OBINNA — solid athletic build, warm brown skin, short neat natural hair,
+groomed mustache, un-tucked half-open dress shirt — follows her,
+desperate, not cruel: OBINNA: "That is not what this is—" She is already
+gone, the door swinging shut behind her.
+BEAT 3 (10-15s): CAMERA: settling to a static wide shot of Obinna alone in
+the doorway. He stands motionless, staring at the empty space at the foot
+of the bed where the shape had stood hours earlier, his face full of
+belief in what he saw.
+Mood: the specific loneliness of being disbelieved for telling the truth.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3B — THE PATTERN REPEATS (MONTAGE) (Clips 16-17 | 3:45-4:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — A third man, the same cold
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged montage style, quick,
+compressed pacing, warm amber lamp-light collapsing to darkness, handheld
+camera with slightly faster, more clipped movement than the Obinna
+sequence — this encounter is deliberately shorter and faster, per the
+pattern calcifying.
+CAMERA (overall): three quick beats compressing an entire repeat of the
+mythology into one clip, mirroring the screenplay's own note that "each
+encounter is shorter than the last."
+BEAT 1 (0-5s): CAMERA: wide shot, static. INTERIOR — a different,
+unnamed Lagos bedroom, months after the Abuja hotel room, ordinary warm
+lamp-light. A THIRD MAN — an unnamed Nigerian man in his early 30s,
+medium build, dark-brown skin, close-cropped hair, plain grey T-shirt,
+asleep in bed beside an unseen FIONA BELLO (off-frame this beat) — his
+breath begins to fog faintly in air that should not be cold.
+BEAT 2 (5-10s): CAMERA: quick push-in to a close-up on the room's single
+lamp as it flickers rapidly and dies; the same gathering shape forms at
+the foot of the bed, faster and denser than before, still never resolving
+into a face. A cold, doubled/layered voice speaks, unhurried and final:
+THE PRESENCE (V.O., cold, doubled): "She is mine."
+BEAT 3 (10-15s): CAMERA: hard cut to a static wide shot, days later, same
+room now empty of the third man's belongings, a half-packed box by the
+door. FIONA BELLO — tall statuesque build, rich deep-brown skin, glossy
+shoulder-length bob, fitted wine-colored sheath dress — stands alone in
+the doorway, watching him go, her face resigned rather than shocked this
+time.
+Mood: the mythology losing its shock value through repetition — Fiona
+growing numb to what nearly broke her the first time. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — A fourth man, then the present day
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged montage style, even faster
+compressed pacing than the previous clip, warm lamp-light collapsing
+almost instantly to darkness, handheld camera, shallow depth of field.
+CAMERA (overall): compresses the fourth and final repeat of the pattern
+into a few rapid seconds, then transitions forward in time to the
+present day for the rest of the clip — the fastest cut rhythm in the
+episode so far, matching the pattern's acceleration.
+BEAT 1 (0-5s): CAMERA: quick static wide shot. INTERIOR — another
+different, unnamed room in another city, another night, sometime after
+the third man. A FOURTH MAN — an unnamed Nigerian man in his mid-30s,
+lean build, deep-brown skin, short natural hair, plain white singlet,
+asleep — his breath fogs almost immediately, the room's single lamp
+already flickering within the first two seconds, the pattern now
+near-instant.
+BEAT 2 (5-10s): CAMERA: quick cut to a static medium shot, present day.
+FIONA BELLO — tall statuesque build, rich deep-brown skin, hair now worn
+in long, waist-length braids for a more formal present-day look, wearing
+a fitted deep-sapphire sheath dress — sits alone at a vanity table,
+packing away a small framed photograph into a drawer without visible
+emotion, numb to the pattern by now.
+BEAT 3 (10-15s): CAMERA: slow push-in on Fiona's composed, guarded face as
+she closes the drawer. Her expression shifts, very slightly, into
+something almost hopeful — the deliberate visual setup for a first date
+she does not yet know will go wrong. On-screen text fades in briefly:
+"PRESENT DAY."
+Mood: exhaustion giving way, cautiously, to a flicker of hope before the
+episode's centerpiece. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE FOOD" (THE SET-PIECE) (Clips 18-26 | 4:15-6:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — The best date in years
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm golden candlelight, soft
+overhead pendant lighting, handheld camera drift, shallow depth of field,
+present day, weeks before the waterside.
+CAMERA (overall): opens wide to establish the room's warmth and romance
+before tightening onto the table — the beauty of the moment must be fully
+sold before anything goes wrong.
+BEAT 1 (0-5s): CAMERA: wide establishing shot of THE RESTAURANT, a
+crowded, upscale Lagos restaurant — white tablecloths, warm candlelight
+at every table, soft golden pendant lighting overhead, a low ambient hum
+of other diners and cutlery, soft afrobeat-lounge music underneath. DAVID,
+a Nigerian man in his early-to-mid 30s — tall, athletic-lean build,
+deep-brown skin, short tapered hair with a crisp line-up, fitted navy
+blazer over an open-collar white dress shirt, slim silver watch — is
+mid-toast, visibly smitten, raising a wine glass.
+BEAT 2 (5-10s): CAMERA: cut to a medium two-shot across the small
+candlelit table. FIONA BELLO, a 36-year-old Nigerian woman — tall,
+slender, statuesque build, rich deep-brown skin, glossy shoulder-length
+bob, wearing a fitted wine-colored sheath dress, thin gold chain at her
+throat — laughs warmly, genuinely happy, the best first date she's had in
+years, a full plate of jollof rice and grilled fish in front of her.
+BEAT 3 (10-15s): CAMERA: push in to a close-up on her hand as she lifts
+her fork and reaches for her plate, everything still perfectly normal.
+Mood: genuine warmth and romance, deliberately beautiful, so the
+approaching wrongness lands as a violation of something real. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — The hand will not close
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, warm candlelight
+now with an almost imperceptible coolness creeping into its edges,
+camera pushing in slow and tight on Fiona's hand, shallow depth of field.
+CAMERA (overall): the whole clip lives in extreme close-up on the hand
+and fork — no wide relief, forcing the viewer to watch the exact physical
+detail of the failure.
+BEAT 1 (0-5s): CAMERA: close-up on Fiona's hand hovering above her fork.
+INTERIOR, same crowded upscale THE RESTAURANT, warm candlelight, ambient
+diner hum. FIONA BELLO — tall statuesque build, rich deep-brown skin,
+glossy shoulder-length bob, fitted wine-colored sheath dress, gold chain
+at her throat — reaches for the fork resting beside her plate of jollof
+rice.
+BEAT 2 (5-10s): CAMERA: extreme close-up, unmoving. Her fingers hover a
+full inch above the fork, frozen — not trembling, LOCKED, as though
+gripped from the wrist by an unseen hand.
+BEAT 3 (10-15s): CAMERA: slow pull back to a medium close-up including her
+face. Her expression flickers with confusion and the first thread of
+alarm, quickly masked, while DAVID — tall athletic-lean build, deep-brown
+skin, short tapered hair, navy blazer, open-collar white shirt — continues
+talking, warm and oblivious, entirely unaware anything is wrong.
+Mood: the centerpiece's first, quiet wrongness — small, precise, and
+unmistakable. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — Laughing it off
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama-turning-uneasy style, warm candlelight,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): a warm, ordinary two-shot deliberately undercut by
+close inserts on Fiona's hidden effort — the audience sees what David
+cannot.
+BEAT 1 (0-5s): CAMERA: medium two-shot across the table. INTERIOR, same
+THE RESTAURANT, warm candlelight, ambient diner hum, soft lounge music.
+FIONA BELLO — tall statuesque build, rich deep-brown skin, glossy
+shoulder-length bob, fitted wine-colored sheath dress, gold chain at her
+throat — tries again, forces a bright smile, laughs it off lightly.
+BEAT 2 (5-10s): CAMERA: cut to DAVID, tall athletic-lean build, deep-brown
+skin, short tapered hair with a crisp line-up, navy blazer, open-collar
+white shirt, slim silver watch — continuing to talk warmly, oblivious,
+touching two fingers briefly to his own chest over his heart as he
+compliments her, entirely unaware of what just happened across the table.
+DAVID (warm, sincere): "I have to say — this might be the best night I've
+had in a long time."
+BEAT 3 (10-15s): CAMERA: cut back to a close-up on Fiona's face, her
+smile holding in place through visible effort, her eyes flicking down
+toward her own hand for a fraction of a second before she looks back up
+at him.
+Mood: a genuine, warm moment now laced with something only the audience
+can see. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — The whole arm seizes
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, warm candlelight
+above the table, a deliberately darker, tighter frame below it, camera
+pushing in tight and slow, shallow depth of field.
+CAMERA (overall): splits its attention between Fiona's composed face above
+the table and the hidden physical struggle below it — the discrepancy
+between the two is the whole clip.
+BEAT 1 (0-5s): CAMERA: medium shot, table level, Fiona reaching a third
+time. INTERIOR, same THE RESTAURANT, warm candlelight, ambient diner hum.
+FIONA BELLO — tall statuesque build, rich deep-brown skin, glossy
+shoulder-length bob, fitted wine-colored sheath dress, gold chain at her
+throat — reaches for her fork a third time, her face still composed for
+David's benefit.
+BEAT 2 (5-10s): CAMERA: push in below the tablecloth line, close-up on
+her arm and hand. Her whole arm seizes, visibly, out of David's sightline
+under the table — muscles locking rigid from shoulder to fingertips.
+BEAT 3 (10-15s): CAMERA: tight close-up on her other hand gripping the
+edge of her own chair, knuckles turning white with the strain, while her
+face above the table remains carefully, painfully composed.
+Mood: the physical horror intensifying in complete secrecy, performed for
+an audience of one — the viewer. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The throat closes
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, warm candlelight
+suddenly feeling cooler and thinner, camera pushing in fast and tight,
+shallow depth of field.
+CAMERA (overall): the fastest, tightest push-in of the whole centerpiece,
+arriving at an extreme close-up exactly as the constriction hits — no cuts,
+one continuous move.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. INTERIOR, same
+THE RESTAURANT, warm candlelight, ambient diner hum. FIONA BELLO — tall
+statuesque build, rich deep-brown skin, glossy shoulder-length bob,
+fitted wine-colored sheath dress, gold chain at her throat — finally
+lifts the fork to her lips and gets a single piece of jollof rice into her
+mouth.
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a tight close-up on her
+throat and neck. Her throat visibly constricts — not a cough, a full,
+unmistakable closing, as though a hand were pressed flat against the
+inside of her own chest, the food refused entry entirely.
+BEAT 3 (10-15s): CAMERA: push-in arrives at an extreme close-up on her
+face. Her hand flies to her own neck, eyes going wide with real fear, and
+the restaurant's ambient sound drops away for a beat — not silence, a
+pressurized hush, the room's warmth suddenly airless around her.
+Mood: the episode's most intense physical beat, staged at maximum
+precision and intensity, exactly as directed — a bodily attack in the
+middle of a public room. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Are you choking?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, the restaurant's
+warm ambient sound rushing back too loud and too bright after the
+pressurized hush, handheld camera with a sudden small jolt timed to the
+sound's return, shallow depth of field.
+CAMERA (overall): a sharp, sudden widening from the previous clip's
+extreme close-up out to a medium two-shot, matching the sound design's
+own jolt from hush to overload.
+BEAT 1 (0-5s): CAMERA: extreme close-up holding on Fiona's face, hand
+still at her throat, gasping silently. INTERIOR, same THE RESTAURANT.
+FIONA BELLO — tall statuesque build, rich deep-brown skin, glossy
+shoulder-length bob, fitted wine-colored sheath dress — struggles for the
+last of the beat before sound returns.
+BEAT 2 (5-10s): CAMERA: sudden handheld jolt, widening to a medium
+two-shot. The restaurant's ambient sound rushes back all at once, too
+loud, too bright — the clatter of other tables suddenly deafening. DAVID,
+tall athletic-lean build, deep-brown skin, short tapered hair, navy
+blazer, open-collar white shirt — alarmed, half-rising from his chair,
+napkin balled tight in one fist: DAVID (alarmed): "Fiona? Fiona, are you
+choking — should I—"
+BEAT 3 (10-15s): CAMERA: holding the medium two-shot, static, letting the
+alarm sit in frame. Fiona's hand remains at her throat, eyes wide, unable
+yet to answer him, other diners at nearby tables beginning to glance
+over.
+Mood: public alarm breaking the private horror wide open — the exact
+moment she cannot hide it anymore. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "I'm fine, everyone is looking"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm candlelight steadying back
+to normal, handheld camera easing back to stillness, shallow depth of
+field.
+CAMERA (overall): the camera's own movement calms as Fiona forces calm
+onto the scene — the visual language mirroring her effort to compose
+herself.
+BEAT 1 (0-5s): CAMERA: medium close-up on Fiona, forcing composure.
+INTERIOR, same THE RESTAURANT, warm candlelight, ambient diner hum
+returning to normal levels. FIONA BELLO — tall statuesque build, rich
+deep-brown skin, glossy shoulder-length bob, fitted wine-colored sheath
+dress, gold chain at her throat — forces air into her lungs, forces the
+words out, forces a smile that doesn't reach her eyes: FIONA (forcing
+calm): "I'm fine. I'm fine, David, please sit down, everyone is looking."
+BEAT 2 (5-10s): CAMERA: cut to DAVID, tall athletic-lean build, deep-brown
+skin, short tapered hair, navy blazer, open-collar white shirt — sitting
+back down slowly, visibly uneasy, still watching her closely, saying
+nothing further for the moment.
+BEAT 3 (10-15s): CAMERA: cut back to Fiona, taking a slow sip of water,
+her hand still faintly shaking around the glass, her eyes dropping to the
+plate of jollof rice she now cannot touch again.
+Mood: forced normalcy straining visibly at the seams, in front of a room
+that has already half-noticed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — Pushing the rice around
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm candlelight, camera holding
+mostly still with one small, slow drift, shallow depth of field.
+CAMERA (overall): a slow, quiet drift from Fiona's hands to her face and
+back — the small, private performance of normalcy given room to breathe.
+BEAT 1 (0-5s): CAMERA: close-up on Fiona's hands. INTERIOR, same THE
+RESTAURANT, warm candlelight, ambient diner hum now ordinary again.
+FIONA BELLO — tall statuesque build, rich deep-brown skin, glossy
+shoulder-length bob, fitted wine-colored sheath dress, gold chain at her
+throat — pushes the jollof rice around her plate with her fork without
+lifting any of it to her mouth again.
+BEAT 2 (5-10s): CAMERA: slow drift up to her face, jaw tight, performing
+polite interest in whatever David is saying, nodding at the right moments
+without truly hearing him.
+BEAT 3 (10-15s): CAMERA: holding on her face, a private, exhausted
+stillness settling behind her eyes even as her mouth continues to smile.
+Mood: the quiet, lonely labor of performing normalcy for someone who has
+no idea what he's watching. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — The empty chair
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood supernatural-horror-tinged style, warm candlelight
+with one small, cold pocket of shadow at the far end of the table, camera
+holding still with one sharp whip-glance, shallow depth of field.
+CAMERA (overall): a static two-shot broken by one fast, subtle glance-cut
+to the empty chair and back — quick enough that David never registers it,
+slow enough that the audience does.
+BEAT 1 (0-5s): CAMERA: medium two-shot, static. INTERIOR, same THE
+RESTAURANT, warm candlelight, ambient diner hum. A cold, doubled/layered
+whisper — audible only to Fiona, inaudible to David — cuts through the
+warm room: THE PRESENCE (V.O., cold, doubled, whispered): "She is mine."
+BEAT 2 (5-10s): CAMERA: quick whip-glance cut to an empty chair at the far
+end of the table — nobody there, just candlelight and a faint, colder
+pocket of shadow at its edge. FIONA BELLO — tall statuesque build, rich
+deep-brown skin, glossy shoulder-length bob, fitted wine-colored sheath
+dress — her eyes flick there once, fast, unmistakably drawn to it.
+BEAT 3 (10-15s): CAMERA: whip back to the medium two-shot. DAVID, tall
+athletic-lean build, deep-brown skin, short tapered hair, navy blazer —
+doesn't see her look at all, still talking warmly, oblivious. Fiona looks
+back down at her plate, jaw tight, and says nothing.
+Mood: private, unresolved dread sitting silently beside a moment that
+looks, to everyone else in the room, like an ordinary date. Duration: 15
+seconds.
+
+================================================================================
+SCENE 5 — SAYING IT OUT LOUD (Clips 27-29 | 6:30-7:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "Four men. The same two words."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool moonlit blue night tones
+against small warm pools of overhead lamplight, soft handheld camera
+drift, shallow depth of field, present day, continuous with Episode 06's
+timeline.
+CAMERA (overall): a slow, intimate push-in on Fiona as she finally says
+the whole pattern out loud, the other three women held in a loose arc
+around her, listening without interrupting.
+BEAT 1 (0-5s): CAMERA: wide shot establishing THE WATERSIDE, a quiet
+recreation area on the outskirts of Lagos, late at night — a wooden bench
+near a low concrete railing, dark water beyond catching scattered points
+of distant light, dim overhead lamps, a far-off boat horn. FIONA BELLO, a
+36-year-old Nigerian woman — tall, slender, statuesque build, rich
+deep-brown skin, glossy shoulder-length bob, now wearing a simple, elegant
+dark evening wrap dress with her gold chain at her throat — sits among
+the other three women on the bench, beginning to speak.
+BEAT 2 (5-10s): CAMERA: push in to a medium shot including BELLA COLE, a
+34-year-old Nigerian woman — fuller hourglass build, warm light fair
+skin, high cheekbones, large hazel-green eyes, long dark wavy hair loose,
+wearing a flowy rust-orange midi dress with a light cardigan — and
+CLARISSA ETIM, a Nigerian woman of soft curvy build, roughly 30, warm
+brown skin, round gentle face, natural hair in a modest twist-out,
+wearing a loose grey cardigan over a t-shirt and jeans, arms crossed
+protectively — both listening intently. FIONA (quiet, controlled alto):
+"That has been my life. Four men. The same cold. The same two words,
+every single time, like something is reading from a script none of us
+agreed to."
+BEAT 3 (10-15s): CAMERA: continuing the push-in, now a tight close-up on
+Fiona's face, her hand rising to the gold chain at her throat. PRECIOUS
+BALOGUN, a Nigerian woman of curvy statuesque build, 39, rich dark-brown
+skin, glossy elaborate braids, wearing a fitted bodycon dress and full
+heels, layered gold jewelry — visible at the edge of frame, listening
+with unusual stillness for her.
+Mood: the mythology finally spoken aloud to people who might actually
+believe her. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "That's not your fault"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool moonlit blue night tones,
+small warm pools of lamplight, handheld camera drift, shallow depth of
+field. INTERIOR/EXTERIOR — same THE WATERSIDE, continuous scene.
+CAMERA (overall): holds on Fiona through her final admission, then cuts
+to Precious for the unexpected gentleness — the cut itself is the
+surprise.
+BEAT 1 (0-5s): CAMERA: close-up on Fiona. FIONA BELLO — tall statuesque
+build, rich deep-brown skin, glossy shoulder-length bob, dark evening
+wrap dress, gold chain at her throat — voice quiet, drained: FIONA: "And
+now it doesn't even need a man in the room — it just needs me trying to
+be happy." She stops. Nobody fills the silence for her this time.
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on Precious. PRECIOUS
+BALOGUN — curvy statuesque build, rich dark-brown skin, glossy elaborate
+braids, fitted bodycon dress, layered gold jewelry — face unexpectedly
+gentle, a rare crack in her usual bluntness: PRECIOUS: "That's not your
+fault, Fiona."
+BEAT 3 (10-15s): CAMERA: cut back to a close-up on Fiona, her eyes
+visibly wet, voice small: FIONA: "You believe me?"
+Mood: real, unguarded vulnerability meeting an unexpectedly soft response.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "A miracle on its own"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool moonlit blue night tones,
+small warm pools of lamplight, handheld camera drift easing into a
+static wide shot for the final beat, shallow depth of field. INTERIOR/
+EXTERIOR — same THE WATERSIDE, continuous scene, closing the episode.
+CAMERA (overall): builds from a close-up on Precious's punchline out to a
+wide shot of all four women together for the final release — the
+episode's one full group moment, saved for the very end.
+BEAT 1 (0-5s): CAMERA: close-up on Precious, delivering the line with
+total conviction. PRECIOUS BALOGUN — curvy statuesque build, rich
+dark-brown skin, glossy elaborate braids, fitted bodycon dress, layered
+gold jewelry, chin lifted — PRECIOUS: "I believe FOUR men and a full
+plate of jollof agreeing on anything is basically a miracle on its own.
+Has to mean something."
+BEAT 2 (5-10s): CAMERA: cut to a medium shot including BELLA COLE — fuller
+hourglass build, warm light fair skin, hazel-green eyes, long dark wavy
+hair, flowy rust-orange midi dress and cardigan — and CLARISSA ETIM —
+soft curvy build, warm brown skin, round gentle face, natural twist-out,
+grey cardigan — both breaking into a small, surprised laugh that cuts
+through the tension.
+BEAT 3 (10-15s): CAMERA: pulling back to a static wide shot of all four
+women together on the bench — FIONA BELLO, tall statuesque build, rich
+deep-brown skin, glossy shoulder-length bob, dark evening wrap dress —
+manages a laugh too, wiping her face fast, embarrassed by her own relief,
+the dark water and distant lights of THE WATERSIDE stretching out behind
+them all.
+Mood: warmth cutting through horror and grief at last — a real, earned
+moment of relief closing the episode. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 07 GROK CLIP PACK — 29 CLIPS, 7:15 TOTAL RUNTIME
+================================================================================
+Next: once you've test-generated a few of these and confirmed the format
+still works well in Grok (character consistency, voice delivery, pacing,
+and especially the supernatural material staying appropriately intense
+without ever resolving THE PRESENCE into a clear face), continue with the
+same clip-pack breakdown, at this same depth, for Episode 08 (Clarissa)
+and onward. Fiona Bello's, Clarissa Etim's, and Precious Balogun's
+descriptions in this file's Master Character Sheet are now canonical for
+all future episodes.
+================================================================================

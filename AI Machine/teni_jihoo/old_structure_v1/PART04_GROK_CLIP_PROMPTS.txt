@@ -1,0 +1,573 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 04 "THE ULTRASOUND"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 04, built only for feeding Grok's video
+  generator. The screenplay file (PART04_The_Ultrasound.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 26. Total runtime: 26 clips x 15s = 6 minutes 30 seconds.
+  This is the scene where Min-jun's cruelty must be allowed to land fully and
+  completely — do not compress Clips 12-18; they carry the ugliest lines in
+  the film and are deliberately given room.
+- PLACEHOLDER NOTICE: every physical description below is a placeholder
+  pending producer-supplied reference photos for each actor. Once photos
+  arrive, replace every physical description in this file (and re-anchor
+  future parts) the same way Episode 1's photos superseded pre-photo drafts
+  in the companion "EIGHTEENTH GOODBYE" project.
+- CRITICAL RULE 1 — SCENE ATTRIBUTION: this part is a two-person scene
+  (Teniola and Min-jun) for its entire runtime. Fixed positions are restated
+  every clip so the correct face is never assigned the wrong line. Seo-yeon
+  appears only as a name lighting up on a phone screen — she is NOT
+  physically present in this part and must not be generated on screen.
+- CRITICAL RULE 2 — WARDROBE: Teniola wears plain discharge clothing
+  throughout this entire part — a single continuous scene, not a repeated
+  outfit — described in full each clip per house style. Min-jun wears the
+  same plain white work shirt throughout this entire part for the same
+  continuity reason.
+
+================================================================================
+MASTER CHARACTER SHEET (placeholder — anchor until reference photos arrive)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 27 — Nigerian woman, warm deep-brown skin, an
+elegant oval face, large dark expressive eyes, natural hair loose and
+slightly unkempt from days in hospital and at home recovering.
+[PLACEHOLDER — supersede on reference photo arrival.] Throughout this
+entire part (one continuous scene, four days after the accident) she wears
+a plain grey zip-up hoodie over soft jersey trousers — discharge/recovery
+clothes, nothing dressed for anyone — with a fading bruise visible along
+her jaw and a small fresh bandage above one eyebrow, replacing the larger
+one from the hospital. She moves carefully, favoring one side of her body,
+still visibly sore. Signature physical tell: her hands shake visibly under
+emotional strain, small motions taking twice as long as they should; when
+grief breaks through fully, her crying is loud and total, her whole body
+heaving with it. By this part's final scene, something new appears
+underneath the wreckage of her face: a quiet, exhausted steadiness that
+was not there in Parts 02 or 03. VOICE: warm, clear Nigerian English,
+costing her visible effort to keep level at first, breaking completely at
+the sequence's emotional peak, then flattening into something quieter and
+harder by the end — not cold, but finished.
+
+PARK MIN-JUN, 30 — Korean-Nigerian man, born and raised in Lagos, warm
+light-tan skin, straight dark hair kept short and neat, an open, boyish
+face now doing everything it can to avoid showing what it feels.
+[PLACEHOLDER.] Throughout this entire part he wears a plain white
+button-down work shirt, sleeves rolled to the forearm, no tie, top button
+open — a man who has been rehearsing what to say for four days and still
+doesn't have it ready. VOICE: soft Lagos-accented English with a faint
+Korean cadence, unsteady and evasive at first, hardening into something
+cold and deliberate once cornered, briefly cracking with real feeling only
+once, at the sight of the ultrasound image, before shame closes back over
+it.
+
+RECURRING SETTING — MIN-JUN AND TENIOLA'S APARTMENT, LEKKI PHASE 1: The
+same comfortable mid-rise apartment from Part 02 — a small kitchen with a
+counter, a living area, a bedroom door visible down a short hallway. Late
+afternoon light through gauze curtains, gradually dimming toward evening
+across the scene. A single overnight bag, not Teniola's, sits half-packed
+by the bedroom door. Visual grade: warm domestic light curdling, over the
+course of the scene, into something colder and more clinical, mirroring
+the emotional turn.
+
+RECURRING SETTING — THE APARTMENT BUILDING HALLWAY: A plain, clean
+corridor outside the apartment door, neutral overhead lighting, a distant
+elevator at the far end. Visual grade: cooler, more exposed light than the
+apartment's warm interior — a place with no privacy left to offer her.
+
+AMBIENT SOUND BASELINE: inside the apartment, near total quiet — a
+ticking wall clock, distant Lagos traffic muffled through the window, the
+occasional buzz of a phone against the counter; in the hallway, the hum of
+fluorescent lighting, a distant elevator chime.
+
+================================================================================
+SCENE 1 — "THE RETURN" (Clips 1-5 | 0:00-1:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Letting herself in
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, subdued domestic style, late-afternoon light through gauze
+curtains, handheld camera, shallow depth of field. INTERIOR — MIN-JUN AND
+TENIOLA'S APARTMENT, LEKKI PHASE 1, late afternoon, four days after the
+accident.
+CAMERA (overall): a slow, careful shot mirroring Teniola's own careful
+movement.
+BEAT 1 (0-5s): CAMERA: close on the apartment door opening slowly. TENIOLA,
+Nigerian woman, warm deep-brown skin, hair loose and slightly unkempt,
+wearing a plain grey zip-up hoodie over soft jersey trousers, a fading
+bruise along her jaw, a small fresh bandage above one eyebrow, steps in
+with one hand still braced against the doorframe.
+BEAT 2 (5-10s): CAMERA: wide shot, she moves carefully into the apartment,
+visibly favoring one side of her body, still sore.
+BEAT 3 (10-15s): CAMERA: close insert on a single overnight bag, not hers,
+sitting half-packed by the bedroom door.
+Mood: a body and a home both still recovering from damage. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — Too quiet
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, late-afternoon light, handheld camera,
+shallow depth of field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a wide, still shot revealing Min-jun across the room.
+BEAT 1 (0-5s): CAMERA: wide shot, the apartment unnaturally quiet, no music,
+no television.
+BEAT 2 (5-10s): CAMERA: reveal MIN-JUN, Korean-Nigerian man, warm
+light-tan skin, short neat dark hair, wearing a plain white button-down
+work shirt, sleeves rolled, top button open, standing near the kitchen
+counter, looking like a man who has rehearsed something for days and still
+doesn't have it ready.
+BEAT 3 (10-15s): CAMERA: close on Teniola's face, setting her small
+hospital discharge bag down slowly, her hands not quite steady.
+Mood: two people in the same room for the first time since everything
+broke. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Ask me the real question"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a still two-shot, holding the distance between them.
+BEAT 1 (0-5s): MIN-JUN (SPEAKING; only Min-jun speaks this line), not quite
+meeting her eyes: MIN-JUN: "You're— you're back. How are you feeling?"
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, looking at him for a long moment,
+her face costing her everything to keep level.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks this line), quiet:
+TENIOLA: "Say it. Ask me the real question."
+Mood: refusing to let him hide behind a gentler question. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Did the doctors say if—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close two-shot on the unfinished question.
+BEAT 1 (0-5s): MIN-JUN (SPEAKING; only Min-jun speaks this line), a long
+pause, jaw working: MIN-JUN: "Is it— did the doctors say if—"
+BEAT 2 (5-10s): CAMERA: holds. He can't finish it. The silence stretches,
+ugly and unfinished, between them.
+BEAT 3 (10-15s): CAMERA: close on Teniola, watching him fail to say it,
+something flat and exhausted in her chest where sharp hurt used to be.
+Mood: cowardice that can't even finish its own sentence. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "You told a stranger you couldn't come"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close shot on Teniola's face, then a cut to Min-jun's
+flinch.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), flat:
+TENIOLA: "It's gone, Min-jun. There's no 'if.' I lost her. Alone. In a room
+with a nurse and a doctor I'd never met before that night, because you
+told a stranger on the phone that you couldn't come."
+BEAT 2 (5-10s): CAMERA: close on MIN-JUN's face, flinching visibly at the
+word "her" — something real and cracking moving across his face for half a
+second.
+BEAT 3 (10-15s): CAMERA: he visibly puts the feeling away, his expression
+closing back over.
+Mood: real guilt, glimpsed and immediately suppressed. Duration: 15
+seconds.
+
+================================================================================
+SCENE 2 — "THE ULTRASOUND" (Clips 6-11 | 1:15-2:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Shaking hands
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close insert on Teniola's trembling hands.
+BEAT 1 (0-5s): CAMERA: close-up, TENIOLA's hands, shaking visibly, reaching
+into the outer pocket of her discharge bag.
+BEAT 2 (5-10s): CAMERA: holds. She pulls out a folded, slightly creased
+printout — an ultrasound image, black and white, a small grainy shape at
+its center — the small motion taking twice as long as it should.
+BEAT 3 (10-15s): CAMERA: she unfolds it carefully, her arm trembling.
+Mood: the physical difficulty of holding something this fragile. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "I was going to give it to you"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close two-shot as she extends the printout toward him.
+BEAT 1 (0-5s): CAMERA: TENIOLA holds the ultrasound printout out toward
+MIN-JUN, her arm trembling the whole time it's extended.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks this line), voice
+breaking, pushing through it: TENIOLA: "I got this three weeks ago. I was
+going to give it to you at the restaurant."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola continues this line):
+TENIOLA: "I was going to put it in your hands and watch your face do
+something I could hold onto forever."
+Mood: a moment of hoped-for joy, arriving instead as an accusation.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Look at it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a tight two-shot, the printout held between them.
+BEAT 1 (0-5s): CAMERA: MIN-JUN stares at the printout without taking it,
+his whole body gone still.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks this line), tears
+spilling, voice cracking wide open: TENIOLA: "Look at it. LOOK AT IT,
+Min-jun. This is the only picture that will ever exist of her."
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola continues this line):
+TENIOLA: "You don't get to look away from this the way you looked away
+from me in that restaurant."
+Mood: forcing an unwilling witness to finally see what he caused.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — The one real crack
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera holding very still, shallow
+depth of field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a slow, sustained close-up on Min-jun's face, no cuts.
+BEAT 1 (0-5s): CAMERA: close-up. MIN-JUN forces himself to look at the
+printout.
+BEAT 2 (5-10s): CAMERA: holds. For one real, unguarded moment, his own eyes
+fill, his breath catching audibly.
+BEAT 3 (10-15s): CAMERA: his hand half-lifts toward the printout, then
+stops in mid-air, as if touching it would make it true in a way he isn't
+ready for.
+Mood: the only moment of real feeling he allows himself in this entire
+part. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Teni, I didn't mean—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close two-shot, then a cut to a lighting phone.
+BEAT 1 (0-5s): MIN-JUN (SPEAKING; only Min-jun speaks this line), barely
+audible, sounding almost young again: MIN-JUN: "Teni, I didn't mean for any
+of this—"
+BEAT 2 (5-10s): CAMERA: cut to MIN-JUN's phone lighting up on the counter
+behind him: "SEO-YEON," a small message preview visible. He doesn't turn it
+face-down fast enough.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face — she sees it; something
+in her closes, hard, all at once.
+Mood: a single lit screen undoing whatever ground he'd just recovered.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "You meant all of it anyway"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera holding still, shallow
+depth of field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close, steady shot on Teniola delivering a suddenly
+calm line.
+BEAT 1 (0-5s): CAMERA: close-up, TENIOLA's face, newly and devastatingly
+steady.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks this line): TENIOLA:
+"You didn't mean for any of it. You just meant all of it anyway."
+BEAT 3 (10-15s): CAMERA: cut to MIN-JUN, unable to answer, the phone still
+glowing behind him.
+Mood: quiet certainty replacing hysteria as the more dangerous register.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE UGLIEST LINE" (Clips 12-18 | 2:45-4:30)
+================================================================================
+This scene carries the film's ugliest, most fully-landed dialogue. Do not
+compress; let each line register before cutting to the next.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "You want me to feel something"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic style, the apartment's warm light beginning to curdle colder,
+handheld camera, shallow depth of field. INTERIOR — the apartment,
+continuous scene.
+CAMERA (overall): a slow push-in on Min-jun straightening, his voice
+turning cold.
+BEAT 1 (0-5s): CAMERA: MIN-JUN straightens, something in his posture going
+cold and final in a way it hasn't before.
+BEAT 2 (5-10s): MIN-JUN (SPEAKING; only Min-jun speaks this line), quiet,
+every word deliberate: MIN-JUN: "You want me to feel something I don't
+have left to give you."
+BEAT 3 (10-15s): MIN-JUN (SPEAKING; only Min-jun continues this line):
+MIN-JUN: "I told you at the restaurant what we are. Nothing's changed
+since then, Teni — if anything, this makes it clearer."
+Mood: cruelty delivered as calm, considered fact. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "You don't come from anything"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold-lit style, handheld camera holding still, shallow depth of
+field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a merciless, unbroken close-up on Min-jun delivering the
+film's ugliest line in full.
+BEAT 1 (0-5s): MIN-JUN (SPEAKING; only Min-jun speaks this line): MIN-JUN:
+"You don't come from anything. I have a whole life built now, a life
+she's actually going to be able to stand in, in public, without me having
+to explain her away."
+BEAT 2 (5-10s): MIN-JUN (SPEAKING; only Min-jun continues this line, colder
+still): MIN-JUN: "You were never going to be able to stand in that life.
+Not you."
+BEAT 3 (10-15s): CAMERA: cut to TENIOLA, staggering back a half step, one
+hand flying up to cover her mouth, the ultrasound printout shaking in her
+other hand.
+Mood: the ugliest line in the film, allowed to land completely. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Catching herself
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold-lit style, handheld camera, shallow depth of field. INTERIOR
+— the apartment, continuous scene.
+CAMERA (overall): a close, unsteady shot mirroring her physical collapse.
+BEAT 1 (0-5s): CAMERA: TENIOLA's legs nearly go out from under her; she
+catches herself hard on the back of a kitchen chair, knuckles white,
+gasping.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks this line), a
+wrecked, disbelieving whisper: TENIOLA: "She belongs in your life. And our
+daughter didn't."
+BEAT 3 (10-15s): CAMERA: close on MIN-JUN, a long pause, his jaw working.
+Mood: grief and disbelief arriving as the same physical blow. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "I didn't say that"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold-lit style, handheld camera, shallow depth of field. INTERIOR
+— the apartment, continuous scene.
+CAMERA (overall): a close two-shot, the falseness of the denial visible on
+his face.
+BEAT 1 (0-5s): MIN-JUN (SPEAKING; only Min-jun speaks this line), starting
+to protest: MIN-JUN: "That's not—"
+BEAT 2 (5-10s): CAMERA: a long pause; then, quieter, worse for being
+quieter: MIN-JUN (SPEAKING; only Min-jun continues this line): MIN-JUN: "I
+didn't say that." (he does not take it back — this is the cruelest part)
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, crying openly now, her face
+rising into something angrier underneath the grief.
+Mood: a denial that confirms the thing it's denying. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "You've been saying it for six years"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold-lit style, handheld camera, shallow depth of field. INTERIOR
+— the apartment, continuous scene.
+CAMERA (overall): a close, sustained shot on Teniola's rising, breaking
+voice.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), crying
+openly, voice rising and breaking apart: TENIOLA: "You didn't have to.
+You've been saying it for six years."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola continues this line):
+TENIOLA: "Every time you let go of my hand walking into a room. Every time
+you called me 'Teni' instead of 'girlfriend.'"
+BEAT 3 (10-15s): CAMERA: close on her face, shaking with the force of her
+own crying, still speaking through it.
+Mood: six years of small cruelties finally spoken aloud at once. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "The suit you're standing in"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold-lit style, handheld camera, shallow depth of field. INTERIOR
+— the apartment, continuous scene.
+CAMERA (overall): a close-up finishing Teniola's line, then a wide two-shot
+revealing his silence.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), finishing
+the thought through tears: TENIOLA: "Every time you were ashamed to be
+standing next to the woman who paid for the suit you're standing in right
+now."
+BEAT 2 (5-10s): CAMERA: wide two-shot. MIN-JUN has nothing at all to say
+back — no deflection, no cruelty, nothing.
+BEAT 3 (10-15s): CAMERA: holds on him, silent, exposed, while she shakes
+and cries in front of him, one hand still pressed protectively over the
+ultrasound image against her chest.
+Mood: the moment his cruelty finally runs out of places to hide. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — The long silence
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold-lit style, handheld camera holding very still, shallow
+depth of field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a wide, unmoving two-shot letting the silence carry the
+scene.
+BEAT 1 (0-5s): CAMERA: wide shot, neither of them moving or speaking, the
+apartment's earlier warmth now fully cold.
+BEAT 2 (5-10s): CAMERA: holds. TENIOLA's crying slows, gradually, the same
+way it did in the hospital room — not smaller grief, just an exhausted
+body running out of energy to keep sobbing.
+BEAT 3 (10-15s): CAMERA: she wipes her face with the back of one trembling
+hand.
+Mood: the exhausted quiet that follows a scream. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "WHAT SHE LEAVES WITH" (Clips 19-26 | 4:30-6:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — Folding it back
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close, careful shot on a small, deliberate gesture.
+BEAT 1 (0-5s): CAMERA: close-up. TENIOLA looks down at the ultrasound
+printout in her hand.
+BEAT 2 (5-10s): CAMERA: she carefully, deliberately folds it back along its
+original crease.
+BEAT 3 (10-15s): CAMERA: she tucks it inside her hoodie, over her heart,
+where it had been before.
+Mood: reclaiming the one thing left that's fully hers. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "I wasn't hiding"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close, steady shot as her voice finds something new.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line), quiet,
+hoarse: TENIOLA: "I used to think I was hiding who I really am from Lagos.
+From your colleagues. From everyone at that restaurant table."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola continues this line):
+TENIOLA: "But I wasn't hiding, Min-jun. I was protecting the version of you
+that I loved enough to believe in."
+BEAT 3 (10-15s): CAMERA: close on Min-jun, unable to meet her eyes now.
+Mood: the truth of six years reframed in a single sentence. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Nothing worth protecting"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close-up finishing her line, then a wide shot as she
+moves.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks this line): TENIOLA:
+"And you just told me, standing right here, that there was never anything
+under that version worth protecting."
+BEAT 2 (5-10s): CAMERA: wide shot. She picks her small hospital discharge
+bag back up.
+BEAT 3 (10-15s): CAMERA: close insert on her hands, still trembling, but
+her spine visibly straighter than it was when she walked in.
+Mood: grief converting, quietly, into resolve. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Where are you even going to go?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera, shallow depth of field.
+INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a close shot on Min-jun's fear finally surfacing.
+BEAT 1 (0-5s): CAMERA: MIN-JUN, small, and for the first time in the scene
+sounding afraid rather than cruel.
+BEAT 2 (5-10s): MIN-JUN (SPEAKING; only Min-jun speaks this line): MIN-JUN:
+"Teni. Wait. Where are you even going to go?"
+BEAT 3 (10-15s): CAMERA: cut to TENIOLA, already at the door, pausing, one
+hand on the frame.
+Mood: fear arriving exactly too late to change anything. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Somewhere you were never going to follow me"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera holding still, shallow
+depth of field. INTERIOR — the apartment doorway, continuous scene.
+CAMERA (overall): a close profile shot, deliberately not showing her full
+face.
+BEAT 1 (0-5s): CAMERA: close on TENIOLA's profile at the door, one hand on
+the frame — the same doorframe she braced against, injured, at the start
+of the part.
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks this line), meaning
+it completely: TENIOLA: "Somewhere you were never going to follow me
+anyway."
+BEAT 3 (10-15s): CAMERA: she turns and walks out.
+Mood: a final line delivered with quiet, complete certainty. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The door closes softly
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera holding still, shallow
+depth of field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a still wide shot on the closing door and the man left
+behind.
+BEAT 1 (0-5s): CAMERA: the apartment door closes softly behind her — no
+slam, nothing dramatic.
+BEAT 2 (5-10s): CAMERA: MIN-JUN stands alone in the apartment, staring at
+the space where she was just standing.
+BEAT 3 (10-15s): CAMERA: his phone lights up again on the counter behind
+him: "SEO-YEON." He doesn't move to answer it.
+Mood: quiet devastation landing harder than a slammed door would have.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — Afraid, finally
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft domestic style, handheld camera holding very still, shallow
+depth of field. INTERIOR — the apartment, continuous scene.
+CAMERA (overall): a slow, sustained close-up on Min-jun alone.
+BEAT 1 (0-5s): CAMERA: close-up, MIN-JUN's face, the phone still glowing,
+ignored, behind him.
+BEAT 2 (5-10s): CAMERA: holds. For the first time in the entire part, real
+fear crosses his face — not for himself in the abstract, but for exactly
+what he's done.
+BEAT 3 (10-15s): CAMERA: slow fade on his stillness.
+Mood: consequence finally arriving, alone, with no one left to perform for.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — Thirty seconds in the hallway
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool, exposed style, neutral overhead hallway lighting, handheld
+camera holding still, shallow depth of field. INTERIOR — THE APARTMENT
+BUILDING HALLWAY, continuous scene.
+CAMERA (overall): a still, private shot the apartment scene never gets to
+see.
+BEAT 1 (0-5s): CAMERA: TENIOLA leans back against the hallway wall beside
+the closed apartment door, out of Min-jun's sight, one hand pressed flat
+over the folded ultrasound printout against her chest.
+BEAT 2 (5-10s): CAMERA: holds. She allows herself silent, shaking crying,
+her whole body trembling with the effort of keeping it quiet.
+BEAT 3 (10-15s): CAMERA: she pushes off the wall, straightens her hoodie,
+and walks steadily toward the elevator at the end of the hall. Slow fade to
+black.
+Mood: the private cost of the strength she'll need to show in public again.
+Duration: 15 seconds.
+
+================================================================================
+END OF PART 04 GROK CLIP PACK — 26 CLIPS, 6:30 TOTAL RUNTIME
+================================================================================

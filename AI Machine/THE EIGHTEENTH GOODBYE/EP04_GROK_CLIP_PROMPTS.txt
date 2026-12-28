@@ -1,0 +1,741 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 04 "THE RING THAT WASN'T HERS"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+[REVISED — FIANCÉE-CONFRONTATION REWRITE, ELIOT'S FINAL EPISODE]
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 4, built only for feeding
+  into Grok's video generator. The screenplay file
+  (EP04_The_Ring_That_Wasnt_Hers.txt) is the source of truth for story/
+  dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s). Treat the beats as a shot's internal blocking, not three separate
+  shots.
+- This episode opens as a direct continuation of Episode 3's final image.
+  Clip 1 begins there.
+- Generate the clips IN ORDER, 1 through 21. Total runtime: 21 clips x 15
+  seconds = 5 minutes 15 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok.
+- CRITICAL RULE 1 — PHONE-CALL LIP-SYNC: Clips 4-5 are a phone call where only
+  Bella is visible on screen and Eliot is heard only. Every one of Eliot's
+  lines in those clips is explicitly labeled "(male V.O., audio-only)" and the
+  prompt explicitly states that Bella's mouth stays closed and does not move
+  while his lines play — this is a known Grok bug (an unseen caller's lines
+  otherwise get lip-synced onto the one visible face) and must be guarded
+  against every time.
+- CRITICAL RULE 2 — MULTI-PERSON SCENE ATTRIBUTION: Clips 7-11 have three
+  people involved (Bella, Eliot, Temi) even when not all three are visible in
+  every beat. Each clip fixes an explicit left-to-right position for everyone
+  on screen, restates that position next to each name, and marks every line
+  "SPEAKING," explicitly ruling out the other characters in frame — this
+  guards against Grok attributing a line to the wrong visible face.
+- Character consistency note: BELLA COLE and ELIOT's physical descriptions
+  below are reused verbatim from Episode 1's Master Character Sheet and this
+  episode's own prior calibration. TEMI ADEYEMI is newly established in this
+  episode (a single-episode role) — use THIS description as her canonical
+  appearance if she is ever referenced visually again (she is not expected to
+  reappear; Eliot's arc closes with this episode).
+- PRODUCTION NOTE: This is ELIOT's final episode. Do not build any future
+  Grok pack with Eliot appearing on screen — later episodes only reference
+  him in Bella's own retrospective dialogue, never in a new scene.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home, or into a low, deliberate knot when she's steeling herself for
+something. At home, in this episode's opening only, she wears a soft,
+visibly expensive oversized grey designer t-shirt and matching soft jogger
+shorts — loungewear, not budget wear. [PRODUCTION NOTE: this is the LAST
+episode in which Bella appears in this oversized at-home t-shirt. From
+Episode 05 onward, her at-home wardrobe should vary — different cute,
+feminine, colorful loungewear per scene/day, never repeating this exact
+outfit again.] When she is composing herself for a difficult confrontation
+she chooses something structured and armored — a fitted black wrap dress
+with minimal gold jewelry, hair pulled back tightly. Her hands are
+expressive — she gestures when arguing, goes still when devastated.
+Signature physical tell: when she is about to cry, her jaw sets hard first,
+chin lifting slightly, before the tears actually come — in this episode,
+for the first time, that tell fails to hold and the tears win anyway. VOICE:
+clear alto range, unmistakably Lagos-Nigerian English — rhythmic, quick
+consonants, rising pitch on rhetorical questions, capable of dropping from
+rapid-fire heat into a cracked, quiet whisper inside the same breath. In
+this episode her voice breaks more than once — real, unguarded crying, not
+the controlled quiet register she used in earlier drafts of this scene.
+
+ELIOT, mid-to-late 30s — A Nigerian man of a lean-athletic,
+broad-shouldered build, roughly 6'0", warm mid-brown skin with a healthy
+matte glow, an open, symmetrical face built for easy smiling — the kind of
+face that makes strangers trust him within a minute, which is precisely the
+problem this episode exposes. Low, neat fade haircut with a sharp natural
+hairline, a closely trimmed full beard shaped into a clean edge along the
+jaw. At home — which is where this entire episode finds him — he wears a
+fitted heather-grey crewneck t-shirt, soft dark-grey jogger sweatpants, bare
+feet, and a slim silver chain-link bracelet on one wrist that he fidgets
+with when he's uncomfortable. SIGNATURE PHYSICAL TELL (his "lie tell," shown
+every time he says something untrue or incomplete): a beat before the lie,
+he rubs the back of his neck with one hand and drops his eyes down and to
+the side for exactly one second, then looks back up to meet the other
+person's gaze. VOICE: warm, easy baritone, lighter and quicker than a
+typical Lagos-Nigerian male voice, naturally persuasive, the cadence of a
+man used to talking his way out of things gently rather than forcefully.
+His volume almost never rises, even under direct accusation; when cornered,
+his voice gets slower and more careful instead of louder. [PRODUCTION NOTE:
+THIS IS ELIOT'S FINAL EPISODE. He does not appear in any later episode.]
+
+TEMI ADEYEMI, late 20s — Eliot's fiancée, appearing in this episode only. A
+Nigerian woman of a petite, neat build, roughly 5'4", warm deep-brown skin,
+a sleek short bob with a side part, warm, expressive eyes that read as open
+and cheerful by default. Wearing a matching soft lounge set — a cropped top
+and wide-leg trousers — in soft blush-pink, comfortable but visibly
+put-together rather than sloppy, small gold hoop earrings, and a prominent
+round-cut diamond engagement ring on her left hand (the same ring visible in
+Bella's WhatsApp photo). SIGNATURE PHYSICAL TELL: when she grows anxious or
+suspicious, she twists the engagement ring around her finger with her
+thumb, faster as her unease grows — a tell that starts the moment Bella
+refuses to answer her. VOICE: warm, quick, and sweet by default — the
+register of someone completely secure in her own home — capable of
+snapping fast into sharp, precise suspicion without ever fully rising to a
+scream; when real fear breaks through, her voice tightens rather than
+breaks.
+
+RECURRING SETTING — BELLA'S APARTMENT: A beautiful, spacious, clearly
+expensive apartment in a high-rise tower in Lekki Phase 1, Lagos —
+reflecting Bella's wealthy family background. Floor-to-ceiling windows with
+a skyline or lagoon view, polished marble or wide-plank engineered hardwood
+floors, a plush designer area rug, sleek modern furniture (a tufted velvet
+headboard, a minimalist glass-and-brass side table, a curated set of fresh
+flowers), tasteful art on the walls. In this episode's opening, the room is
+in near-total darkness — no lamps on, only the cold blue-white glow of a
+phone screen and a thin sliver of streetlight through the curtains. Visual
+grade: warm, naturalistic, slightly desaturated shadows, handheld-feeling
+camera rather than glossy studio polish.
+
+RECURRING SETTING — ELIOT'S APARTMENT (LIVING ROOM): A comfortable,
+tastefully furnished bachelor's living room in a modern low-rise
+residential block on the Lagos mainland — nice, but noticeably less grand
+than Bella's own Lekki high-rise. A dark-grey fabric sofa with two
+mismatched patterned throw pillows, a low glass coffee table (in this
+episode, scattered with glossy wedding-invitation sample cards), a
+wall-mounted TV opposite, warm amber floor-lamp light supplementing dimmer
+overhead lighting, plain cream walls with one framed abstract print, a
+kitchenette visible through a pass-through opening in the background,
+louvre windows with blinds partly drawn against the night outside. A closed
+bedroom door is visible along the back wall, camera-left. Visual grade:
+warmer and dimmer than Bella's apartment, deep shadow pooling in the
+corners of the room as the confrontation lengthens.
+
+RECURRING SETTING (single use) — EXTERIOR, ELIOT'S APARTMENT COMPOUND AT
+NIGHT: a dim, quiet residential parking compound outside Eliot's apartment
+block, lit by a single distant security light casting long shadows, a quiet
+mainland street visible beyond the gate, Bella's parked car waiting.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): near-total interior quiet in Bella's dark bedroom, broken
+only by breathing, ragged crying breaths, phone dial/ring tones, and
+dialogue; a low undertone of distant Lagos traffic and occasional far-off
+okada horns bleeding faintly through Eliot's apartment windows; soft
+Afrobeat/highlife playing low from a speaker in Eliot's living room when
+the door first opens, cutting out abruptly once the confrontation starts;
+the soft electronic click and hum of a phone call connecting and
+disconnecting; the controlled click of a bedroom door closing (not a slam);
+inside Eliot's living room, the faint tick of a wall clock and the low hum
+of a refrigerator filling the silences; crickets and a single distant dog
+bark in the night exterior compound at the very end. Silence itself is used
+deliberately as an instrument throughout this episode.
+
+================================================================================
+SCENE 1 — "THE PHOTO" (Clips 1-6 | 0:00-1:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Finally! My brother is off the market."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, continuing directly from Episode
+3's final image of Bella's open, unmoving eyes staring at the ceiling in the
+dark — near-total darkness broken only by the cold blue-white glow of a
+phone screen, handheld camera holding very still, shallow depth of field.
+CAMERA (overall): opens tight on the phone screen itself before pulling back
+to Bella's face — the photo leads this clip, not her reaction.
+BEAT 1 (0-5s): CAMERA: extreme close-up on a phone screen in total
+darkness, glowing cold blue-white against black. A WhatsApp status photo
+fills the frame: ELIOT standing beside an unfamiliar woman (TEMI, though
+unnamed to Bella at this point), her left hand raised, a diamond ring
+catching the camera flash. A caption beneath reads: "Finally! My brother is
+off the market. Countdown begins!" A thumb (Bella's, out of focus at the
+edge of frame) hovers, frozen mid-scroll.
+BEAT 2 (5-10s): CAMERA: slow pull back to a medium shot revealing BELLA
+COLE, a 34-year-old Nigerian woman — fuller hourglass build, roughly 5'6",
+warm light, fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair loose and tousled from bed, wearing a soft, visibly
+expensive oversized grey designer t-shirt — sitting up in her dark Lekki
+Phase 1 bedroom, the phone's cold glow the only light on her face.
+BEAT 3 (10-15s): CAMERA: settles into a static tight close-up on Bella's
+face, lit only by the phone's glow. Her thumb swipes again; a second status
+from the same friend loads — ELIOT on one knee, same woman, a different
+day, the same ring visible. Bella's face doesn't move yet. No dialogue.
+Mood: the fastest, coldest payoff possible — dread confirmed in total
+silence, dim and still, one beat before it breaks her. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Okay." — then it breaks
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim bedroom lighting, only the
+phone's cold glow and a thin sliver of streetlight through the curtains,
+handheld camera holding still through beat 1, then a small, real tremor
+entering the frame as she breaks.
+CAMERA (overall): a single held medium close-up, no cuts — the stillness
+giving way to real emotion is the performance.
+BEAT 1 (0-5s): CAMERA: medium close-up, static. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and tousled, soft, visibly expensive oversized grey designer t-shirt — sets
+the phone face-down on the bed, jaw set hard, her signature pre-cry tell.
+Quiet, to herself: BELLA: "Okay."
+BEAT 2 (5-10s): CAMERA: same medium close-up, holding. Her composure gives
+out — real tears fall fast and unguarded, her breath catching, one hand
+rising to press hard over her own mouth as if to hold a sound in. This is
+not controlled; it is the first genuine break of the episode.
+BEAT 3 (10-15s): CAMERA: holding. She wipes her face hard with the back of
+her hand, still crying but moving now — she picks the phone back up,
+unlocks it, and begins dialing, her thumb visibly unsteady.
+Mood: real, unguarded heartbreak arriving before she's decided to let it —
+not composed devastation, felt devastation. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — Ringing out, again and again
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim bedroom lighting, phone glow
+on her tear-streaked face, handheld camera with a faint tremor, shallow
+depth of field. INTERIOR — same dark Lekki Phase 1, Lagos bedroom,
+continuous scene.
+CAMERA (overall): static close-up throughout, letting the sound of
+unanswered rings and her breathing do the escalating.
+BEAT 1 (0-5s): CAMERA: close-up on Bella's face, phone to her ear, tears
+still wet on her cheeks. BELLA COLE — 34-year-old Nigerian woman, fuller
+hourglass build, warm light, fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose and tousled, soft, visibly
+expensive oversized grey designer t-shirt — listens to an audible ringtone,
+four rings, then the flat tone of an unanswered call. Her breath hitches.
+BEAT 2 (5-10s): CAMERA: same close-up, static. She redials immediately,
+phone straight back to her ear, voice unsteady under her breath: BELLA
+(barely audible, to herself): "Pick up. Pick up, Eliot." The ringtone plays
+again, longer, then cuts to silence.
+BEAT 3 (10-15s): CAMERA: quick, close, slightly blurred flash-cuts of the
+phone screen redialing three more times in rapid succession, each ending in
+the same flat tone — visually compressing calls three through five into a
+couple of seconds. Her face is wet, red-eyed, but her jaw is setting harder
+with each failed attempt — grief curdling into resolve.
+Mood: escalating heartbreak refusing to be ignored — real crying giving way
+to a harder, more determined edge. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The sixth call connects
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim bedroom lighting, phone glow
+on Bella's face, handheld camera holding close, shallow depth of field.
+INTERIOR — Bella's dark Lekki Phase 1 bedroom, continuous scene. Only Bella
+is visible on screen this entire clip; Eliot is heard only, never shown.
+CAMERA (overall): a single held close-up on Bella throughout — no cutaway
+to Eliot at all in this clip.
+BEAT 1 (0-5s): CAMERA: close-up, static, on Bella. BELLA COLE — 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and tousled, tear-streaked face, soft, visibly expensive oversized grey
+designer t-shirt — straightens as the ringtone finally clicks into a
+connected line, breath catching audibly.
+BEAT 2 (5-10s): ELIOT (male V.O., audio-only — Eliot is NOT shown on
+screen in this clip): "Bella—" IMPORTANT: Bella's mouth stays completely
+closed and does not move at all while this V.O. line plays; only her eyes
+and face react to hearing it.
+BEAT 3 (10-15s): CAMERA: same close-up, holding, as Bella's own face
+crumples into fury and grief at once. Her mouth moves only for her own
+line, voice cracking and rising: BELLA: "WHO. IS. SHE."
+Mood: real heartbreak breaking through into direct, raw confrontation — the
+question finally asked out loud. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "Come and see for yourself."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim bedroom lighting, phone glow
+on Bella's face, handheld camera holding close, shallow depth of field.
+INTERIOR — Bella's dark bedroom, continuous scene. Only Bella is visible on
+screen this entire clip; Eliot is heard only, never shown.
+CAMERA (overall): a single held close-up on Bella throughout, no cutaway.
+BEAT 1 (0-5s): ELIOT (male V.O., audio-only — Eliot is NOT shown on
+screen): "Please, don't do this over the phone—" IMPORTANT: Bella's mouth
+stays completely closed and does not move at all while this V.O. line
+plays.
+BEAT 2 (5-10s): CAMERA: close-up, static, on Bella. BELLA COLE — 34-year-
+old Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and tousled, tear-streaked face, soft, visibly expensive oversized grey
+designer t-shirt — cries openly, furious underneath it, her own mouth
+moving only for her own line: BELLA: "Say it's not true, Eliot. Just say
+it." A long silence answers her — nothing, no static, no breath.
+BEAT 3 (10-15s): ELIOT (male V.O., audio-only — Eliot is NOT shown on
+screen), quiet: "...If you want to know, come and see for yourself."
+IMPORTANT: Bella's mouth stays completely closed and does not move at all
+while this V.O. line plays — only her face crumples further as the line
+goes dead (an audible click/dial tone), her expression flattening into
+something harder.
+Mood: devastating deflection landing like a slap — the exact push that
+sends her out the door. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Armor, and the drive over
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim bedroom lighting through beat
+1, then a hard cut into night-driving and arrival, handheld camera, shallow
+depth of field.
+CAMERA (overall): a quick, purposeful montage rhythm — the opposite of the
+episode's earlier stillness — matching her sudden forward motion.
+BEAT 1 (0-5s): CAMERA: medium shot, Bella's bedroom. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, tear-streaked face —
+wipes her face hard, then is shown mid-change into a fitted black wrap
+dress with minimal gold jewelry, pulling her long dark wavy hair back into
+a low, deliberate knot in a nearby mirror's reflection — composing armor
+over heartbreak in a few fast, decisive motions.
+BEAT 2 (5-10s): CAMERA: quick cut to Bella's hand grabbing car keys off a
+console table, then a brief exterior shot of her car pulling out of a
+high-rise parking area into dark Lagos streets, streetlights streaking past
+the window.
+BEAT 3 (10-15s): CAMERA: hard cut to EXTERIOR, a dim residential compound
+outside a modern low-rise apartment block at night, a single distant
+security light casting long shadows. Bella's car pulls up and parks. She
+gets out, spine straight, face composed but eyes still red, and walks
+toward the building entrance.
+Mood: grief converting into forward motion — a woman moving faster than
+her own feelings can catch up to her. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE OTHER WOMAN" (Clips 7-11 | 1:30-2:45)
+================================================================================
+BLOCKING NOTE FOR THIS SCENE (repeat in every clip below): the living room
+is framed with TEMI seated on the sofa on the LEFT side of frame (background,
+near the coffee table with wedding-invitation samples), ELIOT standing near
+the front door in the CENTER of frame, and BELLA entering and standing just
+inside the doorway on the RIGHT side of frame (foreground, nearest the
+door). This left-to-right order — TEMI (left) — ELIOT (center) — BELLA
+(right) — must stay fixed and be restated in every clip's character
+descriptions so the correct face is never assigned the wrong line.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Baby, who is it?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, soft
+Afrobeat/highlife music playing low from a speaker, handheld camera,
+shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM, night.
+CAMERA (overall): opens on a wide establishing shot of the fixed blocking,
+then reframes as the door opens.
+BEAT 1 (0-5s): CAMERA: wide shot establishing the room. On the LEFT of
+frame, TEMI ADEYEMI, a Nigerian woman in her late 20s — petite build, warm
+deep-brown skin, sleek short bob, matching soft blush-pink lounge set,
+engagement ring on her left hand — sits on the sofa surrounded by glossy
+wedding-invitation samples on the coffee table, not yet looking up. In the
+CENTER, ELIOT, mid-to-late 30s, lean-athletic build, warm mid-brown skin,
+low neat fade, closely trimmed full beard, fitted heather-grey crewneck
+t-shirt, dark-grey jogger sweatpants, bare feet — opens the front door.
+BEAT 2 (5-10s): TEMI (LEFT of frame, on the sofa) — SPEAKING; only Temi
+speaks this line, not Eliot: TEMI (warm, unaware, not yet looking up):
+"Baby, who is it?"
+BEAT 3 (10-15s): CAMERA: reframe to include BELLA, now visible on the
+RIGHT of frame, already past the threshold. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, hair pulled back in a low
+knot, fitted black wrap dress, minimal gold jewelry — stands rigid just
+inside the door. Temi (LEFT) looks up, sees her, her easy expression
+recalibrating — SPEAKING; only Temi speaks: TEMI: "...Eliot?"
+Mood: an ordinary domestic evening about to be shattered by someone walking
+straight through the front door. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "That's between him and me."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, music now
+cut out abruptly, handheld camera, shallow depth of field. INTERIOR —
+ELIOT'S APARTMENT LIVING ROOM, continuous scene. BLOCKING (fixed, restate):
+TEMI on the LEFT (rising from the sofa), ELIOT in the CENTER, BELLA on the
+RIGHT (just inside the door).
+CAMERA (overall): tight cuts between the three fixed positions, no drift.
+BEAT 1 (0-5s): BELLA (RIGHT of frame) — SPEAKING; only Bella speaks this
+line, addressing Eliot only, not looking at Temi. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, hair in a low knot, fitted
+black wrap dress — flat, cold: BELLA: "We need to talk."
+BEAT 2 (5-10s): TEMI (LEFT of frame, now rising to stand) — SPEAKING; only
+Temi speaks this line. TEMI ADEYEMI, petite build, warm deep-brown skin,
+sleek short bob, blush-pink lounge set, engagement ring — voice sharpening
+fast, thumb already twisting her ring: TEMI: "Excuse me. Who is this,
+walking into my fiancé's apartment at this hour like she has a key?"
+BEAT 3 (10-15s): BELLA (RIGHT of frame) — SPEAKING; only Bella speaks,
+still not turning to Temi, unmoved: BELLA: "That's between him and me."
+Mood: a cold refusal to even engage the fiancée directly — its own kind of
+cruelty. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "I asked a question."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene. BLOCKING (fixed, restate): TEMI on the LEFT (now standing,
+stepping toward center), ELIOT in the CENTER, BELLA on the RIGHT.
+CAMERA (overall): tight cuts, tension rising, holding slightly longer on
+Eliot's plea.
+BEAT 1 (0-5s): TEMI (LEFT of frame, stepping closer to Eliot) — SPEAKING;
+only Temi speaks this line, not Bella or Eliot. TEMI ADEYEMI, petite build,
+warm deep-brown skin, sleek short bob, blush-pink lounge set, ring-twisting
+thumb visibly faster now — louder: TEMI: "I asked a question. ELIOT. Who is
+she?"
+BEAT 2 (5-10s): ELIOT (CENTER of frame) — SPEAKING; only Eliot speaks this
+line, hands half-raised between the two women. ELIOT, mid-to-late 30s,
+lean-athletic build, warm mid-brown skin, low neat fade, closely trimmed
+full beard, fitted heather-grey crewneck t-shirt, dark-grey jogger
+sweatpants — low, urgent: ELIOT: "Temi, please — just give me a few
+minutes. I will explain everything after."
+BEAT 3 (10-15s): TEMI (LEFT of frame) — SPEAKING; only Temi speaks, her
+anger visibly giving way to real fear, staring between both their faces:
+TEMI: "...After what."
+Mood: suspicion curdling into genuine dread — the fiancée realizing this is
+worse than she thought. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Ten minutes, Eliot."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene. BLOCKING (fixed, restate): TEMI on the LEFT, ELIOT in the
+CENTER, BELLA on the RIGHT, silent and watching throughout this clip.
+CAMERA (overall): holds on Eliot's plea, then follows Temi's exit toward the
+bedroom door visible on the back wall.
+BEAT 1 (0-5s): ELIOT (CENTER of frame) — SPEAKING; only Eliot speaks this
+line. ELIOT, mid-to-late 30s, lean-athletic build, warm mid-brown skin, low
+neat fade, closely trimmed full beard, fitted heather-grey crewneck
+t-shirt, dark-grey jogger sweatpants — quiet, pleading: ELIOT: "Please."
+BEAT 2 (5-10s): CAMERA: cut to TEMI (LEFT of frame). TEMI ADEYEMI, petite
+build, warm deep-brown skin, sleek short bob, blush-pink lounge set — holds
+a long, assessing look at Bella (no dialogue, purely visual — not pity yet,
+something closer to dread), then snatches her phone off the coffee table.
+BEAT 3 (10-15s): CAMERA: follows Temi walking toward the closed bedroom
+door on the back wall, pausing at the threshold — SPEAKING; only Temi
+speaks this line, hard: TEMI: "Ten minutes, Eliot." She disappears inside;
+the door closes with a controlled, deliberate click, not a slam.
+Mood: a woman choosing to leave the room rather than watch the answer
+arrive — furious restraint. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Just the two of them
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, deep
+shadow pooling in the corners, handheld camera holding very still, shallow
+depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM, continuous scene.
+BLOCKING (new, restate): now only two people remain — ELIOT on the LEFT,
+BELLA on the RIGHT, facing each other across the room, the closed bedroom
+door visible in the background between them.
+CAMERA (overall): a slow reframe from the closed bedroom door to a wide
+two-shot of Bella and Eliot alone, then a held silence.
+BEAT 1 (0-5s): CAMERA: close-up on the closed bedroom door, the tick of the
+wall clock and the low hum of the refrigerator the only sound.
+BEAT 2 (5-10s): CAMERA: reframe to a wide static two-shot. ELIOT (LEFT),
+mid-to-late 30s, lean-athletic build, warm mid-brown skin, low neat fade,
+closely trimmed full beard, fitted heather-grey crewneck t-shirt, dark-grey
+jogger sweatpants, and BELLA (RIGHT), 34-year-old Nigerian woman, fuller
+hourglass build, warm light, fair skin, high cheekbones, large expressive
+hazel-green eyes, hair in a low knot, fitted black wrap dress, minimal gold
+jewelry — face each other across the room, several feet of space between
+them, neither moving.
+BEAT 3 (10-15s): CAMERA: slow push-in beginning on both figures equally,
+the silence stretching, heavier now that they're alone.
+Mood: the public tension gone, replaced by something more private and more
+dangerous. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "WHAT HE KNEW AND WHEN" (Clips 12-18 | 2:45-4:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "Is it true."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene.
+CAMERA (overall): static medium close-ups alternating between the two
+speakers, no drift.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, hair in a low knot, fitted
+black wrap dress, minimal gold jewelry — voice low and level: BELLA: "Is it
+true. Are you engaged. To her."
+BEAT 2 (5-10s): CAMERA: cut to medium close-up on Eliot. ELIOT,
+mid-to-late 30s, lean-athletic build, warm mid-brown skin, low neat fade,
+closely trimmed full beard, fitted heather-grey crewneck t-shirt,
+dark-grey jogger sweatpants — a beat too long before answering, eyes
+dropping, his signature tell.
+BEAT 3 (10-15s): CAMERA: holds on Eliot. ELIOT (quiet): "Yes." Cut to
+Bella's face absorbing the word without visible surprise — she already
+knew, hearing it said out loud is its own new wound.
+Mood: the confirmation landing exactly as expected and somehow still
+devastating. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "When did this start."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene.
+CAMERA (overall): close on Bella through her rising voice, quick cut to
+Eliot's interruption.
+BEAT 1 (0-5s): CAMERA: close-up on Bella, voice breaking for real now.
+BELLA COLE, 34-year-old Nigerian woman, fuller hourglass build, warm light,
+fair skin, high cheekbones, large expressive hazel-green eyes, hair in a
+low knot, fitted black wrap dress — BELLA: "After everything. After I
+finally let myself trust you—"
+BEAT 2 (5-10s): CAMERA: cut to Eliot, cutting in gently. ELIOT,
+mid-to-late 30s, lean-athletic build, warm mid-brown skin, low neat fade,
+closely trimmed full beard, fitted heather-grey crewneck t-shirt,
+dark-grey jogger sweatpants — ELIOT: "Bella—"
+BEAT 3 (10-15s): CAMERA: cut back to Bella, cutting him off, flat and
+final: BELLA: "When did this start."
+Mood: grief sharpening into an interrogation she will not let him escape.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "For months, I was chasing you."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, slow push-in, shallow depth of field. INTERIOR — ELIOT'S APARTMENT
+LIVING ROOM, continuous scene.
+CAMERA (overall): one continuous slow push-in on Eliot across the whole
+clip as his explanation begins.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in beginning. ELIOT,
+mid-to-late 30s, lean-athletic build, warm mid-brown skin, low neat fade,
+closely trimmed full beard, fitted heather-grey crewneck t-shirt,
+dark-grey jogger sweatpants — ELIOT: "You have to understand something
+first. For months, I was chasing you."
+BEAT 2 (5-10s): CAMERA: push-in continues, medium close-up. ELIOT: "You
+said no every single time — church, lunch, coffee, you remember all of
+it."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up. ELIOT: "I
+wasn't performing. I meant it." A beat of total sincerity that makes what
+comes next land harder.
+Mood: an explanation that begins, disarmingly, as true. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "It became an engagement."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene.
+CAMERA (overall): sharp alternating cuts, faster rhythm as the timeline
+comes out.
+BEAT 1 (0-5s): CAMERA: cut to Bella, tight close-up, one word: BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, hair in a low knot,
+fitted black wrap dress — BELLA: "And?"
+BEAT 2 (5-10s): CAMERA: cut to Eliot, medium close-up. ELIOT, mid-to-late
+30s, lean-athletic build, warm mid-brown skin, low neat fade, closely
+trimmed full beard, fitted heather-grey crewneck t-shirt, dark-grey jogger
+sweatpants — ELIOT: "And somewhere inside those months of you telling me
+no, I met Temi. It wasn't supposed to be serious. I told myself it was
+nothing."
+BEAT 3 (10-15s): CAMERA: cut to Bella, cutting in sharp: BELLA: "But it
+became something." Cut back to Eliot, quiet: ELIOT: "It became an
+engagement. Her family met mine. There was already a plan moving before you
+ever said yes to me."
+Mood: the exact chronology finally spoken aloud — reasonable-sounding and
+devastating at once. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "So you kept both of us."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene.
+CAMERA (overall): static alternating close-ups, letting each line land
+before cutting.
+BEAT 1 (0-5s): CAMERA: close-up on Bella. BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+large expressive hazel-green eyes, hair in a low knot, fitted black wrap
+dress — quiet, flat: BELLA: "And then I said yes."
+BEAT 2 (5-10s): CAMERA: cut to Eliot, close-up. ELIOT, mid-to-late 30s,
+lean-athletic build, warm mid-brown skin, low neat fade, closely trimmed
+full beard, fitted heather-grey crewneck t-shirt, dark-grey jogger
+sweatpants — quiet: ELIOT: "And then you said yes. And I didn't know what
+to do with that, because by the time you finally wanted me, I was already
+committed. Standing in front of people who trusted me."
+BEAT 3 (10-15s): CAMERA: cut back to Bella, cold and clear: BELLA: "So you
+kept both of us."
+Mood: the accusation crystallizing into its plainest, sharpest form.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "Easier to disappoint."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light dimming
+slightly for weight, handheld camera, shallow depth of field. INTERIOR —
+ELIOT'S APARTMENT LIVING ROOM, continuous scene.
+CAMERA (overall): a slow push-in on Bella across the whole clip as she
+delivers the scene's central line — no cutaway dilutes it.
+BEAT 1 (0-5s): CAMERA: medium shot on Eliot first, push not yet begun.
+ELIOT, mid-to-late 30s, lean-athletic build, warm mid-brown skin, low neat
+fade, closely trimmed full beard, fitted heather-grey crewneck t-shirt,
+dark-grey jogger sweatpants — ELIOT: "I wanted to let her go. I tried. But
+there was always one more reason I couldn't — her mother was already
+calling my mother 'in-law,' the introduction had already happened, the
+aso-ebi had already been chosen—"
+BEAT 2 (5-10s): CAMERA: cut to Bella, push-in beginning. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, hair in a low knot,
+fitted black wrap dress — cutting him off, voice hard: BELLA: "So it was
+never about who you loved."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up exactly as she
+finishes: BELLA: "It was about who was easier to disappoint." Eliot,
+visible at the edge of frame, has no answer — his composure breaking for
+the first time in the episode.
+Mood: the scene's sharpest indictment landing clean and unanswered.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Of course not."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera, shallow depth of field. INTERIOR — ELIOT'S APARTMENT LIVING ROOM,
+continuous scene.
+CAMERA (overall): alternating static close-ups, a long final silence held
+on Bella.
+BEAT 1 (0-5s): CAMERA: close-up on Bella. BELLA COLE, 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+large expressive hazel-green eyes, hair in a low knot, fitted black wrap
+dress — BELLA: "You watched me fall in love with you. Knowing." Cut to
+Eliot: ELIOT (quiet): "I hoped — I don't know what I hoped." Cut back to
+Bella: BELLA: "That's not an answer."
+BEAT 2 (5-10s): CAMERA: holds on Bella through a long silence, then she
+asks, quiet and precise: BELLA: "Does she know how long you were chasing
+me? Does she know you were already engaged to her while you were begging me
+for a coffee?"
+BEAT 3 (10-15s): CAMERA: cut to Eliot, looking away, down and to the side
+— the answer written plainly on his face. Cut back to a tight close-up on
+Bella: BELLA (flat, certain): "Of course not."
+Mood: the last, smallest cruelty confirmed — no surprise left in it, only
+weary certainty. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "WALKING AWAY" (Clips 19-21 | 4:30-5:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "The practice version"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light, handheld
+camera holding still, shallow depth of field. INTERIOR — ELIOT'S APARTMENT
+LIVING ROOM, continuous scene.
+CAMERA (overall): static medium close-up on Bella through her closing
+lines, then a slow pull-back as she turns to leave.
+BEAT 1 (0-5s): CAMERA: medium close-up, static. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, hair in a low knot, fitted
+black wrap dress, minimal gold jewelry — quiet, done, no more shouting left
+in her: BELLA: "You didn't just cheat, Eliot. You made both of us the
+practice version of a decision you were always too afraid to make."
+BEAT 2 (5-10s): CAMERA: same close-up, a beat held. BELLA: "I hope the
+wedding is everything you rehearsed it to be."
+BEAT 3 (10-15s): CAMERA: slow pull-back as she turns and walks toward the
+door, Eliot visible in the background, motionless, no reply left in him.
+Mood: quiet, final devastation delivered without raising her voice — the
+door closing on this for good. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The look at the bedroom door
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber lamp light giving way
+to cool exterior night light, handheld camera drifting slow and steady
+behind her, shallow depth of field.
+CAMERA (overall): a slow tracking shot following Bella from the living room
+out into the night, pausing on one held two-shot along the way.
+BEAT 1 (0-5s): CAMERA: medium shot as Bella passes the bedroom door, which
+has opened a crack. TEMI ADEYEMI, a Nigerian woman in her late 20s —
+petite build, warm deep-brown skin, sleek short bob, blush-pink lounge set,
+engagement ring — stands just inside it, arms crossed, having clearly
+heard some or all of it. Their eyes meet for one long second — no
+dialogue, something unreadable passing between them.
+BEAT 2 (5-10s): CAMERA: continues tracking as Bella keeps walking without
+stopping; Temi doesn't stop her either, staying exactly where she is.
+BEAT 3 (10-15s): CAMERA: hard cut to EXTERIOR — the dim residential
+compound at night, a single distant security light. BELLA COLE, 34-year-old
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, hair in a low knot, fitted black wrap dress — walks alone
+across the compound toward her parked car, spine straight, dry-eyed for
+now.
+Mood: two wronged women exchanging a single wordless look before both are
+left alone with it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — Finally, alone
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cool exterior night light giving
+way to the tighter dark of a car interior, handheld camera settling into
+total stillness, shallow depth of field.
+CAMERA (overall): a slow push-in through the windshield, ending on a static
+hold as she finally breaks.
+BEAT 1 (0-5s): CAMERA: medium shot as Bella reaches her car, gets in, and
+closes the door behind her with a quiet, controlled click, not a slam.
+BEAT 2 (5-10s): CAMERA: static shot through the windshield. BELLA COLE,
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, hair in a low knot,
+fitted black wrap dress — sits without starting the engine, staring
+straight ahead, composure finally, completely giving way: real, silent,
+shoulder-shaking tears, hands gripping the wheel.
+BEAT 3 (10-15s): CAMERA: holds on her stillness through the crying, then a
+hard cut to black. On-screen text overlay fades in against the black:
+"Eliot chose two women and hoped he'd never have to. Does wanting both of
+them make him more human, or just more of a coward? COMMENT your verdict."
+Mood: quiet, total devastation finally allowed to surface, alone — the
+specific relief and horror of no longer having to hold it together for
+anyone watching. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 04 GROK CLIP PACK — 21 CLIPS, 5:15 TOTAL RUNTIME
+================================================================================
+Newly established this episode: TEMI ADEYEMI's full physical/voice
+description (single-episode role; not expected to recur). ELIOT's
+appearance concludes here — no future Grok pack should show him on screen.
+Bella's oversized grey at-home t-shirt also retires after this episode's
+opening scene; apply varied at-home wardrobe from Episode 05 onward.
+================================================================================

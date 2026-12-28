@@ -1,0 +1,655 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 02 "THREE MONTHS"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- Separate production version of Part 02, built only for feeding Grok's video
+  generator. The screenplay file (PART02_Three_Months.txt) is the source of
+  truth for story/dialogue/character.
+- Grok has no memory between prompts. Every clip is fully self-sufficient —
+  character, wardrobe, prop, lighting, and voice descriptions are repeated in
+  full, near-identical wording, every time, on purpose.
+- Each clip is internally timed into three five-second beats. Generate IN
+  ORDER, 1 through 26. Total runtime: 26 clips x 15s = 6 minutes 30 seconds.
+- REFERENCE PHOTOS HAVE ARRIVED (see 00_STORY_BIBLE.txt v2). Every physical
+  description below is canonical. NO PREGNANCY ANYWHERE IN THIS FILE —
+  Teniola's devastation is from the betrayal alone.
+- CRITICAL RULE 1 — MULTI-PERSON SCENE ATTRIBUTION: Clips 15-26 (the
+  restaurant) involve three named people at once (Teniola, Min-jun,
+  Seo-yeon). Positions are fixed using clock positions around the table and
+  restated every clip; every line is marked "SPEAKING," explicitly ruling
+  out the other characters in frame.
+- CRITICAL RULE 2 — WARDROBE: no repeated outfits for any wealthy character.
+  Teniola dresses modestly and plainly by CHOICE throughout this entire part
+  (she has not yet revealed her identity) — described each time, never
+  designer, never repeated verbatim beyond what continuity within one
+  continuous scene requires. Seo-yeon gets a distinct, fully described
+  outfit for each of her two scenes in this part — neither repeats anything
+  she wore in Part 01. Min-jun's wardrobe continues its upward trajectory,
+  now fully into sharp corporate wear.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos)
+================================================================================
+
+TENIOLA "TENI" ADENUGA, 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes, long
+honey-blonde box braids worn loose, understated, minimal makeup throughout
+this part. In this part she has NOT yet revealed her identity, so every
+outfit is deliberately plain, good-quality but unbranded and quiet in
+color — never designer, never flashy, chosen to blend in rather than stand
+out. Signature physical tell: under emotional strain, heat visibly rises up
+her neck into her face, her breathing goes shallow and audible, her hands
+shake visibly and she has to press them flat against something — a chair,
+her own body — to still them. When grief fully breaks through, her crying
+is loud, real, and unguarded: shaking shoulders, gasping breaths between
+sobs, not a single composed tear. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent,
+quick and confident in private, breaking and cracking audibly under real
+distress.
+
+PARK MIN-JUN, 26 — Korean-Nigerian man, born and raised in Lagos, tall
+(6'1"), lean-athletic build, black hair in a soft side part, dark brown
+eyes, a clean, polished, approachable face that increasingly reads as
+evasive rather than trustworthy as this part progresses. Now three months
+further into his corporate rise: in his office scenes, a sharply tailored
+charcoal-grey suit, crisp white shirt open at the collar, a slim gold
+wristwatch (an upgrade from his earlier plain steel one); at the rooftop
+bar, a navy chalk-stripe suit jacket, sleeves rolled, tie removed; at the
+restaurant, a fitted black suit with no tie, top button open. VOICE: soft
+Lagos-accented English with a faint Korean cadence underneath, warm and
+easy with Seo-yeon, increasingly clipped, defensive, and finally cold and
+cruel when confronted.
+
+HAN SEO-YEON, 23 — Korean-Nigerian woman, born and raised in Lagos, tall
+(5'7"), warm fair skin, long dark wavy hair worn loose, a bright, confident
+face built for easy laughing, capable of turning unreadable when guilty.
+In the office scene, a fitted burgundy silk wrap blouse and high-waisted
+cream wide-leg trousers, a thin gold chain at her throat — neither piece
+worn before. At the rooftop bar, a fitted black satin cowl-neck top and a
+high-waisted emerald-green pencil skirt, hair loose. At the restaurant, a
+fitted ivory halter-neck slip dress, a thin gold chain at her throat, hair
+in a low sleek ponytail. None of these outfits repeat anything from Part
+01. VOICE: bright, quick, warm-sounding Lagos-accented English, softening
+into something quieter and more uncertain once guilt catches up with her.
+
+RECURRING SETTING — HAN LOGISTICS NIGERIA HEADQUARTERS: A glass-walled
+office tower on Victoria Island, a shared glass conference table, laptops,
+scattered paperwork, floor-to-ceiling windows showing Lagos shifting from
+gold late-afternoon light to full night. Visual grade: clean, cool
+corporate light gradually warming as the hour gets later and more intimate.
+
+RECURRING SETTING — ROOFTOP BAR, VICTORIA ISLAND: An open-air rooftop bar,
+string lighting overhead, a long bar-height table along a glass railing,
+the full glittering Lagos skyline spread beneath it at night. Visual grade:
+warm amber string-light glow against a cool blue-black night sky.
+
+RECURRING SETTING — MIN-JUN AND TENIOLA'S APARTMENT, LEKKI PHASE 1: A
+comfortable mid-rise apartment — a clear step up from the old Yaba flat,
+but still modest by the standard of the rooms Min-jun now works in. A small
+kitchen with a page-a-day calendar on the counter, a cozy living room, warm
+light through gauze curtains. Visual grade: soft, warm, domestic
+naturalism.
+
+RECURRING SETTING — UPSCALE ROOFTOP RESTAURANT, VICTORIA ISLAND: An
+open-air rooftop dining space, candlelit tables, a low unseen acoustic
+guitar playing somewhere in the background, string lights overhead, a
+railing looking out over the city, other well-dressed diners at nearby
+tables. Visual grade: warm, romantic candlelight that curdles into
+something colder and harsher as the scene turns.
+
+AMBIENT SOUND BASELINE: at Han Logistics, the hum of an office emptying
+out, a printer somewhere, muffled traffic far below; at the rooftop bar,
+low ambient lounge music, wind, distant city hum, ice in glasses; in the
+Lekki apartment, birdsong and Lagos traffic through the window; at the
+restaurant, unseen acoustic guitar, low murmured conversation from other
+tables, clinking cutlery, glasses, and — once the confrontation starts — a
+spreading hush.
+
+================================================================================
+SCENE 1 — "THE DRIFT" (Clips 1-4 | 0:00-1:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "You're the only person who reads the footnotes"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool corporate style warming toward evening, floor-to-ceiling
+glass overlooking Victoria Island, handheld camera, shallow depth of field.
+INTERIOR — HAN LOGISTICS NIGERIA HEADQUARTERS, late afternoon.
+CAMERA (overall): a wide establishing shot tightening into a warm two-shot
+across the conference table.
+BEAT 1 (0-5s): CAMERA: wide shot. MIN-JUN, Korean-Nigerian man, tall
+lean-athletic build, black hair in a soft side part, wearing a sharply
+tailored charcoal-grey suit, white shirt open at the collar, a slim gold
+wristwatch, sits at a glass conference table across from SEO-YEON,
+Korean-Nigerian woman, warm fair skin, long dark wavy hair, wearing a
+fitted burgundy silk wrap blouse and high-waisted cream wide-leg trousers,
+a thin gold chain at her throat. Lagos skyline glows gold behind them
+through the glass.
+BEAT 2 (5-10s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line),
+leaning over a shared laptop, laughing easily: SEO-YEON: "You're the only
+person in this building who actually reads the footnotes."
+BEAT 3 (10-15s): MIN-JUN (SPEAKING; only Min-jun speaks this line), a
+small, pleased smile: MIN-JUN: "Somebody has to." Her sleeve brushes his
+arm as she points at the screen; neither pulls away.
+Mood: an easy professional closeness that hasn't been named yet. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — Working late
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic corporate style, the gold light outside deepening into blue dusk,
+handheld camera, shallow depth of field. INTERIOR — HAN LOGISTICS NIGERIA
+HEADQUARTERS, continuous scene, later.
+CAMERA (overall): a time-compressing dissolve across three lighting states
+outside the same window.
+BEAT 1 (0-5s): CAMERA: wide shot through the glass wall — Lagos outside
+shifting from gold to deep blue, most other desks now empty and dark.
+BEAT 2 (5-10s): CAMERA: medium shot, MIN-JUN, charcoal-grey suit, and
+SEO-YEON, burgundy silk wrap blouse, still at the table; food containers
+now open between them, neither having planned to eat here.
+BEAT 3 (10-15s): CAMERA: close insert on MIN-JUN'S PHONE, face-down on the
+table, buzzing once, unanswered.
+Mood: time passing without either of them choosing to stop it. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — The text
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic corporate style, dim blue-toned office at full night, handheld
+camera, shallow depth of field. INTERIOR — HAN LOGISTICS NIGERIA
+HEADQUARTERS, continuous scene, night.
+CAMERA (overall): a close insert on the phone screen, then a two-shot as
+Min-jun turns it away.
+BEAT 1 (0-5s): CAMERA: extreme close-up on MIN-JUN'S PHONE screen: a text
+notification reading "TENI: Working late again? I kept your plate warm x."
+BEAT 2 (5-10s): CAMERA: MIN-JUN, charcoal-grey suit, glances at the screen,
+then turns the phone further face-down without answering it.
+BEAT 3 (10-15s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line), not
+looking up from her laptop, light and unbothered: SEO-YEON: "Wife checking
+on you?" MIN-JUN (SPEAKING; only Min-jun speaks this line), a beat too long
+before answering: MIN-JUN: "Something like that."
+Mood: a small omission with enormous weight underneath it. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — Unnamed
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic corporate style, dim blue-toned office at full night, handheld
+camera holding still, shallow depth of field. INTERIOR — HAN LOGISTICS
+NIGERIA HEADQUARTERS, continuous scene, night.
+CAMERA (overall): a slow, still two-shot letting the silence sit.
+BEAT 1 (0-5s): CAMERA: medium two-shot, MIN-JUN, charcoal-grey suit, and
+SEO-YEON, burgundy silk wrap blouse, working in comfortable silence, closer
+together than professional distance would require.
+BEAT 2 (5-10s): CAMERA: slow push-in. Neither looks at the other, but
+neither moves away either.
+BEAT 3 (10-15s): CAMERA: hard cut to black.
+Mood: something happening in the space between two people who haven't said
+its name yet. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE LINE" (Clips 5-8 | 1:00-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The rooftop
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber string-light style against a cool blue-black night
+sky, the Lagos skyline glittering below, handheld camera, shallow depth of
+field. EXTERIOR — ROOFTOP BAR, VICTORIA ISLAND, night, three weeks later.
+CAMERA (overall): a wide establishing shot of the empty rooftop, tightening
+to the two remaining figures.
+BEAT 1 (0-5s): CAMERA: wide shot, string lights overhead, most guests gone.
+MIN-JUN, Korean-Nigerian man, wearing a navy chalk-stripe suit jacket over
+a white shirt, sleeves rolled, tie removed, sits at a bar-height table along
+the glass railing beside SEO-YEON, Korean-Nigerian woman, wearing a fitted
+black satin cowl-neck top and a high-waisted emerald-green pencil skirt,
+hair loose, a champagne flute balanced in her fingers.
+BEAT 2 (5-10s): CAMERA: medium two-shot. SEO-YEON (SPEAKING; only Seo-yeon
+speaks this line), quieter than her usual register, watching the skyline:
+SEO-YEON: "Can I say something, and you don't make it weird?"
+BEAT 3 (10-15s): MIN-JUN (SPEAKING; only Min-jun speaks this line), a small
+nervous laugh: MIN-JUN: "That's a terrifying way to start a sentence."
+Mood: a private moment carved out of a public celebration. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "I like who you are"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber string-light style, night skyline below, handheld
+camera, shallow depth of field. EXTERIOR — ROOFTOP BAR, continuous scene.
+CAMERA (overall): a slow push-in on Seo-yeon, then a cut to Min-jun's face
+changing.
+BEAT 1 (0-5s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line), direct,
+sincere: SEO-YEON: "I like who you are when you're not performing for
+anyone. Most men in this city are performing every single second."
+BEAT 2 (5-10s): CAMERA: close on MIN-JUN's face — really looking at her,
+something in his chest visibly tightening, pleased and uneasy at once.
+BEAT 3 (10-15s): MIN-JUN (SPEAKING; only Min-jun speaks this line), quiet:
+MIN-JUN: "I don't feel like I have to explain anything to you." SEO-YEON
+(SPEAKING; only Seo-yeon speaks this line), looking at him directly:
+SEO-YEON: "You don't."
+Mood: permission being given and taken in the same breath. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — The kiss
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber string-light style, night skyline below, handheld
+camera, slow and still, shallow depth of field. EXTERIOR — ROOFTOP BAR,
+continuous scene.
+CAMERA (overall): a single unbroken close two-shot, no cuts, letting the
+moment happen in real time.
+BEAT 1 (0-5s): CAMERA: close two-shot. A long, charged silence; neither
+MIN-JUN, navy chalk-stripe jacket, nor SEO-YEON, black satin cowl-neck top,
+moves.
+BEAT 2 (5-10s): CAMERA: holding. Min-jun leans the last few inches; Seo-yeon
+meets him. An unhurried kiss, neither stopping it.
+BEAT 3 (10-15s): CAMERA: close insert on Min-jun's hand around his glass —
+visibly, slightly unsteady as they break apart.
+Mood: a line crossed deliberately, by two people choosing not to stop.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "I know what you have"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber string-light style, night skyline below, handheld
+camera, shallow depth of field. EXTERIOR — ROOFTOP BAR, continuous scene.
+CAMERA (overall): a close two-shot ending on a slow fade.
+BEAT 1 (0-5s): MIN-JUN (SPEAKING; only Min-jun speaks this line), barely
+audible, guilt already surfacing: MIN-JUN: "This can't— I have—"
+BEAT 2 (5-10s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line), soft,
+already certain this won't be the last time: SEO-YEON: "I know what you
+have." She does not say Teniola's name.
+BEAT 3 (10-15s): CAMERA: slow pull-back, both of them looking out at the
+skyline again, not at each other, the silence now carrying something new
+and unspoken. Slow fade to black.
+Mood: a decision made without either of them saying it out loud. Duration:
+15 seconds.
+
+================================================================================
+SCENE 3 — "THE OCCASION" (Clips 9-14 | 2:00-3:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Four years, circled
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft, warm domestic style, morning light through gauze curtains,
+handheld camera holding still, shallow depth of field. INTERIOR — MIN-JUN
+AND TENIOLA'S APARTMENT, LEKKI PHASE 1, kitchen, morning.
+CAMERA (overall): a close insert on the calendar, then a warm medium shot.
+BEAT 1 (0-5s): CAMERA: close-up, a page-a-day calendar on the kitchen
+counter, one date circled twice in red pen: "FOUR YEARS."
+BEAT 2 (5-10s): CAMERA: medium shot. TENIOLA, Nigerian woman, fair light golden-honey skin, hazel-green eyes, long honey-blonde box braids, wearing
+a plain oversized cardigan and leggings, picks up the pen and circles the
+date a third time, smiling privately to herself.
+BEAT 3 (10-15s): CAMERA: close on her face, soft and hopeful, already
+picturing the evening ahead.
+Mood: quiet, private anticipation, unwitnessed and unguarded. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — The watch
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, soft lamp light at a dressing table,
+handheld camera, shallow depth of field. INTERIOR — the apartment bedroom,
+a different day.
+CAMERA (overall): a close, patient shot on careful hands.
+BEAT 1 (0-5s): CAMERA: close-up. TENIOLA, plain white cotton camisole, sits
+at a small dressing table, a small engraved wristwatch box open in front of
+her — not extravagant, chosen carefully.
+BEAT 2 (5-10s): CAMERA: she wraps the box in plain paper, tying a ribbon,
+undoing it, and tying it again to get it right.
+BEAT 3 (10-15s): CAMERA: close on her satisfied smile once it's perfect,
+setting it gently into her handbag.
+Mood: love expressed in a small, deliberate, unglamorous gesture. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Rehearsing the words
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, soft bathroom light, handheld camera,
+shallow depth of field. INTERIOR — the apartment bathroom, a different
+morning.
+CAMERA (overall): a close mirror shot capturing rehearsal and hope.
+BEAT 1 (0-5s): CAMERA: close-up. TENIOLA, plain sage-green cardigan, faces
+her own reflection in a small bathroom mirror.
+BEAT 2 (5-10s): She mouths a sentence silently, then says it aloud, testing
+different tones — hopeful, then careful, then falsely casual — something
+about four years, about still choosing him now that the rooms are bigger.
+BEAT 3 (10-15s): CAMERA: close on her face settling into the version she'll
+actually use — soft, hopeful, genuinely proud of the two of them.
+Mood: preparing to hand someone something honest and undefended. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — Booking the table
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, soft afternoon light, handheld camera,
+shallow depth of field. INTERIOR — the apartment living room, day.
+CAMERA (overall): a warm medium shot, ending on a hopeful close-up.
+BEAT 1 (0-5s): CAMERA: medium shot. TENIOLA, plain sage-green cardigan over
+a simple dress, phone to her ear, booking a restaurant table, her voice
+warm and a little nervous with excitement.
+BEAT 2 (5-10s): She hangs up, presses the phone to her chest for a second,
+eyes bright.
+BEAT 3 (10-15s): CAMERA: close-up on her unguarded, hopeful face — the
+version of her that still believes tonight will go the way she's planned
+it.
+Mood: hope, undefended, right before it meets the world. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — Choosing the dress
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm, naturalistic style, soft evening light, handheld camera,
+shallow depth of field. INTERIOR — the apartment bedroom, that evening.
+CAMERA (overall): a quiet mirror shot.
+BEAT 1 (0-5s): CAMERA: TENIOLA holds a simple sage-green wrap dress against
+herself in a full-length mirror — nothing loud, nothing that would outshine
+anyone.
+BEAT 2 (5-10s): CAMERA: she puts it on, clips on a thin silver chain, checks
+her reflection once, satisfied but still deliberately unremarkable.
+BEAT 3 (10-15s): CAMERA: she picks up her handbag, the wrapped watch box
+inside it, and heads for the door.
+Mood: dressing to be unremarkable, right before her whole world changes.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Transition to the restaurant
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic transitional style, a hard cut from warm apartment daylight to
+candlelit rooftop dusk, handheld camera, shallow depth of field.
+CAMERA (overall): a hard cut on movement, apartment door closing into
+restaurant entrance opening.
+BEAT 1 (0-5s): CAMERA: close on the apartment door closing behind Teniola,
+her small handbag over one shoulder.
+BEAT 2 (5-10s): CAMERA: hard cut to an upscale rooftop restaurant entrance
+at dusk, string lights just switching on, an unseen acoustic guitar
+beginning to play.
+BEAT 3 (10-15s): CAMERA: wide shot, TENIOLA, sage-green wrap dress, walking
+in, scanning the room, smiling to herself, unaware of what she's about to
+see.
+Mood: the last calm breath before everything breaks. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE RESTAURANT" (Clips 15-26 | 3:30-6:30)
+================================================================================
+BLOCKING NOTE (repeat every clip in this scene): the table is shot from
+Teniola's approaching POV, then a fixed triangle once she arrives. Using
+clock positions: MIN-JUN sits at the table's 9 o'clock position, facing
+partially away from the approach. SEO-YEON sits at the table's 3 o'clock
+position, facing the approach directly. TENIOLA stands/arrives at the 6
+o'clock position, facing both of them. This fixed arrangement must be
+restated every clip so the correct face is never assigned the wrong line.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — She sees them
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style curdling toward something colder, string
+lights overhead, unseen acoustic guitar under low restaurant murmur,
+handheld camera, shallow depth of field. EXTERIOR — UPSCALE ROOFTOP
+RESTAURANT, Victoria Island, night. BLOCKING (fixed, restate): MIN-JUN at 9
+o'clock, SEO-YEON at 3 o'clock, TENIOLA approaching at 6 o'clock.
+CAMERA (overall): Teniola's POV drifting toward the table, then a reverse
+shot on her face freezing.
+BEAT 1 (0-5s): CAMERA: TENIOLA's POV, wide shot, drifting across the
+candlelit rooftop toward a table near the railing where MIN-JUN, fitted
+black suit, no tie, top button open, sits across from SEO-YEON, fitted
+ivory halter-neck slip dress, thin gold chain, hair in a low sleek
+ponytail, a half-empty wine bottle and two glasses between them.
+BEAT 2 (5-10s): CAMERA: reverse shot, close on TENIOLA, sage-green wrap
+dress, thin silver chain, hair loose, her whole body suddenly, horribly
+still, the small wrapped watch box just visible inside her open handbag.
+BEAT 3 (10-15s): CAMERA: cut back to the table — SEO-YEON's hand resting,
+easy and open, over MIN-JUN's on the tablecloth.
+Mood: the exact frozen second before a life splits in two. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — The kiss she watches
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, unseen acoustic guitar, handheld camera
+holding very still, shallow depth of field. EXTERIOR — UPSCALE ROOFTOP
+RESTAURANT, continuous scene. BLOCKING (fixed, restate): MIN-JUN at 9
+o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6 o'clock, frozen mid-approach.
+CAMERA (overall): a slow, cruel push-in on the kiss, then a cut to
+Teniola's unmoving face.
+BEAT 1 (0-5s): CAMERA: medium shot, MIN-JUN (9 o'clock) leans across the
+small table toward SEO-YEON (3 o'clock).
+BEAT 2 (5-10s): CAMERA: close two-shot. MIN-JUN kisses SEO-YEON, unhurried,
+in full view of the room, neither of them hiding.
+BEAT 3 (10-15s): CAMERA: cut to TENIOLA (6 o'clock), frozen, not moving for
+several full seconds, restaurant ambient sound going distant and muffled
+under a low tonal drone to convey her ears ringing.
+Mood: watching your entire future rewritten in eleven seconds. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Her hand on the chair
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6
+o'clock, now beginning to move.
+CAMERA (overall): a slow, unsteady handheld approach mirroring Teniola's own
+legs failing her.
+BEAT 1 (0-5s): CAMERA: close insert, TENIOLA's hand finding the back of an
+empty chair near the table and gripping it, knuckles white.
+BEAT 2 (5-10s): CAMERA: medium shot, she crosses the remaining distance
+slowly, each step visibly costing her something, other diners' heads
+beginning to turn.
+BEAT 3 (10-15s): CAMERA: close on her face, arriving at the table, her
+mouth opening.
+Mood: the physical toll of forcing your body to keep walking toward the
+worst moment of your life. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Min-jun."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6
+o'clock.
+CAMERA (overall): a tight three-way cut capturing the first reactions.
+BEAT 1 (0-5s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, barely audible, breaking: TENIOLA (in elite British RP accent): "Min-jun."
+BEAT 2 (5-10s): CAMERA: close on MIN-JUN (9 o'clock) turning — recognition
+and guilt visible in his face for one unguarded half-second before he
+masters it.
+BEAT 3 (10-15s): CAMERA: cut to SEO-YEON (3 o'clock), her hand withdrawing
+from Min-jun's too slowly to matter, her face flushing, composure holding
+better than his.
+Mood: the moment guilt arrives too late to hide. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "This isn't—"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6
+o'clock.
+CAMERA (overall): a shaky handheld two-shot as Min-jun stands too fast.
+BEAT 1 (0-5s): CAMERA: MIN-JUN (9 o'clock) — SPEAKING; only Min-jun speaks
+this line, standing too fast, knocking his chair: MIN-JUN: "Teni. This
+isn't—"
+BEAT 2 (5-10s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, a wrecked, disbelieving half-laugh, tears already spilling: TENIOLA (in elite British RP accent):
+"Don't. Don't say it isn't what it looks like."
+BEAT 3 (10-15s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent),
+voice shaking harder: TENIOLA (in elite British RP accent): "I watched you kiss her. I watched you do it
+like you weren't scared of anyone seeing."
+Mood: denial offered and refused in the same breath. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — The room turns to watch
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style curdling colder, handheld camera, shallow
+depth of field. EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene.
+BLOCKING (fixed, restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock,
+TENIOLA at 6 o'clock.
+CAMERA (overall): a wide reveal of the gathering audience, then a tight
+insert on Teniola's shaking hands.
+BEAT 1 (0-5s): CAMERA: wide shot, nearby diners' heads turning, the low
+restaurant murmur shifting into a particular hush.
+BEAT 2 (5-10s): CAMERA: close insert on TENIOLA's hands, shaking visibly,
+gripping the strap of her handbag to try to still them.
+BEAT 3 (10-15s): CAMERA: close on her face — grief and fury crossing it in
+waves, the wrapped watch box still inside the bag she's clutching.
+Mood: private grief becoming public spectacle in real time. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Three months"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera, shallow depth of field.
+EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6
+o'clock.
+CAMERA (overall): a sharp turn toward Seo-yeon, then back to Teniola
+breaking down.
+BEAT 1 (0-5s): SEO-YEON (3 o'clock) — SPEAKING; only Seo-yeon speaks this
+line, quiet, not cruel, almost worse for it: SEO-YEON: "Teniola, I didn't—
+we didn't plan for you to—"
+BEAT 2 (5-10s): CAMERA: whip toward TENIOLA (6 o'clock), turning on her,
+voice cracking wide open: TENIOLA (in elite British RP accent): "We were friends. Three months. Three
+months you've been—"
+BEAT 3 (10-15s): CAMERA: close-up, the sentence physically stops in her
+throat, swallowed by a sob she can't hold back, her whole body shaking with
+it.
+Mood: a sentence that cannot survive being finished. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "You want to make a scene?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, unseen acoustic guitar playing on obscenely
+gentle under the tension, handheld camera, shallow depth of field.
+EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene. BLOCKING (fixed,
+restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6
+o'clock.
+CAMERA (overall): a cold, static two-shot on Min-jun's cruelty surfacing.
+BEAT 1 (0-5s): CAMERA: silence held for a beat, both of them looking at
+each other across the table.
+BEAT 2 (5-10s): MIN-JUN (9 o'clock) — SPEAKING; only Min-jun speaks this
+line, low, shame curdling outward: MIN-JUN: "You want to make a scene?
+Here? Now?"
+BEAT 3 (10-15s): CAMERA: close on TENIOLA (6 o'clock), through tears,
+shaking, gathering herself.
+Mood: cruelty arriving as deflection. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "Four years. Today is four years."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera holding very still,
+shallow depth of field. EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous
+scene. BLOCKING (fixed, restate): MIN-JUN at 9 o'clock, SEO-YEON at 3
+o'clock, TENIOLA at 6 o'clock.
+CAMERA (overall): a single held shot on Teniola delivering the line, then a
+cut to both reactions.
+BEAT 1 (0-5s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, through tears, shaking, the wrapped box clutched in one hand: TENIOLA (in elite British RP accent):
+"Do you even know what today is?"
+BEAT 2 (5-10s): CAMERA: close on MIN-JUN (9 o'clock) — his face goes blank
+for one damning second; he genuinely doesn't know.
+BEAT 3 (10-15s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent), a
+broken, disbelieving laugh: TENIOLA (in elite British RP accent): "Four years. Today is four years."
+Mood: the exact second the stakes become unbearable, without needing
+anything more than the truth. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "You don't come from anything"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style turning cold, handheld camera, shallow depth
+of field. EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene. BLOCKING
+(fixed, restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock, TENIOLA at 6
+o'clock.
+CAMERA (overall): a slow, merciless push-in on Min-jun delivering the
+film's cruelest line to date.
+BEAT 1 (0-5s): MIN-JUN (9 o'clock) — SPEAKING; only Min-jun speaks this
+line, quiet and cold: MIN-JUN: "Maybe this is exactly why it shouldn't
+happen. You and me. Look at what we are, Teni. You don't come from
+anything."
+BEAT 2 (5-10s): MIN-JUN (9 o'clock) — SPEAKING; only Min-jun continues,
+glancing at Seo-yeon without hiding it: MIN-JUN: "I have a whole life
+waiting for me now, and she— she belongs in that life. You never did."
+BEAT 3 (10-15s): CAMERA: cut to TENIOLA (6 o'clock) — the words land like a
+physical blow; she staggers half a step back, one hand flying to her
+mouth, the wrapped box slipping from her other hand and landing on the
+floor between them, forgotten.
+Mood: the ugliest line in the film, allowed to fully land. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "I gave you four years."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm candlelit style, handheld camera holding still, shallow
+depth of field. EXTERIOR — UPSCALE ROOFTOP RESTAURANT, continuous scene.
+BLOCKING (fixed, restate): MIN-JUN at 9 o'clock, SEO-YEON at 3 o'clock,
+TENIOLA at 6 o'clock.
+CAMERA (overall): a sustained close-up on Teniola's total breakdown, no
+cuts, letting it play in real time.
+BEAT 1 (0-5s): CAMERA: close-up, TENIOLA's composure fully giving out —
+loud, real, unguarded crying, shoulders heaving, gasping between sobs.
+BEAT 2 (5-10s): CAMERA: wide shot, a waiter hovering unsure whether to
+intervene; an unnamed nearby diner quietly raising a phone, angling it,
+filming.
+BEAT 3 (10-15s): TENIOLA (6 o'clock) — SPEAKING; only Teniola speaks (elite British RP accent) this
+line, finally, shattered, barely words at all: TENIOLA (in elite British RP accent): "I gave you four
+years." MIN-JUN (9 o'clock) — SPEAKING; only Min-jun speaks this line,
+unable to look at her: MIN-JUN: "I know." Nothing else in his face —
+confirmation, not apology.
+Mood: the total collapse of four years in front of a room of strangers.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — Out into the rain
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic style shifting from warm candlelight to sudden hard nighttime
+rain, handheld camera moving with Teniola's flight, shallow depth of field.
+EXTERIOR — UPSCALE ROOFTOP RESTAURANT entrance, then EXTERIOR — the street
+below, night.
+CAMERA (overall): a fast, unsteady handheld follow shot ending on a static
+hold inside a car.
+BEAT 1 (0-5s): CAMERA: TENIOLA, sage-green wrap dress, turns and walks out
+fast, blind with crying, bumping a waiter's tray, not stopping, not looking
+back, the wrapped box left behind on the restaurant floor.
+BEAT 2 (5-10s): CAMERA: EXTERIOR, under the restaurant's awning, sudden
+heavy Lagos rain starting without warning; she stands in it a moment, rain
+and tears indistinguishable on her face.
+BEAT 3 (10-15s): CAMERA: INTERIOR, her car. Her hands shake so badly it
+takes three visible attempts to get the key into the ignition. She does not
+drive anywhere — she simply sits there, engine off, and finally, completely
+falls apart, alone. Slow fade to black.
+Mood: a woman alone with grief the world outside can't see. Duration: 15
+seconds.
+
+================================================================================
+END OF PART 02 GROK CLIP PACK — 26 CLIPS, 6:30 TOTAL RUNTIME
+================================================================================

@@ -1,0 +1,481 @@
+================================================================================
+STORY IDEA DNA — REVERSE-ENGINEERING THE PREMISE-GENERATION PATTERN
+Source material: "Osita and His Girlfriend" (Marvellous.Tv — 20 numbered
+episodes + 4 "Extra" installments, 24 files total, ~12,830 lines of
+reconstructed script) and "The Hidden Passport" (Marvellous.Tv — 17 episodes
+present in the source file, including bonus/duplicate-labeled installments
+03b, 05b, 07b, 13a/13b; the file itself stops at Episode 17, mid-arc, not at
+a finale, despite reference material citing "20 episodes").
+Method: direct read-through of both complete reconstructed scripts, cross-
+checked scene-by-scene, with every claim below tied to a specific episode.
+================================================================================
+
+
+================================================================================
+SECTION 1 — THE "WHAT IF?" QUESTIONS
+================================================================================
+
+Everything in both shows appears to trace back to a single-sentence premise
+question, then a second and third question for the parallel threads that grow
+out of it. Below are the reconstructed questions, in the order they appear to
+have been generated (core premise first, then the threads that visibly spin
+off it).
+
+--------------------------------------------------------------------------------
+1A. OSITA — CORE PREMISE
+--------------------------------------------------------------------------------
+"What if a poor mechanic's apprentice convinced multiple women, at the same
+time, that he was a billionaire — using nothing of his own but rented cars,
+rented clothes, other people's real houses, and other people's real luxury
+purchases as borrowed proof — and what if, in the same relationship, his
+girlfriend was independently performing an identical lie about HIM to her own
+workplace, so that neither partner's status was real, and neither knew the
+other one was lying too?"
+
+Evidence this is the generative seed, not a later add-on: Episode 01's entire
+"STORY PURPOSE" is stated by the reconstruction as existing to "plant one
+premise, cleanly, in under nine minutes: BOTH halves of this couple are
+performing wealth they don't have... and neither knows the other is doing
+it." The episode ends with Vero boasting to her manager, in the exact
+register Osita uses on her ("world class... rich and capable... investments
+in the UK, Dubai and South Africa"), that her boyfriend is a billionaire —
+closing the loop the premise opens.
+
+--------------------------------------------------------------------------------
+1B. HIDDEN PASSPORT — CORE PREMISE
+--------------------------------------------------------------------------------
+"What if the person who sacrificed the most for you — literally gave you a
+piece of their own body — turned out to be the one best positioned, and (in
+his own mind) most entitled, to punish you the moment you tried to leave? And
+what if he found proof of your plan to leave BEFORE you knew he'd found it?"
+
+Episode 01's action is precisely this: David discovers Kaira's hidden
+passport, approved US visa, and a dated flight ticket (Aug 30, 2026) inside a
+kidney-donation relationship, and instead of confronting her, hides the
+documents "to watch how she reacts," ending on his internal reversal: "I have
+her documents." The kidney is invoked immediately and repeatedly as the moral
+currency of the whole premise ("I gave her one of my kidneys to save her
+life... a part of me that I can never get back").
+
+--------------------------------------------------------------------------------
+1C. SECONDARY/PARALLEL "WHAT IF"S — OSITA
+--------------------------------------------------------------------------------
+- CELINE / THE BORROWED-WOMAN CON (Ep03-05, 09-EXTRA, 11-EXTRA): "What if the
+  con man's technique were reused, almost verbatim, on the girlfriend's own
+  best friend — using the SAME real rich woman (Isabella) as a prop, with a
+  different invented backstory for each target — so the audience could watch
+  the exact same trick land twice in one afternoon on two women who trust
+  each other?" (Ep05, Scenes 04 & 07: Isabella introduced to Vero as a "CEO...
+  oversees international transactions," then to Celine minutes later as "an
+  international chef.")
+- THE PREGNANCY-TRAP ESCALATION (Ep05, 09-EXTRA, 11-EXTRA): "What if the
+  'other woman' matched the protagonist's own methods of manufacturing
+  leverage — not seducing for love, but engineering a pregnancy specifically
+  as a legal/financial claim, the way Osita engineers a lie specifically as a
+  financial claim?" (Ep05: "if I haven't become pregnant already, then that
+  day I must get pregnant... he must remain mine forever.")
+- THE BRIBED-GATEKEEPER MOTIF (Ep03-04, 06, 08, 09-EXTRA/11-EXTRA): "What if
+  the con's weakest point were never the mark, but the underpaid real
+  employee guarding the borrowed property — and what if that employee had to
+  be re-bribed, over and over, at escalating personal cost to himself?" This
+  literally recurs at least three separate times with three different
+  properties (the boss's-client's "6-Starz Height Estate" guard, Ep03-04; the
+  neighbor bribed to play security guard at his own real employer's mansion,
+  Ep06/08; the missing-G-Wagon workshop client, Ep11-EXTRA).
+- VERO'S MOTHER / CELINE'S MOTHER AS PARALLEL FRAUD VICTIMS (Ep14, 16,
+  18-EXTRA): "What if the con's fallout skipped a generation — what if TWO
+  unconnected mothers, from two different families, were each independently
+  arrested trying to launder the same brand of counterfeit dollars he handed
+  out as a 'wedding/roof-rebuild gift,' in nearly identical bureau-de-
+  change-then-police-station scenes?"
+- THE FINALE'S DOUBLE VERDICT (Ep20/Series Finale): "What if a show could
+  give its con man BOTH outcomes at once — a 75-year prison sentence with an
+  unpayable ₦2.1 billion restitution AND a spectacular billionaire wedding —
+  and simply never let the two realities touch on screen, leaving the
+  audience to reconcile 'punished' and 'rewarded' themselves?"
+
+--------------------------------------------------------------------------------
+1D. SECONDARY/PARALLEL "WHAT IF"S — HIDDEN PASSPORT
+--------------------------------------------------------------------------------
+- SAMI/SAMMY AS MIRROR-VILLAIN (Ep04, 08, 11-13): "What if the 'better life in
+  America' a woman fled toward turned out to be run by a man performing the
+  EXACT control mechanism (confiscating her travel documents) as the man she
+  fled FROM — and what if he were doing it not out of love-turned-sour like
+  David, but as calculated, decade-later revenge for being dumped while
+  poor?" Confirmed verbatim, Ep12: "Everything happening to you here is
+  revenge for what you put me through when I was broke and depressed... It is
+  fire for fire."
+- STEVEN THE BROTHER AS THIRD-DEGREE MIRROR (Ep16): "What if the 'loyal
+  family member' pushing hardest for your success was secretly the one who
+  engineered your downfall — paying a native doctor to spiritually manipulate
+  you into committing a crime specifically so you'd be deported and become
+  re-extractable for money?" Verbatim: "I want this girl deported back to
+  Nigeria. Let her commit a crime... When she returns with money, I will
+  collect mine."
+- THE FRAUDULENT-PASTOR THREAD (Ep04-05b, 11-13b, 16, 17): "What if the one
+  authority everyone still trusts to find a lost object/fix a ruined life —
+  the prayer house — were running the identical extraction logic as the con
+  men, just re-skinned as spiritual fees instead of romantic promises?"
+  Confirmed via the pastor's own aside (Ep11): "This fake pastor work is
+  beginning to work... God was taking too long to call me, so I decided to
+  call God myself."
+- DAVID/ELIZABETH AS A "HEALING MIRROR" (Ep10, 13-14): "What if the wronged
+  man's slow romantic recovery were allowed to bloom in full view of the
+  audience, completely unaware that the woman who wronged him could resurface
+  at any moment — turning his healing arc into its own ticking clock?"
+  Elizabeth's own line makes the show's self-awareness explicit (Ep10): "In
+  this generation in 2026 a man actually donated his kidney to the woman he
+  loved and she still left him... This young man understands what love and
+  sacrifice truly mean" — a therapist inside the story literally re-narrating
+  the premise back to the audience.
+
+
+================================================================================
+SECTION 2 — TESTING THE 4-PART HYPOTHESIS
+================================================================================
+Hypothesis: each premise = (a) ORDINARY WORLD + (b) VERY UNUSUAL INTERRUPTION
++ (c) RELATABLE HUMAN REACTION + (d) ESCALATING CONSEQUENCES.
+
+--------------------------------------------------------------------------------
+2A. OSITA — HOLDS UP CLEANLY
+--------------------------------------------------------------------------------
+(a) ORDINARY WORLD: A mechanic's apprentice earning an ordinary wage (stated
+    outright, Ep01: "150,000 naira basic salary") at a real workshop ("Silas
+    Luxury Mechanic"), a working laundromat with a same-day rental policy,
+    a corporate office job (Malvis Technology) with a status-conscious
+    manager. All economically legible, all mundane.
+(b) UNUSUAL INTERRUPTION: He begins impersonating a billionaire — not once,
+    but simultaneously, to multiple women, using rented luxury cars (₦400,000+
+    /day, Ep01), rented designer clothes (a laundromat's stock, Ep01/09-10-
+    EXTRA), and other people's actual real estate ("6-Starz Height Estate,"
+    Ep03-04; an absentee owner's mansion, Ep06/08).
+(c) RELATABLE HUMAN REACTION: Both leads react in believable, human,
+    non-heroic ways — Vero doubles down by lying to her own workplace rather
+    than questioning her boyfriend's story (Ep01-02); Osita escalates each
+    excuse rather than confessing (Ep02's improvised "call diversion,"
+    Ep04's invented "gateman," Ep07's invented "estate landlord" backstory);
+    Celine rationalizes betraying her best friend as "everyone is fighting
+    for a better future" (Ep05).
+(d) ESCALATING CONSEQUENCES: From a private lie (Ep01) to real CVs handed to
+    a real company that doesn't exist (Ep02-04) to real currency fraud (two
+    mothers arrested, Ep14/16/18-EXTRA) to actual multi-count criminal
+    conviction (75 years, ₦2.1B restitution, Ep20). Each episode adds a new,
+    concrete, numbered stake rather than repeating the same conflict.
+
+The hypothesis holds with unusual precision here — arguably BECAUSE the
+premise is explicitly a two-person mirrored lie, the "ordinary world" and
+"escalating consequences" stages get to run on two parallel tracks (Osita's
+con collapsing outward into crime; Vero's status-anxiety collapsing outward
+into her own arrest for a predatory loan, Ep20), which is why the show never
+runs out of new complications despite reusing the same core mechanic.
+
+--------------------------------------------------------------------------------
+2B. HIDDEN PASSPORT — HOLDS UP, BUT WITH A GENUINE DEVIATION WORTH FLAGGING
+--------------------------------------------------------------------------------
+(a) ORDINARY WORLD: An engaged Nigerian couple, family present and invested
+    (mother, father, brother Steven), a real medical procedure (kidney
+    transplant) grounded in real hospital economics (Ep07: "We do not sell
+    kidneys in the hospital... the cost involved is for medical treatments,
+    donor evaluations, surgery... very high").
+(b) UNUSUAL INTERRUPTION: David finds the hidden passport/visa/ticket (Ep01)
+    — a single, sharp, well-chosen object-based reveal, not a slow-building
+    suspicion.
+(c) RELATABLE HUMAN REACTION: David hides the documents rather than
+    confronting her outright — petty, human, understandable retaliation, not
+    heroic. Kaira's family reacts with equally human self-interest (Steven:
+    "if Kaira remains here what will change in this family... if she travels
+    to America... all of us can benefit," Ep01; Papa disclaiming
+    responsibility while tacitly benefiting, also Ep01).
+(d) ESCALATING CONSEQUENCES: Passport-hiding escalates to attempted burning
+    (Ep05) to a full family break-in/stakeout of David's home (Ep03/03b) to
+    Kaira arming herself and plotting his murder (Ep05/05b) to — critically —
+    FORGIVENESS and a full reset (Ep07), before an entirely new escalation
+    ladder begins in America (Ep08 onward: confiscation, unpaid labor,
+    firearm charge, kidney failure, near-fatal collapse).
+
+THE DEVIATION: unlike Osita, where escalation is continuous and additive,
+Hidden Passport's escalation resets hard at Episode 07 — David forgives and
+returns the documents unconditionally, closing the "Nigeria passport" loop
+completely — and then the SAME 4-part structure essentially restarts from
+scratch with a new interruption (Sami's scheme) rather than building
+continuously on the first one. The extraction file explicitly flags this as
+a structural fact, not a smoothed-over contradiction: Ep07's peaceful
+handover is even in tension with Ep05's ending (David reclaiming the
+passport to destroy it), and the file reports both rather than reconciling
+them. This suggests Hidden Passport's premise-generation process treats the
+4-part arc less as one long escalation and more as a REPEATABLE MODULE — the
+same (a)-(b)-(c)-(d) shape gets re-run with a new villain (Sami, then
+Steven) rather than a single throughline being stretched. That is itself a
+distinct and useful discovery about how this genre re-uses a working shape.
+
+
+================================================================================
+SECTION 3 — THE MIRROR/PARALLEL CONSTRUCTION TECHNIQUE
+================================================================================
+Both shows build a structural habit, not a coincidence: nearly every episode
+that isn't advancing the A-plot is instead building a SECOND storyline that
+repeats the first one's shape with inverted or parallel details. This
+recurs so consistently, across two unrelated productions, that it reads as a
+genuine authored technique of this genre — likely because it is cheap to
+produce (reuse a working scene template with new names) and because it lets
+the show make a moral point via structural repetition rather than dialogue
+("look, it's happening again, to someone else, for the same reason").
+
+--------------------------------------------------------------------------------
+3A. OSITA'S MIRRORS (chronological, cited)
+--------------------------------------------------------------------------------
+1. VERO MIRRORS OSITA FROM EPISODE 01 ITSELF. He fakes wealth to her; she
+   simultaneously fakes his wealth to her manager in the identical register
+   ("world class... rich and capable... investments in the UK, Dubai and
+   South Africa," Ep01). This is the seed mirror the whole series grows from.
+
+2. THE BORROWED-WOMAN CON RUN TWICE IN ONE AFTERNOON (Ep05). Osita uses a
+   real rich foreign guest, Isabella, as a status prop — introducing her to
+   Vero as a UK "CEO... oversees international transactions" (Scene 04), then
+   to Celine, minutes later at the same mall, as an "international chef"
+   (Scene 07). Isabella catches him doing it twice and explicitly diagnoses
+   it: "You are a liar... you deceive these young women with all sorts of
+   fabricated stories" (Scene 08).
+
+3. AMANDA AND "ANITA" — THE SAME BACKSTORY MONOLOGUE, TWO EPISODES APART.
+   Amanda's wealth-origin story in Ep08 ("My father was a wealthy
+   businessman... he wrote his will... my brother settled in the US... I
+   inherited the company") is repeated near word-for-word by a character
+   named "Anita" in Ep11-EXTRA ("before our father passed away, he shared all
+   his properties among us through his will... my brother has settled in the
+   United States"). The reconstruction flags this explicitly as either the
+   same character renamed or a deliberate demonstration that Osita/Vincent
+   runs one rehearsed script on every wealthy woman he meets — either reading
+   supports the same underlying finding: the show is showing its own
+   mechanism by literal repetition.
+
+4. THE BRIBED-GATEKEEPER SCHEME, RUN AT LEAST THREE TIMES ON THREE DIFFERENT
+   PROPERTIES. "6-Starz Height Estate" (Ep03-04, guard paid ₦10,000-200,000
+   promised); a neighbor bribed ₦20,000 to impersonate security at his own
+   real employer's mansion while the employer travels (Ep06, escalated in
+   Ep08 when the guard refuses a second bribe and must be begged back into
+   silence); a third variant with a different absentee-owner mansion and a
+   different guard, ₦20,000/7-day arrangement (Ep11/Ep09-numbered). Each
+   iteration ends with the underpaid real employee holding real leverage over
+   the fictional "billionaire" — the show's clearest structural fingerprint.
+
+5. THE LAUNDRY-RENTAL FRAUD, RUN TWICE. Episode 01 establishes Osita renting
+   clothes from "Royal Clean Laundry" under a same-day-return policy he keeps
+   violating. Episodes 09-10 (Extra) detonate the same mechanic in its
+   highest-stakes form: a laundromat proprietor secretly re-rents a REAL
+   customer's own dropped-off suit to Osita for ₦5,000, the real owner
+   traces it back and brings an armed escort, and both Osita and the
+   proprietor are arrested. Same fraud, same institution-type, escalated from
+   embarrassment to incarceration.
+
+6. TWO MOTHERS, TWO NEARLY IDENTICAL COUNTERFEIT-CASH ARRESTS. Vero's mother
+   is arrested at a Bureau de Change trying to exchange Osita's counterfeit
+   US dollars, meant to rebuild a demolished family roof (Ep18-EXTRA).
+   Celine's mother is independently arrested at the "State Criminal
+   Investigation Department" over the same counterfeit-cash/roof-removal
+   scheme (Ep16). The reconstruction treats this explicitly as "on-screen
+   confirmation of the show's parallel-scam structure rather than a
+   contradiction."
+
+7. THE FINALE ITSELF STAGES A DOUBLE MIRROR: Osita's own prison "confession"
+   about lying ("My lies took away my freedom") is undercut four seconds
+   later by another compulsive lie (a joke about calling the President of
+   Kenya) — a mirror of his own character collapsing on itself in miniature,
+   immediately followed by the full-scale mirror of the episode's closing
+   structure: legal punishment (courtroom, Scene 07) shown side by side with,
+   but never touching, romantic reward (wedding, Scenes 12-14).
+
+--------------------------------------------------------------------------------
+3B. HIDDEN PASSPORT'S MIRRORS (chronological, cited)
+--------------------------------------------------------------------------------
+1. SAMI MIRRORS DAVID'S EXACT MECHANISM, INVERTED IN MOTIVE. David hides
+   Kaira's passport out of hurt (Ep01). Sami confiscates her passport a second
+   time on arrival in America under a fabricated "second immigration officer"
+   pretext (Ep08) — the reconstruction calls this "an almost exact structural
+   echo" of David's opening move. But where David's act comes from wounded
+   love and ends in forgiveness (Ep07), Sami's is premeditated revenge stated
+   outright: "Everything happening to you here is revenge for what you put me
+   through when I was broke and depressed... fire for fire" (Ep12).
+
+2. STEVEN MIRRORS SAMI FROM INSIDE THE FAMILY (Ep16). The brother who
+   publicly champions Kaira's trip to America ("he supported her and stood by
+   her," in his own words to a native doctor) is revealed to have paid
+   ₦50,000 for a spiritual curse specifically to engineer her arrest and
+   deportation, so he can "collect mine" once she returns with money. This is
+   presented as a third, structurally distinct version of the same "hidden
+   control disguised as care" pattern — family loyalty as its own concealed
+   betrayal.
+
+3. THE FRAUDULENT-PASTOR / NATIVE-DOCTOR THREAD MIRRORS BOTH MEN'S EXTRACTION
+   LOGIC, RE-SKINNED AS SPIRITUAL SERVICE. An unnamed prayer-house pastor
+   (Ep04-05b) refuses to help and is publicly humiliated; "Pastor John" (Ep11-
+   13b, 16) runs a structured, escalating-fee con on Kaira's mother (₦500,000
+   "seed" -> ₦1,500,000 "land liberation fee" -> ₦2,000,000 for a fabricated
+   curse), falsely claiming spiritual credit for David's real act of returning
+   the passport; a native doctor charges Steven ₦50,000 for the deportation
+   curse and muses, "This business is paying. I think I will expand my
+   operations." Each figure independently voices the identical cynicism ("God
+   was taking too long to call me, so I decided to call God myself," Ep11).
+
+4. DAVID/ELIZABETH AS A DELIBERATE "HEALING MIRROR" RUNNING IN PARALLEL TO
+   KAIRA'S DESCENT. While Kaira is being exploited in America, David's
+   recovery romance with his therapist Elizabeth is escalating in exact
+   narrative lockstep (Ep10, 13, 14) — culminating in an explicit "I love
+   you," with the professional-ethics conflict raised on-screen. The two
+   threads never touch (per the reconstruction, this is flagged as a genuine
+   structural anomaly, not a coincidence): the show is visibly using David's
+   healing arc as the positive mirror-image of Kaira's abuse arc, cut
+   together for contrast rather than causality.
+
+5. ANGELA (SAMI'S WIFE) MIRRORS PAPA'S EPISODE-01 "DISCLAIM RESPONSIBILITY
+   WHILE BENEFITING" MOVE. Papa says "God, my hand is not involved in this
+   matter... I am innocent" while tacitly profiting from Kaira's planned
+   departure (Ep01). Angela does structurally the same thing decades and a
+   continent later: "when the law catches up with you, I don't want to be
+   part of this problem... this is America, Sammy" (Ep11) — moral distance
+   maintained while continuing to benefit from Kaira's unpaid labor.
+
+
+================================================================================
+SECTION 4 — WHAT MAKES THESE PREMISES NOT FEEL GENERIC
+================================================================================
+Given the project's goal of generating fresh premises later, the following
+are the SPECIFIC, evidence-based features that keep these ideas from reading
+as generic "AI drama" — not craft theory, but concrete patterns observed
+across both scripts.
+
+--------------------------------------------------------------------------------
+4A. CULTURAL SPECIFICITY THAT COULD NOT BE SWAPPED FOR A GENERIC SETTING
+--------------------------------------------------------------------------------
+- KIDNEY DONATION AS A DE FACTO MARRIAGE TEST. Hidden Passport Ep07 makes the
+  cultural mechanism explicit: Papa tells David, pre-marriage, "She is
+  already your wife in everything except the marriage ceremony. We have done
+  the introduction and everything... If you know you love her, give her your
+  kidney and marry her" — treating the traditional Igbo "introduction"
+  ceremony as binding enough to justify demanding an organ. This single
+  cultural detail (the introduction ceremony's social weight) is what makes
+  the kidney-donation premise cohere as an obligation rather than a random
+  gesture.
+- VILLAGE ELDERS AND HOME-REBUILDING AS A FAMILY STATUS PROJECT. Chief Amadi
+  supervising a demolition and re-roofing "with expensive black metro tiles"
+  on credit (Osita Ep14/18-EXTRA) is a specific, recognizable diaspora-
+  remittance-driven home-improvement custom, not a generic "the family needs
+  money" beat.
+- PASTORS AS BOTH MORAL AND FRAUDULENT FIGURES, SIMULTANEOUSLY, IN BOTH
+  SHOWS. Osita donates ~₦900 million in unverifiable pledges at "Jesus Is
+  King Ministry" and is blessed by a credulous pastor with zero due diligence
+  (Ep16); Hidden Passport's "Pastor John" runs a structured revenue-share con
+  with an accomplice, escalating a "seed" fee from ₦500,000 to ₦2,000,000
+  (Ep11-13b). Both shows independently arrive at the prosperity-gospel
+  pledge/pastoral-blessing economy as a vehicle for fraud — this is a
+  genre-level cultural fact, not a writer's invention, and it recurs because
+  it is TRUE to a real, recognizable social institution.
+- BLEACHING CREAM, KEKE NAPEP, AND NYSC AS CLASS MARKERS. The Chief's tirade
+  in Osita Ep01 ("spending money on bleaching cream... you were dark-skinned
+  then... now spending your little earnings on bleaching cream and fancy
+  hairstyles just to look like a European") is a specific, real social
+  commentary (skin bleaching among young Nigerian men) that a generic script
+  would not think to include. Similarly, "NYSC" (National Youth Service)
+  timelines are used as a real economic clock (Osita Ep03/07: keke to Camry
+  "within one year after completing NYSC").
+- REAL PUBLIC FIGURES NAMED INSIDE FICTIONAL BOASTS. Osita's escalating lies
+  repeatedly anchor to real, checkable names — President William Ruto of
+  Kenya (Ep15), Ibrahim Traoré of Burkina Faso, Victor Osimhen, Cristiano
+  Ronaldo, Didier Drogba (Ep09-EXTRA), Don Jazzy/Mavins (Ep16), Lamine Yamal,
+  Governor Alex Otti of Abia State, Governor Adeleke (Ep10-EXTRA) — rooting
+  an absurd lie in a real, shared cultural landscape the audience recognizes,
+  which is funnier and more specific than an invented celebrity would be.
+
+--------------------------------------------------------------------------------
+4B. ECONOMIC REALISM — EXACT NUMBERS DO THE WORK GENERIC "HE WAS RICH" WOULD
+NOT
+--------------------------------------------------------------------------------
+Both shows are relentlessly specific about money, and the specificity is
+what makes the con legible as a con:
+- Osita's real salary: ₦150,000/month (Ep01). A rented luxury car: ₦400,000+
+  per day (Ep01). A rented suit's actual cost to the laundry worker who lost
+  his job over it: "an ordinary 5,000 naira" (Ep20/finale). Security-guard
+  bribes: ₦10,000-20,000 (Ep03-04, Ep06, Ep08). A predatory loan that
+  destroys Vero: ₦1,500,000 principal, compounding ₦500,000/month in
+  penalties (Ep20). Court-ordered restitution: ₦2.1 billion for a stolen
+  Rolls-Royce (₦1.5B) and G-Wagon (₦600M) (Ep20). Every one of these figures
+  is different, specific, and internally consistent with the character's
+  real economic tier — the "big" lies (billions) are always paired with the
+  "real" numbers (thousands) in the same scene, which is the mechanism that
+  makes the fraud visible to the audience without narration.
+- Hidden Passport's numbers work the same way: a hospital's kidney-transplant
+  costs are explicitly NOT a purchase price ("we do not sell kidneys... the
+  cost involved is for medical treatments, donor evaluations, surgery,
+  hospital care," Ep07); Sami's exact household economics justify importing
+  unpaid labor ("My wife's salary is about $4,000. My own is about $4,500...
+  I won't have to keep paying a huge nanny bill," Ep04); Kaira's own
+  disputed wage ($15/hr demanded, $5/hr countered, Ep11); a wedding budget
+  escalating in front of the audience from ₦20M to ₦30M to ₦45M to ₦50M
+  (Ep09, 13a-b) entirely disconnected from Kaira's real (nonexistent) income;
+  a native doctor's curse-for-deportation fee: exactly ₦50,000 (Ep16).
+- THE RENTAL ECONOMY ITSELF IS THE ENGINE, NOT SET DRESSING. Both shows'
+  central fantasy-performance mechanism is built entirely from renting: cars,
+  clothes, and even people's real houses (via bribed staff) stand in for
+  wealth Osita doesn't have. This is a specific, observed feature of a real
+  urban Nigerian status economy (rental cars/clothes as performance props for
+  a single event), not a generic "he pretended to be rich" premise — the
+  show consistently shows its work (a laundromat with a same-day return
+  policy, a car-rental cost quoted in naira, a bribe negotiated line by line)
+  rather than asserting the deception.
+
+--------------------------------------------------------------------------------
+4C. STRUCTURAL HABITS THAT AVOID A "CLEAN" GENERIC RESOLUTION
+--------------------------------------------------------------------------------
+- NO CHARACTER IS EVER PURELY A VICTIM OR PURELY A VILLAIN. Vero lies as much
+  as Osita lies (Ep01-02); Celine's betrayal comes with a real, arguable
+  economic justification ("everyone is fighting for a better future," Ep05);
+  Kaira herself has a documented prior pattern of leaving partners for money
+  (confessed to Sami, Ep12) that complicates her status as Sami's victim;
+  David's forgiveness (Ep07) is itself shown to have been produced by
+  coercion (Papa's pressure to donate the kidney in the first place). Both
+  shows consistently refuse to let the audience settle on a simple moral
+  verdict, which is what keeps the "discussion trigger" mechanic alive
+  episode after episode rather than becoming predictable.
+- LOOPS ARE DELIBERATELY LEFT OPEN, STACKED, AND SOMETIMES NEVER CLOSED. Both
+  reconstructions independently document a large number of dangling threads
+  (Osita: the CV-in-suya mystery woman, the "board" Osita separately lied to,
+  the hitman-contract ambiguity in Ep11-EXTRA; Hidden Passport: Sammy's
+  pistol under the bed, Kyra's unexplained medical collapse in Ep13b, the
+  Pastor-John-vs-Papa cliffhanger cutting off mid-sentence). This is not
+  sloppiness alone — it functions as a genuine, repeatable retention
+  mechanic (the reconstruction's own retention maps document this explicitly
+  episode after episode) and it also means no premise ever feels "solved" or
+  generic-tidy, because the world keeps generating new specific problems
+  faster than it resolves old ones.
+- THE SHOW WILL GIVE ITS VILLAIN BOTH PUNISHMENT AND REWARD RATHER THAN
+  CHOOSING. Osita's finale (Ep20) is the clearest evidence: a 75-year
+  sentence AND a triumphant billionaire wedding, never reconciled on screen,
+  with the closing card asking the audience to "pity" the women rather than
+  asking whether the con man got what he deserved. This refusal to pick a
+  single, tidy moral resolution is itself a distinctive, non-generic
+  authorial choice — it treats the ending as one more opportunity to provoke
+  discussion rather than as a place to deliver a lesson cleanly.
+
+
+================================================================================
+SECTION 5 — SUMMARY TABLE FOR THE FUTURE IDEA GENERATOR
+================================================================================
+WHAT TO REPLICATE WHEN GENERATING NEW PREMISES:
+1. Start with a single-sentence "what if" that combines an ordinary, legible
+   economic world with one sharply unusual interruption to it (a hidden
+   object found; a lie that must be performed live).
+2. Build at least one SECOND storyline within the same world that repeats the
+   first one's exact mechanism with the names/motives swapped — do this
+   visibly, not subtly, so the audience can spot the echo without narration.
+3. Anchor every escalation in a specific, checkable number (a salary, a
+   rental cost, a bribe, a court-ordered sum) rather than a vague scale
+   ("rich," "a lot of money").
+4. Root the premise in one real, specific cultural institution (a marriage
+   custom, a prosperity-gospel pledge drive, a diaspora remittance
+   expectation, a rental economy) that could not be swapped for a generic
+   equivalent without losing the joke/tragedy.
+5. Refuse to let any single character be purely victim or purely villain, and
+   refuse to let the ending fully resolve every loop — leave some threads
+   stacked and unclosed, and let the finale hold two incompatible outcomes
+   (punishment + reward) at once rather than picking one.
+================================================================================

@@ -1,0 +1,810 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 12 "SHE IS MINE"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 12, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP12_She_Is_Mine.txt) is untouched and remains the source of truth for
+  story/dialogue/character. Story, scene order, and dialogue meaning are
+  unchanged here — this file only adds camera/visual/audio detail.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 24. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 24 clips x 15 seconds = 6 minutes 00 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- CANON NOTE: Fiona, Clarissa, and Precious have not yet had a Grok clip pack
+  built for their own episodes (EP07, EP08, EP09 have full dramatized
+  screenplays but no Grok pack yet, per 00_STORY_BIBLE.txt). This file
+  therefore ESTABLISHES their canonical Grok appearance for the first time,
+  built directly from their Story Bible traits and screenplay behavior. Reuse
+  these exact descriptions when EP07/EP08/EP09/EP10/EP11/EP13 Grok packs are
+  built, the same way EP01's Master Character Sheet is the standing anchor for
+  Bella and Adrian.
+- INTENSITY NOTE: this is the prayer week's most dramatic beat — a
+  collapse/manifestation scene kept genuinely ambiguous between real
+  deliverance and trauma-release, played at full dramatic intensity either
+  way. Camera behavior escalates with the scene: calm and observational at the
+  start, handheld and jagged with quick cuts through the chaos of the "voice"
+  passage, then deliberately locked-down and still for the collapse and the
+  quiet release that follows. Precious's bluntness — established elsewhere as
+  a genuinely toxic, out-of-place trait — is shown here landing as an asset:
+  she is the first to keep the room calm.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders. Her hands
+are expressive — she gestures when arguing, goes still when devastated.
+Signature physical tell: when she is about to cry, her jaw sets hard first,
+chin lifting slightly, before the tears actually come — she fights it
+visibly before she loses. VOICE: clear alto range, unmistakably Lagos-
+Nigerian English — rhythmic, quick consonants, can go from a rapid-fire,
+almost musical scold straight into a cracked, quiet whisper inside the same
+breath.
+PRAYER-WEEK APPEARANCE (this episode, Day 5 of seven): her full Master
+Character Sheet physical description applies underneath, but for this
+episode her hair is pulled back into a simple low ponytail, a few loose
+strands escaping, no makeup at all, faint dark circles visible under her
+eyes from five days of fasting and disrupted sleep. She wears a plain,
+oversized soft dusty-rose cotton t-shirt and jogger shorts (part of her
+established at-home loungewear rotation, an unglamorous version of it),
+barefoot, sitting cross-legged on a woven prayer mat.
+
+FIONA BELLO, 36 — a tall, statuesque Nigerian woman, elegant and composed on
+the surface even now, deep ebony skin with a natural warm sheen, sharp high
+cheekbones, a long graceful neck, and large, deep-set dark brown eyes that
+carry a permanent undertone of wariness even when she smiles. On ordinary
+days her hair is a sleek, short natural cut or a neat low bun — polished,
+minimal elegance rather than flash, matching her successful, put-together
+public self.
+PRAYER-WEEK APPEARANCE (this episode, Day 5): a plain, oversized cotton
+wrapper knotted at the chest over a simple tank top, no jewelry, no makeup,
+hair wrapped in a plain dark headscarf, visible dark circles from days of
+fasting and disrupted sleep, barefoot on the prayer mat.
+SIGNATURE PHYSICAL TELL: pressing two fingers hard against her own temple is
+her private, unconscious tell that a headache is starting — it always
+precedes the mythology's onset. When the phenomenon fully takes hold, her
+whole body goes rigid a beat before she doubles over.
+VOICE (natural): warm alto, controlled, articulate, a faint tremor under the
+composure whenever the subject of men or marriage comes up, clear Lagos-
+Nigerian accent.
+VOICE (the manifestation — use ONLY for lines marked VOICE, not for Fiona's
+own dialogue): when the entity speaks through her, her voice drops into a
+noticeably lower, doubled register, as though two voices are layered
+slightly out of sync — a cold, flat, unhurried cadence utterly unlike her
+natural warmth, each syllable landing hard and deliberate, almost
+mechanical in its lack of urgency.
+
+CLARISSA ETIM, approximately 30 — a warm, round-faced Nigerian woman with a
+fuller, soft build, deep dark-brown skin, wide expressive eyes that well up
+easily, and a full, quick, generous smile that reaches her whole face when
+it's real. Her hair is natural, worn in a low, simple bun or neat cornrows
+pulled back off her face. A small gap in her front teeth is visible when she
+smiles or gasps.
+PRAYER-WEEK APPEARANCE (this episode, Day 5): a plain oversized t-shirt over
+jogger pants, no makeup, natural hair tied back in a simple headscarf, bare
+feet, visibly tired but soft-eyed, sitting on the prayer mat.
+SIGNATURE PHYSICAL TELL: when frightened, she takes one full step backward
+and covers her mouth with both hands before she can find any words —
+established elsewhere as the same self-conscious instinct behind her
+mirror-talk habit, just aimed outward here instead of at her own reflection.
+VOICE: soft, quick, higher-pitched than the others, nervous and rapid when
+frightened, a full, unguarded, gap-toothed belly laugh when something
+breaks the tension — the laugh arrives almost against her will.
+
+PRECIOUS BALOGUN, 39 — the oldest of the four, a curvier, statuesque
+Nigerian woman with a bold, striking presence, deep-brown skin, a strong
+jawline, heavy expressive brows kept sharply shaped, and a mouth that sits
+in a slight, appraising smirk even at rest. Her hair is a long, glossy
+lace-front wig in a deep burgundy-brown, usually worn in loose voluminous
+waves; her nails are long and manicured.
+PRAYER-WEEK APPEARANCE (this episode, Day 5) — SIGNATURE VISUAL TELL,
+CHRONICALLY OUT OF PLACE: while the other three wear plain, unglamorous
+fasting clothes, Precious is dressed a full register too much for the room
+— a fitted, brightly patterned Ankara wrapper and a matching head-wrap tied
+high and elaborate, as though dressed for an owambe rather than a floor-mat
+prayer session, full winged eyeliner and bold lipstick still immaculately
+applied despite five days of fasting, oversized gold hoop earrings. This is
+not vanity for its own sake — it is the specific, repeated visual joke of a
+woman who reads every room wrong and cannot help but perform even in a room
+that never asked for one.
+SIGNATURE PHYSICAL TELL: grabs whoever is nearest by the wrist or forearm,
+hard, when she is genuinely afraid — her one unguarded gesture, the single
+moment her armor visibly cracks.
+VOICE: a clipped, confident alto that lands every line like a verdict, quick
+and unbothered, rarely raising in volume even when the words are sharp —
+but capable, when truly frightened, of a sudden loud, blunt, commanding
+shout that cuts through chaos more effectively than anyone else's panic.
+
+RECURRING SETTING — BELLA'S APARTMENT LIVING ROOM (PRAYER SPACE), LEKKI
+PHASE 1, LAGOS: the same beautiful, spacious, clearly expensive high-rise
+apartment established in Episode 1 — floor-to-ceiling windows, polished
+marble/wide-plank hardwood floors, sleek modern furniture, tasteful art on
+the walls — but the living room has now been converted into a makeshift
+prayer space for the seven-day fast: the plush designer area rug is
+overlaid with a woven prayer mat, four worn Bibles left open at different
+pages, a scatter of half-empty water bottles, no food anywhere in frame (a
+deliberate, visible reminder of the fast). Outside the windows, a flat,
+overcast Lagos afternoon — the light is softer and greyer than Episode 1's
+warm golden interiors, deliberately drained of glamour to match five days
+of fasting. Visual grade: naturalistic, slightly desaturated, handheld-
+feeling camera — the emotion should read as raw and real, never polished.
+
+LIGHTING ARC ACROSS THIS EPISODE: Scene 1 opens in flat, soft grey
+overcast-afternoon light through gauzy curtains. As the manifestation
+intensifies through Scene 2, the natural light dims further outside
+(evening approaching) while a single warm practical lamp becomes the
+dominant light source, creating harsher shadows across the women's faces.
+By Scene 3, the light has settled into a low, warm, exhausted dusk glow —
+calmer, dimmer, intimate.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lekki traffic hum, softened by the high-rise glass;
+near-total quiet in the room except for breathing, overlapping low prayer
+murmurs, and dialogue; a ceiling fan's faint hum. During the manifestation
+passage this baseline is overridden by escalating overlapping voices,
+ragged breathing, and a sudden pressurized hush right before the collapse.
+After the collapse, near-total silence returns, heavier than before.
+
+================================================================================
+SCENE 1 — "MY HEAD" (Clips 1-8 | 0:00-2:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — Mid-prayer, already wrong
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat soft grey overcast-afternoon
+light through gauzy curtains, slow observational handheld camera, shallow
+depth of field, naturalistic and slightly desaturated. INTERIOR — Bella's
+apartment living room, Lekki Phase 1, Lagos, converted into a makeshift
+prayer space: a woven prayer mat over the designer area rug, four open
+Bibles, scattered half-empty water bottles, no food in frame.
+CAMERA (overall): a slow, quiet wide-to-medium drift across all four women,
+establishing the room before anything goes wrong — deliberately calm,
+almost documentary, so the wrongness that follows reads as a rupture.
+BEAT 1 (0-5s): CAMERA: wide shot of all four women seated cross-legged in a
+loose circle on the prayer mat, heads bowed, lips moving in low murmured
+prayer. BELLA COLE — 34, fuller hourglass build, warm light fair skin, high
+cheekbones, large hazel-green eyes, hair pulled back in a low ponytail, no
+makeup, plain dusty-rose oversized t-shirt and jogger shorts — sits with her palms
+open on her knees. FIONA BELLO — 36, tall statuesque build, deep ebony skin,
+sharp cheekbones, deep-set dark brown eyes, plain cotton wrapper knotted at
+the chest, dark headscarf, no jewelry — sits with her eyes closed, praying
+quietly.
+BEAT 2 (5-10s): CAMERA: drifts to include CLARISSA ETIM — approximately 30,
+fuller soft build, round warm face, deep dark-brown skin, wide expressive
+eyes, natural hair tied back in a plain headscarf, oversized t-shirt and
+jogger pants — murmuring along, eyes shut, and PRECIOUS BALOGUN — 39,
+curvier statuesque build, deep-brown skin, strong jawline, bold burgundy
+lace-front wig in loose waves, fitted brightly patterned Ankara wrapper and
+an elaborately tied matching head-wrap, full winged eyeliner and bold
+lipstick despite the fast — praying with her eyes open, watchful even now.
+BEAT 3 (10-15s): CAMERA: slow push toward Fiona specifically, still wide
+enough to keep the whole circle visible at the edges. Fiona's right hand
+rises, unhurried, and presses two fingers hard against her own temple — no
+dialogue yet, just the small private tell beginning, unnoticed by the
+others whose eyes remain closed.
+Mood: ordinary, worn-down prayer-week calm, already quietly wrong before
+anyone reacts — physical-danger countdown, internal register. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "My head!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat grey overcast-afternoon
+light, handheld camera sharpening from drift into a quick reactive move,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): holds steady through the first beat, then snaps into a
+fast handheld push the instant Fiona cries out — the camera's own jolt sells
+the suddenness before anyone else in the room can physically react.
+BEAT 1 (0-5s): CAMERA: medium shot on Fiona, still and calm. FIONA BELLO —
+36, tall statuesque build, deep ebony skin, sharp cheekbones, deep-set dark
+brown eyes, plain cotton wrapper, dark headscarf — both hands now gripping
+her own head at the temples, fingers digging in, her face suddenly tight
+with pain.
+BEAT 2 (5-10s): CAMERA: fast handheld push in to a tight close-up on her
+face. Her eyes snap open wide, and she cries out, voice raw and startled,
+Lagos-Nigerian alto: FIONA: "My head!"
+BEAT 3 (10-15s): CAMERA: quick whip to a medium shot catching CLARISSA
+ETIM — approximately 30, fuller soft build, round warm face, deep dark-
+brown skin, wide expressive eyes, headscarf, oversized t-shirt — already
+scrambling upright and rushing toward Fiona, hands outstretched, alarmed.
+Mood: the ordinary prayer-week calm shattering in a single instant.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — Falling to her knees
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat grey overcast-afternoon
+light, handheld camera with a low, unsteady energy, shallow depth of field.
+INTERIOR — same Lekki Phase 1 living-room prayer space, continuous scene.
+CAMERA (overall): a low, slightly unsteady handheld angle tracking Fiona's
+collapse downward, then a wide pull-back to register the whole room's
+sudden alertness — the room's energy change needs to read in every face at
+once.
+BEAT 1 (0-5s): CAMERA: low handheld angle, tracking down. FIONA BELLO — 36,
+tall statuesque build, deep ebony skin, sharp cheekbones, dark headscarf,
+plain cotton wrapper — still gripping her head, doubles over from her
+seated position and drops hard onto both knees on the prayer mat, a
+strangled gasp escaping her.
+BEAT 2 (5-10s): CAMERA: wide pull-back, taking in the full circle. CLARISSA
+ETIM — approximately 30, fuller soft build, round warm face, headscarf,
+oversized t-shirt — is already at Fiona's side, hands hovering, unsure where
+to touch. BELLA COLE — 34, fuller hourglass build, warm light fair skin,
+hair in a low ponytail, dusty-rose t-shirt and jogger shorts — sits frozen for a
+beat, eyes wide.
+BEAT 3 (10-15s): CAMERA: same wide shot, holding, letting the room's
+changed energy register in stillness — tense, alert, nobody moving yet.
+PRECIOUS BALOGUN — 39, curvier statuesque build, burgundy lace-front wig,
+patterned Ankara wrapper and elaborate head-wrap, bold eyeliner and
+lipstick — is the only one who does not flinch, watching Fiona with sharp,
+focused attention rather than fear.
+Mood: the room's energy changing instantly — tense, alert, the comfortable
+becoming dangerous in real time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "Keep praying. Don't stop."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat grey overcast-afternoon
+light, handheld camera settling into a firmer, more deliberate rhythm,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): a steadying handheld move that mirrors Precious's own
+calm — the camera itself seems to settle as she speaks, in contrast to the
+jagged energy of the previous clip.
+BEAT 1 (0-5s): CAMERA: medium close-up on PRECIOUS BALOGUN — 39, curvier
+statuesque build, deep-brown skin, strong jawline, burgundy lace-front wig,
+patterned Ankara wrapper and elaborate head-wrap, bold winged eyeliner and
+lipstick — her voice cutting through the panic, flat, commanding, clipped
+Lagos-Nigerian alto: PRECIOUS: "Keep praying."
+BEAT 2 (5-10s): CAMERA: holds on Precious, unmoving. PRECIOUS (firmer, no
+room for argument): "Don't stop."
+BEAT 3 (10-15s): CAMERA: pulls back to a medium three-shot of Bella, Clarissa
+and Precious reaching for each other's hands and Fiona's shoulder, forming a
+tight, deliberate circle around her, holding their ground rather than
+scattering. BELLA COLE — 34, fuller hourglass build, hair in a low
+ponytail, dusty-rose t-shirt — grips Clarissa's hand tight, jaw set.
+Mood: one woman's blunt authority steadying an entire room in a single
+beat — Precious's directness landing as exactly the right trait for this
+moment. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — Uncontrolled crying
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, flat grey overcast-afternoon
+light beginning to dim slightly, handheld camera close and unstable,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): tight, slightly unsteady handheld close-up held on Fiona
+throughout — no cuts away, forcing the viewer to stay with the escalation
+rather than look away from it.
+BEAT 1 (0-5s): CAMERA: tight close-up, handheld, faint tremor. FIONA BELLO
+— 36, tall statuesque build, deep ebony skin, sharp cheekbones, dark
+headscarf, plain cotton wrapper — still on her knees, begins crying,
+uncontrolled, her whole face crumpling, sobs coming in ragged bursts she
+cannot regulate.
+BEAT 2 (5-10s): CAMERA: holds the same tight close-up, drifting almost
+imperceptibly closer. Her crying intensifies, her body rocking slightly,
+hands still pressed to her own head, tears streaming freely, breath
+hitching audibly.
+BEAT 3 (10-15s): CAMERA: still tight on her face, holding. Something shifts
+almost imperceptibly in her expression — her eyes go briefly unfocused,
+distant, the crying catching for a half-second like a held breath before
+the next sound comes.
+Mood: raw, uncontrolled grief tipping toward something the room doesn't yet
+have a name for. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "SHE IS MINE."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, light dimming further toward
+evening, a single warm practical lamp now competing with the fading grey
+window light, handheld camera holding very still (the stillness itself is
+the effect), shallow depth of field. INTERIOR — same Lekki Phase 1 living-
+room prayer space, continuous scene.
+CAMERA (overall): deliberately motionless tight close-up for the entire
+clip — no handheld drift at all — so the register change in her voice lands
+with nothing else competing for attention.
+BEAT 1 (0-5s): CAMERA: tight close-up, static, held on Fiona's face. FIONA
+BELLO — 36, tall statuesque build, deep ebony skin, sharp cheekbones, dark
+headscarf, plain cotton wrapper — goes suddenly, unnaturally still
+mid-sob, her wet eyes fixing on nothing in particular.
+BEAT 2 (5-10s): CAMERA: same static close-up, unmoving. Her mouth opens
+slowly. What comes out is NOT her natural warm alto — a lower, doubled,
+cold register, two voices layered slightly out of sync, each syllable
+landing flat and deliberate: VOICE (through Fiona, cold and unhurried):
+"SHE IS MINE."
+BEAT 3 (10-15s): CAMERA: still the same static tight close-up, holding on
+the aftermath of the line — her face slack for a moment, eyes half-lidded,
+before a fresh tremor runs through her whole body.
+Mood: the exact moment fear crystallizes into something undeniable in the
+room — minimal movement, maximum dread. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Don't you dare leave me here."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dimming grey-blue evening light
+mixing with warm lamp glow, handheld camera turning quick and jagged,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): fast, jagged handheld whip-pans between Clarissa's flight
+instinct and Precious's grip — the first true burst of chaotic camera
+energy in the episode, timed to the room's own panic.
+BEAT 1 (0-5s): CAMERA: quick handheld whip to CLARISSA ETIM — approximately
+30, fuller soft build, round warm face, deep dark-brown skin, headscarf,
+oversized t-shirt — scrambling backward on the mat, one full step, both
+hands flying up to cover her own mouth, eyes huge with fright, on the verge
+of bolting for the door.
+BEAT 2 (5-10s): CAMERA: whip-pan to PRECIOUS BALOGUN — 39, curvier
+statuesque build, burgundy lace-front wig, patterned Ankara wrapper and
+elaborate head-wrap, bold eyeliner and lipstick — lunging and grabbing
+Clarissa's wrist hard, her own composure the only steady thing in frame.
+BEAT 3 (10-15s): CAMERA: tight handheld close-up on Precious's gripping
+hand and Clarissa's frightened face together in the same frame. PRECIOUS
+(sharp, commanding, no fear showing): "Don't you dare leave me here."
+Mood: fear spreading fast through the room, checked hard by one woman's
+blunt refusal to let it win. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — Bella almost laughs
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dimming grey-blue evening light
+mixing with warm lamp glow, handheld camera settling slightly, shallow
+depth of field. INTERIOR — same Lekki Phase 1 living-room prayer space,
+continuous scene.
+CAMERA (overall): a brief, warm medium close-up on Bella, camera holding
+almost still to let a small human moment breathe inside the surrounding
+fear — the visual equivalent of a held breath before the scene tips back
+into intensity.
+BEAT 1 (0-5s): CAMERA: medium close-up on BELLA COLE — 34, fuller hourglass
+build, warm light fair skin, high cheekbones, large hazel-green eyes, hair
+in a low ponytail, plain dusty-rose t-shirt and jogger shorts — watching Precious
+grip Clarissa's wrist, her own face caught between real fear and something
+else creeping in at the edges.
+BEAT 2 (5-10s): CAMERA: holds the same close-up. The corner of Bella's
+mouth twitches, almost against her will, her eyes flicking between
+Precious's fierce grip and the specific, absurd exactness of "don't leave
+me here" — the sheer human specificity of it landing somewhere she wasn't
+braced for.
+BEAT 3 (10-15s): CAMERA: still close-up, holding. A short, disbelieving
+almost-laugh escapes Bella despite everything, quickly swallowed back down
+as she catches herself, glancing guiltily toward Fiona, still frozen on her
+knees behind them at the edge of frame.
+Mood: real, human comic relief breaking through inside a genuinely tense
+scene — the specific absurdity of fear expressed as fear of abandonment.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE VOICE" (Clips 9-17 | 2:00-4:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "I HAVE HAD HER SINCE SHE WAS A CHILD."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light, warm
+lamp glow now the dominant source casting harsher shadows, handheld camera
+locked motionless for this line, shallow depth of field. INTERIOR — same
+Lekki Phase 1 living-room prayer space, continuous scene.
+CAMERA (overall): a single unmoving tight close-up on Fiona's face for the
+entire clip — the stillness of the camera against the horror of the line is
+the whole effect.
+BEAT 1 (0-5s): CAMERA: tight close-up, static. FIONA BELLO — 36, tall
+statuesque build, deep ebony skin, sharp cheekbones, dark headscarf, plain
+cotton wrapper — head tilted slightly, eyes glassy and half-focused, sweat
+beginning to bead at her hairline.
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. Her lips part slowly;
+the lower, doubled, cold register returns, unhurried and mechanical: VOICE
+(through Fiona): "I HAVE HAD HER—"
+BEAT 3 (10-15s): CAMERA: still static, unmoving, letting the line land in
+full. VOICE (through Fiona, continuing, flat and final): "—SINCE SHE WAS A
+CHILD."
+Mood: the mythology's central claim spoken aloud in full for the first time
+in front of witnesses — cold, patient, and worse for how calm it sounds.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "She doesn't belong to you!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light with
+harsh warm lamp shadows, handheld camera snapping into a fast push,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): a fast handheld push from medium to tight close-up on
+Bella, timed to arrive exactly as she shouts — the camera's own aggression
+mirroring hers.
+BEAT 1 (0-5s): CAMERA: medium shot, push beginning. BELLA COLE — 34, fuller
+hourglass build, warm light fair skin, hair in a low ponytail, dusty-rose t-shirt
+— scrambles forward on her knees, closing the distance toward Fiona, face
+set hard with fury and fear both.
+BEAT 2 (5-10s): CAMERA: push continues, arriving at a tight close-up.
+BELLA (shouting, voice cracking with the force of it, clear Lagos-Nigerian
+alto): "She doesn't belong to you!"
+BEAT 3 (10-15s): CAMERA: holds the tight close-up on Bella's face,
+breathing hard after the shout, fists clenched at her sides, staring hard
+at Fiona waiting for a response.
+Mood: defiance thrown directly at whatever is speaking — the room's first
+act of open resistance. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "SHE IS MY WIFE."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light,
+harsh warm lamp shadows, handheld camera locked still, shallow depth of
+field. INTERIOR — same Lekki Phase 1 living-room prayer space, continuous
+scene.
+CAMERA (overall): static tight close-up on Fiona again, matching Clip 9's
+stillness exactly — the pattern of stillness-for-the-voice, motion-for-the-
+women is deliberate throughout this scene.
+BEAT 1 (0-5s): CAMERA: tight close-up, static. FIONA BELLO — 36, tall
+statuesque build, deep ebony skin, sharp cheekbones, dark headscarf, plain
+cotton wrapper, sweat now visibly beading along her hairline and upper lip
+— her head turns, slow and deliberate, toward Bella's voice.
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. The cold, doubled
+register answers, unhurried: VOICE (through Fiona): "SHE IS MY—"
+BEAT 3 (10-15s): CAMERA: still static, unmoving, letting the final word
+land. VOICE (through Fiona, flat, absolute): "—WIFE."
+Mood: the claim escalating from possession to marriage — the horror
+sharpening specifically because of how calmly it's stated. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "Go and marry somebody else then!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light,
+harsh warm lamp shadows, handheld camera whipping fast, shallow depth of
+field. INTERIOR — same Lekki Phase 1 living-room prayer space, continuous
+scene.
+CAMERA (overall): a fast handheld whip to Precious mid-shout, holding
+rock-still once it arrives so the sheer bluntness of the line lands without
+any camera distraction.
+BEAT 1 (0-5s): CAMERA: quick whip-pan from Fiona's static close-up to a
+medium shot on Precious, arriving as she is already leaning forward. Precious BALOGUN — 39, curvier statuesque build, burgundy lace-front wig,
+patterned Ankara wrapper and elaborate head-wrap, bold eyeliner and
+lipstick — jaw set, utterly unafraid, shouting back without a beat of
+hesitation.
+BEAT 2 (5-10s): CAMERA: holds the medium shot, rock-still. PRECIOUS
+(shouting, clipped, absurdly practical, no fear in it at all): "Go and
+marry somebody else then!"
+BEAT 3 (10-15s): CAMERA: still holding, unmoving, on Precious's face right
+after the line — utterly unrepentant, chin lifted, daring a response.
+Mood: blunt, almost comic defiance detonating in the middle of real horror
+— exactly the tonal collision this scene is built on. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The freeze
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light,
+harsh warm lamp shadows, handheld camera holding completely motionless for
+a full held beat, shallow depth of field. INTERIOR — same Lekki Phase 1
+living-room prayer space, continuous scene.
+CAMERA (overall): one continuous locked-off wide shot of the whole circle,
+absolutely still for the entire clip — the stillness of the frame itself
+is what sells "everyone freezes, including whatever is happening to
+Fiona."
+BEAT 1 (0-5s): CAMERA: wide static shot of all four women. Nobody moves.
+FIONA BELLO — 36, tall statuesque build, dark headscarf, plain cotton
+wrapper, sweat-beaded — is frozen mid-motion, her rigid posture from the
+manifestation suspended as if paused. BELLA, CLARISSA and PRECIOUS are all
+equally still, caught mid-reaction, nobody breathing audibly.
+BEAT 2 (5-10s): CAMERA: same wide static shot, holding, the silence
+stretching uncomfortably long — a full second that feels far longer,
+nothing moving anywhere in frame, not even Fiona.
+BEAT 3 (10-15s): CAMERA: still the same locked-off wide shot. The freeze
+begins to break — the faintest twitch returning to Fiona's shoulders, the
+first small movement after the total stillness, everyone else still
+holding their breath.
+Mood: one full second where even the supernatural itself seems to pause —
+eerie, suspended, unresolved. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Nervous, crying laughter
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light,
+harsh warm lamp shadows, handheld camera loosening back into movement,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): a quick handheld cut from Clarissa to Fiona, catching the
+tonal whiplash of fear breaking into laughter breaking into something
+darker again, one face at a time.
+BEAT 1 (0-5s): CAMERA: medium close-up on CLARISSA ETIM — approximately 30,
+fuller soft build, round warm face, headscarf, oversized t-shirt — the
+freeze breaking on her face first, a strange, involuntary, nervous laugh
+bursting out of her even as tears still stream down her cheeks, her hands
+flying back up to her mouth in surprise at her own reaction.
+BEAT 2 (5-10s): CAMERA: quick handheld cut to FIONA BELLO — 36, tall
+statuesque build, dark headscarf, plain cotton wrapper, sweat-beaded —
+still mid-episode, but something breaks in her own throat too — a sound
+caught exactly between a sob and a laugh escaping her despite everything.
+BEAT 3 (10-15s): CAMERA: pulls back to a medium shot including Bella and
+Precious watching, their own faces caught in the same disoriented mix of
+horror and helpless laughter, the tension of the room fracturing without
+fully releasing.
+Mood: real, dark comedy breaking through a genuinely frightening scene —
+the tonal whiplash the whole set-piece is built on, kept intact
+deliberately. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — The prayer continues, writhing begins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light,
+harsh warm lamp shadows, handheld camera turning rougher and more unstable,
+shallow depth of field. INTERIOR — same Lekki Phase 1 living-room prayer
+space, continuous scene.
+CAMERA (overall): rougher, faster handheld shake begins here and escalates
+across the next two clips — the physical chaos of the collapse building in
+the camera's own instability, not just the performance.
+BEAT 1 (0-5s): CAMERA: medium shot, handheld, beginning to shake. BELLA,
+CLARISSA and PRECIOUS resume praying aloud, voices overlapping, urgent and
+insistent, hands pressed to Fiona's shoulders and back, refusing to let go.
+BEAT 2 (5-10s): CAMERA: handheld shake intensifying, tightening toward
+Fiona. FIONA BELLO — 36, tall statuesque build, dark headscarf, plain
+cotton wrapper, sweat now soaking through the fabric at her back — begins
+to writhe, her upper body twisting hard against the women's holding hands,
+fresh tears streaming, a low continuous moan building in her throat.
+BEAT 3 (10-15s): CAMERA: handheld shake at its roughest yet, quick micro-
+cuts in rhythm with her thrashing. Fiona's whole body convulses once, hard,
+her head thrown back, the overlapping prayers around her rising in volume
+to match.
+Mood: physical chaos escalating fast, the camera itself destabilizing along
+with the room. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — The peak
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim grey-blue evening light,
+harsh warm lamp shadows, handheld camera at its most unstable in the entire
+episode, shallow depth of field, quick disorienting cuts. INTERIOR — same
+Lekki Phase 1 living-room prayer space, continuous scene.
+CAMERA (overall): the single most chaotic camera passage in the whole
+episode — rapid handheld micro-cuts between faces, timed to peak exactly
+before the total stillness of the collapse in the next clip, so the
+contrast lands as hard as possible.
+BEAT 1 (0-5s): CAMERA: rapid handheld cut to FIONA BELLO — 36, tall
+statuesque build, dark headscarf soaked through, plain cotton wrapper
+drenched with sweat — thrashing hardest yet, her cries raw and wordless now,
+no language left in them.
+BEAT 2 (5-10s): CAMERA: rapid handheld cut to the three other women's
+straining hands and set faces, gripping her tighter, their own prayers now
+shouted rather than murmured, overlapping into near-incoherence.
+BEAT 3 (10-15s): CAMERA: rapid handheld cut back to Fiona, her thrashing
+suddenly, visibly beginning to lose force — the peak breaking, her
+movements slowing as if something is draining out of her all at once.
+Mood: maximum physical and sonic chaos, the exact instant before it breaks.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Collapse
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim, warm lamp glow now the only
+light source as evening fully settles, handheld camera cutting hard from
+motion to absolute stillness, shallow depth of field. INTERIOR — same Lekki
+Phase 1 living-room prayer space, continuous scene.
+CAMERA (overall): the camera's own violent motion from the previous two
+clips cuts hard to a single locked-off static wide shot here and holds it —
+the abruptness of the stillness is the entire effect, the loudest possible
+camera choice being no movement at all.
+BEAT 1 (0-5s): CAMERA: hard cut to a locked-off wide static shot of the
+whole circle. FIONA BELLO — 36, tall statuesque build, dark headscarf,
+sweat-drenched plain cotton wrapper — goes suddenly, completely limp,
+collapsing backward into Clarissa's and Bella's waiting arms, all
+resistance gone at once.
+BEAT 2 (5-10s): CAMERA: same static wide shot, unmoving. Fiona lies fully
+limp, breathing hard and ragged, sweat visibly soaking her clothes and
+hairline, eyes closed, utterly still apart from her heaving chest.
+BEAT 3 (10-15s): CAMERA: still the same locked-off wide shot, holding,
+letting the silence stretch to the very end of the clip. The other three
+women go quiet too, frozen around her, nobody speaking, the room's earlier
+chaos entirely drained out of the frame.
+Mood: the collapse landing as total, sudden stillness after total, sudden
+chaos — the scene's structural hinge point. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "I FEEL LIGHT" (Clips 18-24 | 4:15-6:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Fiona?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow, calm and
+still handheld camera, shallow depth of field. INTERIOR — same Lekki Phase
+1 living-room prayer space, continuous scene, moments later.
+CAMERA (overall): a slow, gentle handheld drift in to a close two-shot —
+after two clips of total stillness, this is the first small, careful motion
+since the collapse, mirroring the room's own cautious return to motion.
+BEAT 1 (0-5s): CAMERA: medium shot, slow drift beginning. BELLA COLE — 34,
+fuller hourglass build, warm light fair skin, hair in a low ponytail, dusty-rose
+t-shirt — leans in carefully over Fiona's still-limp body, reaching out a
+trembling hand.
+BEAT 2 (5-10s): CAMERA: drift continues, arriving at a close two-shot.
+Bella's hand touches Fiona's face gently, cupping her cheek. BELLA (soft,
+uncertain, clear Lagos-Nigerian alto): "Fiona?"
+BEAT 3 (10-15s): CAMERA: holds the close two-shot, still. Fiona's eyelids
+flutter, faintly, the first sign of returning consciousness, the room
+holding its breath around her.
+Mood: fragile, uncertain hope after total collapse — nobody in the room
+sure yet what they're about to see. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — Disoriented
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow, still
+handheld camera, shallow depth of field. INTERIOR — same Lekki Phase 1
+living-room prayer space, continuous scene.
+CAMERA (overall): a static close-up held on Fiona's face for the entire
+clip, unmoving, giving the disorientation room to play out in real,
+unhurried time rather than being rushed by cuts.
+BEAT 1 (0-5s): CAMERA: tight close-up, static. FIONA BELLO — 36, tall
+statuesque build, deep ebony skin, sharp cheekbones, dark headscarf,
+sweat-damp plain cotton wrapper — her eyes open slowly, unfocused, blinking
+against the lamp light.
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. Her eyes drift
+slowly around the room, disoriented, taking in Bella's, Clarissa's and
+Precious's faces one at a time as if seeing them for the first time,
+several long seconds passing before she can speak at all.
+BEAT 3 (10-15s): CAMERA: still static, unmoving. Her lips part, faintly,
+no sound yet, her breathing beginning to steady.
+Mood: the specific, unhurried disorientation of someone returning from
+somewhere else entirely. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "I feel light."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow, static
+handheld camera, shallow depth of field. INTERIOR — same Lekki Phase 1
+living-room prayer space, continuous scene.
+CAMERA (overall): static tight close-up throughout, camera and scene both
+finally at rest — the visual opposite of the chaos scene, deliberately.
+BEAT 1 (0-5s): CAMERA: tight close-up, static, held on Fiona's face. FIONA
+BELLO — 36, tall statuesque build, deep ebony skin, sharp cheekbones, dark
+headscarf, sweat-damp plain cotton wrapper — her natural warm voice
+returning, whispering, barely audible: FIONA (whisper): "I feel light."
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. Her face begins to
+crumple again, differently this time — not the earlier uncontrolled sobbing,
+something quieter, a release rather than a breaking.
+BEAT 3 (10-15s): CAMERA: still static, unmoving. Tears fall freely now,
+silent, her expression somewhere between exhaustion and relief, entirely
+unguarded.
+Mood: something has actually released, whatever its true cause — the
+scene's emotional turn, unambiguous even where the facts remain ambiguous.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "I don't know what that was."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow, slow
+handheld camera drift, shallow depth of field. INTERIOR — same Lekki Phase
+1 living-room prayer space, continuous scene.
+CAMERA (overall): a slow, quiet push-in on Fiona across the entire clip,
+mirroring the intimacy of a private monologue rather than a public
+declaration.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in beginning. FIONA BELLO —
+36, tall statuesque build, deep ebony skin, sharp cheekbones, dark
+headscarf, sweat-damp plain cotton wrapper — still lying propped against
+Bella and Clarissa, speaking quietly, mostly to herself: FIONA (quiet):
+"I don't know what that was."
+BEAT 2 (5-10s): CAMERA: push-in continues, arriving at a close-up. FIONA
+(voice steadier now, still soft): "I don't know if I'll ever know."
+BEAT 3 (10-15s): CAMERA: holds the close-up, still. Her eyes find Bella's,
+Clarissa's, and Precious's faces in turn, gratitude and exhaustion both
+visible at once.
+Mood: quiet, unresolved honesty replacing the earlier chaos — the show
+committing to ambiguity without flinching from it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "Not sitting on my chest anymore."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow, static
+handheld camera, shallow depth of field. INTERIOR — same Lekki Phase 1
+living-room prayer space, continuous scene.
+CAMERA (overall): static close-up, letting the line land without any
+camera movement at all — the calmest, most settled shot in the entire
+episode.
+BEAT 1 (0-5s): CAMERA: close-up, static. FIONA BELLO — 36, tall statuesque
+build, deep ebony skin, sharp cheekbones, dark headscarf, sweat-damp plain
+cotton wrapper — takes a slow, deep breath, the first full breath she's
+taken all scene.
+BEAT 2 (5-10s): CAMERA: same static close-up, holding. FIONA (quiet,
+wondering, almost to herself): "But whatever it was—"
+BEAT 3 (10-15s): CAMERA: still static, unmoving. FIONA (finishing, voice
+cracking with relief): "—it's not sitting on my chest anymore."
+Mood: genuine, unguarded relief — cathartic and real regardless of what
+caused it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The group holds her
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow, slow
+handheld camera widening out, shallow depth of field. INTERIOR — same Lekki
+Phase 1 living-room prayer space, continuous scene.
+CAMERA (overall): a slow widening move from the close-up of the previous
+clips out to a full wide shot — the opposite direction of the episode's
+earlier push-ins, marking the settling of the whole room rather than a
+single face.
+BEAT 1 (0-5s): CAMERA: medium shot, widening beginning. BELLA COLE, CLARISSA
+ETIM and PRECIOUS BALOGUN — all in their established prayer-week
+appearances, sweat-damp and exhausted — gather in close around Fiona,
+arms overlapping, foreheads nearly touching, nobody speaking.
+BEAT 2 (5-10s): CAMERA: widening continues, medium-wide shot. FIONA BELLO —
+36, tall statuesque build, dark headscarf, sweat-damp plain cotton wrapper —
+lets herself be held, eyes closed now, a small, exhausted, genuine smile
+forming despite everything.
+BEAT 3 (10-15s): CAMERA: arrives at a full wide static shot of all four
+women together on the prayer mat, the Bibles and water bottles still
+scattered around them, the low dusk lamp light warm on all their faces.
+Mood: peace settling over the room, warm and hard-won, the central question
+still hanging unanswered but no longer urgent in this moment. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Fade out, the question left open
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm dusk lamp glow fading
+slowly toward black, static camera, shallow depth of field. INTERIOR — same
+Lekki Phase 1 living-room prayer space, continuous scene, resolving.
+CAMERA (overall): one continuous, slow fade to black across the entire
+clip, no cuts and no movement — the visual equivalent of the episode
+declining to hand the audience an answer.
+BEAT 1 (0-5s): CAMERA: wide static shot of all four women together on the
+prayer mat, holding. FIONA BELLO — 36, tall statuesque build, dark
+headscarf, sweat-damp plain cotton wrapper — rests against Bella's shoulder,
+eyes closed, breathing calm and even now.
+BEAT 2 (5-10s): CAMERA: same wide static shot, beginning a very slow fade
+toward black, the warm lamp light dimming gradually with it. Nobody moves;
+the silence holds, unbroken and unresolved.
+BEAT 3 (10-15s): CAMERA: fade completes to full black exactly at the
+15-second mark. On-screen text overlay fades in against the black: "Real
+deliverance, or a lifetime of trauma finally releasing in a room full of
+people who believed her? COMMENT which you believe."
+Mood: unresolved, cathartic, and deliberately unadjudicated — ending on a
+direct address to the viewer. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 12 GROK CLIP PACK — 24 CLIPS, 6:00 TOTAL RUNTIME
+================================================================================
+Next: once test-generated and confirmed to hold character/voice consistency
+in Grok, this same clip-pack depth continues across the remaining episodes.
+================================================================================

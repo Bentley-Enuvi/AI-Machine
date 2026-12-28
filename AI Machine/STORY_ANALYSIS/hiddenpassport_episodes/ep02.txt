@@ -1,0 +1,517 @@
+================================================================================
+EPISODE 02 — "SHE GOES TO HER BOYFRIEND'S HOUSE TO SEARCH FOR HER MISSING PASSPORT"
+Runtime: 05:57 | Series: The Hidden Passport
+================================================================================
+(No on-screen title card appears in the episode itself — only the persistent
+"MARVELLOUS TV" watermark. Title above is taken from the filename/caption,
+which matches the episode's actual content closely.)
+
+## STORY PURPOSE
+This episode is the "investigation" episode of the arc: it takes the bare fact
+established by the premiere (Kyra's international passport and US flight
+ticket are missing) and turns it into a whodunit that cycles through every
+plausible suspect — the boyfriend (David), the father — while using a direct
+cutaway to tell the AUDIENCE (but not the family) who actually did it and why.
+It ends by sending the investigation physically into David's house/room while
+he is simultaneously called back home from work, setting up a race-against-
+time near-miss for the next episode. Structurally this episode's job is pure
+dramatic irony: give the viewer more information than the characters have, so
+every subsequent scene of the family "barking up the wrong tree" (father) or
+being reassured by David ("he sounded completely unaware") plays as tense
+rather than boring, because the viewer knows better.
+
+## OPENING HOOK
+The episode opens with zero preamble — no recap, no title card, no establishing
+shot. Kyra is already mid-stride, walking up to her mother, and the audio
+starts on her line before the first frame even fully resolves.
+FIRST 3 SECONDS: Kyra (yellow top, black pants, handbag on her arm) walks
+toward her mother, who is seated on a couch in an upscale living room wearing
+a green lace outfit and green gele (head wrap). Kyra's mouth is already moving
+as the clip begins: "Mother, I can't find my international passport and my
+flight ticket to America."
+FIRST 5 SECONDS: Mother's shocked reaction — "What did you just say?" — a
+verbatim repeat/confirmation beat that functions as the hook's amplifier: the
+line is important enough that even the character needs it repeated.
+FIRST 10 SECONDS: Kyra repeats it fuller ("...my international passport and
+my flight ticket to America. You must be joking") and mother volleys back "I'm
+not joking" — wait, the lines are actually swapped in delivery (mother says
+"you must be joking," Kyra insists she is not), but the effect is the same:
+immediate, escalating disbelief with no scene-setting at all.
+FIRST 15-30 SECONDS: Mother pivots straight into interrogation mode — "Kyra,
+have you searched your room thoroughly before concluding..." — and Kyra begins
+recounting the timeline of the previous day (bag left at David's, went to buy
+bananas, came back, spent the night). The episode commits fully to "in medias
+res" procedural-recap dialogue instead of flashback visuals.
+WHY IT WORKS: There is no cold open, no logo sting, no scene-setting shot —
+the video begins on a sentence already in progress. This denies the scroller
+any "safe" moment to judge and swipe away before the stakes are already
+declared (a passport and an America-bound flight, gone). It also immediately
+poses a concrete, closed-ended mystery question ("who took it, and is it still
+findable before the flight?") rather than an abstract one, which is far more
+scroll-stopping than a slow character intro. The repetition ("What did you
+just say?") is a subtitle-friendly beat that works even muted/skimmed — it
+signals "this matters" through sheer redundancy.
+HOOK TYPE: In-medias-res declarative-crisis hook (cold open into an already-
+escalating accusation/interrogation, no establishing shot).
+
+---
+# SCENE 01 — The Announcement
+TIME: 00:00–00:47
+LOCATION: Family living room (upscale, marble floor, gallery-lit display
+shelving, large abstract painting, cream sectional sofa) — same set as
+Episode 1's household.
+CHARACTERS: Kyra (daughter), Mother.
+VISUAL ACTION: Kyra enters standing, handbag in hand, delivering her lines
+while pacing/gesturing in front of the seated mother; camera holds mostly on
+a two-shot with mother in profile. No flashback cutaways are shown for any of
+the recounted events — everything is told, not shown.
+DIALOGUE (key lines, transcribed):
+- Kyra: "Mother, I can't find my international passport and my flight ticket
+  to America."
+- Mother: "What did you just say?"
+- Kyra: "I said I can't find my international passport and my flight ticket to
+  America." / Mother: "You must be joking." / Kyra: "I'm not joking."
+- Mother: "Kyra, have you searched your room thoroughly before concluding that
+  your passport and ticket are missing?"
+- Kyra: "I kept them in this bag yesterday when I returned from work. Later
+  that evening, I went to spend the night with David. I came back this
+  morning, got ready for work, and when I opened the bag the passports and
+  tickets were gone."
+- Mother: "Nobody would do such a thing here... Wait, where did you go after
+  leaving the office yesterday?"
+- Kyra: "I first went to see a friend who was having a birthday. After that I
+  went to David's place. I left my bag there and I went out to buy him some
+  bananas."
+- Mother: "Wait a minute, you went to David's place with your passport and
+  flight ticket inside that bag. Left the bag there while you went out. You
+  are a big fool."
+- Kyra: "Mother, he was asleep when I arrived so I left the bag there. I went
+  to buy the bananas. When I returned he was still sleeping — I was the one
+  who woke him up. How could he have—"
+INFORMATION REVEALED: The core inciting incident (passport + flight ticket
+missing); Kyra's full prior-day timeline (friend's birthday → David's place →
+left bag unattended while buying bananas → David asleep the whole time → home
+→ back to David's for the night → discovery this morning).
+INFORMATION WITHHELD: Who actually took the documents; whether David was
+really asleep the whole time (this becomes the crux the audience will later
+see contradicted).
+EMOTIONAL BEAT: Panic (Kyra) colliding with disbelief/anger (mother) — mother
+scolds Kyra for carelessness ("you are a big fool") even before assigning
+blame elsewhere.
+REALISM BEAT: A relatable, parent-child dynamic — blaming the victim's
+carelessness first, investigating second — grounds the melodrama.
+DISCUSSION TRIGGER: The very premise — "how do you lose a passport in your
+own boyfriend's house?" — invites comment-section theorizing already.
+RETENTION PURPOSE: Establishes the mystery's timeline precisely enough that
+viewers start building their own suspect list before the show gives any
+answers.
+TRANSITION: Direct continuation, same scene, into Scene 02.
+
+---
+# SCENE 02 — Deciding Who to Call First
+TIME: 00:47–01:47
+LOCATION: Same living room.
+CHARACTERS: Kyra, Mother.
+VISUAL ACTION: Same blocking continues; camera holds close on Kyra defending
+David, then on mother weighing the decision.
+DIALOGUE:
+- Kyra: "I'm confused now." / "So after you left David's place, where exactly
+  did you go?" (mother) / Kyra: "I came home and dropped the bag in my room.
+  And I went back to spend the night with David. I came back this morning to
+  discover that my passport and flight tickets are missing."
+- Mother: "If they disappeared here at home, then your father could be
+  responsible. He has never supported your journey to America... I will never
+  forgive him... Please call him. Tell him to come home immediately, wherever
+  he is."
+- Mother (correcting herself): "Before we call your father, call David first.
+  I want to hear his voice, I may be able to tell from the way he responds."
+- Kyra: "Mother, David has never gone through my bag before. He doesn't even
+  check my phone. He trusts me so much. He has never suspected me before. Why
+  would he suddenly start doing that now?"
+- Mother: "I know, but I still want you to call him." / Kyra: "But how do you
+  expect me to ask him if he took my passport?" / Mother: "Don't ask him
+  directly, ask him whether he saw anything in your bag or whether he happened
+  to take any document from it. Be careful with your words. Just find a way
+  to ask him without mentioning passport and flight ticket." / Kyra: "Alright."
+INFORMATION REVEALED: The father is already established as opposed to Kyra's
+America trip (a second suspect is planted verbally before he even appears);
+mother's strategy for the phone call (indirect questioning) is spelled out to
+the viewer in advance, which primes the audience to watch the following call
+for exactly the kind of "tell" mother is fishing for.
+INFORMATION WITHHELD: Whether David or father is actually guilty.
+EMOTIONAL BEAT: Kyra's loyalty/defensiveness toward David vs. mother's
+suspicion of her husband.
+REALISM BEAT: The "don't ask directly, dance around it" coaching is a very
+true-to-life way families handle delicate accusations.
+DISCUSSION TRIGGER: Mother naming the father as a suspect this early plants a
+red herring the audience will chew on.
+RETENTION PURPOSE: Sets explicit rules/expectations for the next scene (the
+call), so the audience is primed to scrutinize David's responses themselves.
+TRANSITION: Hard cut into the phone call.
+
+---
+# SCENE 03 — The Phone Call (Intercut) + Dramatic-Irony Reveal
+TIME: 01:47–02:53
+LOCATION: Split between the family living room (Kyra) and David's own living
+room (floral-upholstered couch, curtained window, framed family photo on the
+wall).
+CHARACTERS: Kyra, David (intercut).
+VISUAL ACTION: Kyra paces the living room on her phone; intercut with David,
+in a light-blue dress shirt, seated on his sofa on his phone — and, critically,
+the camera shows a low coffee table directly in front of him with a GREEN
+NIGERIAN PASSPORT and a printed FLIGHT TICKET sitting in plain view the
+entire time he is talking.
+DIALOGUE (key lines):
+- Kyra: "Hello baby, where are you?" / David: "Hello baby, I'm still at home,
+  but I'm about to leave for work."
+- Kyra: "David there's something very important I want to ask you... did you
+  happen to see anything that belongs to me?" / David: "Something that
+  belongs to you? Like what?" / Kyra: "A document. Something like an
+  important document." / David: "A document? [I didn't] see any documents
+  here. What documents exactly are you looking for?"
+- Kyra: "Don't worry about which document it is, I just want to know if you
+  saw any documents in the house." / David: "If I had seen any document
+  belonging to you, I would have given it to you. Why would I keep your
+  document when I know it's important to you?"
+- Kyra: "When I came to your house yesterday, did you take anything out of my
+  bag?" / David: "Of course I took something from your bag — the bananas you
+  brought were inside the nylon bag." / Kyra: "Do you need a nylon bag to go
+  to work?" / David: "You have enough nylon bags at home."
+- Kyra: "David, I'm not talking about a nylon bag. I mean, did you take
+  anything... from my handbag?" / David: "[If I wanted] money from you I'll
+  simply ask you to lend me some." / Kyra: "It's not money, David. Don't
+  worry, it's fine." / David: "Talk to me, what is it, [I] can help you find
+  it. Let me check my room, the kitchen and the [parlor]." / Kyra: "No, no,
+  don't worry, it's fine. I'll handle it. Bye." / David: "Bye."
+INFORMATION REVEALED TO THE VIEWER ONLY: David has the passport and ticket
+sitting on his own table while flatly denying any knowledge — this is the
+episode's single biggest dramatic-irony image. He is completely composed,
+offers to "help her look," and even volunteers to check his own kitchen and
+parlor, all while the documents are inches from his hand.
+INFORMATION WITHHELD FROM KYRA/MOTHER: Everything — the call ends with them no
+closer to the truth than before.
+EMOTIONAL BEAT: Kyra's frustration/embarrassment at not being able to name the
+item directly; David's calm, faintly amused deflection.
+REALISM BEAT: The "nylon bag / bananas" tangent is a very true-to-life
+comic-relief misdirection inside a tense call — David's deliberately literal
+misunderstanding.
+DISCUSSION TRIGGER: Viewers who catch the passport sitting on the table will
+immediately want to comment/point it out — a built-in "did you catch that?"
+moment.
+RETENTION PURPOSE: This is the scene's core hook for finishing the episode —
+having seen the visual proof, viewers now watch every subsequent
+suspicion-of-the-wrong-person scene with dramatic tension rather than
+neutrality.
+TRANSITION: Hard cut back to the living room, Kyra hanging up.
+
+---
+# SCENE 04 — Aftermath + Cutaway Villain Reveal
+TIME: 02:53–03:11
+LOCATION: Family living room, then a cutaway to David's space.
+CHARACTERS: Kyra, Mother, then David alone.
+VISUAL ACTION: Kyra defends David to her mother; mid-exchange, the episode
+cuts away from the family entirely to a solo shot of David — no phone, no one
+else present — smirking directly into camera-adjacent space, holding up the
+passport and ticket for the audience to see clearly, then setting them down.
+DIALOGUE:
+- Kyra: "Mother, I told you David cannot have taken it." / Mother: "You called
+  him yourself." / Kyra: "He sounded completely unaware of what I was talking
+  about." / Mother: "Then let's call your father."
+- CUTAWAY — David (solo, holding the passport and ticket up): "Kyra, you have
+  my kidney and I have your passport. The equation is balanced. Let's see how
+  this game goes."
+INFORMATION REVEALED: The episode's central twist and motive — David is
+explicitly the culprit, and he references a prior kidney donation ("you have
+my kidney") as the reason he now feels entitled to hold her passport hostage,
+apparently to stop her from leaving for America. This backstory detail (a
+kidney transplant between the two of them) has not been mentioned anywhere
+else in the episode — it lands as pure exposition-via-villain-monologue.
+INFORMATION WITHHELD: The full history of the kidney donation (when, why,
+under what circumstances) — this becomes a new open loop layered on top of
+the passport mystery.
+EMOTIONAL BEAT: A tonal whiplash — from Kyra's earnest defense of her
+boyfriend directly into that boyfriend's gloating, game-playing threat.
+REALISM BEAT: None intended — this is a deliberately theatrical, soap-opera
+"reveal the villain's mind" device, breaking from the episode's otherwise
+grounded, naturalistic family-drama register.
+DISCUSSION TRIGGER: This is the single biggest discussion trigger in the
+episode — "he has her KIDNEY?!" is exactly the kind of detail that drives
+comments and rewatches.
+RETENTION PURPOSE: Converts the episode from "which of two suspects did it"
+into "we know who did it and why — now we watch everyone else be wrong,"
+which is a much stickier viewing mode (dramatic irony compels continued
+watching to see when/how the truth surfaces).
+TRANSITION: Hard cut to the father's confrontation.
+
+---
+# SCENE 05 — Confronting the Father
+TIME: 03:11–04:01
+LOCATION: Family living room.
+CHARACTERS: Kyra, Mother, Father (older man, salt-and-pepper hair, mustache,
+all-black traditional outfit).
+VISUAL ACTION: Father has been summoned home and now stands over Kyra and
+Mother, who sit together on the couch; father is agitated, gesturing, raising
+his voice.
+DIALOGUE:
+- Kyra/Mother: "Papa please, Kyra is looking for her international passport
+  and flight ticket. Did you take them from her bag?" / Father: "What kind of
+  question is this? Why would I take a passport, am I the one traveling to
+  America, what would I need a passport for?"
+- Kyra: "Papa, everyone knows that you have never supported my decision to
+  travel to America." / Father: "That is not true, Kyra! I honestly don't
+  understand what you people are accusing me of. [I] would never walk into
+  your room and take your passport simply because I don't support your
+  journey. Yes, I don't support you traveling to America, but that does not
+  mean that I would steal your passport."
+- Mother/Kyra: "Papa, please, we are not trying to accuse you or cause an
+  argument, we just want the truth — if you have [the] passport please tell
+  us." / Father: "How many times do I have to tell you, I don't have a
+  passport, I have nothing to do with it."
+- Mother: "There's nobody here who could have taken Kyra's passport apart from
+  you. I beg you in the name of God, return her passport." / Father: "So all
+  of you here [are] accusing me of something I know nothing about. I cannot
+  stand here and listen to people talk to me anyhow. I told you that I don't
+  have her passport."
+INFORMATION REVEALED: Father's alibi/motive is fully aired (he opposes the
+trip but denies theft); he exits the confrontation angry and unresolved.
+INFORMATION WITHHELD: Whether father is telling the truth is left formally
+open within the scene (though the audience already knows he's innocent from
+Scene 04).
+EMOTIONAL BEAT: Real family conflict — accusation, wounded pride, an angry
+exit.
+REALISM BEAT: Father's "why would I need a passport, I'm not the one
+traveling" logic is a believably human defense.
+DISCUSSION TRIGGER: Whether father is telling the truth (moot for viewers who
+caught Scene 04, but a live question for anyone who missed it or is watching
+mother's/Kyra's reactions for tells).
+RETENTION PURPOSE: A full red-herring confrontation that burns through the
+"obvious" suspect so the story can move to the search.
+TRANSITION: A visual dissolve/overlay wipe transition (double-exposure style)
+marks a scene change.
+
+---
+# SCENE 06 — A New Voice Joins: Deciding to Search David's House
+TIME: 04:01–04:42
+LOCATION: Family living room, continuous with prior scene's set.
+CHARACTERS: Kyra, Mother, and an unnamed young man (short black hair, light
+beard/clean-shaven, white polo shirt, black trousers, sandals) who is visually
+and physically a different person from the father — not a wardrobe change,
+a different actor/character. His identity/relationship to Kyra is NOT stated
+on screen in this episode (possible brother, cousin, or family friend — flagged
+as a genuine ambiguity rather than assumed).
+VISUAL ACTION: This man stands where father had been standing, addressing
+Kyra and Mother, who recap for him what's happened so far (indicating he was
+not present for the earlier confrontation/call).
+DIALOGUE:
+- Mother (recapping to the new man): "I don't think your father took that
+  passport. I know he doesn't support your trip, [but] I lived with him for
+  many years, I honestly don't think he would go that far. But he's the only
+  person against Kyra's trip — you want her to travel, she wants to travel,
+  and I support her, so who else would take the passport?"
+- Kyra: "It is difficult for me to believe that he would do something like
+  that. Whoever took my international passport and flight ticket should
+  return them. I want to travel and I don't understand why anyone would stop
+  me."
+- New man: "Kyra, have you ever gone to David's house with your international
+  passport and flight ticket?" / Kyra: "Yes, I have."
+- Mother: "We called David [to] indirectly ask him, but he sounded completely
+  ignorant. But honestly, something still doesn't feel right." / New man: "Do
+  you have a spare key to his room?" / Kyra: "Yes, I do." / New man: "Then
+  let's go to his house. I'm sure he should be at the office by now. You and I
+  will go there and check everywhere, totally." / Kyra: "Okay."
+INFORMATION REVEALED: A search of David's house is now the plan; Kyra has a
+spare key; mother's suspicion of David resurfaces ("something still doesn't
+feel right") even without proof.
+INFORMATION WITHHELD: The new man's name and relationship to the family.
+EMOTIONAL BEAT: Renewed resolve/determination after the father dead-end.
+REALISM BEAT: Mother's "I lived with him for many years, I don't think he'd go
+that far" is a believable spousal defense even amid suspicion.
+DISCUSSION TRIGGER: "Who is this new guy?" is a legitimate open question for
+attentive viewers.
+RETENTION PURPOSE: Escalates the investigation to physical action (a search),
+raising stakes since the audience knows this search is walking straight
+toward the truth.
+TRANSITION: Cut to exterior/entry of David's house.
+
+---
+# SCENE 07 — Searching David's House
+TIME: 04:42–05:11 (with a cutaway inside, see Scene 08)
+LOCATION: David's house — entry hallway with a dark wood door, then his
+bedroom (nightstand/drawers, a wardrobe/closet, a bed piled with books).
+CHARACTERS: Kyra, the unnamed new man; Mother (voice only, from home, giving a
+last warning as they depart).
+VISUAL ACTION: Mother, still seated at home, calls out "You people should be
+careful, please" as a send-off. Kyra and the man then enter David's house
+through the spare key, moving into the bedroom: opening drawers, going through
+the closet and hanging clothes, and flipping through a stack of books on the
+bed page by page (checking for hidden documents).
+DIALOGUE:
+- Mother: "You people should be careful, please."
+- New man: "Let's go inside the room." / "[Check] everywhere." / Kyra: "That
+  passport must be here." [dramatic music sting follows]
+- (Later, mid-search) New man: "I think we've checked enough here, let's go
+  and check the sitting room. We can also check the kitchen — he could have
+  hidden it somewhere there, especially if he has it with him." / Kyra:
+  "You're right, well, let's check more, let's search thoroughly here before
+  we go to the sitting room."
+INFORMATION REVEALED: Confirms Kyra now has full physical access to David's
+private space; the search is being conducted methodically (room, closet,
+books, and planned next stops: kitchen and sitting room).
+INFORMATION WITHHELD: Where David actually keeps the documents (last seen on
+his coffee table in Scene 03, in the sitting room — which they haven't reached
+yet as the episode ends).
+EMOTIONAL BEAT: Tense, focused urgency shading into growing doubt/suspicion
+directed at David for the first time on-screen.
+REALISM BEAT: Checking inside books for hidden documents is a very specific,
+grounded searching behavior.
+DISCUSSION TRIGGER: Viewers who remember the coffee table from Scene 03 will
+be shouting "it's in the sitting room!" at the screen — a strong
+irony-driven engagement trigger.
+RETENTION PURPOSE: Physical search sequences create suspense purely through
+proximity to the truth, amplified by the intercut office scene below.
+TRANSITION: Intercut with Scene 08.
+
+---
+# SCENE 08 — At the Office: David Is Sent Home (Intercut)
+TIME: 05:11–05:27 (intercut within the search sequence above)
+LOCATION: "SkyTech International" corporate office — glass-walled office,
+branded wall logo, an older man in a suit behind a desk.
+CHARACTERS: David, his boss (unnamed, older man in a dark suit).
+VISUAL ACTION: David stands before his boss's desk, visibly uncomfortable.
+DIALOGUE:
+- Boss: "David, were you able to work on that document I gave you the day
+  before you called in sick?" / David: "Yes, I was able to work on it and I
+  finished it yesterday." / Boss: "That's good, can I have it?" / David: "I'm
+  sorry, I forgot it at home." / Boss: "Just go back home and bring it." /
+  David: "Okay, I'll go home now and bring it."
+INFORMATION REVEALED: David's workplace name (SkyTech International) and a
+plot mechanism — an entirely unrelated work errand is about to send David
+home while Kyra and the unnamed man are still inside his house.
+INFORMATION WITHHELD: Whether David will catch them in the act.
+EMOTIONAL BEAT: Mild workplace embarrassment for David, oblivious to the
+danger this errand creates for him.
+REALISM BEAT: A mundane "forgot a document at home" excuse is entirely
+believable and adds coincidence-driven tension rather than contrived plotting.
+DISCUSSION TRIGGER: "Oh no, he's about to go home!" — a classic near-miss
+setup that invites viewers to comment/predict the outcome.
+RETENTION PURPOSE: This is the engine of the cliffhanger — a ticking clock
+introduced with about 45 seconds of screen time left, guaranteeing viewers
+need the next episode to see whether David catches Kyra searching his house.
+TRANSITION: Cut back to the search in progress, then to David leaving the
+office.
+
+---
+# SCENE 09 — Race Against Time (Closing Beat)
+TIME: 05:27–05:57
+LOCATION: David's bedroom (search continues); then a public road, David riding
+pillion on an okada (motorcycle taxi).
+CHARACTERS: Kyra, the unnamed man (in the room); David and an okada rider
+(on the road).
+VISUAL ACTION: Kyra and the man continue searching, agreeing to check the
+kitchen and sitting room next; the episode then cuts to David outdoors, riding
+on the back of a red okada motorcycle through traffic, visibly urging the
+rider to hurry.
+DIALOGUE:
+- New man: "...he could have hidden it [in the kitchen], especially if he has
+  it with him." / Kyra: "You're right, let's search thoroughly here before we
+  go to the sitting room."
+- David (to the okada rider): "Please, can you move faster? I just want to
+  take something at home — wait for me, I'll take your documents [i.e., get
+  the work document], then you bring me back to the office." / Rider: "Okay,
+  no problem."
+- [Dramatic/tense music plays as the episode ends.]
+INFORMATION REVEALED: David is now physically en route home, urgently, with
+no idea anyone is inside his house.
+INFORMATION WITHHELD: The actual outcome — does he arrive while they're still
+there? Do they find the passport in the sitting room/kitchen first? Does he
+catch them? None of this is resolved; the episode ends purely on the
+juxtaposition of "searchers still inside" + "David rushing home."
+EMOTIONAL BEAT: Pure suspense — urgency on both sides of the intercut.
+REALISM BEAT: Okada (motorcycle taxi) transport through visible city traffic
+grounds the scene in recognizable Nigerian urban texture.
+DISCUSSION TRIGGER: The cliffhanger itself — "is he going to catch them?" —
+is the single most comment-baiting moment to end on.
+RETENTION PURPOSE: A hard, unresolved cliffhanger with a literal ticking clock
+(a man already in transit) is one of the strongest possible episode-ending
+retention devices — the mind cannot let a race-against-time go unresolved.
+TRANSITION: Episode ends on the music sting, no resolution shown.
+
+================================================================================
+RETENTION MAP — EPISODE 02
+================================================================================
+- 00:00 — Cold open directly into crisis dialogue (no setup) — prevents any
+  "safe" early exit point.
+- 00:47 — Mother's scolding ("you are a big fool") — an emotional spike/
+  conflict beat that keeps tension from dipping into procedural recap fatigue.
+- 01:47–02:53 — The phone call, secretly shown with the passport in view on
+  David's table — converts a routine "call the suspect" scene into a loaded
+  dramatic-irony sequence.
+- 03:05–03:11 — The villain cutaway/kidney line — a full tonal and
+  informational escalation exactly at the episode's midpoint, re-energizing
+  attention right when a lesser episode might sag.
+- 03:11–04:01 — Father confrontation — sustains conflict/argument energy
+  through a second suspect cycle.
+- 04:42 onward — Physical search sequence begins — shifts from talk to
+  action, a classic back-half pacing lift.
+- 05:11–05:27 — Office intercut plants the ticking clock.
+- 05:44–05:57 — Race-against-time ending with no resolution — maximum
+  incompletion tension to drive the swipe to Episode 3 (or the "next episode"
+  comment).
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 02
+================================================================================
+1. THE KIDNEY BACKSTORY (opened 03:05, unresolved): David references "you have
+   my kidney" — implying he donated a kidney to Kyra at some point before the
+   story began. No context, date, or circumstance is given. This is a brand-new
+   mystery layered on top of the passport plot.
+2. DAVID'S MOTIVE/ENDGAME (opened 03:05, unresolved): Why does David want to
+   stop Kyra from traveling to America badly enough to steal her passport and
+   openly gloat about it ("let's see how this game goes")? Not explained.
+3. WILL THEY FIND IT? (opened 04:53, unresolved at episode end): The search of
+   David's house has covered the bedroom (drawers, closet, books) but not yet
+   the kitchen or sitting room — where the audience last saw the documents
+   sitting in plain view.
+4. THE RACE AGAINST TIME (opened 05:11, unresolved at episode end): David is
+   already traveling home by okada while the search continues. Does he arrive
+   in time to catch them? This is the episode's terminal, unresolved
+   cliffhanger.
+5. IDENTITY OF THE UNNAMED MAN (opened ~04:01, unresolved): A young man who is
+   clearly not the father joins the investigation, is trusted enough to search
+   David's house alongside Kyra, and is never named or identified by
+   relationship in this episode. (Genuine ambiguity — could be a brother,
+   cousin, or family friend; nothing on screen confirms which.)
+6. FATHER'S STANDING (partially closed for the audience, open for the family):
+   The audience knows (via Scene 04) that father is innocent, but the family
+   itself never gets confirmation within this episode — his arc ends on an
+   angry, unresolved exit.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 02
+================================================================================
+- The visible passport/ticket on David's coffee table during his "innocent"
+  phone call — a catch-it-yourself visual gotcha viewers will want to point
+  out to each other.
+- The "you have my kidney and I have your passport" line — shocking,
+  quotable, and raises an entirely new (medical/ethical) subplot question
+  about organ donation and obligation.
+- Father's protracted, heated denial — invites viewers to debate whether he's
+  really innocent or performing innocence.
+- The identity of the unnamed young man who leads the house-search plan.
+- The literal cliffhanger — will David catch them searching his house?
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+Episode 2 ends unresolved on two fully "live" threads: (1) Kyra and the
+unnamed man are still physically inside David's house, having exhausted the
+bedroom and about to move to the kitchen/sitting room — precisely the room
+where the audience saw the passport and ticket sitting on the coffee table
+in Scene 03; and (2) David is already in transit home by okada, urgently
+telling the driver to hurry, unaware anyone is in his house. The next episode
+must resolve whether David arrives before or after they find (or fail to
+find) the documents, whether he catches them in his house, and — longer term
+— unpack the "kidney" backstory and David's stated motive for holding the
+passport hostage. No other characters or locations are introduced past this
+point to telegraph a different direction, so Episode 3 is very likely to open
+directly on the collision between the search and David's return home.

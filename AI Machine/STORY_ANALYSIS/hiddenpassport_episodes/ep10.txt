@@ -1,0 +1,490 @@
+================================================================================
+EPISODE 10 — "Kayla Set To Expose Sammy"
+Runtime: 08:36 (516.44s) | Series: The Hidden Passport
+================================================================================
+
+## STORY PURPOSE
+This episode does two jobs at once. First, it pays off the "second confiscation"
+plot thread from the bible by putting Kyra/Kayla's servitude under Sammy on
+screen in real time (not just referenced) and gives her, for the first time, an
+active countermove — blackmail/exposure — rather than pure suffering. Second,
+and structurally dominant (roughly half the runtime), it opens an entirely new
+subplot: David, institutionalized/counseled after his cliff suicide attempt, is
+now in therapy with a named therapist, Elizabeth, and a mutual, slow-burn
+romantic attraction is explicitly seeded from both sides via internal
+monologue. The episode is built as crosscut parallel tracks — Kyra's
+escalating desperation in America vs. David's tentative healing/new romance in
+Nigeria — using dramatic irony (the audience knows what neither character
+knows about the other) to manufacture anticipation for a future collision.
+
+## OPENING HOOK
+The episode opens in medias res, mid-argument, with no establishing context:
+"What's going on? What is the meaning of this? Sammy, what have you just
+done?" The very next line is a phone screen reading "4:31 A.M." (confirmed on
+the contact sheet, frame at 0:24) — an oddly specific, alarming timestamp with
+no explanation yet. The viewer is dropped into a stranger's rules ("no room
+for laziness in this house") before knowing who is speaking to whom, why a
+grown woman is being disciplined like a child over a 4am wake time, or what
+"the meaning of this" refers to. The question that enters the viewer's mind
+immediately: why is she being treated like a servant, and by whom? What's
+withheld: Sammy's relationship to Kyra (revealed only line by line — "brother"
+cover story doesn't surface until much later), and the fact this is the same
+passport-confiscation dynamic from earlier episodes, now relocated to America.
+A viewer would hesitate to scroll because the tone (raised, tearful, accusing)
+signals confrontation is already at its peak — you've walked in on the worst
+moment, not the setup.
+HOOK TYPE: In-medias-res domestic conflict cold open (visual clock/time-stamp
+prop reinforces urgency before dialogue explains anything).
+
+---
+# SCENE 01 — The 4:31am Reckoning
+TIME: 0:02–1:57 (transcript 0002.48–0115.95) | Contact sheet frames 0.4min,
+1.1min, 1.8min
+LOCATION: Interior of Sammy's American house — bedroom/hallway then implied
+kitchen (kitchen itself not shown, only referenced)
+CHARACTERS: Sammy, Kyra/Kaira (credited on-screen as "Kayla")
+VISUAL ACTION: Phone screen close-up reading "4:31 A.M." Kyra shown distressed,
+tearful, in a white tank top/sleepwear, confronted by Sammy standing over her.
+Later frame (1.8min) shows the two facing each other, tenser, her still
+pleading.
+DIALOGUE (key lines): Sammy: "Yesterday my wife came here and told you that
+you must wake up at 4am... You are already 30 minutes late... There is no
+room for laziness in this house, Kyra... Who did you leave them there for?
+Your slave, your servant, your house boy? Or is my wife now your maid? Have
+you still not understood your position in this house?" Kyra: "Sammy, when I
+was in Nigeria, why didn't you tell me that you were looking for a house
+maid? Why did you tell me that you had gotten a job for me? Why did you
+deceive me and bring me here?... I am done. I have taken more than enough. I
+want to go back to Nigeria. Give me my passport." Sammy: "Kyra, who [will]
+you report me to [in] the police and what will you tell them that you are
+staying in America without your passport? ... The moment you open this door
+and step outside, the ISIS immigration agents will grab you and deport you
+back to Nigeria. I am the one saving you by keeping you here." Kyra, escalating
+to the emotional core of the whole series: "You made me abandon all of that
+[a relationship, a job, a good life] to come to America only for me to become
+your house maid... Someone even gave me his kidney because of how much he
+loved me. That was how deep his love for me was." Sammy, dismissive to the
+end: "You've taken enough, right? No problem. When you are ready to go back,
+pack your things and live with your passport."
+INFORMATION REVEALED: Confirms and dramatizes on-screen (for the first time,
+rather than only referenced) that Sammy has confiscated Kyra's passport and
+is using threat-of-deportation as leverage/control; confirms she is used as
+unpaid domestic labor under a false "job" promise; Kyra herself invokes the
+kidney-donation backstory unprompted, signaling how much she now regrets
+leaving David.
+INFORMATION WITHHELD: Whether Sammy's wife knows anything is happening;
+whether Kyra will actually act on wanting to leave; no visual/mention yet of
+the "sister" cover story being under strain (that surfaces later, scene 8).
+EMOTIONAL BEAT: Kyra's breakdown/regret — first time in the series she
+verbally acknowledges what David sacrificed, aloud, to a third party (Sammy),
+which recontextualizes her earlier flight to America as a mistake she now
+regrets out loud.
+REALISM BEAT: The mundane cruelty of forced 4am chore schedules and dish-
+washing as coercive control feels grounded/domestic rather than cartoonish,
+consistent with real trafficking/exploitation narratives that circulate in
+this genre.
+DISCUSSION TRIGGER: The "ISIS immigration agents" line is almost certainly a
+garbled AI-transcription/TTS artifact for "ICE" (U.S. Immigration and Customs
+Enforcement) — flagged, not a real plot point, but exactly the kind of
+malapropism that generates comment-section mockery/engagement in this genre.
+RETENTION PURPOSE: Front-loads maximum conflict with zero setup, forcing the
+viewer to keep watching just to understand the relationships.
+TRANSITION: Hard cut/audio bridge into Kyra alone, praying.
+
+---
+# SCENE 02 — Kyra's Prayer (Coda)
+TIME: 1:57–2:07 (0116.95–0126.95)
+LOCATION: Same house, implied, isolated shot of Kyra alone
+CHARACTERS: Kyra (voice/monologue only)
+VISUAL ACTION: Not distinctly captured in contact sheet (falls between frames
+1.8min and 2.5min); presumed solo close-up.
+DIALOGUE: "What have I just done to myself? How am I going to survive this?
+God, please help your daughter. I am your daughter. Have mercy on me."
+INFORMATION REVEALED: Explicit self-blame — she frames her situation as
+self-inflicted ("what have I just done to myself"), not purely Sammy's fault,
+deepening her character beyond victimhood into regret/agency.
+INFORMATION WITHHELD: No plan yet for what she'll actually do.
+EMOTIONAL BEAT: Despair/prayer — a recurring motif in the series (Kyra and
+David both pray directly to God on-camera at low points).
+REALISM BEAT: Direct religious appeal in crisis is a genre-consistent,
+culturally specific beat (matches Papa's religious framing later in ep).
+DISCUSSION TRIGGER: None distinct.
+RETENTION PURPOSE: Short gut-punch beat that closes out the America thread
+before a full scene/location swap, creating a clean pivot point.
+TRANSITION: Cut to Nigeria, an entirely different location and tone — a
+therapist's office.
+
+---
+# SCENE 03 — David's Therapy Session (Introducing Elizabeth)
+TIME: 2:07–5:10 (0126.95–0309.95) | Contact sheet frames 2.5min, 3.2min, 3.9min
+LOCATION: Therapist's office — desk, lamp, notebook (indoor, warm lighting)
+CHARACTERS: David; therapist, later named Elizabeth
+VISUAL ACTION: Frame at 2.5min shows a man writing at a desk with a lamp,
+consistent with the therapist taking notes as David speaks; frames at 3.2min
+and 3.9min show David and the therapist seated across a desk from each other,
+composed, conversational — a calm visual register, a sharp tonal contrast to
+Scene 1's America chaos.
+DIALOGUE (key lines): Therapist: "Before we begin, David, I want you to know
+that this is a safe space. You don't have to impress me and you don't have to
+hide your emotions. I am here to listen. May I know what brought you here
+today?" David: "My name is David. I was brought here because I almost took my
+own life." [Confirms and continues directly from the Episode-9-era cliff
+suicide attempt/custody beat in the bible.] David recaps, for the record, the
+core backstory: "I loved a woman named Kyra. We were together for almost 5
+years. We were even planning to get married this December... She became
+seriously ill and I donated one of my kidneys to save her life. I did it
+because I loved her. After she recovered, everything changed. She eventually
+left me and traveled to America." Therapist: "Loving someone deeply is not a
+mistake. But losing someone does not mean you have lost your worth... Your
+sacrifice may have been made out of genuine love, but it does not give
+another person an obligation to remain with you forever... Your life cannot
+become the price you pay for someone else's decision. You survived that
+moment for a reason. Now the goal is not to get [Kyra] back. The goal is to
+get you back." The scene then pivots from therapy to something more personal:
+David: "Ma'am, can I ask you something? ... Are you married? ... Are you in a
+relationship? ... Then how can you understand what I'm going through if you
+are not currently in a relationship?" Therapist: "Being single today doesn't
+mean I have never experienced heartbreak. I have been through it myself...
+Healing doesn't mean forgetting what happened. Healing means what happened no
+longer controls the rest of your life." David: "I actually like the way you
+speak. You make things sound different." Therapist (correcting the frame):
+"Thank you David. But remember why you are here. I'm not here to replace
+[Kyra]. I'm here to help you find yourself again." Scene closes: David: "How
+did you become so good at understanding people?" Therapist: "Perhaps that's
+something we'll talk about in our next session." — the therapist is named
+"Elizabeth" mid-scene by David ("Elizabeth, may I ask you one more thing?").
+INFORMATION REVEALED: Directly confirms and extends the bible's suicide-
+attempt/custody event — David is now in ongoing, voluntary-sounding therapy;
+introduces a brand-new named character, Elizabeth, a therapist with her own
+undisclosed heartbreak backstory; plants the seed of a new romantic interest
+for David less than what appears to be days/weeks after his fiancée's
+departure.
+INFORMATION WITHHELD: Elizabeth's own heartbreak history (explicitly deferred:
+"perhaps that's something we'll talk about in our next session") — a clean,
+literal open loop; whether this attraction is reciprocated is not stated
+outright in this scene (confirmed only in Scene 5).
+EMOTIONAL BEAT: David moves, within one scene, from raw suicidal ideation to
+guarded curiosity/attraction — a tonally fast pivot that plays as either
+hopeful healing or (from a craft-analysis lens) uncomfortably quick given the
+gravity of what preceded it.
+REALISM BEAT: The therapist's dialogue is generic self-help/therapy-speak
+("healing means what happened no longer controls the rest of your life") —
+plausible as a stylized TV-therapist voice, not necessarily clinically
+rigorous, but genre-appropriate.
+DISCUSSION TRIGGER: A client immediately asking his therapist if she's single,
+and the therapist gently allowing the rapport to continue rather than shutting
+it down hard, is the kind of boundary-blurring beat that reliably drives
+comment-section debate ("is this ethical," "is she going to date her patient")
+in this genre.
+RETENTION PURPOSE: A brand-new character and a brand-new relationship axis
+introduced with a literal cliffhanger line ("next session") mid-episode,
+resetting viewer curiosity independent of the Kyra/Sammy thread.
+TRANSITION: Cut/dissolve to David alone at night — the same day's events
+processed internally.
+
+---
+# SCENE 04 — David's Internal Monologue: "Can I Love Again?"
+TIME: 5:14–5:46 (0314.73–0346.73) | Contact sheet frame 5.4min
+LOCATION: David's home, apparently his bed/bedroom (shirtless, reclining)
+CHARACTERS: David (voiceover monologue)
+VISUAL ACTION: Frame shows a shirtless man in bed, hand to chest, in what
+reads as a reflective/restless pose rather than distress — a visual echo of
+earlier-series bedroom vulnerability shots but now tied to romantic rather
+than despairing content.
+DIALOGUE: "Why am I thinking about this therapist so much? Is my heart
+misleading me again? I never believed I could love a woman again. I convinced
+myself that all women would eventually hurt me. But somehow my heart is
+beginning to tell me that maybe I can love again. Why does this therapist
+seem so intelligent, so composed, so caring? She understands me in a way I
+never expected. Everything she says somehow settles my mind and gives me
+peace. Maybe this is the kind of woman I need beside me — that kind of
+[woman] understands you, supports you and makes life feel lighter... Could
+this really be a sign? Maybe my heart is finally ready to love again."
+INFORMATION REVEALED: David's attraction to Elizabeth is not incidental — he
+is actively questioning whether to open himself to love again, explicitly
+processing distrust of women in general (residue of Kyra's betrayal) against
+this new pull.
+INFORMATION WITHHELD: No indication David has told anyone (including
+Elizabeth) how he feels yet.
+EMOTIONAL BEAT: Vulnerable self-interrogation — mirrors his earlier on-screen
+prayers/confessions, a consistent character device (David processes emotion
+out loud/in monologue at low or transitional moments).
+REALISM BEAT: The rapid pivot from "almost took my own life" to "ready to love
+again" within roughly one scene-gap is emotionally compressed even by short-
+drama pacing standards — flagged as a pacing choice rather than smoothed over.
+DISCUSSION TRIGGER: Viewers who tracked David's kidney sacrifice for Kyra may
+find this swift a rebound thematically jarring/hypocritical against his own
+"I gave her everything" framing minutes earlier.
+RETENTION PURPOSE: Keeps the new romance thread alive through pure internal
+voiceover with no dialogue partner, a cheap-to-produce but effective device for
+extending a hook across a scene break.
+TRANSITION: Direct crosscut to Elizabeth's mirrored internal monologue.
+
+---
+# SCENE 05 — Elizabeth's Internal Monologue: Mutual Attraction Confirmed
+TIME: 5:46–6:14 (0346.73–0374.73) | Contact sheet frame 6.1min
+LOCATION: Unclear/interior, Elizabeth alone (possibly her own office or home)
+CHARACTERS: Elizabeth (voiceover monologue), one additional voice urging her
+on (unclear if internal second voice or another character e.g. a friend —
+transcript doesn't disambiguate)
+VISUAL ACTION: Frame shows a woman (Elizabeth) seated, smiling to herself —
+visually confirms reciprocal romantic interest before the dialogue even needs
+to state it.
+DIALOGUE: "In this generation in 2026 a man actually donated his kidney to
+the woman he loved and she still left him. Honestly, this is one of the few
+good men still remaining on earth. Should I give love another chance? Yet
+here I am, smiling. And he still cared for me so genuinely, so lovingly. He
+seems like the kind of man every woman would pray for. But they say nobody is
+perfect. So why does this man seem so perfect?" A second voice (unclear
+speaker) says: "Elizabeth don't miss this chance. This young man understands
+what love and sacrifice truly mean." Elizabeth: "Okay, let's see how things
+go."
+INFORMATION REVEALED: Confirms mutual, not one-sided, attraction — Elizabeth
+is drawn to David specifically because of the kidney-donation story (the
+episode explicitly self-references the story's own inciting sacrifice as
+romantically compelling, a knowing bit of genre self-awareness); the line "in
+this generation in 2026" places the story's diegetic present explicitly at
+2026.
+INFORMATION WITHHELD: Who the second voice belongs to is not clear from the
+transcript — could be an internal second voice of Elizabeth's own conscience,
+or another unnamed character (friend/colleague) present in the room. Flagged
+as ambiguous; contact sheet does not show a second person in this frame.
+EMOTIONAL BEAT: Hope/temptation — mirrors David's monologue in Scene 4 almost
+beat for beat, a deliberate parallel-structure device.
+REALISM BEAT: A therapist romantically evaluating a current client based on
+his trauma story is an ethically loaded premise the show does not interrogate
+critically — played straight as romantic, not as a professional-boundary
+concern.
+DISCUSSION TRIGGER: The overt therapist/client romance setup, and the
+diegetic date-stamp ("in this generation in 2026... a man actually donated his
+kidney") functioning almost like a meta-commentary/moral-of-the-story aside
+aimed at the audience, not just Elizabeth.
+RETENTION PURPOSE: Closes the loop opened in Scene 3/4 just enough to confirm
+mutual interest without yet showing a first date/declaration — leaves "will
+they get together on-screen" as an active open loop.
+TRANSITION: Hard cut back to Nigeria, a different family entirely — Papa and
+an unnamed relative.
+
+---
+# SCENE 06 — Papa's Refusal to Pray (Family Conflict Over Money)
+TIME: 6:14–7:23 (0374.73–0443.73) | Contact sheet frame 6.8min
+LOCATION: A sitting room, family members seated together, at least one figure
+in formal/robed attire (per contact sheet)
+CHARACTERS: Papa; an unnamed family member (dialogue and phrasing — taunting
+Papa about money, referencing a prior "song" exchange — strongly suggests this
+is Steven, Kaira's brother, per the bible's established money-motivated
+characterization, but the transcript provides no name tag, so this is
+inferred, not confirmed)
+VISUAL ACTION: Frame shows an older man (Papa) seated with at least two other
+figures in formal robed clothing, in what reads as a tense but seated,
+composed family conversation (not a shouting match) — consistent with the
+prior episodes' framing of Papa as the calm moral holdout against the family's
+money-hungry consensus.
+DIALOGUE: Family member: "Papa, can you give me one reason why you refused to
+pray for Kaira before she traveled to America?" Papa: "Because I know God will
+not answer that pray[er]. I do not have time for wasted pray[ers]." Family
+member: "Papa, can you listen to yourself? Your own daughter was traveling?
+Are you saying God will not answer your prayer for her?" Papa: "God does not
+answer the prayers of wicked people. If I pray for her to go there and
+sub[ject to a] seed [succeed?], then I am indirectly becoming part of that
+wickedness. I refuse to be part of it. Whatever happens to her is her
+business. If she succeeds, you people should enjoy it. If she does not
+succeed, I do not care. The only thing that makes me happy is knowing that I
+was not involved." Family member: "Papa, you are forming hard to get. That is
+your problem. But listen, I do not have much to say until Kaira makes it in
+America. In the next one or two months, I will remind you of what you said
+today." The family member then delivers a taunting "song": "Very soon, money
+will start flowing. Straight from America, it will keep on coming. Papa, you
+will sit down and start regretting... When Kaira makes it, don't come running.
+When the dollar starts coming, don't come begging... You will not smell one
+[kobo/naira] from her money. Papa, remember this song." Papa, closing,
+sarcastic: "I wish you well. Enjoy the money."
+INFORMATION REVEALED: Confirms and sharpens the bible's established family
+fault line — Papa as the sole moral dissenter refusing to bless what he sees
+as an ill-gotten American venture, versus the rest of the family already
+spending imagined future dollars; explicitly frames Papa's refusal as a
+theological/moral stance ("wicked people," "part of that wickedness") rather
+than personal spite.
+INFORMATION WITHHELD: The family has no idea Kaira is currently a trapped,
+unpaid house maid without her passport — this scene's dramatic irony is the
+episode's sharpest: the audience knows the "dollars" they're anticipating do
+not exist and may never come, while the family openly gloats about future
+wealth.
+EMOTIONAL BEAT: Bitter, dry-humored family sniping rather than raw grief —
+tonal contrast to both the America thread and the David/Elizabeth thread.
+REALISM BEAT: The "song"/taunt device (rhythmic, repetitive mockery about
+money) reads as a culturally specific rhetorical performance rather than
+naturalistic dialogue — a heightened, theatrical beat.
+DISCUSSION TRIGGER: Dramatic-irony bait — viewers know Kaira is suffering with
+no money, making the family's confidence darkly comic/tragic; likely to
+generate "they have no idea" comments.
+RETENTION PURPOSE: Reinforces stakes for Kaira's return (what happens when the
+family learns the truth) as a suspended, unresolved thread the audience is now
+actively anticipating.
+TRANSITION: Cut back to America, closing the loop opened in Scene 1/2.
+
+---
+# SCENE 07 — Washing Plates: Kyra's Despair Monologue
+TIME: 7:23–7:59 (0443.60–0479.60) | Contact sheet frame 7.5min
+LOCATION: Kitchen sink, Sammy's house
+CHARACTERS: Kyra (monologue)
+VISUAL ACTION: Frame shows Kyra at a kitchen sink, in a fitted dress/apron-less
+domestic look, washing a stack of plates — the direct visual payoff of Scene
+1's dish-washing punishment threat.
+DIALOGUE: "So this is what I came to America to do. I am now an ordinary maid
+washing plates from morning till night. With all my education, all my degrees
+and certificates, I don't even know where to start from. I cannot even go
+outside because I don't want to be arrested without my passport. God, please
+help me. I just want to go back to Nigeria... I have suffered enough. Help
+me. Please, help your daughter."
+INFORMATION REVEALED: Explicitly foregrounds her education/credentials as
+wasted — an added layer of humiliation/class-fall not previously emphasized
+this bluntly; reiterates the passport-as-cage logic established in Scene 1.
+INFORMATION WITHHELD: No new plot information — this is a pure emotional
+reinforcement beat.
+EMOTIONAL BEAT: Repetition of despair/prayer, but now laced with a plan
+forming (leads directly into Scene 8's threat).
+REALISM BEAT: The specific detail of "degrees and certificates" being useless
+abroad is a recognizable, real immigrant-experience touchpoint likely to
+resonate with the target audience.
+DISCUSSION TRIGGER: None new — functions as an emotional bridge rather than a
+debate trigger.
+RETENTION PURPOSE: Builds sympathy/tension immediately before her decisive
+confrontation in the next scene, priming the audience to root for her
+counterattack.
+TRANSITION: Direct continuation/same location, Sammy enters or is already
+present — cut to confrontation.
+
+---
+# SCENE 08 — The Threat: Kayla Moves to Expose Sammy
+TIME: 7:59–8:36+ (0479.60–0505.60, transcript ends here; runtime continues to
+0516.44 with no further transcribed dialogue) | Contact sheet frame 8.2min
+LOCATION: Same house, a hallway/living space (Kyra in a light-colored fitted
+dress, Sammy in a red top per contact sheet)
+CHARACTERS: Kyra, Sammy
+VISUAL ACTION: Frame shows the two standing, facing off, mid-conversation —
+no longer the earlier tearful/pleading posture; her stance reads more
+confrontational.
+DIALOGUE: Kyra: "Give me my passport now. I will tell your wife that you are
+not my brother." Sammy: "What did you just say?" Kyra: "You heard me clearly.
+Give me my passport. I will tell your wife that we are not siblings. We are
+not related at all." Sammy: "Kyra, be careful what you are saying." Kyra: "I
+know exactly what I am saying. In fact, I will tell her everything — that you
+are not my brother, that we are not related and that you have been cheating
+on her with me." Sammy: "Kyra, you wouldn't dare." Kyra: "Try me. Give me my
+passport."
+INFORMATION REVEALED: This is the episode's title event and its central new
+plot development — Kyra explicitly threatens to expose the "brother" cover
+story to Sammy's wife, and explicitly states, for the first time on-screen in
+this analysis set, that she and Sammy have a history of infidelity ("you have
+been cheating on her with me") rather than merely a reconnected-ex framing;
+this sharpens/extends the bible's "reconciled ex" note into an outright
+affair claim.
+INFORMATION WITHHELD: The scene — and the episode — ends before Sammy
+responds to the ultimatum or hands over the passport. Whether Kyra actually
+follows through, whether Sammy's wife is nearby/within earshot, and what
+Sammy's countermove will be are all left open. The transcript ends at 505.6s
+while the runtime reads 516.44s, meaning roughly 10+ seconds of screen time
+(likely a freeze-frame, reaction shot, or "next episode" tag) plays out with
+no further dialogue — could not be verified from the two source files alone.
+EMOTIONAL BEAT: Kyra's shift from victim to active threat — a clear character
+turn, the first time in this analysis run she uses leverage rather than only
+pleading or crying.
+REALISM BEAT: The confrontation stays verbal/composed rather than escalating
+to shouting or violence, which reads as a deliberate tonal choice to end on
+tension rather than spectacle.
+DISCUSSION TRIGGER: "Try me" as a closing line is a direct dare/cliffhanger
+sure to prompt speculation comments (will she actually tell the wife? will
+Sammy strike first, e.g. call immigration, retaliate physically, or cave?).
+RETENTION PURPOSE: Classic unresolved-confrontation cliffhanger ending —
+maximum uncertainty at the exact moment of the title-referenced action,
+engineered to force viewers to the next episode for resolution.
+TRANSITION: Episode ends (cliffhanger).
+
+================================================================================
+RETENTION MAP — EPISODE 10
+================================================================================
+0:00 — Cold open mid-argument + "4:31 A.M." time-stamp prop: forces
+       orientation questions before any context is given.
+0:58 — First "give me my passport" demand: reactivates the series' central
+       object/motif in a new (American) setting.
+1:10 — "ISIS immigration agents" deportation threat: raises stakes of the
+       cage Kyra is in (legit or garbled, it reads as high-stakes).
+1:56 — Kyra's prayer/self-blame beat: emotional gut-punch closes Act 1.
+2:16 — Full scene/location/tone swap to therapy office: novelty reset,
+       introduces a brand-new character (Elizabeth) with no warning.
+4:53 — "Are you married?"/"Are you in a relationship?": romantic tension
+       injected into a scene that started as trauma-processing.
+5:09 — "Perhaps that's something we'll talk about in our next session":
+       literal in-dialogue open loop about Elizabeth's own backstory.
+5:14 — David's internal monologue confirms he is falling for Elizabeth.
+5:46 — Elizabeth's mirrored internal monologue confirms reciprocity —
+       "let's see how things go" plants a will-they/won't-they.
+6:14 — Cut to Papa/family conflict: dramatic irony reset (they expect
+       American riches; audience knows the truth is the opposite).
+7:23 — Return to Kyra washing plates: reinforces stakes right before the
+       confrontation, priming audience sympathy/anticipation.
+7:59 — Kyra's blackmail threat against Sammy: delivers on the title promise.
+8:25 (approx) — "Try me. Give me my passport." — unresolved cliffhanger close.
+
+================================================================================
+OPEN-LOOP MAP — EPISODE 10
+================================================================================
+1. Will Sammy hand over the passport after Kyra's threat, or retaliate first?
+   (Opened 7:59, unresolved at episode's end — the episode's primary/title
+   open loop.)
+2. Will Kyra actually go through with telling Sammy's wife about the affair
+   and the fake "sister" story? (Opened 8:00, unresolved.)
+3. What is Elizabeth's own heartbreak backstory? Explicitly deferred on-screen
+   ("perhaps that's something we'll talk about in our next session," 5:09).
+4. Will David and Elizabeth's mutual attraction develop into an actual
+   relationship, and is that ethically/narratively framed as a problem given
+   she is his therapist? (Opened 4:53–6:14, unresolved.)
+5. What happens when the family (Papa included) eventually learns Kaira has
+   no money and is being used as an unpaid maid, given they are already
+   anticipating "dollars flowing" from her? (Opened 6:14–7:23, unresolved —
+   carried over/sharpened from prior episodes' setup.)
+6. Unresolved from the bible, not addressed this episode: the "sister
+   refusing to give a kidney" subplot Papa referenced in an earlier episode
+   remains unexplained.
+7. Unresolved from the bible: whether/how the passport handover between David
+   and Kyra actually happened on screen is still never shown — this episode
+   only deals with the second (American) confiscation.
+
+================================================================================
+DISCUSSION TRIGGERS — EPISODE 10
+================================================================================
+- "ISIS immigration agents" (likely a transcription/TTS garble for "ICE") —
+  ripe for comment-section mockery regardless of intent.
+- A therapist allowing (and reciprocating) a client's romantic interest within
+  what appears to be his first or second session, directly after a suicide
+  attempt — an ethics-of-therapy discussion bait.
+- Elizabeth's monologue explicitly citing "a man actually donated his kidney...
+  in this generation in 2026" as the reason she's drawn to him — a
+  self-referential nod to the show's own premise that invites "this is the
+  writers talking to us" commentary.
+- Papa's theological justification for refusing to pray for his own daughter
+  ("God does not answer the prayers of wicked people") — a values debate
+  (is Papa righteous or self-righteous/cold?) the show leaves unresolved.
+- Kyra naming an outright affair ("you have been cheating on her with me")
+  rather than just a reconnection — sharper and more damning than prior
+  episodes implied, likely to spark "wait, so it WAS an affair?" comments.
+- The dramatic irony of the family's money-taunt song against Papa, given the
+  audience knows Kaira is penniless and trapped — built for "if only they
+  knew" reaction comments.
+
+================================================================================
+CONNECTION TO NEXT EPISODE
+================================================================================
+The episode ends on two unresolved fronts simultaneously, both engineered as
+direct next-episode bait: (1) Sammy's immediate reaction to Kyra's exposure
+threat and whether the passport is surrendered — the title's promised
+"exposure" is threatened but not executed on screen, so the next episode must
+open with either the confrontation's continuation or its aftermath (wife
+confronted, passport returned, or retaliation); (2) the newly opened
+David/Elizabeth thread, which has its own explicit in-dialogue promise of a
+"next session" where Elizabeth's own backstory will surface — this all but
+guarantees a therapy-office scene early in Episode 11. The family-money
+subplot (Papa vs. the rest of the family) is left simmering rather than
+advanced, suggesting it is being held for a later reveal/collision (the
+inevitable moment the family learns the truth about Kaira's circumstances).

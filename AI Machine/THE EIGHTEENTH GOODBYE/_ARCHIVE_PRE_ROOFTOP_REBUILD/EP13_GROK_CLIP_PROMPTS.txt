@@ -1,0 +1,1004 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 13 "FEARFULLY MADE"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 13, built only for
+  feeding into Grok's video generator. The original screenplay file
+  (EP13_Fearfully_Made.txt) is untouched and remains the source of truth for
+  story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room twenty-plus clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 28. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 28 clips x 15 seconds = 7 minutes 00 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- SPECIAL NOTE ON SCENE 3 ("DAY SEVEN"): per the Story Bible's Second
+  Calibration, this is the single most important unguarded emotional-triumph
+  beat of the entire season. Every clip in that scene is deliberately written
+  with extra warmth in the lighting and camera language — candlelight,
+  glowing skin tones, soft push-ins, nothing undercut, nothing ambiguous.
+  Do not let Grok flatten this scene's mood into anything cooler or more
+  restrained than what's written.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home and in the prayer-week scenes she wears a soft, visibly
+expensive oversized butter-yellow cotton t-shirt and matching soft
+jogger shorts or leggings — comfortable loungewear, not budget wear, with a
+cream cardigan draped over her shoulders in the cooler night scenes. Her
+hands are expressive — she gestures when arguing, goes still when
+devastated. Signature physical tell: when she is about to cry, her jaw sets
+hard first, chin lifting slightly, before the tears actually come — she
+fights it visibly before she loses. When she laughs for real (not
+performed), it's a short, surprised, slightly husky bark, cut off fast, like
+she didn't mean to let it out. VOICE: clear alto range, unmistakably Lagos-
+Nigerian English — rhythmic, quick consonants, rising pitch on rhetorical
+questions, can go from a rapid-fire, almost musical energy straight into a
+cracked, quiet whisper inside the same breath.
+
+FIONA BELLO, 36 — A tall, statuesque Nigerian woman, deep ebony skin with a
+smooth, luminous complexion, a striking, symmetrical face with high
+cheekbones and calm, watchful dark-brown eyes that carry a faint permanent
+trace of wariness even when she smiles — the eyes of someone who has learned
+to keep scanning a room even at rest. Her hair is worn in a sleek, chin-
+length bob, sometimes swept back off her face with a thin headband, always
+polished and neat, never a hair out of place even in the middle of an
+emotional scene. For the prayer-week and at-home scenes she wears a simple,
+elegant caftan or wrap dress in a solid jewel tone (deep emerald or wine),
+minimal gold jewelry — a thin gold chain at her throat, small gold hoop
+earrings. Signature physical tell: her right hand drifts unconsciously to
+her own throat or collarbone whenever the memory of "the attack" surfaces,
+even in an unrelated conversation — a small, private, protective gesture she
+seems not to notice she's making. VOICE: composed, articulate alto, careful
+diction, a Lagos-Nigerian accent that leans polished and private-school-
+educated, precise and measured — with a faint, betraying tremor underneath
+the polish whenever the conversation brushes close to the mythology she
+carries.
+
+CLARISSA ETIM, 30 — A Nigerian woman of average height and a soft, rounded
+build, warm deep-brown skin, a round, open face with large, soulful dark
+eyes and a wide, easily-startled smile that she habitually covers with one
+hand when she laughs too hard. Her natural hair is kept in neat, medium-
+length braids or a low puff — no wig in most of her scenes, a deliberate
+choice that keeps her reading as unguarded and real. For the at-home/prayer-
+week scenes she wears a soft, oversized cardigan over a simple cotton house
+dress or nightshirt. In the earlier "disaster makeup" scene (Scene 2) her
+face shows an obviously overdone first attempt at makeup — overdrawn,
+mismatched eyebrows, a foundation shade that stops in a visible line at her
+jaw, heavy uneven blush applied too high on the cheek, a bright clashing
+lipstick already smudged at one corner — played for broad, affectionate
+comedy, not cruelty. By the later workplace scene (Scene 4) her look has
+visibly matured: a well-fitted professional blazer or sheath dress in a
+flattering warm color, her braids now styled neatly back or into a low
+professional updo, and subtle, correctly-applied makeup — understated and
+becoming rather than a mask, signaling real growth without erasing her
+natural face. Signature physical tell (comic tic, established Episode 08):
+she narrates her own perceived flaws and triumphs out loud to her own
+reflection using silly self-invented nicknames ("Foundation Queen," "Miss
+Correct Package"); when nervous she touches her own cheek self-consciously,
+a tic that visibly softens and nearly disappears by her Episode 13
+workplace scene. VOICE: soft, quick to apologize, rounded and gentle Lagos-
+Nigerian accent, prone to voice-cracks when emotional in earlier scenes, but
+steadier, warmer, and more resonant by the time she is presenting
+confidently at work.
+
+PRECIOUS BALOGUN, 39 — A tall, striking, sharp-featured Nigerian woman, dark-
+brown skin, a strong jawline, heavily-lined expressive eyes that narrow
+readily with skepticism, her hair usually worn in a long, sleek weave or
+braids left down. Her personal style is bold and slightly too much for
+whatever room she's in on purpose — bright, statement-making outfits and
+heavy gold jewelry regardless of the occasion's actual formality, a visual
+shorthand for her chronic habit of being subtly out of place: overdressed
+for a casual gathering, too loud or too sharp for a quiet one. For the
+prayer-week scenes at Bella's apartment she wears a fitted, brightly-
+patterned Ankara jumpsuit or dress even though the others are in
+loungewear — still performing a little, even at midnight, even exhausted.
+Signature physical tell: pulls out her phone mid-conversation and visibly
+taps or scrolls a running notes list ("reasons men are weak") whenever a man
+does something she deems insufficient, then gives a short, satisfied nod as
+if she's just confirmed an obvious fact. VOICE: clipped, fast, delivered
+with total unshakeable conviction, a hard declarative edge to her Lagos-
+Nigerian accent — but capable, rarely and briefly, of dropping the edge
+entirely into something quiet and genuinely gentle, which is when she is
+most disarming.
+
+DOZIE, late 30s — A Nigerian man of medium, average build, deliberately
+unflashy — no gym-sculpted physique, no designer polish, just an ordinary,
+solidly built man. Warm milk-chocolate brown skin, a kind, unremarkable-
+handsome face, soft eyes that hold a steady, unhurried attention on whoever
+he's watching. Short natural low-cut hair with a few early flecks of grey
+at the temples, a neat, closely-trimmed mustache-and-light-beard
+combination. Dresses modestly for the office — a plain, well-fitted light-
+blue or grey button-down shirt tucked into simple dark trousers, sleeves
+often rolled to the forearm, no flashy watch or jewelry, a simple ballpoint
+pen clipped to his shirt pocket or turning idly in one hand. He sits
+slightly apart from the room, leans faintly forward when listening, rarely
+the loudest voice in any conversation. Signature physical tell: a slow,
+small, closed-mouth smile that starts in his eyes several seconds before it
+ever reaches his mouth; he watches a person's hands and posture as much as
+their face, the specific attentiveness of someone quietly noticing
+substance rather than surface. VOICE: low, even, unhurried baritone,
+economical with words, a gentle but grounded Lagos-Nigerian accent — when he
+does speak, people tend to quiet down to hear him, not because he raises his
+voice but because he so rarely wastes one.
+
+================================================================================
+RECURRING SETTING — BELLA'S LIVING ROOM (PRAYER-WEEK SPACE)
+================================================================================
+The same beautiful, spacious, clearly expensive Lekki Phase 1, Lagos high-
+rise apartment established as Bella's home — floor-to-ceiling windows with a
+night skyline view, polished marble or wide-plank engineered hardwood
+floors, a plush designer area rug — but the living room has now been
+converted, for the seven-night prayer week, into a makeshift sacred space
+laid directly over that same upscale rug: a simple woven prayer mat, four
+worn personal Bibles set within easy reach, several half-drunk water
+bottles, and a loose cluster of white devotional candles burned down at
+different rates depending on the night (barely touched on Day 6, burned all
+the way to soft, glowing stubs by Day 7). Warm recessed ceiling light stays
+low or off during these scenes, so the candlelight and the city glow through
+the windows do almost all the work. Visual grade: warm, naturalistic,
+intimate, slightly desaturated shadows outside the candlelight's reach — by
+the Day Seven capstone scene this same room should be graded noticeably
+warmer and more glowing than any other scene in the episode, gold light
+pooling on skin, nothing cool or clinical allowed to creep in.
+
+================================================================================
+RECURRING SETTING — CLARISSA'S APARTMENT
+================================================================================
+A comfortable, cozy one-bedroom flat, warmly cluttered but clean — nice
+matching furniture in soft, friendly colors, a quality patterned throw
+blanket over the sofa arm, a string of warm fairy lights along one wall,
+framed family photos crowding a small side table, a proper fitted
+kitchenette just visible through a doorway. A full-length mirror stands
+prominently near the entryway, angled so it catches the light — the same
+mirror that has been her signature prop and confidante since Episode 08.
+Visual grade: warm, slightly softer and grainier than Bella's polished
+apartment — a home that is quieter and cozier by comparison but genuinely
+nice, unmistakably loved and lived-in, never shown as sad, bare, or
+downscale.
+
+================================================================================
+RECURRING SETTING — CLARISSA'S WORKPLACE CONFERENCE ROOM
+================================================================================
+A mid-size corporate conference room inside a Lagos office building — glass
+walls looking out onto an open-plan floor, a long table ringed with rolling
+office chairs, a wall-mounted screen displaying a slide of a bar chart or
+bullet points, neutral corporate lighting (cool fluorescent overhead mixed
+with soft daylight through half-open blinds), a scattering of colleagues in
+business-casual dress seated around the table with notepads and laptops.
+Visual grade: cooler and more neutral than either apartment, clean corporate
+daylight — Clarissa's own warmth and color read as the one genuinely alive
+thing in an otherwise ordinary office frame.
+
+================================================================================
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): during the prayer-week scenes, a deep, near-total apartment
+hush — breathing, the faint crackle and drip of candle wax, distant muffled
+Lagos night traffic far below the high-rise windows, silence used as a
+deliberate tool, not an absence. In Clarissa's apartment: warm, ordinary
+domestic clutter sound — a ticking wall clock, faint outside street noise,
+laughter carrying easily in the smaller space. In the conference room: a
+hushed corporate ambience — air-conditioning hum, the occasional soft click
+of a laptop key, muffled distant office chatter through the glass.
+================================================================================
+
+================================================================================
+SCENE 1 — "WORDS ON HER FOREHEAD" (Clips 1-7 | 0:00-1:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Why are you looking at me like that?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm low candlelight mixed with
+faint city glow through the windows, soft handheld camera drift, shallow
+depth of field. INTERIOR — Bella's living room, Lekki Phase 1, Lagos, night,
+Day 6 of the prayer week: a woven prayer mat laid over the plush designer
+rug, four worn Bibles within reach, water bottles, a loose cluster of
+devotional candles burned partway down. No build-up — open already
+mid-prayer.
+CAMERA (overall): opens tight on Bella's face already fixed, unmoving, on
+Clarissa — the stillness of the shot before any dialogue is the hook.
+BEAT 1 (0-5s): CAMERA: close-up, static, on BELLA COLE — a Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+soft oversized designer t-shirt with a light cardigan over her shoulders —
+seated cross-legged on the prayer mat, staring at Clarissa with an
+expression that is quiet, unreadable, and unmistakably fixed.
+BEAT 2 (5-10s): CAMERA: cut to a matching close-up on CLARISSA ETIM — a
+Nigerian woman, average height, soft rounded build, warm deep-brown skin,
+round open face, large soulful dark eyes, medium-length natural braids, a
+soft oversized cardigan over a simple house dress — seated across from
+Bella on the mat, becoming visibly self-conscious under the stare, shifting
+her weight.
+BEAT 3 (10-15s): CAMERA: holding the close-up on Clarissa as she finally
+speaks, clear gentle Lagos-Nigerian accent, voice a little nervous: CLARISSA:
+"Why are you looking at me like that?" A beat of silence follows; Bella does
+not answer yet.
+Mood: quiet, unresolved tension opening cold, no build-up, dramatic irony —
+the audience doesn't know what Bella sees either. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Which words?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm low candlelight, soft
+handheld camera drift, shallow depth of field. INTERIOR — same Bella's
+living room prayer space, continuous scene, night, Day 6.
+CAMERA (overall): static close-ups alternating between the two women, the
+camera itself holding its breath.
+BEAT 1 (0-5s): CAMERA: close-up, static, on BELLA COLE — a Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+soft oversized designer t-shirt with a cardigan over her shoulders — still
+watching Clarissa, her voice quiet, almost private: BELLA (quiet): "I can
+see words."
+BEAT 2 (5-10s): CAMERA: cut to a close-up on CLARISSA ETIM — a Nigerian
+woman, average height, soft rounded build, warm deep-brown skin, round open
+face, large soulful dark eyes, medium-length natural braids, soft oversized
+cardigan — her brow furrowing, unease sharpening into fear, voice nervous:
+CLARISSA (nervous): "Which words?"
+BEAT 3 (10-15s): CAMERA: holds on Clarissa's face, unmoving, letting the
+silence stretch after her question — no answer yet, just the candlelight
+flickering faintly across both their faces in the background softly out of
+focus.
+Mood: private, hushed dread building specifically because it is not being
+explained fast enough. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Fearfully and wonderfully made."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm glowing candlelight, slow
+handheld camera drift, shallow depth of field. INTERIOR — same Bella's
+living room prayer space, continuous scene, night, Day 6.
+CAMERA (overall): a single slow push-in across the whole clip, arriving at a
+tight close-up exactly as Bella's hand touches Clarissa's forehead.
+BEAT 1 (0-5s): CAMERA: medium shot, push-in just beginning. BELLA COLE — a
+Nigerian woman, fuller hourglass build, warm light, fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+past her shoulders, soft oversized designer t-shirt with a cardigan over
+her shoulders — leans forward slowly across the mat toward Clarissa, her
+expression gentle, deliberate.
+BEAT 2 (5-10s): CAMERA: push-in continues, now a medium close-up. Bella
+reaches out and touches CLARISSA ETIM's forehead gently with two fingers —
+CLARISSA ETIM, a Nigerian woman, average height, soft rounded build, warm
+deep-brown skin, round open face, large soulful dark eyes, medium-length
+natural braids, soft oversized cardigan — goes very still under the touch,
+eyes wide, breath caught.
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up on Bella's
+face exactly as she speaks, candlelight glowing warm across her skin,
+quiet and clear, Lagos-Nigerian alto: BELLA: "Fearfully and wonderfully
+made."
+Mood: tender, quiet, almost sacred — the emotional hinge of the whole scene
+landing softly rather than loudly. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The name people gave you
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm glowing candlelight, gentle
+handheld camera, shallow depth of field. INTERIOR — same Bella's living
+room prayer space, continuous scene, night, Day 6.
+CAMERA (overall): holds on Clarissa's face through her reaction, then cuts
+to Bella for the continuing line — reaction before explanation.
+BEAT 1 (0-5s): CAMERA: tight close-up, static, on CLARISSA ETIM — a
+Nigerian woman, average height, soft rounded build, warm deep-brown skin,
+round open face, large soulful dark eyes, medium-length natural braids,
+soft oversized cardigan — her face crumples completely, tears rising fast,
+lips trembling, still frozen from the touch on her forehead.
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on BELLA COLE — a Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair loose past her
+shoulders, soft oversized designer t-shirt with a cardigan over her
+shoulders — continuing gently, quiet and steady: BELLA: "You keep asking
+God why He made you ugly."
+BEAT 3 (10-15s): CAMERA: holding the same close-up on Bella as she finishes
+the thought, candlelight warm on her face: BELLA: "What if He never agreed
+with the name people gave you?" Hold on Clarissa's crumpled, listening face
+in soft-focus at the edge of frame.
+Mood: devastating gentleness — the reframe landing exactly where it needs
+to. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "I built my whole idea of myself..."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm glowing candlelight, gentle
+handheld camera drift, shallow depth of field. INTERIOR — same Bella's
+living room prayer space, continuous scene, night, Day 6.
+CAMERA (overall): tight, unmoving close-up on Clarissa for the whole clip —
+this confession needs no camera movement to compete with it.
+BEAT 1 (0-5s): CAMERA: tight close-up, static, on CLARISSA ETIM — a
+Nigerian woman, average height, soft rounded build, warm deep-brown skin,
+round open face, large soulful dark eyes, medium-length natural braids,
+soft oversized cardigan — crying openly now, wiping at her face with the
+back of her hand.
+BEAT 2 (5-10s): CAMERA: holding the same tight close-up, unmoving. Clarissa
+begins to speak, voice thick and cracking, gentle Lagos-Nigerian accent:
+CLARISSA (crying): "I built my whole idea of myself—"
+BEAT 3 (10-15s): CAMERA: still the same tight close-up, holding through the
+rest of the line. CLARISSA: "—out of other people's insults." Her breath
+catches; she presses a hand briefly over her own mouth.
+Mood: raw, unguarded confession — the emotional low before the scene's
+turn toward warmth. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Precious, gently
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm glowing candlelight, soft
+handheld camera, shallow depth of field. INTERIOR — same Bella's living
+room prayer space, continuous scene, night, Day 6.
+CAMERA (overall): cuts to Precious for her line, then holds on Clarissa's
+surprised reaction — the camera treats Precious's gentleness here as
+worth lingering on, not a throwaway.
+BEAT 1 (0-5s): CAMERA: medium close-up, static, on PRECIOUS BALOGUN — a
+tall, striking, sharp-featured Nigerian woman, dark-brown skin, strong
+jawline, heavily-lined expressive eyes, long sleek weave worn down, a
+fitted brightly-patterned Ankara jumpsuit even at this late hour — seated
+on the mat nearby, her usual sharp edge entirely absent, watching Clarissa
+with quiet sincerity.
+BEAT 2 (5-10s): CAMERA: holding the same close-up. Precious speaks quietly,
+for once without any edge in her Lagos-Nigerian accent: PRECIOUS (quiet,
+gentle): "And every time somebody rejected you, you used it as proof—"
+BEAT 3 (10-15s): CAMERA: cut to a close-up on CLARISSA ETIM — a Nigerian
+woman, average height, soft rounded build, warm deep-brown skin, round open
+face, large soulful dark eyes, medium-length natural braids, soft oversized
+cardigan — looking at Precious, visibly surprised by the gentleness, as
+Precious finishes off-camera: PRECIOUS (O.S.): "—you'd been right about
+yourself all along."
+Mood: a small, quiet grace note — Precious allowed one genuine, un-edged
+moment of warmth. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "No more."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm glowing candlelight beginning
+to slowly dim toward a soft fade at the very end of the clip, gentle
+handheld camera, shallow depth of field. INTERIOR — same Bella's living
+room prayer space, continuous scene, night, Day 6.
+CAMERA (overall): a slow pull-back across the clip from close-up to a
+gentle wide two-shot, easing the scene toward its transition.
+BEAT 1 (0-5s): CAMERA: close-up on BELLA COLE — a Nigerian woman, fuller
+hourglass build, warm light, fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose past her shoulders, soft
+oversized designer t-shirt with a cardigan over her shoulders — looking at
+Clarissa with quiet finality, voice firm and warm: BELLA: "No more."
+BEAT 2 (5-10s): CAMERA: pulling back to a medium two-shot of Bella and
+Clarissa together. CLARISSA ETIM — a Nigerian woman, average height, soft
+rounded build, warm deep-brown skin, round open face, large soulful dark
+eyes, medium-length natural braids, soft oversized cardigan — nods slowly,
+still crying, but something in her posture visibly loosens, shoulders
+dropping from where they'd been held tight.
+BEAT 3 (10-15s): CAMERA: continuing the pull-back to a soft wide shot of
+the whole candlelit prayer circle, the image beginning to dissolve/fade
+gently at the very end of the clip — a soft visual transition device,
+candlelight fading toward a hint of daylight at the very edge of frame (a
+makeup brush just visible coming into focus).
+Mood: quiet resolution easing into the time-skip ahead — tender, settled,
+unhurried. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "POTENTIAL TO FRIGHTEN CHILDREN" (Clips 8-13 | 1:45-3:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The door opens
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm but slightly softer and
+grainier daylight than Bella's apartment scenes, handheld camera, shallow
+depth of field. On-screen text overlay, small and understated, fades in
+briefly at the start of the clip: "WEEKS LATER." INTERIOR/entryway —
+Clarissa's apartment: a comfortable, cozy one-bedroom flat, nice matching
+furniture, a quality patterned throw blanket, warm fairy lights along one
+wall, framed family photos on a side table, a full-length mirror visible
+near the entryway.
+CAMERA (overall): holds on the door from the hallway side, then swings
+inside with Precious's entrance — comic timing led by the camera's own
+surprise.
+BEAT 1 (0-5s): CAMERA: medium shot on the apartment door as it opens.
+CLARISSA ETIM — a Nigerian woman, average height, soft rounded build, warm
+deep-brown skin, round open face, large soulful dark eyes, medium-length
+natural braids, wearing a soft oversized cardigan over a simple house dress
+— stands in the doorway beaming with genuine, unguarded confidence, having
+attempted her own makeup for the first time: overdrawn mismatched eyebrows,
+a foundation shade stopping in a visible line at her jaw, heavy uneven
+blush, a bright clashing lipstick already smudged at one corner.
+BEAT 2 (5-10s): CAMERA: whip inside to a medium shot on PRECIOUS BALOGUN —
+a tall, striking, sharp-featured Nigerian woman, dark-brown skin, strong
+jawline, heavily-lined expressive eyes, long sleek weave worn down, a
+fitted brightly-patterned Ankara outfit and heavy gold jewelry — stopping
+dead in the doorway, jaw dropping, staring at Clarissa's face in open
+disbelief.
+BEAT 3 (10-15s): CAMERA: close-up on Precious as she finally speaks, sharp
+Lagos-Nigerian accent, aghast: PRECIOUS: "Clarissa!" Clarissa, still
+beaming, oblivious: CLARISSA: "What?"
+Mood: broad, affectionate comedy — the good kind of laughter earned by
+Scene 1's emotional work. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Who offended you?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm soft daylight, handheld
+camera, shallow depth of field. INTERIOR — same Clarissa's apartment,
+continuous scene.
+CAMERA (overall): quick comic reverse-angle cuts between the two women,
+matching a sitcom-style rhythm.
+BEAT 1 (0-5s): CAMERA: medium close-up on PRECIOUS BALOGUN — a tall,
+striking, sharp-featured Nigerian woman, dark-brown skin, strong jawline,
+heavily-lined expressive eyes, long sleek weave worn down, fitted brightly-
+patterned Ankara outfit — deadpan, blunt, Lagos-Nigerian accent: PRECIOUS:
+"Who offended you?"
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on CLARISSA ETIM — a
+Nigerian woman, average height, soft rounded build, warm deep-brown skin,
+round open face, large soulful dark eyes, medium-length natural braids,
+soft oversized cardigan, the overdone makeup fully visible — frowning,
+genuinely confused by the reaction: CLARISSA (frowning): "I did my
+makeup."
+BEAT 3 (10-15s): CAMERA: holding on Clarissa as the apartment door opens
+further behind her, FIONA BELLO entering the frame — a tall, statuesque
+Nigerian woman, deep ebony skin, chin-length sleek bob, elegant emerald
+wrap dress, minimal gold jewelry — stepping in and catching sight of
+Clarissa's face, visibly trying not to laugh.
+Mood: comic escalation, warmth carrying the joke. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "My sister... remove it."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm soft daylight, handheld
+camera, shallow depth of field. INTERIOR — same Clarissa's apartment,
+continuous scene.
+CAMERA (overall): medium two-shots, static, letting the actors' faces carry
+the comic timing without camera movement competing for attention.
+BEAT 1 (0-5s): CAMERA: medium close-up on FIONA BELLO — a tall, statuesque
+Nigerian woman, deep ebony skin, smooth luminous complexion, chin-length
+sleek bob, elegant emerald wrap dress, minimal gold jewelry — biting back a
+laugh, voice gentle, composed Lagos-Nigerian accent: FIONA (gently, trying
+not to laugh): "My sister... remove it."
+BEAT 2 (5-10s): CAMERA: cut to a close-up on CLARISSA ETIM — a Nigerian
+woman, average height, soft rounded build, warm deep-brown skin, round open
+face, large soulful dark eyes, medium-length natural braids, the overdone
+makeup fully visible — touching her own cheek self-consciously, her
+signature nervous tic: CLARISSA (touching her face): "Is it that bad?"
+BEAT 3 (10-15s): CAMERA: pulling to a wide shot of the small, cheerful
+living room, all three women now visible together, Fiona and Precious
+exchanging a look over Clarissa's head, both fighting laughter.
+Mood: gentle teasing, real affection underneath the comedy. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "It has... potential."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm soft daylight, handheld
+camera, shallow depth of field. INTERIOR — same Clarissa's apartment,
+continuous scene.
+CAMERA (overall): quick cut rhythm building to the punchline, holding
+static on each face just long enough to sell the joke.
+BEAT 1 (0-5s): CAMERA: medium close-up on BELLA COLE — a Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+a soft designer top — visibly straining to keep a straight face, voice
+trying and failing to stay serious: BELLA (trying to remain serious): "It
+has... potential."
+BEAT 2 (5-10s): CAMERA: cut to a medium close-up on PRECIOUS BALOGUN — a
+tall, striking, sharp-featured Nigerian woman, dark-brown skin, strong
+jawline, heavily-lined expressive eyes, long sleek weave worn down, fitted
+brightly-patterned Ankara outfit — deadpan, delivering the line with total
+conviction, satisfied nod following it: PRECIOUS: "Potential to frighten
+children."
+BEAT 3 (10-15s): CAMERA: whip to a close-up on CLARISSA ETIM — a Nigerian
+woman, average height, soft rounded build, warm deep-brown skin, round open
+face, large soulful dark eyes, medium-length natural braids, the overdone
+makeup fully visible — her mouth falling open in mock outrage, reaching for
+a cushion.
+Mood: the punchline landing at full comic force. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The pillow
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm soft daylight, handheld
+camera with a quick, lively jolt timed to the throw, shallow depth of
+field. INTERIOR — same Clarissa's apartment, continuous scene.
+CAMERA (overall): a wide shot capturing all four women at once, camera
+jolting slightly with the thrown pillow, then settling to watch the group
+laugh.
+BEAT 1 (0-5s): CAMERA: wide shot, all four women visible in the small
+living room. CLARISSA ETIM — a Nigerian woman, average height, soft rounded
+build, warm deep-brown skin, round open face, large soulful dark eyes,
+medium-length natural braids, the overdone makeup fully visible — grabs a
+cushion off the sofa and hurls it at PRECIOUS BALOGUN — a tall, striking,
+sharp-featured Nigerian woman, dark-brown skin, long sleek weave, fitted
+brightly-patterned Ankara outfit — who ducks, laughing.
+BEAT 2 (5-10s): CAMERA: same wide shot, slight jolt on impact. The cushion
+grazes Precious's shoulder; she staggers back theatrically, already
+laughing too hard to properly react. FIONA BELLO — a tall, statuesque
+Nigerian woman, deep ebony skin, chin-length sleek bob, elegant emerald
+wrap dress — doubles over laughing beside her.
+BEAT 3 (10-15s): CAMERA: settling to a wide static shot. BELLA COLE — a
+Nigerian woman, fuller hourglass build, warm light, fair skin, long dark
+wavy hair loose past her shoulders — laughs freely too, a real, short,
+husky bark of a laugh, one hand pressed to her own chest.
+Mood: pure, unguarded group laughter — earned, easy, and warm. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — The good kind
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm soft daylight glowing a
+little brighter by the end of the clip, slow handheld camera pulling back,
+shallow depth of field. INTERIOR — same Clarissa's apartment, continuous
+scene, laughter now settling into something quieter and warmer.
+CAMERA (overall): one continuous slow pull-back from a close two-shot to a
+wide shot of all four women together — the visual equivalent of a held
+breath finally letting go.
+BEAT 1 (0-5s): CAMERA: medium two-shot on Clarissa and Precious, both still
+laughing, tears now genuinely on both their faces. CLARISSA ETIM — a
+Nigerian woman, average height, soft rounded build, warm deep-brown skin,
+round open face, large soulful dark eyes, medium-length natural braids,
+the overdone makeup now smudged further by wiped-away tears of laughter —
+wipes her eyes, still grinning.
+BEAT 2 (5-10s): CAMERA: pulling back to include FIONA BELLO — a tall,
+statuesque Nigerian woman, deep ebony skin, chin-length sleek bob, elegant
+emerald wrap dress — and BELLA COLE — a Nigerian woman, fuller hourglass
+build, warm light, fair skin, long dark wavy hair loose past her
+shoulders — both wiping their own eyes from laughing so hard, the whole
+group now leaning into each other.
+BEAT 3 (10-15s): CAMERA: completing the pull-back to a wide shot of all
+four women together, laughing until they're crying — the good kind, for
+once in this apartment — the image holding warm and still as the clip
+ends, a quiet on-screen sense that Day 6 is drawing to its close.
+Mood: joy and relief indistinguishable from the earlier tears — the show
+earning comedy after grief. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "DAY SEVEN" (THE CAPSTONE) (Clips 14-23 | 3:15-5:45)
+================================================================================
+NOTE ON TREATMENT: per the Story Bible's Second Calibration, this scene must
+land as pure, unguarded, unambiguous triumph — the clearest, most joyful
+image the season allows itself, nothing held back or undercut. Every clip
+below uses especially warm, glowing, candlelit camera and lighting
+language on purpose. Do not let any clip in this scene read as ironic,
+undercut, or hedged.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — The circle, one last night
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm, glowing candlelight
+as the dominant and near-only light source, slow, reverent handheld camera
+drift, shallow depth of field, rich golden color grade — the warmest
+lighting treatment in the whole episode. INTERIOR — Bella's living room,
+Lekki Phase 1, Lagos, night, Day 7 — the seventh and final night of the
+prayer week: the same woven prayer mat over the plush designer rug, four
+worn Bibles, water bottles, the cluster of devotional candles now burned
+down to soft, glowing stubs, throwing long warm shadows.
+CAMERA (overall): a slow, wide establishing shot circling gently around the
+four women seated in a circle — deliberately unhurried, letting the
+candlelight and their faces breathe before any dialogue begins.
+BEAT 1 (0-5s): CAMERA: wide shot, slow circular drift. All four women —
+BELLA COLE (fuller hourglass build, warm light, fair skin, long dark wavy
+hair loose, soft designer t-shirt and cardigan), FIONA BELLO (tall,
+statuesque, deep ebony skin, chin-length sleek bob, emerald wrap dress),
+CLARISSA ETIM (soft rounded build, warm deep-brown skin, round open face,
+medium-length natural braids, oversized cardigan), and PRECIOUS BALOGUN
+(tall, sharp-featured, dark-brown skin, long sleek weave, brightly-
+patterned Ankara outfit) — sit in a circle exactly where they started seven
+nights ago, worn out in the good way, hands loose in their laps.
+BEAT 2 (5-10s): CAMERA: drift slowing, settling toward Bella. Bella closes
+her eyes, takes a breath, and begins to sing — quietly at first, a single
+line of an old church chorus, her clear alto barely above a whisper, warm
+candlelight glowing on her face.
+BEAT 3 (10-15s): CAMERA: holds gently on Bella's singing face, candlelight
+flickering warm across her skin, the other three women's faces visible in
+soft-focus around her, listening, still.
+Mood: reverent, warm, unhurried — the calm before an unguarded release.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — Fiona joins
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+slow reverent handheld camera drift, shallow depth of field, rich golden
+color grade. INTERIOR — same Bella's living room prayer space, continuous
+scene, night, Day 7, candles burned to soft glowing stubs.
+CAMERA (overall): a slow, gentle drift from Bella to Fiona, arriving in
+time for her voice to join.
+BEAT 1 (0-5s): CAMERA: medium close-up on BELLA COLE — a Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+soft oversized designer t-shirt with a cardigan — continuing to sing softly,
+eyes still closed, candlelight glowing warm on her face.
+BEAT 2 (5-10s): CAMERA: drifting across to FIONA BELLO — a tall, statuesque
+Nigerian woman, deep ebony skin, smooth luminous complexion, chin-length
+sleek bob, elegant emerald wrap dress, minimal gold jewelry — closing her
+own eyes and joining the melody, her composed alto layering in warmly
+beneath Bella's.
+BEAT 3 (10-15s): CAMERA: holding a soft two-shot of Bella and Fiona singing
+together, candlelight glowing across both faces, their voices blending, the
+room's warmth visibly building.
+Mood: two voices joining, quiet warmth deepening. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — Clarissa joins, voice cracking through
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+slow reverent handheld camera drift, shallow depth of field, rich golden
+color grade. INTERIOR — same Bella's living room prayer space, continuous
+scene, night, Day 7.
+CAMERA (overall): drifting to Clarissa, holding close as her voice breaks
+and pushes through anyway — the imperfection is the point.
+BEAT 1 (0-5s): CAMERA: medium close-up on CLARISSA ETIM — a Nigerian woman,
+average height, soft rounded build, warm deep-brown skin, round open face,
+large soulful dark eyes, medium-length natural braids, soft oversized
+cardigan — listening to Bella and Fiona sing, her own lips beginning to
+move.
+BEAT 2 (5-10s): CAMERA: holding the close-up as Clarissa's voice joins,
+cracking audibly on the first note, tears already rising, but she pushes
+through it anyway, refusing to stop.
+BEAT 3 (10-15s): CAMERA: tight close-up on Clarissa's face, candlelight
+glowing warm on her skin, her voice steadying slightly as she keeps
+singing, a small, disbelieving smile breaking through the tears.
+Mood: vulnerable courage — imperfection offered without shame. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — Precious joins, off-key and unbothered
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+slow reverent handheld camera drift, shallow depth of field, rich golden
+color grade. INTERIOR — same Bella's living room prayer space, continuous
+scene, night, Day 7.
+CAMERA (overall): drifting to Precious last, then widening slowly to
+gather all four singing faces into one warm frame.
+BEAT 1 (0-5s): CAMERA: medium close-up on PRECIOUS BALOGUN — a tall,
+striking, sharp-featured Nigerian woman, dark-brown skin, strong jawline,
+heavily-lined expressive eyes, long sleek weave worn down, fitted brightly-
+patterned Ankara outfit — listening to the other three, a beat passing
+before she opens her mouth.
+BEAT 2 (5-10s): CAMERA: holding close as Precious joins in, audibly off-
+key, unbothered by it, singing with total commitment anyway, candlelight
+glowing warm on her face.
+BEAT 3 (10-15s): CAMERA: widening slowly to a warm wide shot gathering all
+four women singing together, candlelight glowing across every face, hands
+beginning to reach toward the center of the circle.
+Mood: full, joyful, unashamed noise — every voice welcome regardless of
+skill. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — Hands joined at the center
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+the warmest, most golden lighting treatment in the entire episode, slow
+sweeping handheld camera, shallow depth of field. INTERIOR — same Bella's
+living room prayer space, continuous scene, night, Day 7.
+CAMERA (overall): one continuous slow circular sweep around the full
+circle of joined hands at its center — no cuts, the movement itself
+carrying the release.
+BEAT 1 (0-5s): CAMERA: wide shot, slow circular sweep beginning. All four
+women — BELLA COLE, FIONA BELLO, CLARISSA ETIM, and PRECIOUS BALOGUN, each
+in the same warm at-home wardrobe described above — singing at full
+volume now, not performing prayer anymore, just singing, their hands
+joining together at the center of the circle exactly as they did the very
+first night.
+BEAT 2 (5-10s): CAMERA: sweep continuing, drifting low across the joined
+hands at the center of the circle, candlelight glowing warm across
+knuckles and fingers intertwined, voices rising together, imperfect and
+joyful.
+BEAT 3 (10-15s): CAMERA: sweep rising back up to all four faces, glowing
+with candlelight, nothing about the room feeling heavy anymore — tears and
+laughter fully mixed on every face at once.
+Mood: unguarded, maximal joy — the season's clearest, most triumphant
+image, exactly as directed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "I walked into this same room..."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+gentle handheld camera settling after the singing, shallow depth of field.
+INTERIOR — same Bella's living room prayer space, continuous scene, night,
+Day 7, the singing just faded into quiet.
+CAMERA (overall): settling into a warm close-up on Bella, holding steady
+through her line.
+BEAT 1 (0-5s): CAMERA: close-up, settling. BELLA COLE — a Nigerian woman,
+fuller hourglass build, warm light, fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+soft oversized designer t-shirt with a cardigan — wipes her eyes, laughing
+at herself for crying, candlelight glowing warm on her face.
+BEAT 2 (5-10s): CAMERA: holding the close-up as she speaks, voice thick
+with tears but clear, Lagos-Nigerian alto: BELLA (through tears, laughing
+at herself): "Seven days ago I walked into this same room feeling like God
+had forgotten my name."
+BEAT 3 (10-15s): CAMERA: cut to a close-up on FIONA BELLO — a tall,
+statuesque Nigerian woman, deep ebony skin, chin-length sleek bob, elegant
+emerald wrap dress — watching Bella with warm, open attention, asking
+gently: FIONA: "And now?"
+Mood: warm reflective honesty after the joyful release. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Now I feel found."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+slow, still handheld camera, shallow depth of field. INTERIOR — same
+Bella's living room prayer space, continuous scene, night, Day 7.
+CAMERA (overall): a single slow push-in on Bella's face, holding for the
+long pause before she answers — no cutaway, letting the silence sit.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in just beginning. BELLA
+COLE — a Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose past her shoulders, soft oversized designer t-shirt with a
+cardigan — pauses, a long beat, searching for the true answer rather than
+a quick one.
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a close-up, candlelight
+glowing warm on her face, the silence stretching, unhurried.
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up exactly as she
+answers, simply, without performance, Lagos-Nigerian alto, quiet and
+certain: BELLA: "Now I feel found."
+Mood: simple, unguarded certainty — the emotional center of the whole
+episode landing without a single hedge. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "I feel like myself."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+gentle handheld camera, shallow depth of field. INTERIOR — same Bella's
+living room prayer space, continuous scene, night, Day 7.
+CAMERA (overall): close-up on Clarissa through her full line, then a slow
+widen to include Precious as all eyes turn to her.
+BEAT 1 (0-5s): CAMERA: close-up on CLARISSA ETIM — a Nigerian woman,
+average height, soft rounded build, warm deep-brown skin, round open face,
+large soulful dark eyes, medium-length natural braids, soft oversized
+cardigan — wiping her face, grinning through the tears, candlelight
+glowing warm on her skin.
+BEAT 2 (5-10s): CAMERA: holding the close-up as she speaks, voice warm and
+clear, Lagos-Nigerian accent: CLARISSA (wiping her face, grinning): "I feel
+like myself. For the first time since I was a child, I actually feel like
+myself."
+BEAT 3 (10-15s): CAMERA: widening slowly to a warm group shot as all eyes
+turn toward PRECIOUS BALOGUN — a tall, striking, sharp-featured Nigerian
+woman, dark-brown skin, long sleek weave, fitted brightly-patterned Ankara
+outfit — the look not accusing this time, just open, waiting to see if she
+has anything real to add.
+Mood: joy settling into anticipation — gentle, not tense. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "That's not nothing."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, deeply warm glowing candlelight,
+still, gentle handheld camera, shallow depth of field. INTERIOR — same
+Bella's living room prayer space, continuous scene, night, Day 7.
+CAMERA (overall): a single held close-up on Precious for her entire
+confession — no interruption, no cutaway, letting her partial honesty
+stand fully on its own.
+BEAT 1 (0-5s): CAMERA: close-up, static, on PRECIOUS BALOGUN — a tall,
+striking, sharp-featured Nigerian woman, dark-brown skin, strong jawline,
+heavily-lined expressive eyes, long sleek weave worn down, fitted brightly-
+patterned Ankara outfit — quiet, for once not defending anything, voice
+soft: PRECIOUS (quiet): "I don't feel delivered. I don't even know if I
+feel different."
+BEAT 2 (5-10s): CAMERA: holding the same close-up, candlelight glowing
+warm on her face. PRECIOUS: "But I felt loved in this room for seven
+straight nights, by three women who had every reason to get tired of me
+and didn't."
+BEAT 3 (10-15s): CAMERA: still holding, unmoving, as she finishes, her
+voice steady and genuinely open: PRECIOUS: "That's not nothing." Nobody
+in the soft-focus background pushes her further — the silence itself is
+respect.
+Mood: quiet, partial, real honesty — its own small triumph, distinct from
+the others' fuller ones. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The embrace
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, the single warmest, most glowing
+candlelit frame of the entire episode, slow, tender handheld camera easing
+outward, shallow depth of field. INTERIOR — same Bella's living room prayer
+space, continuous scene, night, Day 7, candles glowing low and warm in
+their final stubs.
+CAMERA (overall): one continuous slow pull-out from a close huddle to a
+warm wide shot of all four women embracing as one — the widening frame
+itself the final emotional release of the whole episode.
+BEAT 1 (0-5s): CAMERA: close, intimate shot as all four women — BELLA
+COLE, FIONA BELLO, CLARISSA ETIM, and PRECIOUS BALOGUN, each in the same
+warm at-home wardrobe described above — lean into a full embrace together,
+arms wrapping around each other, foreheads nearly touching.
+BEAT 2 (5-10s): CAMERA: pulling out slowly to a medium shot, all four
+women talking over each other at once, laughing, crying, indistinguishable
+joy and relief on every face, candlelight glowing warm across the whole
+huddle.
+BEAT 3 (10-15s): CAMERA: continuing the slow pull-out to a full warm wide
+shot of the four women embracing in the candlelit living room, one
+unbroken, unguarded, joyful noise filling the room — the clearest,
+simplest, most triumphant image the season allows itself, held steady to
+the very end of the clip, nothing undercut, nothing withheld.
+Mood: pure, unfiltered, unambiguous triumph — meant to make the audience
+cry and smile at the same time. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "PRESENCE, NOT FILTER" (Clips 24-28 | 5:45-7:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Clarissa presents
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler neutral corporate daylight
+mixed with fluorescent overhead light, steady handheld camera, deeper focus
+than the candlelit scenes. On-screen text overlay, small and understated,
+fades in briefly at the start of the clip: "MONTHS LATER." INTERIOR — a
+mid-size corporate conference room in a Lagos office building, glass walls
+looking onto an open-plan floor, a long table ringed with rolling chairs, a
+wall-mounted screen displaying a slide, a handful of colleagues in
+business-casual dress seated with notepads and laptops.
+CAMERA (overall): a steady, confident handheld shot favoring Clarissa,
+mirroring her own newfound steadiness rather than a shaky, anxious camera.
+BEAT 1 (0-5s): CAMERA: medium shot on CLARISSA ETIM — a Nigerian woman,
+average height, soft rounded build, warm deep-brown skin, round open face,
+large soulful dark eyes, her braids now styled neatly into a low
+professional updo, wearing a well-fitted professional blazer in a
+flattering warm color, subtle correctly-applied makeup — standing at the
+head of the conference table, presenting confidently, gesturing naturally
+at the screen behind her.
+BEAT 2 (5-10s): CAMERA: push-in slightly as she makes direct eye contact
+with her colleagues around the table, her voice steady, warm, and
+resonant, Lagos-Nigerian accent, no trace of her old nervous cheek-touching
+tic: CLARISSA (confident, warm): "...and that's why the numbers actually
+support moving forward with this approach."
+BEAT 3 (10-15s): CAMERA: holding on Clarissa, unwavering, as she continues
+without shrinking, her posture open and grounded, colleagues nodding,
+taking notes.
+Mood: quiet, earned confidence — presence, not performance. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — Dozie, watching
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler neutral corporate
+daylight, steady handheld camera, shallow depth of field isolating Dozie
+from the room around him. INTERIOR — same conference room, continuous
+scene, mid-presentation.
+CAMERA (overall): drifting from Clarissa to Dozie at the back of the room,
+holding on his quiet, attentive stillness — the camera's job is to notice
+what he notices.
+BEAT 1 (0-5s): CAMERA: medium shot on CLARISSA ETIM — a Nigerian woman,
+average height, soft rounded build, warm deep-brown skin, round open face,
+large soulful dark eyes, braids styled into a low professional updo,
+well-fitted professional blazer — continuing her presentation, confident,
+holding the room's attention naturally.
+BEAT 2 (5-10s): CAMERA: drifting to the back of the room, settling on
+DOZIE — a Nigerian man in his late 30s, medium average build, warm
+milk-chocolate brown skin, a kind unremarkable-handsome face, short
+natural low-cut hair with early grey at the temples, a neat mustache-and-
+light-beard combination, a plain well-fitted light-blue button-down shirt
+tucked into simple dark trousers, sleeves rolled to the forearm — seated
+slightly apart near the back, leaning faintly forward, watching.
+BEAT 3 (10-15s): CAMERA: tight close-up on Dozie's face, his gaze steady
+and unhurried, not fixed on Clarissa's face specifically but taking in how
+she holds the whole room — the small, closed-mouth smile starting in his
+eyes before it reaches his mouth.
+Mood: quiet, genuine noticing — a direct, unspoken contrast to Kingsley's
+cruelty. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "There's something about that woman."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler neutral corporate
+daylight, steady handheld camera, shallow depth of field. INTERIOR — same
+office building, a corridor or open-plan floor just outside the conference
+room, moments after the presentation ends.
+CAMERA (overall): a quiet, steady medium two-shot, letting the low-key
+delivery of the dialogue carry the scene without camera flourish.
+BEAT 1 (0-5s): CAMERA: medium shot, colleagues filing out of the
+conference room in the background, presentation clearly over. DOZIE — a
+Nigerian man in his late 30s, medium average build, warm milk-chocolate
+brown skin, kind unremarkable-handsome face, short natural low-cut hair
+with early grey at the temples, neat mustache-and-light-beard combination,
+plain light-blue button-down shirt, dark trousers — walks alongside a male
+COLLEAGUE, unhurried, quiet.
+BEAT 2 (5-10s): CAMERA: medium close-up on Dozie, speaking low and even,
+economical with words, Lagos-Nigerian accent: DOZIE (to a colleague,
+quietly): "There's something about that woman."
+BEAT 3 (10-15s): CAMERA: cut to the male COLLEAGUE, a generic office
+colleague in business-casual dress, glancing at Dozie with mild surprise:
+COLLEAGUE: "You've worked here two years and never noticed Clarissa?"
+Mood: quiet, understated, the opposite register of Kingsley's public
+cruelty six episodes earlier. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "I'm noticing her now."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, cooler neutral corporate
+daylight, steady handheld camera, shallow depth of field. INTERIOR — same
+office corridor, continuous scene.
+CAMERA (overall): a tight, still close-up on Dozie for his line, holding
+through the small smile that follows.
+BEAT 1 (0-5s): CAMERA: close-up, static, on DOZIE — a Nigerian man in his
+late 30s, medium average build, warm milk-chocolate brown skin, kind
+unremarkable-handsome face, soft steady eyes, short natural low-cut hair
+with early grey at the temples, neat mustache-and-light-beard combination,
+plain light-blue button-down shirt — considering the question for a
+moment, unhurried.
+BEAT 2 (5-10s): CAMERA: holding the close-up as he answers, low, even,
+unhurried baritone, Lagos-Nigerian accent: DOZIE: "I'm noticing her now."
+BEAT 3 (10-15s): CAMERA: still holding, the small, closed-mouth smile
+starting in his eyes, his gaze drifting back toward the conference room
+door behind him, unhurried and quiet.
+Mood: simple, quiet sincerity — no flourish, no performance. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — Doing her job well
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm corporate daylight softening
+slightly for the closing image, slow handheld camera pulling back, shallow
+depth of field. INTERIOR — same conference room, moments later, mostly
+emptied out.
+CAMERA (overall): one continuous slow pull-back from a close-up on
+Clarissa to a wide shot of the room, ending the episode on her, unaware,
+simply doing her job well.
+BEAT 1 (0-5s): CAMERA: close-up on CLARISSA ETIM — a Nigerian woman,
+average height, soft rounded build, warm deep-brown skin, round open face,
+large soulful dark eyes, braids styled into a low professional updo,
+well-fitted professional blazer — gathering her laptop and notes calmly,
+a small, satisfied smile on her own face, unaware of being watched.
+BEAT 2 (5-10s): CAMERA: pulling back to a medium shot as she steps toward
+the glass door, unhurried, composed, her old nervous tic of touching her
+own cheek nowhere in evidence.
+BEAT 3 (10-15s): CAMERA: continuing the pull-back to a full wide shot of
+the conference room and the open-plan office beyond the glass, Clarissa
+small within the frame but standing tall, walking out confidently, the
+image holding steady and warm as the clip fades to black at the very end.
+Mood: quiet, grounded contentment — an open loop left gently unresolved,
+carried forward. Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 13 GROK CLIP PACK — 28 CLIPS, 7:00 TOTAL RUNTIME
+================================================================================
+Next: once you've test-generated a few of these and confirmed the Day Seven
+capstone scene lands with the warmth and unguarded joy the Story Bible's
+Second Calibration calls for, move on to the remaining episodes in the
+20-episode sequence.
+================================================================================

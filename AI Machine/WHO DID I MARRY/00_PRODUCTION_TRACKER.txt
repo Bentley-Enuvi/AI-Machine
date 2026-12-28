@@ -1,0 +1,41 @@
+WHO DID I MARRY? - PRODUCTION TRACKER
+Last updated: 2026-12-07 (folder created)
+Status codes: -- not started | SK sketch | SC script final | GP Grok prompts done | VP videos partial | VD videos done | ED edited
+
+EP   TITLE                                         SCRIPT  GROK  VIDEOS  NOTES
+EP00 Opening Hook - A Glass of Water               SK      --    --
+EP01 We Haven't Even Been Married For One Day!     SK      --    --
+EP02 You Want Me To Quit My Job?                   SK      --    --
+EP03 Am I The Only Person Who Works In This House? SK      --    --
+EP04 Why Do You Want Access To My Money?           SK      --    --
+EP05 You Did What With Our Money?                  SK      --    --
+EP06 My Mother Does Not Need Your Permission!      SK      --    --
+EP07 What Exactly Does This Baby Want?             SK      --    --
+EP08 You Named Our Child Without Me?               SK      --    --
+EP09 You Think I'm Not A Good Father?              SK      --    --
+EP10 Am I Still Beautiful To You?                  SK      --    --
+EP11 Everybody Else Knows Our Business!            SK      --    --
+EP12 One Child Is Enough For Me!                   SK      --    --
+EP13 When Did We Stop Being Friends?               SK      --    --
+EP14 Is It Too Much To Ask For Water?              SK      --    --
+EP15 You Changed The Locks?                        SK      --    --
+EP16 Pastor, What Exactly Did I Do?                SK      --    --
+EP17 I Want A Divorce!                             SK      --    --
+EP18 What Did You People Discuss Before Marriage?  SK      --    --
+
+REFERENCE IMAGES
+CH-01A Nadine primary --   CH-01B wedding --   CH-01C pregnancy --   CH-01D postpartum --   CH-01E 3yrs --
+CH-02A Adrian primary --   CH-02B wedding --   CH-02C mature father --
+CH-03 Bernice --   CH-04 Pastor Gideon --   CH-05A/B/C/D Micah -- -- -- --
+CH-06 Simone --    CH-07 Desmond --         CH-08 couple height --
+ENV-01 house --  ENV-02 ballroom --  ENV-03 courtship --  ENV-04 maternity --
+ENV-05 Adrian office --  ENV-06 Nadine office --  ENV-07 Simone apt --  ENV-08 counselling --
+
+THUMBNAILS: none yet
+
+TRAILER (08_TRAILER) - current focus as of 2026-12-07
+IMG01 Nadine character sheet v1 - APPROVED (lock updated to match). v2_described = same image + description panel
+
+INTAKE LOG (what was pulled from Downloads and where it went)
+- 2026-12-07: SKECCH WORK.txt copied to 01_SOURCE_SKETCH; split into EP00-EP18 sketches; V1 archived.
+- 2026-12-07 17:07: "ChatGPT Image Dec 7, 2026, 05_07_17 PM.png" -> 08_TRAILER\Images\TRAILER_IMG01_Nadine_CharacterSheet_v1.png (original left in Downloads)

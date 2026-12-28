@@ -1,0 +1,1947 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 03 "THE MAN WHO WOULDN'T LEAVE"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION +
+MRS. COLE MATCHMAKING EXPANSION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 3, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP03_The_Man_Who_Wouldnt_Leave.txt) is untouched and remains the source of
+  truth for story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character's face, build, voice, and signature physical tell are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face and a voice looking/sounding like the same
+  face and voice fifty clips later. WARDROBE is the one exception to this
+  repetition — see the CRITICAL RULE on wardrobe variety below: it is
+  restated fresh, and deliberately changed, at every new scene/day/occasion
+  rather than copied forward unchanged.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 50. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 50 clips x 15 seconds = 12 minutes 30 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- CRITICAL RULE — PHONE CALLS / SINGLE SPEAKER ON SCREEN: whenever a clip has
+  only ONE character visible (a phone call where the other person is heard
+  only, never shown), every beat where the unseen caller speaks MUST say so
+  explicitly and MUST state that the on-screen character's mouth stays closed
+  and does not move during that line. Without this, Grok will lip-sync the
+  ONE visible face to BOTH voices, making the on-screen character appear to
+  say the other person's dialogue too. Always label the unseen speaker's
+  lines "(female V.O., audio-only)" or "(male V.O., audio-only)" — never bare
+  "(V.O.)" — and add a line like "her mouth stays closed and does not move"
+  in that beat's camera/action description. Applied throughout this revision,
+  including retrofitting the pre-existing Scene "God's Apology" phone-call
+  clips, which did not have this safeguard in the prior draft.
+- CRITICAL RULE — MULTIPLE PEOPLE ON SCREEN AT ONCE: whenever two or more
+  characters are visible together (not a phone call — everyone is in frame),
+  Grok can attribute a line to the WRONG visible face even when the line is
+  correctly labeled with a name, if there's nothing anchoring which face is
+  which. Every scene with 2+ people on screen fixes each character to a
+  stated position — e.g. "left to right: DR. TUNDE — MR. YUSUF — MR.
+  KENNETH" — repeated identically in every clip of that scene, restates that
+  position next to the character's name every time they speak or are
+  described, and marks every line of dialogue with who is SPEAKING, ruling
+  out the other visible characters where mix-ups are likely.
+- CRITICAL RULE — WARDROBE CHANGES EVERY NEW SCENE: real people change
+  clothes every day. A character must NOT wear the identical outfit across
+  every scene of the episode just because it was described that way once —
+  that reuse is only for FACE/BUILD/VOICE, never for clothing. Every time the
+  story moves to a new scene (a new day, a new location, or a new occasion —
+  office vs. home vs. a family lunch vs. a gala vs. a police visit at work),
+  give the character a fresh outfit appropriate to that specific occasion,
+  and hold that one outfit steady only for the duration of that single
+  continuous scene (do not change clothes mid-scene). Example already
+  applied in this file: Bella wears a white designer dress for the Scene 1
+  office pursuit, a designer Ankara wrap dress for the Scene 3 family lunch,
+  and a black dress for the Scene 6 office/police confrontation — three
+  different scenes, three different outfits, same face and build every time.
+  When in doubt, ask "would this person really still be wearing this six
+  scenes and several days later?" and change it if the honest answer is no.
+- CRITICAL RULE — NO CHARACTER DOUBLING / EXPLICIT BLOCKING: Grok has
+  produced generations where two characters end up looking too similar
+  (effectively "doubled") or staged so one character is hidden directly
+  behind another instead of both being visible to camera during dialogue
+  (e.g. Bella blocked directly behind Mrs. Cole while Mrs. Cole alone faces
+  the lens). To prevent this, every beat with 2+ people visible must: (1)
+  keep each character's face/build/skin-tone description sharply distinct
+  from the others in the scene, never letting two descriptions read as
+  interchangeable; (2) explicitly stage their physical relationship in
+  space every beat — e.g. "Bella stands at a 45-degree angle to Mrs. Cole's
+  right, her face fully visible to camera, not behind her mother" — rather
+  than leaving blocking implicit; (3) vary the camera angle beat to beat
+  (e.g. wide establishing, then a low-angle push-in, then an over-the-
+  shoulder reverse, then a tight reaction close-up) instead of holding one
+  generic camera position for the whole clip — a static, unvaried camera
+  description is exactly what produces flat, misblocked generations.
+- Bella Cole and Funke Adebayo are reused verbatim from EP01's Master
+  Character Sheet / the Story Bible's calibration notes for full visual and
+  vocal consistency across episodes. Eliot's appearance was newly anchored in
+  the original cut of this episode and is reused verbatim here. Mrs. Cole is
+  reused verbatim from EP01/EP02's Master Character Sheet entries. Dr. Tunde
+  Adeyemi, Mr. Yusuf Danjuma, Mr. Kenneth Osaze, Officer Adamu, and Officer
+  Bassey are new, one-episode characters anchored for the first time below.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home she wears a soft, visibly expensive oversized designer t-shirt
+(grey or faded-pink) and matching soft jogger shorts — loungewear, not
+budget wear. WARDROBE VARIES BY SCENE (see the CRITICAL RULE on wardrobe
+above) — outer/formal clothing is never identical across different
+scenes/days/occasions, only her face, build, and voice stay fixed. For the
+Scene 1 evening office pursuit she wears a fitted, tight white designer
+knee-length dress with three-quarter sleeves and a thin belt at the waist,
+small diamond stud earrings, a delicate bracelet, nude pointed-toe heels —
+WARDROBE LOCK for that specific dress: it is WHITE, NEVER cream, beige,
+off-white, or ivory, stated explicitly every time it appears. For the
+Scene 6 office/police confrontation, a different day entirely, she wears a
+fitted, tight black designer knee-length dress instead (see Scene 6 for
+the full description) — do not mix the two up or default back to white.
+For a formal family
+lunch or a family confrontation she wears a designer Ankara-print silk wrap
+dress, hair pulled back neatly, fine gold jewelry — dressed to match the
+wealth of the room, never modestly. Her hands are
+expressive — she gestures when arguing, goes still when devastated.
+Signature physical tell: when she is about to cry, her jaw sets hard first,
+chin lifting slightly, before the tears actually come — she fights it
+visibly before she loses. VOICE: clear alto range, unmistakably Lagos-
+Nigerian English — rhythmic, quick consonants, rising pitch on rhetorical
+questions ("Did a GHOST visit you?"), can go from a rapid-fire, almost
+musical scold straight into a cracked, quiet whisper inside the same
+breath. When she laughs for real (not performed), it's a short, surprised,
+slightly husky bark, cut off fast, like she didn't mean to let it out.
+
+ELIOT, mid-30s — A Nigerian man of medium-tall height, lean-athletic
+build (a runner's frame rather than a gym-built one), warm mid-brown skin, a
+low taper fade haircut with a sharp, clean natural hairline, and a closely
+trimmed mustache-and-goatee combination — deliberately a different
+silhouette from Adrian's fuller beard, so the two men never read as
+interchangeable on screen. He has a warm, quick, easy smile with a slight
+natural gap that shows on his widest grins, and expressive, mobile eyebrows
+that do half his comedy before he says a word. He dresses smart-casual,
+courting-mode rather than corporate: a well-fitted Oxford or linen shirt in
+soft pastel or white, sleeves rolled to the forearm, top button or two
+undone, tailored chinos, clean brown leather loafers or minimal white
+sneakers, a slim leather-strap watch, occasionally a leather messenger bag
+slung across one shoulder when he's traveled to find her. For an evening
+formal function he wears a well-tailored dark navy suit, no tie, top button
+open, the same slim leather-strap watch — smart and confident, never
+stiff. His hands are almost never still — he talks with his whole body,
+arms spreading wide for comic emphasis, palms up in mock surrender. SIGNATURE
+PHYSICAL TELL: a beat before he says anything charming that isn't quite the
+full truth, he does one small, specific thing — a quick, disarming
+half-smile paired with an unconscious rub of his thumb once across his
+opposite palm — quick, warm, and just a fraction too practiced, there and
+gone before most people would notice it. VOICE: a warm baritone-tenor,
+lighter and more playful than Adrian's flat baritone, quick comic timing,
+rapid-fire retorts, a Lagos-Nigerian accent leaning theatrical and
+performative — he visibly enjoys being funny, draws out words for comic
+emphasis ("tre-MEN-dously charming"), and has an easy, warm, full-chested
+laugh that undercuts his own jokes a half-second after he lands them.
+Underneath the charm there is a practiced smoothness — the same lines have
+clearly worked on someone before.
+
+FUNKE ADEBAYO — Bella's best friend, heard as a phone voice in some
+scenes, seen on screen in others (curvier build, big natural afro tied
+loosely, bold gold hoop earrings, a fitted beige tight dress, hands
+constantly moving when she talks). WARDROBE EXCEPTION: unlike other
+characters in this file, Funke's beige tight dress is a CHARACTER LOCK —
+part of her fixed visual identity reference (matched to her reference
+photo), not a scene-specific outfit — so, unlike the wardrobe-varies-per-
+scene rule that applies to everyone else, keep Funke in this exact beige
+tight dress every time she appears on screen in this episode, in every
+scene, with no changes and no substitutions. VOICE: high-energy, fast, loud,
+theatrical Lagos-Nigerian accent that leans hard into exaggerated pitch
+swings for comic effect — she can go from a gasp to a shout to a cackle
+inside two seconds. Her exclamations ("Ah-ah!", "Ah ah ah!", "Imagine!")
+should land like punctuation marks, sharp and sudden, not smoothed over.
+Underneath the noise there is real, unshowy loyalty — her volume is
+affection, not cruelty.
+
+MRS. COLE — Bella's mother, refined and elegant, early-to-mid 50s, warm
+light skin with fine, graceful features and a warm, easy smile. For
+formal occasions (a family lunch dressed to impress, an evening gala) she
+wears an elaborate champagne-gold gele (elaborately folded traditional head
+tie) with a matching gold-threaded lace or sequined traditional outfit, a
+fine gold necklace and matching drop earrings — the look of a dignified
+society woman, not a plain housewife. For ordinary days at home she wears a
+well-tailored, visibly expensive Ankara buba and wrapper in rich,
+high-quality fabric, still with subtle gold jewelry — never downscale, even
+casually. Hands often busy — directing household staff, adjusting her
+outfit, pointing for emphasis — even mid-argument. SIGNATURE TRAIT: total,
+unshaken confidence that she is only doing her daughter a favor — she never
+raises her voice out of malice, only out of certainty, and pivots from
+warm to imperious in the space of one sentence without ever seeming to
+notice the shift herself. VOICE: matronly, warm at the edges but naggy in
+cadence, a rising sing-song lilt when listing grievances or candidates
+("because your Aunty Ngozi's daughter—" / "Good family. Doctor. Very
+responsible."), the pitch climbing with each clause, but the moment
+something lands too hard emotionally, her voice drops suddenly, flat and
+quiet, all performance gone.
+
+DR. TUNDE ADEYEMI — NEW, one-episode character. Early-to-mid 30s, medium
+build, clean-cut, neatly trimmed low haircut, wire-rimmed glasses, warm
+brown skin. Wears a crisp light-blue button-down shirt tucked into charcoal
+tailored trousers, a slim silver watch, polished black shoes — the visual
+register of "responsible young doctor," earnest rather than smooth.
+VOICE: soft-spoken, careful, a little formal, genuinely uncomfortable with
+the situation he's been placed in rather than entitled about it.
+
+MR. YUSUF DANJUMA — NEW, one-episode character. Late 30s, solid confident
+build, closely shaved head, warm deep-brown skin. Wears a sharply tailored
+navy blazer over an open-collar white shirt, gold cufflinks, a confident,
+practiced ease in how he sits — the visual register of a successful
+businessman. VOICE: smooth, unhurried, mildly amused by the whole
+situation, a man used to rooms arranging themselves around him.
+
+MR. KENNETH OSAZE — NEW, one-episode character. Mid-30s, tall and lean,
+clean-shaven, light-brown skin, rimless glasses. Wears a fitted grey
+three-piece suit despite the daytime setting, polished oxford shoes — the
+most performatively composed of the three, a banker/lawyer register.
+VOICE: crisp, precise, faintly self-satisfied.
+
+OFFICER ADAMU — NEW, one-episode character. Mid-40s, stocky build, full
+Nigerian police uniform (black beret, short-sleeve black-and-khaki uniform
+shirt, a name tag reading "ADAMU"), a thin mustache, tired eyes. VOICE:
+measured, weary formality that keeps cracking, against his will, into
+suppressed amusement at the absurdity of his assignment.
+
+OFFICER BASSEY — NEW, one-episode character, silent throughout. Late 20s,
+lean build, same police uniform as Officer Adamu with a name tag reading
+"BASSEY," standing slightly behind and to the side of him. Never speaks in
+this episode — his role is entirely reactive, struggling even harder than
+Officer Adamu to keep a straight face.
+
+RECURRING SETTING — OUTSIDE BELLA'S OFFICE BUILDING, VICTORIA ISLAND,
+LAGOS: A modern glass-and-steel corporate high-rise at evening, warm dusk
+sky fading from orange to deep blue behind the building's silhouette,
+exterior floodlights and lobby lights beginning to glow, a wide paved
+forecourt with manicured planters, a uniformed security presence at a
+discreet distance, a line of parked executive cars along the curb
+including Bella's own vehicle, streetlamps flickering on as full night
+falls across the scene. Lagos evening traffic hum in the distance, muffled
+office chatter and the occasional car horn. Visual grade: warm amber dusk
+light mixing with the cooler blue of encroaching evening, naturalistic and
+slightly desaturated, handheld-feeling camera — grounded reality, not a
+corporate advertisement.
+
+RECURRING SETTING — BELLA'S OFFICE, RECEPTION AREA, VICTORIA ISLAND,
+LAGOS: A modern open-plan corporate reception, daytime — glass partitions,
+a sleek reception desk in dark polished wood and brushed steel, the
+company's logo mounted on the wall behind it, rows of employee desks
+visible through the glass beyond, floor-to-ceiling windows showing a
+Victoria Island skyline in bright daylight, cool fluorescent-and-daylight
+office lighting. Visual grade: bright, clean, slightly desaturated
+corporate realism, handheld-feeling camera drifting rather than locked
+off — the ordinariness of the office is what makes the scene's absurdity
+land.
+
+RECURRING SETTING — BELLA'S APARTMENT: A beautiful, spacious, clearly
+expensive apartment in a high-rise tower in Lekki Phase 1, Lagos —
+reflecting Bella's wealthy family background, not a starter flat. Floor-
+to-ceiling windows with a skyline or lagoon view, polished marble or wide-
+plank engineered hardwood floors, a plush designer area rug, sleek modern
+furniture (a tufted velvet headboard, a minimalist glass-and-brass side
+table, a curated set of fresh flowers), tasteful art on the walls, warm
+recessed lighting supplementing the window light. The living room holds a
+low glass-and-brass coffee table and a plush designer sofa in soft cream,
+matching the rest of the apartment's high-end finish. Sliding floor-to-
+ceiling doors open from the living room onto a private balcony with the
+same skyline/lagoon view, two outdoor lounge chairs, soft recessed
+lighting, and potted plants along the railing — the same upscale finish
+carried outdoors. The apartment's private entry hallway shares the same
+visual grade — a short marble-floored corridor, discreet pendant lighting,
+a solid pale wood door with a brass handle and peephole, entirely
+consistent with the building's high-end finish. Visual grade: warm,
+naturalistic, slightly desaturated shadows, handheld-feeling camera rather
+than glossy studio polish — the emotion should still read as a real
+Nollywood domestic drama, not a real-estate commercial, even though the
+space itself is unmistakably upscale.
+
+RECURRING SETTING — THE COLE FAMILY MANSION, IKOYI: A grand, old-money
+family estate in Ikoyi, Lagos — the Cole family reads as seriously
+wealthy, and every detail should confirm it, never contradict it. The
+SITTING ROOM: plush matching upholstered sofas and armchairs arranged
+around a low center table, a crystal chandelier overhead in place of a
+plain ceiling fan, framed original art on the walls alongside a few
+tasteful formal family portraits, gleaming marble or dark polished
+hardwood floors, floor-to-ceiling windows dressed with heavy tailored
+drapes, a discreet uniformed household steward visible in the background.
+The DRIVEWAY: a long paved driveway lined with manicured hedges, a grand
+gated frontage, several parked luxury vehicles, warm afternoon light,
+quiet suburban Ikoyi birdsong in the distance. Visual grade: bright, warm,
+slightly desaturated, handheld-feeling camera — the wealth is constant and
+unremarked-upon, never showcased like a commercial.
+
+RECURRING SETTING — CHARITY GALA EVENT HALL, LAGOS: An elegant ballroom
+inside a five-star Lagos hotel, evening — crystal chandeliers overhead,
+round tables dressed in white linen with low floral centerpieces, a small
+stage and step-and-repeat banner for the charity cause at one end, well-
+dressed guests circulating with champagne flutes, a live string quartet or
+soft band audible under the murmur of conversation. Warm gold uplighting
+against the room's dark wood and marble finishes. Visual grade: warm,
+glamorous, naturalistic rather than glossy — a real society event, not a
+commercial.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): distant Lagos evening traffic hum outside the office
+building, softening indoors and fading almost entirely once the story
+moves into the apartment; near-total quiet in the apartment scenes except
+for breathing, the faint rustle of paper or book pages, and dialogue; a
+faint, natural room tone underneath phone-call scenes rather than a
+processed "phone filter" sound; hushed office hum, distant keyboard
+clatter, and murmured employee whispers under the office reception scenes;
+quiet suburban Ikoyi birdsong and a faint generator hum under the mansion
+scenes; a live string quartet and murmured conversation under the gala
+scenes; silence in the episode's closing scene is a deliberate tool, not
+an absence.
+
+================================================================================
+SCENE 1 — "THE LIST OF NO" (Clips 1-7 | 0:00-1:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — "Coffee? No."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm dusk lighting fading
+from orange to deep blue, gentle handheld camera drift (not shaky, just
+faintly alive), shallow depth of field, single continuous location.
+CAMERA (overall): opens wide to establish the office building and the
+evening, then settles into a walking two-shot alongside Bella and Eliot for
+the rest of the clip — the camera moving with them the way a real
+conversation would be covered, not locked off.
+BEAT 1 (0-5s): CAMERA: wide establishing shot of a modern glass-and-steel
+corporate high-rise in Victoria Island, Lagos, at evening — dusk sky fading
+from orange to deep blue, exterior floodlights and lobby lights beginning
+to glow, a paved forecourt, parked executive cars along the curb. BELLA
+COLE, a 34-year-old Nigerian woman — fuller hourglass build, roughly 5'6',
+warm light fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair worn loose and voluminous past her shoulders, wearing a
+fitted, tight white designer knee-length dress with three-quarter sleeves and a thin belt
+at the waist, small diamond stud earrings, nude pointed-toe heels — exits
+the building's glass doors, phone and bag in hand, visibly tired from her
+day.
+BEAT 2 (5-10s): CAMERA: cut to a walking medium two-shot, camera moving
+alongside them at a matched pace. ELIOT, a Nigerian man in his mid-
+30s — medium-tall, lean-athletic build, warm mid-brown skin, low taper
+fade haircut with a sharp clean hairline, closely trimmed mustache-and-
+goatee, warm quick easy smile with a slight natural gap, wearing a well-
+fitted white Oxford shirt sleeves rolled to the forearm, top button
+undone, tailored chinos, clean brown leather loafers, a slim leather-strap
+watch — falls into step beside her, unbothered by her pace, a leather
+messenger bag slung across one shoulder. He speaks first, warm baritone-
+tenor, playful Lagos-Nigerian accent, quick comic timing: ELIOT (easy,
+grinning): "Coffee?"
+BEAT 3 (10-15s): CAMERA: holds the walking two-shot, staying level with
+both faces. BELLA COLE — same fuller hourglass build, warm light fair
+skin, high cheekbones, hazel-green eyes, long dark wavy hair loose, fitted
+white designer knee-length dress — doesn't break stride, doesn't even look at him,
+clear Lagos-Nigerian alto, flat and immediate: BELLA: "No."
+Mood: warm, breezy, comic — an argument clearly already weeks in progress,
+played light. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Church?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm dusk light deepening
+toward blue, handheld walking camera, shallow depth of field, single
+continuous location.
+CAMERA (overall): stays in the walking two-shot through Beat 1, then a
+sudden full stop and reframe to a medium shot for Beats 2-3 — the camera's
+own stillness mirrors Bella stopping dead.
+BEAT 1 (0-5s): CAMERA: walking medium two-shot, matched pace. ELIOT —
+mid-30s, medium-tall lean-athletic build, warm mid-brown skin, low taper
+fade, trimmed mustache-and-goatee, warm gap-toothed smile, white Oxford
+shirt sleeves rolled, tailored chinos, leather loafers, messenger bag on
+one shoulder — keeps pace beside Bella, undeterred, warm playful Lagos-
+Nigerian accent: ELIOT (light, testing): "Lunch?" BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, hazel-green eyes,
+long dark wavy hair loose, fitted, tight white designer knee-length dress — answers
+instantly, flat, clear Lagos-Nigerian alto: BELLA: "No."
+BEAT 2 (5-10s): CAMERA: a beat of held silence in the same walking two-
+shot, both still moving. ELIOT — same build, skin, hair, mustache-and-
+goatee, white Oxford shirt, chinos, loafers — glances sideways at her,
+weighing whether to push further, then decides to anyway, a small
+mischievous beat before he speaks: ELIOT (testing, half-serious): "Church?"
+BEAT 3 (10-15s): CAMERA: hard stop — Bella halts completely, camera
+stopping with her and reframing to a tight medium shot on her face. BELLA
+COLE — fuller hourglass build, warm light fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair loose past her
+shoulders, fitted, tight white designer knee-length dress — stops dead in her tracks,
+turning to stare directly at him, voice rising sharply, incredulous:
+BELLA: "You are now dragging GOD into this?!"
+Mood: escalating comic disbelief, the rhythm of a running joke reaching its
+punchline. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — "Running out of options."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm dusk light now
+mostly blue-toned, camera holding mostly still with a small handheld sway,
+shallow depth of field, single continuous location.
+CAMERA (overall): static medium two-shot for Beat 1, pushing into a close-
+up on Bella exactly as her laugh breaks, to catch the involuntary honesty
+of it.
+BEAT 1 (0-5s): CAMERA: static medium two-shot, both faces visible. ELIOT
+— mid-30s, medium-tall lean-athletic build, warm mid-brown skin, low
+taper fade, trimmed mustache-and-goatee, warm gap-toothed smile, white
+Oxford shirt sleeves rolled, tailored chinos, leather loafers, messenger
+bag on one shoulder — spreads his hands wide, palms up, completely
+unbothered, playful baritone-tenor, drawing the words out for comic
+emphasis: ELIOT (grinning, arms wide): "I'm running out of options,
+Bella! I've tried everything else!"
+BEAT 2 (5-10s): CAMERA: begins a slow push toward Bella's face,
+anticipating the reaction. BELLA COLE — fuller hourglass build, warm light
+fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose past her shoulders, fitted, tight white designer knee-length dress —
+fights it visibly for a half-second, lips pressed together, trying to hold
+a straight face.
+BEAT 3 (10-15s): CAMERA: arrives at a close-up on Bella exactly as it
+breaks. Against her will, she laughs — loudly, a short, surprised, husky
+bark of a laugh, the kind that surprises even her, one hand flying up to
+cover her own mouth as if she could take it back. Eliot, still in frame at
+the edge of the close two-shot, watches her laugh with quiet, unhidden
+delight, not smug about it.
+Mood: comic momentum paying off in one genuine, unguarded laugh.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — "I told you plainly."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, deep dusk blue light,
+streetlamps now visibly lit behind them, handheld camera drift, shallow
+depth of field, single continuous location.
+CAMERA (overall): medium two-shot throughout, camera holding steady to let
+the dialogue's back-and-forth rhythm carry the beat without cutting.
+BEAT 1 (0-5s): CAMERA: medium two-shot, streetlamp light now visible
+behind them. BELLA COLE — fuller hourglass build, warm light fair skin,
+high cheekbones, large expressive hazel-green eyes, long dark wavy hair
+loose past her shoulders, fitted, tight white designer knee-length dress — recovers from
+her laugh, forcing her expression back to composed, arms crossing over her
+chest, clear Lagos-Nigerian alto, firmer now: BELLA: "I told you plainly.
+I am not looking for a relationship."
+BEAT 2 (5-10s): CAMERA: holds the same medium two-shot, unmoving. ELIOT
+— mid-30s, medium-tall lean-athletic build, warm mid-brown skin, low
+taper fade, trimmed mustache-and-goatee, white Oxford shirt sleeves
+rolled, tailored chinos, leather loafers, messenger bag on one shoulder —
+softens slightly, gentle and sincere under the humor, warm baritone-tenor:
+ELIOT (gentler): "I didn't ask you to look. I'm asking you to get to know
+a tremendously charming, moderately annoying man over food."
+BEAT 3 (10-15s): CAMERA: stays on the two-shot, letting both faces read
+the exchange together. Bella's mouth twitches despite herself at
+"tremendously charming," though she doesn't let it become a smile yet;
+Eliot watches her fight it, his expressive eyebrows raised slightly,
+waiting.
+Mood: warm verbal sparring, affection visible underneath the resistance.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — "That IS relationship language."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, night settling fully now,
+warm pooled streetlamp light against a dark blue sky, handheld camera
+drift, shallow depth of field, single continuous location.
+CAMERA (overall): a fast comic rhythm of two quick reframes within the
+two-shot, tightening slightly on each speaker in turn.
+BEAT 1 (0-5s): CAMERA: medium close-up favoring Bella. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose past her shoulders, fitted
+white designer knee-length dress — deadpan, unimpressed, visibly fighting a smile,
+clear Lagos-Nigerian alto: BELLA: "That IS relationship language, Eliot."
+BEAT 2 (5-10s): CAMERA: quick reframe to a matching medium close-up on
+Eliot. ELIOT — mid-30s, medium-tall lean-athletic build, warm mid-
+brown skin, low taper fade, trimmed mustache-and-goatee, warm gap-toothed
+smile, white Oxford shirt sleeves rolled, tailored chinos — throws both
+hands up, laughing at his own defeat, warm baritone-tenor, playful Lagos-
+Nigerian accent: ELIOT (laughing, hands up): "Fine! Fine. Let us be two
+human beings who occasionally eat food in the same location, as
+colleagues in the field of Being Alive."
+BEAT 3 (10-15s): CAMERA: pulls back to the medium two-shot for the
+reaction. Bella almost laughs again at the absurdity of the sentence —
+then catches herself, hard, her jaw setting, forcing her face back into
+composure before it fully breaks.
+Mood: the funniest beat of the scene, comic escalation reaching its peak.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — "Goodnight, Eliot."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, full night now, streetlamp
+pools of warm light against dark blue, handheld camera drift widening
+slightly as she walks away, shallow depth of field, single continuous
+location.
+CAMERA (overall): starts on a close two-shot, then widens and tracks Bella
+as she walks toward her car, leaving Eliot static in frame — the widening
+shot visually enacting the distance she's putting between them.
+BEAT 1 (0-5s): CAMERA: medium two-shot, close. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose past her shoulders, fitted
+white designer knee-length dress — composes herself fully, final and clear, clear
+Lagos-Nigerian alto: BELLA: "Goodnight, Eliot."
+BEAT 2 (5-10s): CAMERA: begins tracking wider as she turns and walks.
+Bella turns and walks toward her car across the forecourt, heels clicking
+on the pavement, not looking back.
+BEAT 3 (10-15s): CAMERA: wide shot now, holding on Eliot, static, letting
+him occupy the frame alone. ELIOT — mid-30s, medium-tall lean-
+athletic build, warm mid-brown skin, low taper fade, trimmed mustache-and-
+goatee, white Oxford shirt, tailored chinos, messenger bag on one shoulder
+— stays exactly where he is, hands sliding into his pockets, watching her
+go, unbothered, patient — he doesn't follow, doesn't call after her.
+Mood: a quiet, telling stillness replacing the scene's earlier noise.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — What she actually notices
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, full night, warm
+streetlamp light against deep blue sky and the lit windows of the office
+building behind, slow handheld camera drift, shallow depth of field.
+CAMERA (overall): one continuous slow push-in on Bella at her car door,
+intercut once with a static wide shot of Eliot, timed to her glance back —
+the structure of the shot itself built around that one look.
+BEAT 1 (0-5s): CAMERA: medium shot on Bella at her car. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair loose past her shoulders,
+fitted, tight white designer knee-length dress — reaches her car, pulling her keys from
+her bag, back still to Eliot.
+BEAT 2 (5-10s): CAMERA: cut to a static wide shot of Eliot, unchanged,
+still standing where she left him. ELIOT — mid-30s, medium-tall
+lean-athletic build, warm mid-brown skin, low taper fade, trimmed
+mustache-and-goatee, white Oxford shirt, tailored chinos, messenger bag on
+one shoulder — stands patiently under the streetlamp, hands in his
+pockets, watching her without pushing, an easy half-smile on his face.
+BEAT 3 (10-15s): CAMERA: cut back to a slow push-in on Bella, arriving at
+a close-up on her face as she glances back once, almost involuntarily.
+Bella looks back at him over her shoulder, sees him still there, still
+patient, not chasing her — that stillness, more than every clever line
+before it, is what she actually notices; something shifts behind her eyes
+before she turns, gets into her car, and shuts the door.
+Mood: a quiet turning point disguised as a small, ordinary moment.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE CATALOGUE" (Clips 8-10 | 1:45-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — The shortlist arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm indoor evening lighting,
+handheld camera drift, shallow depth of field. INTERIOR — Bella's
+apartment living room, evening.
+CAMERA (overall): opens on a static shot of the phone buzzing on the
+coffee table, then tightens across the clip toward Bella's face and the
+phone screen as the messages load.
+BEAT 1 (0-5s): CAMERA: static medium shot. INTERIOR — Bella's high-rise
+apartment living room in Lekki Phase 1, Lagos, at evening: a low glass-
+and-brass coffee table, a plush cream designer sofa, floor-to-ceiling
+windows showing a distant lit skyline, warm recessed lighting. BELLA COLE,
+a 34-year-old Nigerian woman — fuller hourglass build, warm light fair
+skin, high cheekbones, large expressive hazel-green eyes, long dark wavy
+hair pulled back loosely, wearing a soft, visibly expensive oversized grey
+designer t-shirt and matching soft jogger shorts — sits curled on the sofa
+as her phone buzzes repeatedly on the coffee table, already stacked with
+messages.
+BEAT 2 (5-10s): CAMERA: pushes in to a medium close-up as she picks up the
+phone. Bella picks up the phone, thumb scrolling; three photos load one
+after another on the screen — three different men, professionally shot —
+each captioned in turn: "Good family." Then: "Doctor." Then: "Very
+responsible." Her expression stays flat, unreadable, staring at the
+screen.
+BEAT 3 (10-15s): CAMERA: close-up on her face and the phone together. A
+new message arrives, visible on screen: "This one owns property in
+Abuja." Bella exhales slowly through her nose, half-amused,
+half-exasperated, and taps to call her mother.
+Mood: deadpan comic exasperation building toward a confrontation. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "Marriage is not Jumia, Mummy."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm indoor evening lighting,
+camera holding close and mostly still, shallow depth of field. INTERIOR —
+Bella's apartment living room, continuous scene, phone call.
+CAMERA (overall): ONLY BELLA IS VISIBLE ON SCREEN in this clip — her
+mother is heard only, never shown. Every beat where her mother speaks
+explicitly states that Bella's mouth stays closed and does not move during
+those lines — this is audio-only dialogue from an unseen caller and must
+never be lip-synced to Bella's face.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, phone to her ear. BELLA
+COLE — fuller hourglass build, warm light fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair pulled back
+loosely, soft oversized grey designer t-shirt — speaks first, clear Lagos-
+Nigerian alto: BELLA: "Mummy." A female voice — MRS. COLE, Bella's mother,
+heard only through the phone in this clip, matronly, warm at the edges,
+audio-only — responds (female V.O., audio-only): MRS. COLE: "You've seen
+them?" Bella's mouth stays closed and does not move during this line — she
+is silently listening; this line belongs entirely to the unseen caller.
+BEAT 2 (5-10s): CAMERA: holds the same medium close-up. BELLA COLE — same
+build, skin, hair, t-shirt — answers, clear Lagos-Nigerian alto: BELLA: "I
+went on one blind date yesterday." The unseen female voice — MRS. COLE
+(female V.O., audio-only) — responds instantly: MRS. COLE: "And?" Bella's
+mouth stays closed and does not move during this line.
+BEAT 3 (10-15s): CAMERA: holds, static, on Bella's face. BELLA COLE — same
+build, skin, hair, t-shirt — deadpan, dry, clear Lagos-Nigerian alto:
+BELLA: "And today you're sending me a catalogue." A beat of silence
+passes on her face before she can continue.
+Mood: dry, deadpan comic frustration. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — "Just look properly."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm indoor evening lighting,
+camera holding close and mostly still, shallow depth of field. INTERIOR —
+Bella's apartment living room, continuous scene, phone call.
+CAMERA (overall): ONLY BELLA IS VISIBLE ON SCREEN in this clip. Every beat
+where her unseen mother speaks explicitly states that Bella's mouth stays
+closed and does not move during those lines.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair pulled back loosely, soft oversized
+grey designer t-shirt — flat, final, clear Lagos-Nigerian alto: BELLA:
+"Marriage is not Jumia, Mummy."
+BEAT 2 (5-10s): CAMERA: holds the same close-up. A female voice — MRS.
+COLE, Bella's mother, heard only through the phone, matronly, entirely
+unbothered by the joke — responds (female V.O., audio-only), breezing
+straight past it: MRS. COLE: "Just look properly." Bella's mouth stays
+closed and does not move during this line — she is silently listening,
+this dialogue is audio-only and belongs entirely to the unseen caller, not
+to Bella.
+BEAT 3 (10-15s): CAMERA: holds, static, as Bella lowers the phone. Bella
+pulls the phone from her ear, taps to end the call, and lets it drop onto
+the sofa cushion beside her, shaking her head slowly — somewhere between a
+laugh and a headache, no further words.
+Mood: affectionate exasperation, the specific comedy of a mother who never
+loses an argument by simply not hearing it. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THE SHORTLIST LUNCH" (Clips 11-17 | 2:30-4:15)
+================================================================================
+POSITION ANCHOR FOR THIS SCENE: on the sitting-room sofa, left to right as
+seen from Bella's point of view at the door — DR. TUNDE ADEYEMI (LEFT),
+MR. YUSUF DANJUMA (MIDDLE), MR. KENNETH OSAZE (RIGHT). Mrs. Cole stands
+nearest the men; Funke stands off to one side near the doorway; Bella
+enters from the sitting room's main doorway. Restate these positions in
+every clip of this scene.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — The ambush
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday-afternoon
+daylight through tall windows, handheld camera drift, shallow depth of
+field. INTERIOR — the Cole family mansion sitting room, Ikoyi, Lagos,
+Sunday afternoon.
+CAMERA (overall): opens on a wide establishing shot of the sitting room's
+tableau, then pushes in on Bella's face at the doorway as she registers
+what she's walked into.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. INTERIOR — the Cole family
+mansion sitting room: plush matching upholstered sofas and armchairs
+around a low center table, a crystal chandelier overhead, framed original
+art and formal family portraits on the walls, gleaming marble floors,
+floor-to-ceiling windows with heavy tailored drapes, a household steward
+visible in the background. Seated on the main sofa, left to right: DR.
+TUNDE ADEYEMI (LEFT) — early-30s, clean-cut, wire-rimmed glasses, crisp
+light-blue button-down shirt, charcoal trousers; MR. YUSUF DANJUMA
+(MIDDLE) — late-30s, closely shaved head, sharply tailored navy blazer
+over an open-collar white shirt, gold cufflinks; MR. KENNETH OSAZE (RIGHT)
+— mid-30s, tall, clean-shaven, rimless glasses, fitted grey three-piece
+suit. All three are dressed beautifully, waiting.
+BEAT 2 (5-10s): CAMERA: cut to a medium shot including MRS. COLE, standing
+nearest the men. MRS. COLE — Bella's mother, refined and elegant, early-
+to-mid 50s, light skin, wearing a well-tailored, visibly
+expensive Ankara buba and wrapper, subtle gold jewelry — stands proudly
+near the sofa, presenting the room. FUNKE ADEBAYO — curvier build, big
+natural afro tied loosely, bold gold hoop earrings, brightly patterned
+outfit — stands off to one side near the doorway, and her face is already
+wincing in anticipation of what's about to happen.
+BEAT 3 (10-15s): CAMERA: push-in on the doorway. BELLA COLE, a 34-year-old
+Nigerian woman — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair pulled
+back neatly, wearing a designer Ankara-print silk wrap dress, fine gold
+jewelry — stops dead in the doorway, taking in the three seated men, then
+her mother, her expression shifting from confusion to dawning disbelief.
+Mood: a comic ambush landing in full, silent tableau before a word is
+spoken. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "What is this? / Lunch."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday daylight,
+handheld camera drift, shallow depth of field. INTERIOR — the Cole family
+mansion sitting room, continuous scene. POSITION ANCHOR: seated on the
+sofa, left to right — DR. TUNDE ADEYEMI (LEFT), MR. YUSUF DANJUMA
+(MIDDLE), MR. KENNETH OSAZE (RIGHT); MRS. COLE standing near the sofa;
+FUNKE standing near the doorway; BELLA standing in the doorway.
+CAMERA (overall): a two-shot between Bella at the doorway and Mrs. Cole
+near the sofa, the three seated men visible but silent in the background.
+BEAT 1 (0-5s): CAMERA: medium shot on Bella in the doorway. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair pulled back neatly,
+designer Ankara-print silk wrap dress — SPEAKING, only Bella speaks this
+line: BELLA: "What is this?"
+BEAT 2 (5-10s): CAMERA: reframe to MRS. COLE near the sofa, the three
+seated men still visible behind her, silent. MRS. COLE — Bella's mother,
+refined and elegant, early-to-mid 50s, light skin, well-
+tailored Ankara buba and wrapper, subtle gold jewelry — SPEAKING, only
+Mrs. Cole speaks this line, calm and pleased with herself: MRS. COLE:
+"Lunch."
+BEAT 3 (10-15s): CAMERA: pulls back to a wide shot holding the whole room
+— Bella at the door, Mrs. Cole by the sofa, the three men silent and
+seated (DR. TUNDE LEFT, MR. YUSUF MIDDLE, MR. KENNETH RIGHT), Funke near
+the doorway. Bella's face flattens into disbelief; none of the three
+seated men move or speak.
+Mood: deadpan comic standoff. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "A government contract"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday daylight,
+handheld camera drift, shallow depth of field. INTERIOR — the Cole family
+mansion sitting room, continuous scene. POSITION ANCHOR: seated on the
+sofa, left to right — DR. TUNDE ADEYEMI (LEFT), MR. YUSUF DANJUMA
+(MIDDLE), MR. KENNETH OSAZE (RIGHT); MRS. COLE standing near the sofa;
+FUNKE standing near the doorway; BELLA standing in the doorway.
+CAMERA (overall): tightens into a medium close-up on Bella for her lines,
+cutting once to Funke's reaction.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella in the doorway. BELLA COLE
+— fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair pulled back neatly,
+designer Ankara-print silk wrap dress — SPEAKING, only Bella speaks this
+line, incredulous: BELLA: "With a shortlist?"
+BEAT 2 (5-10s): CAMERA: quick cut to FUNKE near the doorway. FUNKE ADEBAYO
+— curvier build, big natural afro tied loosely, bold gold hoop earrings,
+a fitted beige tight dress — SPEAKING no line here, silent, but her face
+visibly registers the full realization of exactly what Mrs. Cole has done,
+eyes widening, a hand rising slightly to her own mouth.
+BEAT 3 (10-15s): CAMERA: back to a medium close-up on Bella, same framing
+as Beat 1. BELLA COLE — same build, skin, hair, Ankara-print wrap dress —
+SPEAKING, only Bella speaks this line, sharp and precise: BELLA: "Am I
+choosing a husband or awarding a government contract?"
+Mood: sharp comic escalation. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "Turned my love life into procurement."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday daylight,
+handheld camera drift, shallow depth of field. INTERIOR — the Cole family
+mansion sitting room, continuous scene. POSITION ANCHOR: seated on the
+sofa, left to right — DR. TUNDE ADEYEMI (LEFT), MR. YUSUF DANJUMA
+(MIDDLE), MR. KENNETH OSAZE (RIGHT); MRS. COLE standing near the sofa;
+FUNKE standing near the doorway; BELLA standing in the doorway.
+CAMERA (overall): medium two-shot between Bella and Mrs. Cole, holding
+steady through the exchange.
+BEAT 1 (0-5s): CAMERA: medium shot on Mrs. Cole. MRS. COLE — Bella's
+mother, refined and elegant, early-to-mid 50s, light skin,
+well-tailored Ankara buba and wrapper, subtle gold jewelry — SPEAKING,
+only Mrs. Cole speaks this line, voice dropping lower, coaxing: MRS. COLE:
+"Just talk to them."
+BEAT 2 (5-10s): CAMERA: reframe to Bella, matching medium shot. BELLA COLE
+— fuller hourglass build, warm light fair skin, high cheekbones, long
+dark wavy hair pulled back neatly, designer Ankara-print silk wrap dress —
+SPEAKING, only Bella speaks this line, flat and final: BELLA: "Mummy, you
+have turned my love life into procurement."
+BEAT 3 (10-15s): CAMERA: wide shot holding the whole room. The three
+seated men — DR. TUNDE (LEFT), MR. YUSUF (MIDDLE), MR. KENNETH (RIGHT) —
+shift visibly in their seats, uncomfortable now, none of them speaking
+yet, glancing at each other.
+Mood: comic tension curdling toward real discomfort. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "I was told this was a family lunch."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday daylight,
+handheld camera drift, shallow depth of field. INTERIOR — the Cole family
+mansion sitting room, continuous scene. POSITION ANCHOR: seated on the
+sofa, left to right — DR. TUNDE ADEYEMI (LEFT), MR. YUSUF DANJUMA
+(MIDDLE), MR. KENNETH OSAZE (RIGHT); MRS. COLE standing near the sofa;
+FUNKE standing near the doorway; BELLA standing in the doorway.
+CAMERA (overall): pushes in on Dr. Tunde, the LEFT-seated man, for his one
+line in the episode.
+BEAT 1 (0-5s): CAMERA: medium shot across the sofa, all three seated men
+visible. DR. TUNDE ADEYEMI, seated on the LEFT — early-30s, clean-cut,
+wire-rimmed glasses, crisp light-blue button-down shirt, charcoal
+trousers — clears his throat audibly, visibly the most uncomfortable of
+the three.
+BEAT 2 (5-10s): CAMERA: push-in to a close-up on Dr. Tunde, LEFT-seated,
+only he speaks this line, not Mr. Yusuf (MIDDLE) or Mr. Kenneth (RIGHT):
+soft-spoken, careful, genuinely embarrassed: DR. TUNDE: "I was told this
+was a family lunch."
+BEAT 3 (10-15s): CAMERA: cut to Bella in the doorway, reacting. BELLA COLE
+— fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair pulled back neatly,
+designer Ankara-print silk wrap dress — turns to look directly at him, a
+sharp, sudden points-at-him gesture beginning.
+Mood: unexpected honesty from an unlikely source, breaking the tension.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "Kidnapped honestly."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday daylight,
+handheld camera drift, shallow depth of field. INTERIOR — the Cole family
+mansion sitting room, continuous scene. POSITION ANCHOR: seated on the
+sofa, left to right — DR. TUNDE ADEYEMI (LEFT), MR. YUSUF DANJUMA
+(MIDDLE), MR. KENNETH OSAZE (RIGHT); MRS. COLE standing near the sofa;
+FUNKE standing near the doorway; BELLA standing in the doorway.
+CAMERA (overall): a single push-in on Bella delivering the line, then a
+whip-turn as she exits.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, still pointing toward Dr.
+Tunde (LEFT-seated). BELLA COLE — fuller hourglass build, warm light fair
+skin, high cheekbones, large expressive hazel-green eyes, long dark wavy
+hair pulled back neatly, designer Ankara-print silk wrap dress —
+SPEAKING, only Bella speaks this line, dry and pointed: BELLA: "Thank you.
+At least one of us was kidnapped honestly."
+BEAT 2 (5-10s): CAMERA: holds as Bella turns sharply on her heel. Bella
+turns away from the room without waiting for a response, her expression
+somewhere between furious and darkly amused.
+BEAT 3 (10-15s): CAMERA: wide shot from behind her as she walks out of the
+sitting room, the three seated men (DR. TUNDE LEFT, MR. YUSUF MIDDLE, MR.
+KENNETH RIGHT) and Mrs. Cole left frozen in the frame behind her, nobody
+speaking.
+Mood: the scene's sharpest punchline, landed and walked away from in one
+motion. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — She walks out
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, bright warm Sunday daylight fading
+slightly as the mood sours, handheld camera drift, shallow depth of field.
+INTERIOR — the Cole family mansion, hallway leading from the sitting room
+to the front door, continuous scene.
+CAMERA (overall): tracks Bella down the hallway and out, then holds on a
+static wide shot of the sitting room left behind her.
+BEAT 1 (0-5s): CAMERA: tracking medium shot, following from behind and
+the side. BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair pulled
+back neatly, designer Ankara-print silk wrap dress — strides down the
+marble-floored hallway toward the front door, not looking back.
+BEAT 2 (5-10s): CAMERA: cut back to a static wide shot of the sitting
+room. MRS. COLE — refined and elegant, early-to-mid 50s, well-tailored
+Ankara buba and wrapper — stands frozen near the sofa; the three seated
+men (DR. TUNDE LEFT, MR. YUSUF MIDDLE, MR. KENNETH RIGHT) remain seated,
+nobody moving; FUNKE, near the doorway, exhales and presses a hand to her
+own forehead.
+BEAT 3 (10-15s): CAMERA: cut to the mansion's grand front door closing
+from the outside, a hard, decisive sound. The camera holds on the closed
+door for a beat, the house behind it gone completely silent.
+Mood: the comedy resolving into a real, sharp silence. Duration: 15
+seconds.
+
+================================================================================
+SCENE 4 — "WHAT SHE WON'T SAY OUT LOUD" (Clips 18-19 | 4:15-4:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Not now, Mummy."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, warm afternoon light, handheld
+camera drift, shallow depth of field. EXTERIOR — the Cole family mansion
+driveway, Ikoyi, Lagos, same afternoon.
+CAMERA (overall): opens on a wide shot establishing the driveway, then
+tightens to a medium two-shot as Mrs. Cole follows Bella out.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. EXTERIOR — a long paved
+driveway lined with manicured hedges, a grand gated frontage, several
+parked luxury vehicles, warm afternoon light, quiet suburban Ikoyi
+birdsong. BELLA COLE, a 34-year-old Nigerian woman — fuller hourglass
+build, warm light fair skin, high cheekbones, large expressive hazel-green
+eyes, long dark wavy hair pulled back neatly, designer Ankara-print silk
+wrap dress — stands beside her car, arms wrapped around herself, jaw
+tight, eyes bright — this is no longer comedy, her face reads real hurt.
+BEAT 2 (5-10s): CAMERA: medium two-shot as Mrs. Cole enters frame from the
+house behind her. MRS. COLE — Bella's mother, refined and elegant, early-
+to-mid 50s, light skin, well-tailored Ankara buba and wrapper,
+subtle gold jewelry — follows her out, slower now, some of her earlier
+performance visibly gone from her face. SPEAKING, only Mrs. Cole speaks
+this line, quiet, no longer arguing: MRS. COLE: "Bella."
+BEAT 3 (10-15s): CAMERA: holds the two-shot, Bella's back still turned.
+BELLA COLE — same build, skin, hair, Ankara-print wrap dress — SPEAKING,
+only Bella speaks this line, not turning around, quiet and tired: BELLA:
+"Not now, Mummy."
+Mood: the comedy cracking to reveal something genuinely raw underneath.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Before you what?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood family-drama style, warm afternoon light, handheld
+camera drift, shallow depth of field. EXTERIOR — the Cole family mansion
+driveway, continuous scene.
+CAMERA (overall): a slow push-in on Mrs. Cole's face as she tries to
+speak, cutting to Bella's car pulling away, then holding on Mrs. Cole
+alone in the driveway.
+BEAT 1 (0-5s): CAMERA: medium close-up on Mrs. Cole. MRS. COLE — Bella's
+mother, refined and elegant, early-to-mid 50s, light skin,
+well-tailored Ankara buba and wrapper — SPEAKING, only Mrs. Cole speaks
+this line, quieter than her usual register, almost pleading: MRS. COLE: "I
+only want to see you happy before I—"
+BEAT 2 (5-10s): CAMERA: cut to Bella, medium close-up, cutting her mother
+off. BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair pulled
+back neatly, designer Ankara-print silk wrap dress — SPEAKING, only Bella
+speaks this line, quiet, tired rather than angry: BELLA: "Before you what?
+Finish the sentence, Mummy. Before you what?" Mrs. Cole does not finish
+it — her mouth stays closed, she has no answer.
+BEAT 3 (10-15s): CAMERA: wide shot as Bella gets into her car and drives
+off down the driveway; camera holds, static, on Mrs. Cole standing alone
+in the empty driveway long after the car is gone, the performance
+completely gone from her face now, replaced by something that looks, for
+the first time in the episode, like fear.
+Mood: quiet devastation underneath the comedy, the episode's first real
+crack in Mrs. Cole's certainty. Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "THE MAN WHO ALREADY KNOWS HER" (Clips 20-23 | 4:45-5:45)
+================================================================================
+POSITION ANCHOR FOR THIS SCENE: MRS. COLE on the LEFT, ELIOT on the
+RIGHT, facing each other. Restate these positions in every clip of this
+scene.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Last month."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm gold gala uplighting
+against dark wood and marble, handheld camera drift, shallow depth of
+field. INTERIOR — an elegant charity gala ballroom, a five-star Lagos
+hotel, evening.
+CAMERA (overall): opens on a wide establishing shot of the gala, then
+settles into a medium two-shot, Mrs. Cole (LEFT) and Eliot (RIGHT), for
+the rest of the clip.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. INTERIOR — an elegant
+ballroom: crystal chandeliers overhead, round tables dressed in white
+linen with low floral centerpieces, a small stage and step-and-repeat
+banner for the charity cause, well-dressed guests circulating with
+champagne flutes, a live string quartet audible under the murmur of
+conversation. MRS. COLE, on the LEFT — Bella's mother, refined and
+elegant, early-to-mid 50s, light skin, wearing an elaborate
+champagne-gold gele and matching gold-threaded lace outfit, fine gold
+jewelry — is working the room, spots a familiar face, and crosses toward
+him.
+BEAT 2 (5-10s): CAMERA: medium two-shot forming, Mrs. Cole (LEFT), Eliot
+entering frame on the RIGHT. ELIOT, on the RIGHT — mid-30s, medium-tall
+lean-athletic build, warm mid-brown skin, low taper fade, trimmed
+mustache-and-goatee, wearing a well-tailored dark navy suit, no tie, top
+button open, a slim leather-strap watch — turns as she approaches,
+recognizing her with genuine warmth.
+BEAT 3 (10-15s): CAMERA: medium two-shot, both faces visible, Mrs. Cole
+(LEFT) and Eliot (RIGHT). MRS. COLE, LEFT — SPEAKING, only Mrs. Cole
+speaks this line, warm, matronly, delighted: MRS. COLE: "Eliot! When did
+you come back?" ELIOT, RIGHT — SPEAKING, only Eliot speaks this line,
+warm baritone-tenor: ELIOT: "Last month."
+Mood: warm, easy society-circle familiarity, no tension yet. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Anyone in mind?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm gold gala uplighting,
+handheld camera drift, shallow depth of field. INTERIOR — the gala
+ballroom, continuous scene. POSITION ANCHOR: MRS. COLE on the LEFT, ELIOT
+on the RIGHT.
+CAMERA (overall): medium two-shot throughout, holding steady to let the
+back-and-forth carry the beat.
+BEAT 1 (0-5s): CAMERA: medium two-shot, Mrs. Cole (LEFT), Eliot (RIGHT).
+MRS. COLE, LEFT — refined and elegant, early-to-mid 50s, light
+skin, elaborate champagne-gold gele and matching gold-threaded lace
+outfit, fine gold jewelry — SPEAKING, only Mrs. Cole speaks this line,
+warm and probing: MRS. COLE: "Oh, that's good. Such a hardworking,
+responsible man like you should be married by now. How's your wife?"
+BEAT 2 (5-10s): CAMERA: holds the same two-shot. ELIOT, RIGHT — mid-30s,
+medium-tall lean-athletic build, warm mid-brown skin, low taper fade,
+trimmed mustache-and-goatee, well-tailored dark navy suit — SPEAKING,
+only Eliot speaks this line, easy, a little rueful: ELIOT: "Not yet
+married. Still searching." MRS. COLE, LEFT — SPEAKING, only Mrs. Cole
+speaks this line, interested now: MRS. COLE: "Oh, interesting. Anyone in
+mind?"
+BEAT 3 (10-15s): CAMERA: push-in slightly on Eliot's face for his answer.
+ELIOT, RIGHT — same build, skin, hair, navy suit — SPEAKING, only Eliot
+speaks this line, simple, direct: ELIOT: "Yes." A beat passes between them
+as the gala continues around them, time compressing.
+Mood: warm curiosity about to tip into complication. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — "You know my Bella?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm gold gala uplighting,
+handheld camera drift, shallow depth of field. INTERIOR — the gala
+ballroom, continuous scene. POSITION ANCHOR: MRS. COLE on the LEFT, ELIOT
+on the RIGHT.
+CAMERA (overall): a slow push-in on both faces together, arriving on Mrs.
+Cole's face exactly as her expression changes.
+BEAT 1 (0-5s): CAMERA: medium two-shot, Mrs. Cole (LEFT), Eliot (RIGHT).
+ELIOT, RIGHT — mid-30s, medium-tall lean-athletic build, warm mid-brown
+skin, low taper fade, trimmed mustache-and-goatee, well-tailored dark navy
+suit — SPEAKING, only Eliot speaks this line, casual, not yet realizing
+the mistake: ELIOT: "I actually know Bella. I just found out she's your
+daughter."
+BEAT 2 (5-10s): CAMERA: push-in tightens on Mrs. Cole's face, LEFT side of
+frame. MRS. COLE, LEFT — refined and elegant, early-to-mid 50s,
+light skin, elaborate champagne-gold gele and matching gold-threaded
+lace outfit — her eyes change immediately, sharpening with sudden
+interest, SPEAKING, only Mrs. Cole speaks this line: MRS. COLE: "You know
+my Bella?"
+BEAT 3 (10-15s): CAMERA: quick cut to Eliot, RIGHT side of frame, close-
+up. ELIOT, RIGHT — same build, skin, hair, navy suit — SPEAKING, only
+Eliot speaks this line, realizing his mistake in real time, a half-wince:
+ELIOT: "Mrs. Cole—"
+Mood: a light social exchange curdling instantly into real stakes.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "That answer means trouble."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm gold gala uplighting,
+handheld camera drift, shallow depth of field. INTERIOR — the gala
+ballroom, continuous scene. POSITION ANCHOR: MRS. COLE on the LEFT, ELIOT
+on the RIGHT.
+CAMERA (overall): tight medium close-ups alternating between the two
+faces, ending on a two-shot holding Mrs. Cole's smile.
+BEAT 1 (0-5s): CAMERA: close-up on Mrs. Cole, LEFT. MRS. COLE, LEFT —
+refined and elegant, early-to-mid 50s, light skin, elaborate
+champagne-gold gele and matching gold-threaded lace outfit — SPEAKING,
+only Mrs. Cole speaks this line, direct, almost interrogating: MRS. COLE:
+"Do you like her?" A long pause follows on both faces.
+BEAT 2 (5-10s): CAMERA: close-up on Eliot, RIGHT, smiling reluctantly.
+ELIOT, RIGHT — mid-30s, medium-tall lean-athletic build, warm mid-brown
+skin, low taper fade, trimmed mustache-and-goatee, well-tailored dark navy
+suit — SPEAKING, only Eliot speaks this line: ELIOT: "Yes." MRS. COLE
+(V.O. is not needed here, she is visible; skip to Beat 3 for her next
+line).
+BEAT 3 (10-15s): CAMERA: pulls back to a medium two-shot, Mrs. Cole
+(LEFT), Eliot (RIGHT). MRS. COLE, LEFT — SPEAKING, only Mrs. Cole speaks
+this line, looking offended on his behalf: MRS. COLE: "And she said no?"
+ELIOT, RIGHT — SPEAKING, only Eliot speaks this line: ELIOT: "Several
+times." MRS. COLE, LEFT — SPEAKING: MRS. COLE: "That girl." ELIOT, RIGHT
+— SPEAKING, quickly: ELIOT: "Please don't interfere." MRS. COLE, LEFT —
+SPEAKING, smiling in a way that is not reassuring at all: MRS. COLE: "Of
+course." Eliot's own face stays easy, missing the warning entirely.
+Mood: a warm scene ending on a smile that promises complications. Duration:
+15 seconds.
+
+================================================================================
+SCENE 6 — "OPERATION GRANDCHILDREN" (Clips 24-30 | 5:45-7:30)
+================================================================================
+WARDROBE FOR THIS SCENE: a new day, a new occasion — Bella is NOT in the
+Scene 1 white dress or the Scene 3 Ankara wrap dress here. She wears a
+fitted, tight black designer knee-length dress, sleeveless, a thin gold
+bracelet, small gold stud earrings, nude heels — sharp office-appropriate
+black, distinct from every other outfit she wears elsewhere in this
+episode. Repeat this exact wardrobe description for Bella in every clip of
+this scene; do not revert to white or Ankara.
+BLOCKING NOTE FOR THIS SCENE: Bella and Mrs. Cole must NEVER be staged one
+directly behind the other. Every beat where both are visible states their
+angle to each other explicitly (e.g. "Bella stands at a slight angle to
+Mrs. Cole's right, a full arm's length apart, both faces fully open to
+camera") so neither ever blocks or doubles the other.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — "She brought police."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office, her private
+office space, daytime.
+CAMERA (overall): three distinct angles across the clip — an eye-level
+medium shot, then a low-angle push-in from near desk height, then a high-
+angle reaction shot from just inside the doorway — no single held camera
+position for the whole clip.
+BEAT 1 (0-5s): CAMERA: eye-level medium shot from the doorway, both women
+fully visible, standing apart, side by side rather than in a single file
+— Bella behind her desk on the LEFT of frame, Funke just inside the door
+on the RIGHT of frame, a clear gap of open floor between them, both faces
+fully open to camera. BELLA COLE, a 34-year-old Nigerian woman — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair worn loose and voluminous, wearing a
+fitted, tight black designer knee-length dress, sleeveless, small gold
+stud earrings, nude heels — is at her desk, typing. FUNKE ADEBAYO —
+curvier build, big natural afro tied loosely, bold gold hoop earrings, a
+fitted beige tight dress — enters quickly, SPEAKING, only Funke speaks
+this line, urgent: FUNKE: "Your mother is downstairs."
+BEAT 2 (5-10s): CAMERA: low-angle push-in from near desk height toward
+Bella's face, Funke still visible at the edge of frame on the RIGHT, never
+overlapping Bella's silhouette. BELLA COLE — same build, skin, hair, black
+dress, gold studs — doesn't look up right away, SPEAKING, only Bella
+speaks this line: BELLA: "Why?" FUNKE ADEBAYO — same build, afro, gold
+hoops, beige dress — hesitates visibly, not answering right away, her
+posture still fully separate from Bella's, not looming behind her.
+BEAT 3 (10-15s): CAMERA: high-angle shot from just inside the doorway,
+looking down slightly on both women, still clearly separated in frame,
+Bella on the LEFT rising from her chair, Funke on the RIGHT. BELLA COLE —
+same description — SPEAKING, only Bella speaks this line, pressing:
+BELLA: "Funke." FUNKE ADEBAYO — same description — SPEAKING, only Funke
+speaks this line, bracing herself: FUNKE: "She brought police." Bella
+rises fully into frame, her face going carefully blank.
+Mood: absurd stakes delivered with total sincerity. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — The reception
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office reception
+area, daytime, continuous scene.
+POSITION ANCHOR FOR THIS SCENE: standing at the reception desk, left to
+right and spaced a full arm's length apart, never overlapping — OFFICER
+BASSEY (LEFT, silent), MRS. COLE (CENTER), OFFICER ADAMU (RIGHT, speaking).
+Bella enters from the office corridor on the opposite side of the room,
+facing them at a distance, never positioned directly behind or in front of
+any of the three. Restate these positions and spacing in every clip of
+this scene.
+CAMERA (overall): a wide establishing shot, then a slow dolly-style push
+toward Bella from behind her own shoulder, then a reverse high wide shot
+from behind the reception desk looking back at Bella — three distinct
+angles, not one repeated setup.
+BEAT 1 (0-5s): CAMERA: wide establishing shot from the corridor mouth.
+INTERIOR — a modern open-plan corporate reception: glass partitions, a
+sleek reception desk, rows of employee desks visible through the glass
+beyond, floor-to-ceiling windows showing a Victoria Island skyline in
+bright daylight. Standing at the reception desk, spaced a full arm's
+length apart, left to right: OFFICER BASSEY (LEFT) — late-20s, lean build,
+full Nigerian police uniform, silent; MRS. COLE (CENTER) — Bella's mother,
+refined and elegant, early-to-mid 50s, light skin, well-tailored Ankara
+buba and wrapper, subtle gold jewelry; OFFICER ADAMU (RIGHT) — mid-40s,
+stocky build, full Nigerian police uniform with a name tag reading
+"ADAMU," thin mustache. Employees at the desks beyond the glass are
+visibly watching, phones already coming up to film.
+BEAT 2 (5-10s): CAMERA: cuts to a shot from just behind Bella's shoulder
+looking toward the reception desk, so both her profile and the three
+figures ahead of her are visible in the same frame, clearly separated by
+open floor space. BELLA COLE, a 34-year-old Nigerian woman — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair worn loose, fitted, tight black
+designer knee-length dress, sleeveless, nude heels — steps into reception,
+freezing at the sight of the two officers.
+BEAT 3 (10-15s): CAMERA: reverse angle, shot from behind the reception
+desk looking back across the room at Bella, so the three figures at the
+desk are in the foreground (still spaced apart, never overlapping) and
+Bella is clearly alone and separate in the background, fully visible, not
+obscured by anyone. Mrs. Cole (CENTER) spots Bella immediately, her whole
+posture sharpening.
+Mood: mortifying public tableau, played completely straight. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "Arrest her immediately!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office reception
+area, continuous scene. POSITION ANCHOR: standing at the reception desk,
+spaced a full arm's length apart, left to right — OFFICER BASSEY (LEFT,
+silent), MRS. COLE (CENTER), OFFICER ADAMU (RIGHT); BELLA facing them from
+across the open reception floor, standing well apart from all three, never
+behind or overlapping any of them.
+CAMERA (overall): a low-angle shot on Mrs. Cole for her accusation, a
+straight-on eye-level shot on Bella's reaction, then a wide two-shot
+holding both women fully separate in frame — three distinct angles.
+BEAT 1 (0-5s): CAMERA: low angle looking slightly up at Mrs. Cole, making
+her accusation feel oversized and theatrical, Officer Bassey and Officer
+Adamu visible either side of her, all three spaced apart. MRS. COLE,
+CENTER — Bella's mother, refined and elegant, early-to-mid 50s, light
+skin, well-tailored Ankara buba and wrapper — SPEAKING, only Mrs. Cole
+speaks this line, pointing directly across the room at Bella, imperious:
+MRS. COLE: "Officers. That's the girl. Arrest her immediately!"
+BEAT 2 (5-10s): CAMERA: cuts to a straight-on eye-level close-up on Bella
+alone, isolated in her own frame, clearly separate from her mother and the
+officers. BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair worn
+loose, fitted, tight black designer knee-length dress, sleeveless —
+SPEAKING, only Bella speaks this line, mortified: BELLA: "Mummy."
+BEAT 3 (10-15s): CAMERA: wide two-shot from the side, holding Bella on one
+side of frame and the reception-desk trio on the other, a clear gap of
+open floor between them at all times. Bella's eyes move from OFFICER
+BASSEY (LEFT, silent) to OFFICER ADAMU (RIGHT), then land on Mrs. Cole
+(CENTER), her expression a mix of disbelief and dawning horror at the
+employees watching behind the glass.
+Mood: public humiliation escalating in real time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — "Emotional obstruction"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office reception
+area, continuous scene. POSITION ANCHOR: standing at the reception desk,
+spaced a full arm's length apart, left to right — OFFICER BASSEY (LEFT,
+silent), MRS. COLE (CENTER), OFFICER ADAMU (RIGHT); BELLA facing them from
+across the open reception floor, well apart from all three.
+CAMERA (overall): a handheld close-up on Bella, a hard cut to a wider
+shot on Mrs. Cole to sell the scale of the accusation, then a slow push-in
+back to Bella's stillness — three distinct angles, fast comic rhythm.
+BEAT 1 (0-5s): CAMERA: handheld medium close-up on Bella, alone in frame.
+BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair worn
+loose, fitted, tight black designer knee-length dress, sleeveless —
+SPEAKING, only Bella speaks this line, to the officers, careful and
+measured: BELLA: "What crime did I commit?"
+BEAT 2 (5-10s): CAMERA: hard cut to a wider shot including all three
+figures at the reception desk, Mrs. Cole (CENTER) stepping slightly
+forward of Officer Bassey (LEFT) and Officer Adamu (RIGHT) without ever
+overlapping them, before either officer can answer. MRS. COLE, CENTER —
+refined and elegant, early-to-mid 50s, light skin, well-tailored Ankara
+buba and wrapper — SPEAKING, only Mrs. Cole speaks this line, jumping in
+ahead of the officers, fully serious: MRS. COLE: "Emotional obstruction
+and continuous attempted murder!"
+BEAT 3 (10-15s): CAMERA: slow push-in to a close-up on Bella alone. Bella
+closes her eyes slowly, absorbing the sheer absurdity of the accusation,
+saying nothing for a beat.
+Mood: the scene's biggest, most absurd line landed completely straight.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "Being unmarried is not an offence."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office reception
+area, continuous scene. POSITION ANCHOR: standing at the reception desk,
+spaced a full arm's length apart, left to right — OFFICER BASSEY (LEFT,
+silent), MRS. COLE (CENTER), OFFICER ADAMU (RIGHT); BELLA facing them from
+across the open reception floor, well apart from all three.
+CAMERA (overall): a close-up on Officer Adamu, a quick cross-cut between
+Bella and Mrs. Cole's overlapping pleas, then a level medium close-up on
+Officer Adamu's verdict — four distinct framings across the clip.
+BEAT 1 (0-5s): CAMERA: close-up on Officer Adamu, RIGHT, isolated in his
+own frame. OFFICER ADAMU, RIGHT — mid-40s, stocky build, full Nigerian
+police uniform, name tag reading "ADAMU," thin mustache — clears his
+throat audibly, awkward, before anyone else speaks.
+BEAT 2 (5-10s): CAMERA: quick cross-cut — first a close-up on Bella alone,
+then a close-up on Mrs. Cole alone, never sharing one frame in this beat
+so their overlapping lines read as two separate, clearly distinct people
+talking over each other rather than one blended voice. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, long dark
+wavy hair worn loose, fitted, tight black designer knee-length dress,
+sleeveless — SPEAKING, only Bella speaks this line, pleading, to the
+officers: BELLA: "Officers, please, I am her daughter." MRS. COLE, CENTER
+— refined and elegant, early-to-mid 50s, light skin, well-tailored Ankara
+buba and wrapper — SPEAKING, only Mrs. Cole speaks this line, immediately,
+overlapping: MRS. COLE: "Officer, please arrest her!"
+BEAT 3 (10-15s): CAMERA: level medium close-up on Officer Adamu, RIGHT,
+only he speaks this line, not Officer Bassey (LEFT, who remains silent
+throughout, visible at the far edge of frame), measured, formal, visibly
+trying not to smile: OFFICER ADAMU: "Madam... being unmarried is not an
+offence."
+Mood: the absurdity finally punctured by a straight-faced authority
+figure. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — "A future."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office reception
+area, continuous scene. POSITION ANCHOR: standing at the reception desk,
+spaced a full arm's length apart, left to right — OFFICER BASSEY (LEFT,
+silent), MRS. COLE (CENTER), OFFICER ADAMU (RIGHT); BELLA facing them from
+across the open reception floor, well apart from all three.
+CAMERA (overall): a medium shot on Mrs. Cole, a low-angle push-in as her
+outburst peaks, then a high wide shot pulling back to include the glass
+partition and the watching employees — three distinct angles building in
+scale.
+BEAT 1 (0-5s): CAMERA: medium shot on Mrs. Cole, CENTER, isolated from the
+officers on either side by visible open space. MRS. COLE, CENTER —
+refined and elegant, early-to-mid 50s, light skin, well-tailored Ankara
+buba and wrapper — SPEAKING, only Mrs. Cole speaks this line, pointing
+across the room at Bella again: MRS. COLE: "Then arrest her for wasting my
+time." Cut to a separate close-up on BELLA COLE — fuller hourglass build,
+warm light fair skin, high cheekbones, fitted, tight black designer knee-
+length dress, sleeveless — SPEAKING, only Bella speaks this line,
+exasperated: BELLA: "Mummy!"
+BEAT 2 (5-10s): CAMERA: low-angle push-in on Mrs. Cole's face alone as she
+turns fully dramatic, tears now visible. MRS. COLE, CENTER — same
+description — turns toward Officer Adamu (RIGHT), still a clear arm's
+length from him, now crying hysterically, SPEAKING, only Mrs. Cole speaks
+this line: MRS. COLE: "I have advised. I have prayed. I have introduced.
+She has rejected everybody."
+BEAT 3 (10-15s): CAMERA: high wide shot pulling back to include the glass
+partition and the watching employees behind it, phones raised, Bella
+clearly separate and alone on one side of the frame. BELLA COLE — same
+description — looks around at her mortified colleagues, SPEAKING, only
+Bella speaks this line: BELLA: "You brought the Nigerian Police Force to
+my office because I refused a date?" MRS. COLE, CENTER — SPEAKING, only
+Mrs. Cole speaks this line, composed again instantly: MRS. COLE: "Not a
+date." A beat passes. MRS. COLE: "A future." OFFICER ADAMU, RIGHT, is
+visibly fighting not to smile, his shoulders shaking slightly with
+suppressed laughter; OFFICER BASSEY, LEFT, silent, has given up and looks
+down at his own boots.
+Mood: peak absurdity, played with total sincerity by everyone except the
+officers' visible restraint. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "A warrant"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, bright clean daytime office
+lighting, shallow depth of field. INTERIOR — Bella's office reception
+area, continuous scene, the officers now stepping back, the crowd
+dispersing.
+CAMERA (overall): a side-on two-shot for the private exchange, a slow
+push-in on Mrs. Cole's face alone for the emotional turn, then a wide
+receding shot as the officers leave — three distinct angles.
+BEAT 1 (0-5s): CAMERA: side-on medium two-shot, Bella and her mother
+standing face to face, side by side rather than one in front of the
+other, a visible arm's length apart, both faces fully open to camera,
+Officer Bassey and Officer Adamu visible but separate in the background
+near the reception desk. BELLA COLE — fuller hourglass build, warm light
+fair skin, high cheekbones, long dark wavy hair worn loose, fitted, tight
+black designer knee-length dress, sleeveless — SPEAKING, only Bella
+speaks this line, low and furious: BELLA: "Mummy, you cannot arrest me
+into matrimony."
+BEAT 2 (5-10s): CAMERA: slow push-in to a close-up on Mrs. Cole's face
+alone, Bella now just out of frame at the edge rather than blocking her.
+MRS. COLE — refined and elegant, early-to-mid 50s, light skin, well-
+tailored Ankara buba and wrapper — SPEAKING, only Mrs. Cole speaks this
+line, composed, almost wounded: MRS. COLE: "Then stop behaving like
+marriage requires a warrant."
+BEAT 3 (10-15s): CAMERA: wide receding shot as the two officers quietly
+withdraw toward the elevator in the background — they were never
+genuinely going to arrest anyone, this was always meant only to frighten
+Bella. Bella's face stays furious, arms crossed, standing fully visible
+beside her mother rather than behind her; Mrs. Cole's face, equally fully
+visible beside her daughter, shows a flicker of something underneath the
+performance — real fear that Bella has actually given up.
+Mood: comedy resolving into real emotional stakes, the scene's true
+subtext surfacing for the first time. Duration: 15 seconds.
+
+================================================================================
+SCENE 7 — "WHAT FUNKE ACTUALLY SAID" (Clips 31-36 | 7:30-9:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — "With men."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm evening light fading toward
+dusk, handheld camera drift, shallow depth of field. INTERIOR/EXTERIOR —
+Bella's apartment balcony, evening.
+CAMERA (overall): opens on a wide shot establishing the balcony and the
+skyline, then settles into a medium two-shot between Bella and Funke.
+BEAT 1 (0-5s): CAMERA: wide establishing shot. EXTERIOR — Bella's private
+balcony off her Lekki Phase 1 apartment: floor-to-ceiling sliding doors
+open onto the balcony, a skyline/lagoon view at dusk, two outdoor lounge
+chairs, soft recessed lighting, potted plants along the railing. BELLA
+COLE, a 34-year-old Nigerian woman — fuller hourglass build, warm light
+fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose and slightly tousled, wearing a soft, visibly expensive
+oversized faded-pink designer t-shirt — sits in one of the lounge chairs,
+staring out at the skyline. FUNKE ADEBAYO — curvier build, big natural
+afro tied loosely, bold gold hoop earrings, a fitted beige tight dress —
+sits in the other chair beside her.
+BEAT 2 (5-10s): CAMERA: medium two-shot. BELLA COLE — same description —
+SPEAKING, only Bella speaks this line, quiet and final: BELLA: "I am
+done." FUNKE ADEBAYO — same description — SPEAKING, only Funke speaks
+this line, gently probing: FUNKE: "With your mother?"
+BEAT 3 (10-15s): CAMERA: push-in on Bella's face. BELLA COLE — same
+description — SPEAKING, only Bella speaks this line, flat: BELLA: "With
+men." Funke says nothing yet, studying her friend's face for a long
+moment.
+Mood: quiet, exhausted honesty replacing the day's comedy. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — "That's different."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm evening light fading toward
+dusk, handheld camera drift, shallow depth of field. EXTERIOR — Bella's
+apartment balcony, continuous scene.
+CAMERA (overall): a slow, static two-shot, letting Funke's escalating
+insight carry the beat without any camera movement to compete with it.
+BEAT 1 (0-5s): CAMERA: medium two-shot. FUNKE ADEBAYO — curvier build, big
+natural afro tied loosely, bold gold hoop earrings, brightly patterned
+outfit — SPEAKING, only Funke speaks this line, gentle but firm: FUNKE:
+"No, Bella." A beat of silence follows.
+BEAT 2 (5-10s): CAMERA: holds the same two-shot. FUNKE ADEBAYO — same
+description — SPEAKING, only Funke speaks this line, continuing: FUNKE:
+"You're done being disappointed." Another beat of silence follows.
+BEAT 3 (10-15s): CAMERA: push-in slightly on both faces. FUNKE ADEBAYO —
+same description — SPEAKING, only Funke speaks this line: FUNKE: "That's
+different." BELLA COLE — fuller hourglass build, warm light fair skin,
+high cheekbones, long dark wavy hair loose and slightly tousled, soft
+oversized faded-pink designer t-shirt — says nothing, absorbing it, her
+eyes glassy but not yet crying.
+Mood: real, unshowy friendship, no jokes, no shouting. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — "Pay rent for damage somebody else caused."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm evening light now mostly
+dusk-blue, handheld camera drift, shallow depth of field. EXTERIOR —
+Bella's apartment balcony, continuous scene.
+CAMERA (overall): a single slow push-in on Funke across the whole clip,
+arriving on a close-up exactly as the line lands.
+BEAT 1 (0-5s): CAMERA: medium close-up on Funke, push-in beginning. FUNKE
+ADEBAYO — curvier build, big natural afro tied loosely, bold gold hoop
+earrings, a fitted beige tight dress — SPEAKING, only Funke speaks this
+line, steady, caring: FUNKE: "You are not protecting your heart anymore."
+BEAT 2 (5-10s): CAMERA: push-in continuing, closer now. FUNKE ADEBAYO —
+same description — SPEAKING, only Funke speaks this line: FUNKE: "You're
+making every new person pay rent for damage somebody else caused."
+BEAT 3 (10-15s): CAMERA: cut to Bella's face, close-up, still and quiet.
+BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and slightly tousled, soft oversized faded-pink designer t-shirt — says
+nothing at all, the truth of the line visibly landing on her face.
+Mood: the emotional center of the scene, quiet and undeniable. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 34 | 8:15-8:30 — "What about Eliot?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, dusk-blue evening light,
+handheld camera drift, shallow depth of field. EXTERIOR — Bella's
+apartment balcony, continuous scene.
+CAMERA (overall): a quick two-shot exchange, cutting on Funke's noticing
+reaction.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose and slightly tousled, soft
+oversized faded-pink designer t-shirt — SPEAKING, only Bella speaks this
+line, quiet, almost to herself: BELLA: "And Eliot?"
+BEAT 2 (5-10s): CAMERA: cut to Funke, close-up, her face changing. FUNKE
+ADEBAYO — curvier build, big natural afro tied loosely, bold gold hoop
+earrings, a fitted beige tight dress — reacts visibly, recognizing this as
+the first time Bella has brought his name up herself, unprompted.
+BEAT 3 (10-15s): CAMERA: holds on Funke. FUNKE ADEBAYO — same description
+— SPEAKING, only Funke speaks this line, careful, curious: FUNKE: "What
+about Eliot?" Cut to Bella's face, visibly regretting having said his
+name out loud at all.
+Mood: a small crack in Bella's guard, immediately noticed by the one
+person who would notice. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 35 | 8:30-8:45 — "Is this not spiritual?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, dusk-blue evening light,
+handheld camera drift, shallow depth of field. EXTERIOR — Bella's
+apartment balcony, continuous scene.
+CAMERA (overall): medium two-shot, a lighter comic register returning
+after the heavier beat.
+BEAT 1 (0-5s): CAMERA: medium two-shot. FUNKE ADEBAYO — curvier build, big
+natural afro tied loosely, bold gold hoop earrings, brightly patterned
+outfit — SPEAKING, only Funke speaks this line, teasing but genuinely
+curious: FUNKE: "But babes. Tracing the track record of your
+relationships, are you sure this thing is not spiritual?"
+BEAT 2 (5-10s): CAMERA: cut to Bella, close-up, incredulous. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, long dark
+wavy hair loose and slightly tousled, soft oversized faded-pink designer
+t-shirt — SPEAKING, only Bella speaks this line, half-laughing: BELLA:
+"Spiritual? Oh please, babes. How can a smart, logical girl like you
+think of this as a spiritual issue? Those guys are all just bad
+choices."
+BEAT 3 (10-15s): CAMERA: cut back to Funke, unbothered by the pushback.
+FUNKE ADEBAYO — same description — SPEAKING, only Funke speaks this line,
+insistent: FUNKE: "Coincidences? These are too many to be coincidences.
+Besides, this is Africa."
+Mood: warm comic banter, the friendship's real texture. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 36 | 8:45-9:00 — "Might be overthinking though."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, dusk-blue evening light, warm
+apartment glow spilling onto the balcony, handheld camera drift, shallow
+depth of field. EXTERIOR — Bella's apartment balcony, continuous scene.
+CAMERA (overall): medium two-shot throughout, ending on both women
+laughing together, camera holding steady to let the release of tension
+read naturally.
+BEAT 1 (0-5s): CAMERA: medium two-shot. BELLA COLE — fuller hourglass
+build, warm light fair skin, high cheekbones, long dark wavy hair loose
+and slightly tousled, soft oversized faded-pink designer t-shirt —
+SPEAKING, only Bella speaks this line, dismissive but affectionate:
+BELLA: "Babes, stop overthinking. There's nothing wrong with me
+spiritually. Besides, I don't even believe in all those jargons. Like one
+spiritual thing will keep men away from me? Not logical."
+BEAT 2 (5-10s): CAMERA: cut to Funke, same two-shot framing. FUNKE ADEBAYO
+— curvier build, big natural afro tied loosely, bold gold hoop earrings,
+a fitted beige tight dress — SPEAKING, only Funke speaks this line, easy,
+letting it go: FUNKE: "Life is spiritual. It's beyond what we see in the
+natural. But then, I might be overthinking though."
+BEAT 3 (10-15s): CAMERA: holds the two-shot as both women break into
+genuine laughter together, the tension of the whole day finally releasing,
+the skyline glowing behind them in the last of the dusk light.
+Mood: warm release, friendship as the actual anchor of the episode.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 8 — "THE BOOK" (Clips 37-41 | 9:00-10:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 37 | 9:00-9:15 — Weeks later, a knock
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm indoor evening
+lighting, transitioning from the previous scene's balcony night into a
+private interior, slow handheld camera drift, shallow depth of field.
+CAMERA (overall): opens with a brief transitional exterior beat marking
+time passing, then settles into a static medium shot on Bella's apartment
+door for the rest of the clip.
+BEAT 1 (0-5s): CAMERA: wide exterior transition shot — a beautiful,
+clearly expensive high-rise apartment tower in Lekki Phase 1, Lagos, at
+evening, its windows lit floor by floor against a darkening sky, signaling
+that weeks have quietly passed since the last scene.
+BEAT 2 (5-10s): CAMERA: cut to a static medium shot, INTERIOR — the
+private entry hallway of Bella's high-rise apartment: a short marble-
+floored corridor, discreet pendant lighting, a solid pale wood door with a
+brass handle and peephole, entirely consistent with the building's high-
+end finish. A knock sounds at the door.
+BEAT 3 (10-15s): CAMERA: holds the same static medium shot as the door
+opens. BELLA COLE, a 34-year-old Nigerian woman — fuller hourglass build,
+roughly 5'6', warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair pulled back loosely, wearing a soft,
+visibly expensive oversized grey designer t-shirt and matching soft jogger
+shorts, at-home loungewear — opens the door to find ELIOT standing
+there, a Nigerian man in his mid-30s, medium-tall lean-athletic build,
+warm mid-brown skin, low taper fade haircut, trimmed mustache-and-goatee,
+warm gap-toothed smile, wearing a well-fitted pale-blue linen shirt
+sleeves rolled to the forearm and tailored chinos, holding a wrapped
+package in both hands, looking pleased with himself.
+Mood: warm anticipation, the specific pleasure of an unexpected visitor at
+your own door. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 38 | 9:15-9:30 — "What is this?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm interior evening
+lighting spilling from the hallway, handheld camera drift, shallow depth
+of field. INTERIOR — Bella's apartment entry hallway, continuous scene.
+CAMERA (overall): static medium two-shot in the doorway throughout, camera
+holding still to let the exchange play out uninterrupted.
+BEAT 1 (0-5s): CAMERA: medium two-shot in the doorway. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair pulled back loosely, soft oversized
+grey designer t-shirt and jogger shorts — looks at the package in his
+hands, surprised, clear Lagos-Nigerian alto: BELLA: "What is this?"
+BEAT 2 (5-10s): CAMERA: holds the same doorway two-shot. ELIOT — mid-
+30s, medium-tall lean-athletic build, warm mid-brown skin, low taper fade,
+trimmed mustache-and-goatee, pale-blue linen shirt sleeves rolled,
+tailored chinos — holds the package out to her, warm baritone-tenor, a
+touch of shyness under the usual confidence: ELIOT: "You mentioned once —
+ONE time, in passing, months ago — that you'd been hunting for this book
+for years. Out of print, everywhere."
+BEAT 3 (10-15s): CAMERA: pushes in slightly as she takes it. Bella takes
+the package from him, beginning to unwrap it, going still as she
+recognizes the cover underneath the paper, her expression shifting from
+curiosity to disbelief.
+Mood: quiet devotion landing, played warm and sincere rather than grand.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 39 | 9:30-9:45 — "Where did you even find this?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm interior evening
+lighting, handheld camera drift, shallow depth of field. INTERIOR —
+Bella's apartment entry hallway, continuous scene.
+CAMERA (overall): tightens from the doorway two-shot into alternating
+close-ups on each face as the exchange deepens.
+BEAT 1 (0-5s): CAMERA: close-up on Bella and the book together. BELLA
+COLE — fuller hourglass build, warm light fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair pulled back
+loosely, soft oversized grey designer t-shirt — turns the book over in her
+hands, genuinely stunned, clear Lagos-Nigerian alto: BELLA: "Where did you
+even FIND this?"
+BEAT 2 (5-10s): CAMERA: reframe to a close-up on Eliot. ELIOT — mid-
+30s, medium-tall lean-athletic build, warm mid-brown skin, low taper fade,
+trimmed mustache-and-goatee, pale-blue linen shirt, tailored chinos —
+gives a rueful grin, scratching the back of his neck, warm baritone-tenor,
+playful Lagos-Nigerian accent: ELIOT: "Long story. Three bookshops, one
+very suspicious online seller, and a small argument with a courier."
+BEAT 3 (10-15s): CAMERA: pulls back slightly to the doorway two-shot.
+Bella looks up at him properly now, studying his face for the first time
+with real attention rather than her usual deflecting humor, the book held
+against her chest.
+Mood: admiration breaking through her guard, quietly. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 40 | 9:45-10:00 — "You went looking for it?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm interior evening
+lighting, handheld camera drift, shallow depth of field. INTERIOR —
+Bella's apartment entry hallway, continuous scene.
+CAMERA (overall): slows to a near-still two-shot, the stillness signaling
+the scene's shift from banter into something more sincere.
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, near-static. BELLA COLE —
+fuller hourglass build, warm light fair skin, high cheekbones, large
+expressive hazel-green eyes, long dark wavy hair pulled back loosely, soft
+oversized grey designer t-shirt — asks quietly, no longer performing
+skepticism, clear Lagos-Nigerian alto, softer than before: BELLA: "You
+went looking for it?"
+BEAT 2 (5-10s): CAMERA: reframe to a matching medium close-up on Eliot,
+same stillness. ELIOT — mid-30s, medium-tall lean-athletic build,
+warm mid-brown skin, low taper fade, trimmed mustache-and-goatee, pale-
+blue linen shirt — answers simply, no jokes this time, direct and
+sincere, warm baritone-tenor: ELIOT: "Yes."
+BEAT 3 (10-15s): CAMERA: holds on Bella. Bella searches his face for the
+catch, the joke, the deflection — and doesn't find one, her own
+expression softening further, clear Lagos-Nigerian alto, quieter still:
+BELLA: "Why?"
+Mood: sincerity replacing comedy, the scene's emotional center arriving.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 41 | 10:00-10:15 — "I was listening."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-comedy-drama style, warm interior evening
+lighting, slow handheld camera drift, shallow depth of field. INTERIOR —
+Bella's apartment entry hallway, continuous scene.
+CAMERA (overall): a single slow push-in across the whole clip, medium
+close-up to close-up, arriving on Bella's face exactly as the beat lands.
+BEAT 1 (0-5s): CAMERA: medium close-up on Eliot, push-in beginning. ELIOT
+— mid-30s, medium-tall lean-athletic build, warm mid-brown skin, low
+taper fade, trimmed mustache-and-goatee, pale-blue linen shirt sleeves
+rolled, tailored chinos — answers steadily, sincere, no performance in it
+at all, warm baritone-tenor, Lagos-Nigerian accent: ELIOT: "Because you
+said you wanted it, and I was listening."
+BEAT 2 (5-10s): CAMERA: cut to a close-up on Bella, push-in continuing.
+BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair pulled
+back loosely, soft oversized grey designer t-shirt — doesn't answer,
+doesn't invite him in, a long beat passing between them in the doorway
+light, the book still held against her chest.
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up on Bella's
+face. She doesn't need to invite him in — something has already shifted,
+visibly, on her face: her guard just slightly, unmistakably down, a small,
+unguarded almost-smile forming before she can stop it.
+Mood: quiet devotion landing fully, a real turning point played warm
+rather than dramatic. Duration: 15 seconds.
+
+================================================================================
+SCENE 9 — "GOD'S APOLOGY" (Clips 42-45 | 10:15-11:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 42 | 10:15-10:30 — "God's apology to me."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm golden lamp light against a
+darkened room, night, handheld camera drift, shallow depth of field.
+INTERIOR — Bella's apartment bedroom, later that night.
+CAMERA (overall): opens on a soft establishing shot of the room, then
+settles into a close-up on Bella for the phone call, holding steady to
+let her private, unguarded voice carry the beat. ONLY BELLA IS VISIBLE ON
+SCREEN in this clip — Funke is heard only, never shown.
+BEAT 1 (0-5s): CAMERA: soft medium shot establishing the room. INTERIOR —
+Bella's high-rise apartment bedroom in Lekki Phase 1, Lagos, at night:
+warm golden lamp light against a darkened room, floor-to-ceiling windows
+showing a distant lit skyline, the wrapped book now resting on her glass-
+and-brass nightstand. BELLA COLE, a 34-year-old Nigerian woman — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose and slightly tousled, wearing
+a soft, visibly expensive oversized grey designer t-shirt — is curled
+comfortably on her bed, phone already to her ear, mid-call, her day's
+makeup off.
+BEAT 2 (5-10s): CAMERA: push-in to a close-up on her face. She speaks
+softly, wondering, almost to herself as much as to the person on the
+phone, clear Lagos-Nigerian alto: BELLA (soft, wondering): "Funke. I think
+this man might genuinely be God's apology to me."
+BEAT 3 (10-15s): CAMERA: holds the close-up, static. A female voice —
+FUNKE ADEBAYO, Bella's best friend, heard only through the phone in this
+episode, high-energy, fast, loud, theatrical Lagos-Nigerian accent —
+responds instantly, dry and completely unimpressed (female V.O.,
+audio-only): FUNKE: "God doesn't owe you an apology, Ada." Bella's mouth
+stays closed and does not move during this line — this dialogue belongs
+entirely to the unseen caller — and her face breaks into a startled laugh
+only after the line finishes.
+Mood: warm, private, a guard coming all the way down for the first time.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 43 | 10:30-10:45 — "You know what I mean!"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm golden lamp light, night,
+handheld camera drift, shallow depth of field. INTERIOR — Bella's
+apartment bedroom, continuous scene. ONLY BELLA IS VISIBLE ON SCREEN;
+Funke is heard only, never shown.
+CAMERA (overall): stays in close-up throughout, static, letting the comic
+back-and-forth of the call play out on Bella's face without any camera
+movement competing for attention.
+BEAT 1 (0-5s): CAMERA: close-up on Bella, static. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose and slightly tousled, soft
+oversized grey designer t-shirt — laughs, batting at the air with her free
+hand as if swatting the comment away, clear Lagos-Nigerian alto: BELLA
+(laughing): "You know what I mean!"
+BEAT 2 (5-10s): CAMERA: holds the same close-up. A female voice — FUNKE
+ADEBAYO, heard only through the phone, high-energy, fast, loud, theatrical
+Lagos-Nigerian accent — continues (female V.O., audio-only), teasing but
+pointed, building toward something: FUNKE: "I know what you mean, and I'm
+also making sure YOU heard what you just said out loud—" Bella's mouth
+stays closed and does not move during this line — she is silently
+listening, this dialogue is audio-only and belongs entirely to Funke, not
+to Bella.
+BEAT 3 (10-15s): CAMERA: holds, static, watching anticipation build on
+Bella's face. Bella's smile widens, half-embarrassed, half-delighted,
+waiting for the punchline she already knows is coming, saying nothing yet,
+her mouth staying closed and still through the pause.
+Mood: comic warmth between old friends, a private joy allowed to just be
+silly for a moment. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 44 | 10:45-11:00 — "Retired three months ago."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm golden lamp light, night,
+handheld camera drift, shallow depth of field. INTERIOR — Bella's
+apartment bedroom, continuous scene. ONLY BELLA IS VISIBLE ON SCREEN;
+Funke is heard only, never shown.
+CAMERA (overall): a static close-up through the punchline, then a slow,
+quiet pull-back to a medium shot as her laughter fades into something more
+serious.
+BEAT 1 (0-5s): CAMERA: close-up on Bella, static, her mouth staying closed
+and still throughout this beat. A female voice — FUNKE ADEBAYO, heard only
+through the phone, high-energy, loud, theatrical Lagos-Nigerian accent —
+lands the line, emphatic (female V.O., audio-only): FUNKE: "—because that
+is a BIG sentence for a woman who was 'retired' three months ago." Bella
+does not speak or move her mouth during this line at all — it belongs
+entirely to the unseen caller.
+BEAT 2 (5-10s): CAMERA: holds the close-up. BELLA COLE — fuller hourglass
+build, warm light fair skin, high cheekbones, large expressive hazel-green
+eyes, long dark wavy hair loose and slightly tousled, soft oversized grey
+designer t-shirt — laughs at herself, genuinely delighted, shaking her
+head against her pillow.
+BEAT 3 (10-15s): CAMERA: begins a slow pull-back to a medium shot as her
+laugh fades. The laugh fades slowly on its own, unforced; her face turning
+thoughtful, then, gradually, suddenly serious, the humor draining out of
+her expression in real time.
+Mood: laughter tipping quietly into something more honest, the tonal hinge
+of the scene. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 45 | 11:00-11:15 — "I'm not afraid, Funke."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood romantic-drama style, warm golden lamp light dimming
+very slightly for intimacy, night, camera holding almost entirely still,
+shallow depth of field. INTERIOR — Bella's apartment bedroom, continuous
+scene. ONLY BELLA IS VISIBLE ON SCREEN; she has no unseen-caller dialogue
+in this clip to guard against, but her own dialogue must be sole-sourced
+to her, spoken aloud, mouth moving naturally on her own lines only.
+CAMERA (overall): a single, slow, quiet push-in across the whole clip
+arriving on a tight close-up of Bella's unguarded face — no cuts, the
+stillness itself carrying the emotional weight.
+BEAT 1 (0-5s): CAMERA: medium close-up, push-in just beginning. BELLA
+COLE — fuller hourglass build, warm light fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair loose and slightly
+tousled, soft oversized grey designer t-shirt — speaks quietly, honestly,
+no performance left in her voice at all, clear Lagos-Nigerian alto: BELLA
+(quiet, honest): "For the first time since Adrian, I'm not afraid,
+Funke."
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a close-up. A pause on the
+line; Bella stares at nothing in particular, meaning the sentence
+completely, no trace of a joke behind her eyes now.
+BEAT 3 (10-15s): CAMERA: push-in arrives at a tight close-up on her face,
+holding, static. The camera simply holds on her unguarded expression —
+warm, open, entirely undefended — the stillness itself the point, a quiet
+foreboding underneath the warmth that the audience feels even though Bella
+doesn't yet.
+Mood: total emotional honesty, exactly what makes the next scene
+devastating by contrast. Duration: 15 seconds.
+
+================================================================================
+SCENE 10 — "THE STATUS" (Clips 46-50 | 11:15-12:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 46 | 11:15-11:30 — Scrolling
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim blue-toned night lighting
+from a bedside lamp and the cold glow of a phone screen, handheld camera
+drift, shallow depth of field. INTERIOR — Bella's apartment bedroom, a
+single ordinary Thursday night, weeks later.
+CAMERA (overall): opens on a relaxed wide-ish shot establishing the
+ordinary night, then tightens steadily toward her face and the phone
+screen across the clip, anticipating the moment everything changes.
+BEAT 1 (0-5s): CAMERA: medium shot, relaxed. INTERIOR — Bella's high-rise
+apartment bedroom in Lekki Phase 1, Lagos, at night, an ordinary Thursday:
+dim warm bedside lamp light mixing with the cool blue glow of a phone
+screen, the room otherwise dark and quiet. BELLA COLE, a 34-year-old
+Nigerian woman — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and slightly tousled, wearing a soft, visibly expensive oversized faded-
+pink designer t-shirt — lies back against her pillows, casual and
+relaxed, scrolling her phone one-handed.
+BEAT 2 (5-10s): CAMERA: tightens to a medium close-up. Her thumb scrolls
+fast through WhatsApp statuses, barely slowing for any of them, the
+phone's glow flickering across her face, her expression bored, unbothered,
+ordinary.
+BEAT 3 (10-15s): CAMERA: pushes in further to a close-up on her thumb and
+the screen. Her thumb stops dead on a photo posted by one of Eliot's
+friends; she leans in, zooming with two fingers, her body going very
+slightly still.
+Mood: an ordinary night curdling into dread in a single frozen instant.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 47 | 11:30-11:45 — Three changes in her face
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim blue-toned night lighting,
+phone-screen glow on her face, camera holding almost entirely still,
+shallow depth of field. INTERIOR — Bella's apartment bedroom, continuous
+scene.
+CAMERA (overall): a single locked-off close-up on Bella's face for the
+entire clip, deliberately not cutting to the screen at all — we hold
+tight on her face, not the phone, exactly as the moment demands.
+BEAT 1 (0-5s): CAMERA: tight close-up on Bella's face, static, phone-glow
+lighting her from below. BELLA COLE — fuller hourglass build, warm light
+fair skin, high cheekbones, large expressive hazel-green eyes, long dark
+wavy hair loose and slightly tousled, soft oversized faded-pink designer
+t-shirt — stares at her phone screen just out of frame, her brow
+furrowing, the first change: confusion.
+BEAT 2 (5-10s): CAMERA: holds the same tight close-up, unmoving. Her
+expression shifts to the second change: disbelief, her lips parting
+slightly, eyes widening a fraction, no sound from her at all.
+BEAT 3 (10-15s): CAMERA: still the same locked-off close-up. The third
+change settles underneath both of the others: something colder, her
+expression hardening and going still, all at once, within under four
+seconds total across the clip.
+Mood: silent, controlled devastation — more unsettling than any scream
+would be. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 48 | 11:45-12:00 — The trembling hand
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim blue-toned night lighting,
+phone-screen glow, camera holding still with one small, deliberate
+movement, shallow depth of field. INTERIOR — Bella's apartment bedroom,
+continuous scene.
+CAMERA (overall): static close-up on her hand and phone for the first two
+beats, then a small, deliberate pull-back to a medium shot as she sets the
+phone down — the pull-back itself performing the "putting it away"
+gesture.
+BEAT 1 (0-5s): CAMERA: close-up on her hand holding the phone, static.
+BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and slightly tousled, soft oversized faded-pink designer t-shirt — her
+hand trembles once, visibly, around the phone, the screen's glow unsteady
+with the small shake.
+BEAT 2 (5-10s): CAMERA: holds the same close-up. She forces her hand
+still, deliberately, her jaw tightening with the effort, knuckles briefly
+whitening around the phone before she consciously loosens her grip.
+BEAT 3 (10-15s): CAMERA: pulls back to a medium shot as she moves. She
+sets the phone down face-up on the bed beside her, very deliberately,
+screen still glowing faintly in the dark room, and does not look at it
+again.
+Mood: physical control being imposed by sheer will over something close to
+breaking. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 49 | 12:00-12:15 — The tear
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim blue-toned night lighting,
+near-total quiet, camera holding completely still, shallow depth of field.
+INTERIOR — Bella's apartment bedroom, continuous scene.
+CAMERA (overall): one locked-off medium close-up for the entire clip, no
+movement at all — the stillness of the frame matches the stillness of her
+body, the two reinforcing each other.
+BEAT 1 (0-5s): CAMERA: medium close-up, static. BELLA COLE — fuller
+hourglass build, warm light fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose and slightly tousled, soft
+oversized faded-pink designer t-shirt — stares straight up at the ceiling,
+unmoving, the phone dark and silent beside her on the bed.
+BEAT 2 (5-10s): CAMERA: holds, unchanged. She does not reach for the
+phone again. Not yet. Total stillness, total silence, only the faint
+sound of her own breathing.
+BEAT 3 (10-15s): CAMERA: still the same locked-off shot. A single tear
+runs sideways down her temple, tracing a slow line into the pillow beneath
+her — she doesn't wipe it away, doesn't move at all, her open eyes fixed
+on nothing.
+Mood: quiet, total devastation, held in complete silence by design.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 50 | 12:15-12:30 — Hard cut to black
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, dim blue-toned night lighting
+fading toward black, camera holding completely still, shallow depth of
+field narrowing further across the clip. INTERIOR — Bella's apartment
+bedroom, continuous scene, dead silence.
+CAMERA (overall): one final, unmoving extreme close-up on her open eyes,
+held past the point of comfort, before a hard cut to black — no camera
+movement at all, the stillness itself the closing statement of the
+episode.
+BEAT 1 (0-5s): CAMERA: extreme close-up on Bella's open, unmoving eyes,
+static. BELLA COLE — fuller hourglass build, warm light fair skin, high
+cheekbones, large expressive hazel-green eyes, long dark wavy hair loose
+and slightly tousled, soft oversized faded-pink designer t-shirt — lies
+utterly still, eyes open, unblinking, fixed on the ceiling, the tear from
+a moment ago now dried at her temple.
+BEAT 2 (5-10s): CAMERA: holds, unchanged, the silence stretching
+uncomfortably long. No dialogue, no movement, only the faint room tone of
+a quiet Lagos night through the window.
+BEAT 3 (10-15s): CAMERA: hard cut to black on her open, unmoving eyes.
+On-screen text overlay fades in against the black at the very end: "Bella
+just saw something on a WhatsApp status that changed everything. GUESS
+what it was in the comments before Episode 4 drops."
+Mood: unresolved dread, ending on a direct address to the viewer.
+Duration: 15 seconds.
+
+================================================================================
+END OF EPISODE 03 GROK CLIP PACK — 50 CLIPS, 12:30 TOTAL RUNTIME
+================================================================================
+Character note: Eliot's appearance was newly established in the original
+cut of this file (he had no canonical description before EP03). Mrs. Cole
+is reused verbatim from EP01/EP02. Dr. Tunde Adeyemi, Mr. Yusuf Danjuma,
+Mr. Kenneth Osaze, Officer Adamu, and Officer Bassey are anchored here for
+the first time as one-episode characters and do not need to carry forward
+unless the story calls them back.
+Next: once you've test-generated a few of these and confirmed the format
+still holds up in Grok, tell me and I'll continue the same clip-pack
+breakdown, at this same depth, for the remaining episodes.
+================================================================================

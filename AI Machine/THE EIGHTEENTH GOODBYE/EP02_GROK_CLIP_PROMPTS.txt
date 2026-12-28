@@ -1,0 +1,1393 @@
+================================================================================
+THE EIGHTEENTH GOODBYE — EPISODE 02 "THE NIGHT HE WON'T EXPLAIN"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS (DEEP-DETAIL REVISION)
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+- This is a SEPARATE production version of Episode 2, built only for feeding
+  into Grok's video generator. The original screenplay file
+  (EP02_The_Night_He_Wont_Explain.txt) is untouched and remains the source of
+  truth for story/dialogue/character.
+- Grok does not remember earlier prompts. Every clip below is written as a
+  fully self-sufficient prompt — nothing is assumed from a previous clip. The
+  character, wardrobe, prop, lighting and voice descriptions are repeated in
+  full, in near-identical wording, every single time, on purpose — that
+  repetition is what keeps a face, a voice, and a room looking/sounding like
+  the same face, voice, and room fifteen clips later.
+- Each clip is internally timed into three five-second beats (0-5s / 5-10s /
+  10-15s) so the model has an actual rhythm to follow instead of guessing how
+  to spread the action across the full fifteen seconds. Treat the beats as a
+  shot's internal blocking, not three separate shots.
+- Generate the clips IN ORDER, 1 through 34. Copy everything inside one "GROK
+  PROMPT" block, paste it into Grok as a single prompt, generate, then move to
+  the next. Total runtime: 34 clips x 15 seconds = 8 minutes 30 seconds.
+- If a generation drifts (wrong face, wrong voice, flattened accent), paste
+  the MASTER CHARACTER SHEET once at the start of a session to re-anchor Grok,
+  then resume with the individual clip prompts.
+- CHARACTER CONSISTENCY NOTE: Bella Cole, Adrian, Funke Adebayo, and Mrs. Cole
+  all carry their exact canonical appearance forward from
+  EP01_GROK_CLIP_PROMPTS.txt and the Story Bible's calibration notes — reused
+  verbatim below, with only situational wardrobe/context changes (e.g. Adrian
+  in sleepwear for the cold open instead of his office suit; Bella in a new
+  emerald date-night dress for Scenes 5-7, distinct from her peach office
+  dress and at-home loungewear). Eliot does NOT appear in this revised
+  episode (his phone-call introduction was cut) — he is fully introduced in
+  Episode 3 instead. Dami and Obi are new, one-episode-only characters
+  (Adrian's friends) introduced in Scene 3. Nnamdi is a new, one-episode-only
+  character (Bella's blind date) introduced in Scene 5.
+- REVISION NOTE (first pass): this file was rewritten per producer feedback —
+  the original version had only two locations (Adrian's bedroom, Bella's
+  office) and ended on a soft, low-stakes note (the Eliot wrong-number call).
+  That version added a rooftop café and a rooftop lounge bar at night, removed
+  the Eliot call scene, and replaced it with Adrian and two friends, ending on
+  a cliffhanger (Adrian still has Bella's photo as his phone wallpaper).
+- REVISION NOTE (second pass): the episode was extended further per producer
+  direction with three new scenes — Bella's parents pressure her into a blind
+  date (Scene 4), the blind date itself with a new character, Nnamdi, whose
+  polished charm curdles into quietly regressive, controlling opinions over
+  the course of dinner (Scene 5), Bella and Funke debrief in the car
+  afterward (Scene 6), and a final character-driven cliffhanger back at
+  Bella's apartment (Scene 7). Adrian's wallpaper cliffhanger (end of Scene
+  3) is no longer the episode's final beat; it now leads into this second
+  half instead.
+- REVISION NOTE (third pass): Scene 7's original ending (a supernatural
+  "second shadow" tease in Bella's mirror) was CUT per producer feedback —
+  this show is not a horror series, and that ending read as an off-brand
+  horror-movie device grafted onto Bella's story specifically (distinct
+  from Adrian's Scene 1 nightmare, which is a deliberately ambiguous,
+  already-established open question, not a new horror thread to start).
+  Scene 7 now ends instead on Adrian texting Bella for the first time in
+  months, the same night as her bad date — paying off the Scene 3 wallpaper
+  reveal directly instead of introducing an unrelated supernatural element.
+
+================================================================================
+MASTER CHARACTER SHEET (the anchor — reuse this exact phrasing every time)
+================================================================================
+
+BELLA COLE, 34 — A Nigerian woman of fuller, curvier, hourglass build,
+roughly 5'6", warm light, fair skin, high cheekbones, and large, expressive
+hazel-green eyes that do most of her emoting before her mouth catches up.
+Her hair is long, dark brown, softly wavy with subtle lighter balayage
+highlights, usually worn loose and voluminous past her shoulders — polished
+and camera-ready even in emotional scenes, occasionally pulled back loosely
+at home. At home she wears a soft, visibly expensive oversized designer
+t-shirt (grey or faded-pink) and matching soft jogger shorts — loungewear,
+not budget wear. At the office or in more composed scenes she wears a
+fitted peach knee-length dress with three-quarter sleeves and a
+thin belt at the waist, small diamond stud earrings, a delicate bracelet,
+nude pointed-toe heels — this is her look for every clip in this episode's
+office scenes. Her hands are expressive — she gestures when arguing, goes
+still when devastated. Signature physical tell: when she is about to cry,
+her jaw sets hard first, chin lifting slightly, before the tears actually
+come — she fights it visibly before she loses. VOICE: clear alto range,
+unmistakably Lagos-Nigerian English — rhythmic, quick consonants, rising
+pitch on rhetorical questions, can go from a rapid-fire, almost musical
+scold straight into a cracked, quiet whisper inside the same breath. When
+she laughs for real (not performed), it's a short, surprised, slightly
+husky bark, cut off fast, like she didn't mean to let it out — this episode
+gives her one full, unguarded, loud version of that laugh in Scene 3.
+
+ADRIAN — a Nigerian man in his mid-30s, athletic-broad build, deep-brown
+skin, closely cropped fade haircut, a full, well-groomed black beard, a
+small silver stud in one ear. In this episode's cold open (Scene 1) he is
+SHOWN ON CAMERA throughout, asleep and then in the grip of sleep paralysis
+in his own bedroom — dressed for sleep in a plain grey cotton sleep
+t-shirt, lying beneath a plain dark bedsheet, no suit, no office wardrobe
+this scene. (His usual charcoal-grey suit / white-shirt / high-rise-office
+look from EP01 does not appear in this episode and should not be used
+here — that is his daytime/work appearance for other episodes, not this
+one.) VOICE: deep baritone, tired, with the particular flatness of someone
+who has already decided to disappear; in this episode's cold open his voice
+is barely used at all — he strains to speak and produces nothing, the
+silence itself being the performance. Lagos-Nigerian accent, softer and
+more clipped than Bella's, almost formal even under duress.
+
+FUNKE ADEBAYO — Bella's best friend, SHOWN ON CAMERA in person throughout
+this episode's office scenes (Scenes 2 and 3), not phone-only this time.
+Curvier build, big natural afro tied loosely, bold gold hoop earrings, a
+brightly patterned blouse (office-appropriate but still unmistakably her —
+bold color, bold pattern, never muted), hands constantly moving when she
+talks, often leaning in doorways rather than fully entering a room. VOICE:
+high-energy, fast, loud, theatrical Lagos-Nigerian accent that leans hard
+into exaggerated pitch swings for comic effect — she can go from a gasp to
+a shout to a cackle inside two seconds. Her exclamations ("Ah-ah!") should
+land like punctuation marks, sharp and sudden, not smoothed over. Underneath
+the noise there is real, unshowy loyalty — her volume is affection, not
+cruelty; this episode also gives her one quieter, genuinely searching beat
+(Clips 12-13) where the performance briefly drops and she is just checking
+on her friend for real.
+
+NOTE ON ELIOT: the "wrong number" phone call originally planned for
+this episode has been REMOVED per producer note — it read as unnecessary
+filler with no real hook. Eliot does not appear, and is not referenced, in
+this revised version of Episode 2 at all. His full canonical appearance is
+established fresh in Episode 3 (his actual introduction point) — pull his
+description from EP03_GROK_CLIP_PROMPTS.txt when needed, not from this
+file.
+
+CHARACTER LOCK — FIXED TABLE POSITIONS FOR SCENE 3 (critical for correct
+speaker attribution): at the rooftop lounge table, the three men are
+always arranged, left to right as seen by the camera, ADRIAN — DAMI —
+OBI. Adrian is always the man on the LEFT. Dami is always in the MIDDLE.
+Obi is always the man on the RIGHT. This exact left-to-right order must be
+repeated in every clip's framing so the correct face is never confused
+with the wrong name — every line of dialogue below is spoken ONLY by the
+character explicitly named right before it, matching this fixed seating
+position, never by whichever character happens to be on-screen at that
+moment.
+
+DAMI — NEW CHARACTER, one-episode appearance, Adrian's friend, seated in
+the MIDDLE at the table (fixed position, see CHARACTER LOCK above). A
+Nigerian man in his mid-30s, stocky-solid build, deep-brown skin, a low
+sharp fade, a full groomed beard, an easy loud smile. Wears a crisp
+fitted short-sleeve designer shirt (bold but tasteful print), a slim gold
+chain, a visibly expensive watch — comfortably wealthy, matching Adrian's
+own register, never downscale. VOICE: loud, warm, quick to tease, a big
+laugh that arrives before the joke is even finished, genuinely stunned
+rather than performing shock when the news lands.
+
+OBI — NEW CHARACTER, one-episode appearance, Adrian's friend, seated on
+the RIGHT at the table (fixed position, see CHARACTER LOCK above). A
+Nigerian man in his mid-30s, leaner build, warm mid-brown skin, closely
+shaved head, light stubble, calmer and more watchful posture than Dami.
+Wears an open-collar linen shirt, dark trousers, no jewelry beyond a
+plain wristwatch — quietly well-off, understated rather than flashy.
+VOICE: lower, more measured, the one who asks the question everyone's
+thinking and doesn't let it go — his stillness is what makes him the more
+perceptive of the two friends.
+
+BELLA'S DATE-NIGHT WARDROBE (Scenes 5-7 only): for the blind-date scenes
+and the rest of the episode following it, Bella wears a fitted elegant
+deep-emerald wrap dress with three-quarter sleeves, her long dark wavy
+hair styled loose and glossy, delicate gold jewelry (small drop earrings,
+a thin necklace), nude heels — a polished date-night look, distinct from
+both her peach office dress and her at-home loungewear. This replaces
+those other outfits only in Scenes 5-7; do not mix wardrobe elements
+between the two looks in the same clip.
+
+MRS. COLE — Bella's mother, heard only in this episode (Scene 4), never
+shown on screen — carries her exact canonical appearance and voice from
+EP01_GROK_CLIP_PROMPTS.txt and the Story Bible forward: refined and
+elegant, early-to-mid 60s, warm deep-brown skin, fine graceful features,
+a warm easy smile (not visible this episode since she's phone-only).
+VOICE: matronly, warm at the edges but insistent, a rising sing-song
+lilt when making her case, softening into gentle firmness when Bella
+pushes back — the voice of someone who has already decided how this
+conversation ends.
+
+NNAMDI — NEW CHARACTER, one-episode appearance, Bella's blind date
+(Scene 5). A Nigerian man in his late 30s, tall, trim-fit build,
+deep-brown skin, a neat short beard, closely cropped hair, confident
+upright posture. Wears a well-tailored navy blazer over a crisp white
+shirt open at the collar, a fine wristwatch, polished shoes — expensive
+and tasteful, genuinely comfortable wealth rather than a performance of
+it (the direct opposite of Tobe's fake-wealth act elsewhere in the
+season) — his problem is explicitly NOT his appearance or status; he
+reads as a perfectly respectable, attractive date at first. VOICE:
+polished, clear Lagos-Nigerian English, self-assured, smooth and
+pleasant on the surface — he delivers deeply regressive, controlling
+opinions with total unbothered confidence, smiling through what should
+land as insults, never raising his voice even as the date sours.
+
+THE SHADOW / VOICE — the unseen presence in Adrian's cold-open nightmare
+(Scene 1 only — this device does NOT recur later in the episode; Scene 7's
+ending was rewritten to a character-driven cliffhanger instead, since this
+show is not a horror series). Never fully lit, never fully confirmed as more than a
+density of darkness thicker and colder than the shadow around it — a large,
+vaguely humanoid mass that unfolds itself out of the dark at the foot of
+the bed, gets fractionally closer with each heartbeat on the sound mix,
+and leans in close enough to nearly fill the frame before vanishing
+completely when the paralysis breaks. Never show a clear face, features, or
+full body — the ambiguity itself (is this real, or is this Adrian's own
+fear given a shape?) is a deliberate, permanent, unresolved story device
+per the Story Bible and must not be resolved visually. VOICE: cold, low,
+and layered, as though speaking simultaneously from inside Adrian's own
+skull and from across the room — flat, unhurried, absolutely certain of
+itself.
+
+RECURRING SETTING — ADRIAN'S BEDROOM: a well-appointed bedroom in Adrian's
+own upscale apartment, matching the wealth already established by his
+high-rise office — Adrian is a successful, comfortably wealthy man, not a
+modest one. A substantial upholstered bed frame with fine dark-grey linen,
+a sleek modern ceiling fan/light fixture, wide floor-to-ceiling windows
+dressed with heavy tailored curtains letting in the ambient wash of city
+lights at night, tasteful minimalist art on the walls, a solid wood
+nightstand holding a glass of water and a designer table lamp. Visual
+grade: the room must read as genuinely handsome and expensive in both its
+"before" and "after" states — the horror comes entirely from what happens
+inside an otherwise elegant, comfortable space, never from the space
+itself being stylized, gothic, or downscale.
+
+RECURRING SETTING — ROOFTOP CAFÉ, VICTORIA ISLAND: a trendy, upscale
+open-air rooftop café, midday, bright sun filtered through cream canvas
+umbrellas. Light wood and rattan furniture, potted palms and trailing
+greenery along the railings, a partial view of the Victoria Island
+skyline and a sliver of lagoon in the distance, other well-dressed
+patrons visible in soft focus at nearby tables. Visual grade: crisp,
+warm, bright daylight — airy and fresh, a deliberate visual reset from
+the previous scene's dread, and a genuine change of location from Bella's
+apartment/office seen elsewhere in the season.
+
+RECURRING SETTING — ROOFTOP LOUNGE BAR, LAGOS: an upscale open-air rooftop
+lounge at night, string lights crossing overhead, a sleek dark-wood bar
+visible in the background, low modern lounge furniture, the full Lagos
+skyline lit up beyond the glass railing. Visual grade: warm amber and
+deep-blue night tones, moody and atmospheric, a genuinely different
+register from both the horror-lit bedroom and the bright daytime café —
+this is where Adrian's world away from Bella lives, and it should look
+comfortably expensive, matching his established wealth.
+
+RECURRING SETTING — BELLA'S APARTMENT (LIVING ROOM AND BEDROOM), LEKKI
+PHASE 1: the same beautiful, spacious, clearly expensive high-rise
+apartment established in Episode 1 — floor-to-ceiling windows, marble/
+hardwood floors, designer furniture, warm lamp-lit interiors. Used in
+Scene 4 (living room, phone call) and Scene 7 (bedroom, late night) this
+episode.
+
+RECURRING SETTING — UPSCALE LAGOS RESTAURANT, NIGHT: an elegant,
+sophisticated restaurant, warm flattering lighting, a beautifully dressed
+table (white linen, candlelight, fine glassware, fresh flowers), soft
+out-of-focus well-dressed patrons at other tables, a quiet, unhurried
+atmosphere — no loud crowd energy. Visual grade: warm, intimate, golden —
+deliberately inviting at first, so the date's curdling tone is carried
+entirely by the dialogue and performance, not by the room turning
+ominous.
+
+RECURRING SETTING — FUNKE'S CAR, NIGHT: the interior of a well-kept,
+comfortable car, parked outside the restaurant, engine off, night, city
+lights blurred and glowing through the windshield. Visual grade: quiet,
+intimate, dim — lit mostly by the ambient glow from outside rather than
+an interior dome light, a private, contained space for an unguarded
+conversation.
+
+AMBIENT SOUND BASELINE (use across all clips unless a clip's prompt
+overrides it): In Adrian's upscale bedroom (Scene 1): the ordinary electric
+whir of a ceiling fan — until it stops dead, at which point the sudden
+absence of that hum is itself the sound cue; a heavy, pounding heartbeat
+rising on the sound mix through the paralysis sequence; otherwise a
+near-total, oppressive silence, no traffic, no birds, nothing to relieve
+it. At the rooftop café (Scene 2): light ambient chatter from other
+tables, the clink of cutlery and glasses, a soft breeze, distant city
+traffic hum far below. At the rooftop lounge bar (Scene 3): a low murmur
+of other patrons, soft lounge music underneath, the occasional clink of
+glasses, a faint night breeze, the city's distant hum far below. In
+Bella's apartment at night (Scenes 4 and 7): near-total quiet, just
+breathing and dialogue — silence is deliberate, not an absence. At the
+restaurant (Scene 5): a quiet, unhurried murmur of other diners, soft
+cutlery and glass sounds, a gentle instrumental track underneath, never
+loud enough to compete with dialogue. In Funke's car (Scene 6): near
+silence, the faint tick of a cooling engine, muffled distant city sound
+through the glass, no music.
+
+================================================================================
+SCENE 1 — "SLEEP PARALYSIS" (Clips 1-10 | 0:00-2:30)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — An ordinary night
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness lit only by
+faint orange streetlight and a weak wall-clock glow, extremely slow, almost
+imperceptible camera push-in, shallow depth of field.
+CAMERA (overall): slow, near-imperceptible push-in across the whole clip on
+a wide establishing shot of the bedroom — the calm normalcy of the framing
+is what will make the wrongness of the next clips land, lulling the viewer
+into stillness before it's broken.
+BEAT 1 (0-5s): CAMERA: wide static establishing shot of the room. INTERIOR
+— Adrian's bedroom, his own well-appointed upscale apartment, deep night,
+only the faint orange wash of streetlight through a plain, slightly faded
+curtain and the weak glow of a wall clock. A ceiling fan on a bare fixture
+spins overhead at a normal, unremarkable speed. ADRIAN, a Nigerian man in
+his mid-30s — athletic-broad build, deep-brown skin, closely cropped fade
+haircut, a full, well-groomed black beard, a small silver stud in one ear,
+dressed for sleep in a plain grey cotton sleep t-shirt — lies asleep on his
+back beneath a plain dark bedsheet, breathing slow and even, at peace.
+BEAT 2 (5-10s): CAMERA: same wide shot, camera beginning its slow push-in,
+almost too slow to notice. The room, without any visible cause, begins to
+darken further than the streetlight alone should allow — the shadows in
+the corners of the room thickening unnaturally.
+BEAT 3 (10-15s): CAMERA: push-in continues, now settling into a medium
+shot centered on the sleeping Adrian. A subtle chill seems to enter the
+room — no visible breath fog yet, but the stillness itself changes
+texture, becomes wrong. Adrian's brow twitches faintly in his sleep, the
+first sign his body has registered something his mind has not yet.
+Mood: false calm, the specific dread of a scene lulling its audience
+before it turns. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — The fan stops
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, camera
+holding almost perfectly still except for one very slow creeping zoom,
+shallow depth of field.
+CAMERA (overall): held wide/medium, camera holding almost perfectly still
+except for one very slow creeping zoom onto the ceiling fan itself — the
+stillness of the camera makes the fan's unnatural slowing the sole focus.
+BEAT 1 (0-5s): CAMERA: medium shot, slow creep toward the ceiling fan.
+INTERIOR — same elegant, upscale bedroom, deep night, faint orange
+streetlight through the plain curtain. ADRIAN — mid-30s, athletic-broad
+build, deep-brown skin, closely cropped fade haircut, full groomed black
+beard, small silver ear stud, plain grey cotton sleep t-shirt — still
+asleep beneath the dark bedsheet, out of focus below frame. The ceiling
+fan's blades begin to slow, rotation visibly dragging against its own
+momentum.
+BEAT 2 (5-10s): CAMERA: tight close-up on the fan blades. The blades creak
+audibly as they slow further, the sound wrong and unnatural against the
+visible glow of the fan's power indicator light, still lit — the power has
+not gone out.
+BEAT 3 (10-15s): CAMERA: cut down to a medium shot on Adrian as the fan
+finishes its unnatural stop. The fan's blades come to a complete, dead
+stop, mid-air, motionless. In the sudden absence of its hum, Adrian's eyes
+snap open in the pitch dark, instantly alert.
+Mood: the specific horror of a mechanical object disobeying physics
+quietly, then a character's abrupt return to consciousness. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — Locked
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, camera
+completely static throughout, shallow depth of field.
+CAMERA (overall): close, static, unmoving throughout — the camera itself
+goes rigid, mirroring Adrian's paralysis.
+BEAT 1 (0-5s): CAMERA: close-up on Adrian's face, static. INTERIOR — same
+elegant, upscale bedroom, deep night. ADRIAN — mid-30s, athletic-
+broad build, deep-brown skin, closely cropped fade haircut, full groomed
+black beard, small silver ear stud, plain grey cotton sleep t-shirt, lying
+flat on his back beneath a plain dark bedsheet — his eyes are wide open in
+the dark, fixed on the ceiling, unblinking.
+BEAT 2 (5-10s): CAMERA: same static close-up, unmoving. His chest rises
+and falls too fast, visibly shallow and rapid, sweat already beading at
+his hairline, but nothing else on his body moves at all.
+BEAT 3 (10-15s): CAMERA: same unmoving close-up, holding. He tries to turn
+his head, to lift a hand — nothing obeys. His eyes are the only part of
+him still under his own control, darting once, hard, toward the foot of
+the bed.
+Mood: the specific claustrophobia of full-body paralysis, filmed with
+total camera stillness to match. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — He tries to scream
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, extreme
+close-up camera work, unmoving, shallow depth of field.
+CAMERA (overall): tight on his mouth and throat throughout, unmoving — a
+rare, uncomfortable framing choice that makes the silence itself visible.
+BEAT 1 (0-5s): CAMERA: extreme close-up on Adrian's mouth and jaw.
+INTERIOR — same elegant, upscale bedroom, deep night. ADRIAN —
+mid-30s, athletic-broad build, deep-brown skin, closely cropped fade
+haircut, full groomed black beard, small silver ear stud, plain grey
+cotton sleep t-shirt — his jaw strains open, throat working hard, visibly
+trying to force out a sound.
+BEAT 2 (5-10s): CAMERA: same extreme close-up, unmoving. Nothing comes
+out — not a word, not a whisper, not even a groan; the silence itself is
+the horror, his effort visibly total and utterly wasted.
+BEAT 3 (10-15s): CAMERA: pull back slightly to a tight close-up including
+his eyes, still otherwise unmoving. His eyes widen further in a fresh wave
+of panic at his own voicelessness, tears beginning to well from sheer
+physical strain rather than sadness.
+Mood: pure, silent bodily horror — the scene's most physically
+uncomfortable beat, deliberately unglamorous. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The shape unfolds
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, a slow
+creeping camera move, shallow depth of field, the shape itself kept
+deliberately indistinct throughout.
+CAMERA (overall): a slow creeping shot toward the foot of the bed, arriving
+exactly as the shape completes unfolding — dread paced to match its
+emergence.
+BEAT 1 (0-5s): CAMERA: medium shot from Adrian's eye-line, looking down the
+length of the bed toward its foot. INTERIOR — same elegant, upscale bedroom, deep night, near-total darkness. The foot of the bed is still just
+an ordinary dark corner of the room. Something begins to shift where
+nothing should be moving.
+BEAT 2 (5-10s): CAMERA: slow creep continuing toward the foot of the bed.
+THE SHADOW — a large, vaguely humanoid mass, never fully lit, never fully
+confirmed as more than a density of darkness thicker and colder than the
+shadow around it — begins to unfold itself out of the shadow.
+BEAT 3 (10-15s): CAMERA: creep arrives at a medium-close framing of the
+shape itself, still deliberately indistinct, no clear face or features
+ever visible. The shape finishes unfolding to something like a standing
+height, motionless for a beat, somehow radiating cold even through the
+frame.
+Mood: dread given a shape without ever fully resolving into one — the
+season's central ambiguity staged, not just implied. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — Closer, with every heartbeat
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, a heavy
+heartbeat rising on the sound mix, alternating close-ups, shallow depth of
+field.
+CAMERA (overall): alternating close-ups between the shape and Adrian's
+chest, cut to the rhythm of the heartbeat on the sound mix — the edit
+itself becomes the pulse.
+BEAT 1 (0-5s): CAMERA: medium shot on the shape at the foot of the bed.
+INTERIOR — same elegant, upscale bedroom, deep night. A heavy
+heartbeat begins pounding on the sound mix, first faint. THE SHADOW — a
+large, indistinct, vaguely humanoid mass of darkness, no clear face or
+features — shifts fractionally closer to the bed.
+BEAT 2 (5-10s): CAMERA: cut to a close-up on Adrian's chest and the dark
+sheet covering it, the heartbeat louder now. The sheet over his chest
+visibly begins to indent, as though an unseen weight is pressing down on
+him from above.
+BEAT 3 (10-15s): CAMERA: cut back to a medium shot including both Adrian's
+rigid body and the shape, now noticeably nearer the foot of the bed than
+before, heartbeat louder still. ADRIAN — mid-30s, athletic-broad build,
+deep-brown skin, closely cropped fade haircut, full groomed black beard,
+small silver ear stud, plain grey cotton sleep t-shirt — remains completely
+locked, eyes wide, breath ragged.
+Mood: pressure escalating on both a physical and a purely sonic level at
+once. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — "Leave her."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, static
+close-up camera holding through the first spoken line, shallow depth of
+field.
+CAMERA (overall): static close-up throughout, holding on Adrian's face and
+hand for the entire clip so the first spoken line lands with nothing to
+distract from it.
+BEAT 1 (0-5s): CAMERA: close-up on the indented dark bedsheet over
+Adrian's chest, pressing down further, static frame. INTERIOR — same
+elegant, upscale bedroom, deep night. The pressure on his chest
+visibly deepens, the fabric denting further under an unseen weight.
+BEAT 2 (5-10s): CAMERA: same static framing, now including Adrian's face.
+ADRIAN — mid-30s, athletic-broad build, deep-brown skin, closely cropped
+fade haircut, full groomed black beard, small silver ear stud, plain grey
+cotton sleep t-shirt, eyes wide and locked — a VOICE, cold, low, layered,
+as though speaking from inside his own skull and from across the room at
+the same time, says the first words of the scene: VOICE (cold, layered):
+"Leave her."
+BEAT 3 (10-15s): CAMERA: cut to a close-up on Adrian's hand at his side.
+His fingers claw uselessly at the mattress beneath him, desperate, silent,
+the only motion his body can manage.
+Mood: the warning's first line landing at full, cold intensity — no
+softening, no summary. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "Stay away from Bella."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness, a single
+slow, final push-in across the entire clip, shallow depth of field.
+CAMERA (overall): a slow, final push-in across the whole clip, arriving at
+the tightest framing of the entire sequence exactly as the shape gets
+closest — the visual and dramatic climax of the cold open.
+BEAT 1 (0-5s): CAMERA: medium close-up on Adrian, push-in just beginning.
+INTERIOR — same elegant, upscale bedroom, deep night. ADRIAN —
+mid-30s, athletic-broad build, deep-brown skin, closely cropped fade
+haircut, full groomed black beard, small silver ear stud, plain grey
+cotton sleep t-shirt, locked and sweat-drenched — the VOICE speaks again,
+cold and layered: VOICE: "Stay away from Bella."
+BEAT 2 (5-10s): CAMERA: push-in continuing, now framing both Adrian's face
+and the shape looming at the very edge of frame. THE SHADOW — a large,
+indistinct, vaguely humanoid mass of darkness, no clear face or features —
+leans in, closer than it has been at any point, its outline nearly filling
+the frame beside him.
+BEAT 3 (10-15s): CAMERA: push-in arrives at an extreme close-up on
+Adrian's terrified eyes, the shape's dark edge just grazing the frame's
+border. Adrian's eyes are wide, fixed, uncomprehending, right at the
+moment of maximum proximity.
+Mood: maximum dread, the shape and the warning both delivered at full,
+uncompromised intensity. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — Release
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-horror style, near-total darkness giving way
+to an ordinary dark bedroom, a single sharp handheld jolt exactly on the
+release, shallow depth of field.
+CAMERA (overall): a single sharp cut from stillness to sudden handheld
+motion exactly on the release — mirroring the abruptness of the paralysis
+breaking.
+BEAT 1 (0-5s): CAMERA: extreme close-up held one more beat on Adrian's
+frozen eyes, total stillness. INTERIOR — same elegant, upscale bedroom, deep night. ADRIAN — mid-30s, athletic-broad build, deep-brown
+skin, closely cropped fade haircut, full groomed black beard, small silver
+ear stud, plain grey cotton sleep t-shirt — still terrified and locked,
+THE SHADOW still looming at the edge of frame.
+BEAT 2 (5-10s): CAMERA: a sudden, sharp handheld jolt exactly as the
+release happens, pulling back to a medium shot. All at once, everything
+releases — Adrian sits bolt upright in bed, gasping hard, drenched in
+sweat, alone. The shadow is gone; the room is ordinary again, dark but
+unremarkable.
+BEAT 3 (10-15s): CAMERA: settling into a static medium shot as his
+breathing slows. The ceiling fan spins again at a normal, unremarkable
+speed, as if nothing had ever happened. Adrian sits rigid against the
+headboard, chest heaving, staring straight ahead at nothing.
+Mood: the specific whiplash of sudden release into an ordinary room that
+offers no confirmation either way. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — 5 a.m.
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, the faint grey light of very
+early morning beginning to touch the room, a single held wide shot letting
+time visibly pass, shallow depth of field.
+CAMERA (overall): a slow time-lapse-style dissolve within a single held
+wide shot, signaling the hours passing without a single cut — his
+stillness afterward is the point.
+BEAT 1 (0-5s): CAMERA: wide static shot of the whole bedroom, Adrian small
+within it, sitting rigid against the headboard. INTERIOR — same ordinary,
+upscale bedroom, now with the faint first grey light of very early
+morning beginning to touch the curtain's edge. ADRIAN — mid-30s, athletic-
+broad build, deep-brown skin, closely cropped fade haircut, full groomed
+black beard, small silver ear stud, plain grey cotton sleep t-shirt — has
+not moved from the headboard, has not gone back to sleep.
+BEAT 2 (5-10s): CAMERA: same wide shot, unmoving, letting time visibly
+pass in the changing light. A wall clock, faintly visible, reads close to
+5 a.m. Adrian stares fixedly at the closed bedroom door, unblinking, a
+half-empty glass of water held in his other hand.
+BEAT 3 (10-15s): CAMERA: same wide static shot, holding to the very end.
+The glass of water in his hand is shaking visibly, faint ripples breaking
+the surface, the only motion in an otherwise frozen frame. Hard cut to
+black, then a hard cut to bright daylight for the next scene.
+Mood: quiet, unresolved aftermath — dread that never gets to discharge
+into a full answer. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "A QUIET SEASON" (Clips 11-15 | 2:30-3:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — Three months of peace
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, crisp bright open-air daylight,
+static establishing camera easing into a slow handheld drift, shallow
+depth of field — a deliberate visual reset from the previous scene's
+dread.
+CAMERA (overall): a clean, static establishing shot opening the clip, then
+a slow handheld drift as Funke is revealed across the table — the bright,
+airy rooftop look is a deliberate visual reset from the previous scene's
+dread.
+BEAT 1 (0-5s): CAMERA: static wide establishing shot of the rooftop café.
+INTERIOR/EXTERIOR — a trendy, upscale open-air rooftop café, Victoria
+Island, midday, bright sun filtered through cream canvas umbrellas, light
+wood and rattan furniture, potted palms along the railing, a partial
+skyline and lagoon view. BELLA COLE, a 34-year-old Nigerian woman — fuller
+hourglass build, warm light, fair skin, high cheekbones, large expressive
+hazel-green eyes, long dark wavy hair loose past her shoulders, wearing a
+fitted peach knee-length dress with three-quarter sleeves and a thin belt
+at the waist, small diamond stud earrings — sits at a rattan café table,
+a cold drink in front of her, calm and unhurried. (Three months have
+passed since Episode 1's events, though nothing on screen states this
+directly.)
+BEAT 2 (5-10s): CAMERA: slow handheld drift revealing the seat across from
+her. FUNKE ADEBAYO, Bella's best friend — curvier build, big natural afro
+tied loosely, bold gold hoop earrings, a brightly patterned sundress,
+hands already gesturing before she even finishes sitting down — leans
+forward over her own drink, watching Bella a beat before speaking,
+high-energy Lagos-Nigerian accent: FUNKE: "You know it's been three
+months since anybody's heard you mention a man's name."
+BEAT 3 (10-15s): CAMERA: cut to a medium shot on Bella, sipping her drink,
+unbothered. BELLA (clear Lagos-Nigerian alto, easy and unbothered):
+"Correct."
+Mood: calm, unhurried confidence — the specific quiet of a woman who has
+genuinely stopped performing okay-ness. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — The best three months
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, crisp bright open-air daylight,
+static medium two-shot coverage, shallow depth of field.
+CAMERA (overall): medium two-shot favoring Bella throughout, camera static
+to let the line land plainly, without visual flourish undercutting its
+sincerity.
+BEAT 1 (0-5s): CAMERA: medium shot on Bella at the café table. EXTERIOR —
+same upscale rooftop café, Victoria Island, bright midday sun. BELLA COLE
+— 34-year-old Nigerian woman, fuller hourglass build, warm light, fair
+skin, high cheekbones, hazel-green eyes, long dark wavy hair loose past
+her shoulders, fitted peach knee-length dress, small diamond stud
+earrings — sets her glass down, meeting Funke's eyes directly.
+BEAT 2 (5-10s): CAMERA: same medium shot, holding. BELLA (calm, certain,
+clear Lagos-Nigerian alto): "And it's the best three months of my adult
+life."
+BEAT 3 (10-15s): CAMERA: cut to a medium shot on Funke across the table.
+FUNKE ADEBAYO — curvier build, big natural afro tied loosely, bold gold
+hoop earrings, brightly patterned sundress — her expression shifting into
+genuine, searching scrutiny rather than her usual comic register, studying
+Bella closely.
+Mood: quiet sincerity, a friend actually checking rather than just
+teasing. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — Grieving in a very calm way
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, crisp bright open-air daylight,
+a matching shot/reverse-shot pair, shallow depth of field.
+CAMERA (overall): a matching reverse-angle pair across the two beats of
+dialogue, true shot/reverse-shot coverage of a real conversation.
+BEAT 1 (0-5s): CAMERA: medium close-up on Funke across the table. EXTERIOR
+— same upscale rooftop café. FUNKE ADEBAYO — curvier build, big natural
+afro tied loosely, bold gold hoop earrings, brightly patterned sundress,
+hands gesturing lightly — tilts her head, half-teasing, half-serious,
+high-energy Lagos-Nigerian accent: FUNKE: "Is this the new you—"
+BEAT 2 (5-10s): CAMERA: same medium close-up, holding. FUNKE (continuing,
+same breath): "—or are we still grieving in a very calm way?"
+BEAT 3 (10-15s): CAMERA: cut to a medium close-up on Bella. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, hazel-green eyes, long dark wavy hair loose past her
+shoulders, fitted peach knee-length dress — her mouth twitches, fighting
+down a grin, considering the question seriously for a beat before
+answering.
+Mood: the specific comedy of a serious question asked in a light tone, and
+taken seriously anyway. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — "The new me is FREE"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, crisp bright open-air daylight,
+a slow push-in across the whole clip, shallow depth of field.
+CAMERA (overall): a slow push-in on Bella across the whole clip, arriving
+at a close-up exactly as she says the line that names her own arc for the
+episode.
+BEAT 1 (0-5s): CAMERA: medium shot on Bella, push-in just beginning.
+EXTERIOR — same upscale rooftop café. BELLA COLE — 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+hazel-green eyes, long dark wavy hair loose past her shoulders, fitted
+peach knee-length dress, small diamond stud earrings, a delicate bracelet
+— grinning despite herself, clear Lagos-Nigerian alto: BELLA: "The new me
+does not entertain foolishness."
+BEAT 2 (5-10s): CAMERA: push-in continuing, now a medium close-up. BELLA
+(grin widening, voice lifting with real pride): "The new me is FREE."
+BEAT 3 (10-15s): CAMERA: push-in arrives at a close-up, holding on her
+genuinely pleased expression. Bella's smile settles into something quieter
+and more private, savoring the sentence she's just said out loud for the
+first time.
+Mood: real, hard-won lightness — the calm before the story deliberately
+undoes it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — "Keep her"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, crisp bright open-air daylight,
+opening close then a slow pull-back to a wide shot, shallow depth of
+field.
+CAMERA (overall): opens on Funke, then a slow pull-back to a wide shot of
+the whole rooftop café as the two friends laugh together — widening the
+frame as the scene closes, signaling calm rather than tension, then a
+clean hard cut to a completely different world for Scene 3.
+BEAT 1 (0-5s): CAMERA: medium close-up on Funke. EXTERIOR — same upscale
+rooftop café. FUNKE ADEBAYO — curvier build, big natural afro tied
+loosely, bold gold hoop earrings, brightly patterned sundress — nods
+slowly, warmth breaking fully through the tease, high-energy Lagos-
+Nigerian accent softening: FUNKE (genuinely, checking): "Okay. I like this
+one. Keep her."
+BEAT 2 (5-10s): CAMERA: cut to a medium shot on Bella. BELLA COLE —
+34-year-old Nigerian woman, fuller hourglass build, warm light, fair skin,
+high cheekbones, hazel-green eyes, long dark wavy hair loose past her
+shoulders, fitted peach knee-length dress — laughing, easy and unguarded,
+raising her glass to clink against Funke's.
+BEAT 3 (10-15s): CAMERA: slow pull-back to a wide shot of the whole
+rooftop café, both women laughing together, the bright midday sun and
+skyline behind them, then a hard cut on the sound of their laughter
+straight into the darker, cooler tones of Scene 3.
+Mood: genuine, unclouded peace — before the hard tonal cut to Adrian's
+world across town. Duration: 15 seconds.
+
+================================================================================
+SCENE 3 — "THAT FINE GIRL" (Clips 16-24 | 3:45-6:00)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — "To Friday"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting from
+string lights overhead, handheld camera drift, shallow depth of field.
+CAMERA (overall): a warm establishing wide shot opening the clip, drifting
+into a medium three-shot around the table — introducing the new night-time
+location and the two new characters clearly before the scene's real
+weight lands.
+FIXED SEATING (repeat this exact arrangement in every clip of this scene):
+seen from the camera, left to right, the table reads ADRIAN (left) — DAMI
+(center) — OBI (right). This order never changes for the rest of the
+scene.
+BEAT 1 (0-5s): CAMERA: wide establishing shot of the rooftop lounge.
+EXTERIOR — an upscale open-air rooftop lounge bar, Lagos, night, string
+lights crossing overhead, a sleek dark-wood bar visible behind them, the
+full lit-up Lagos skyline beyond a glass railing. Three men seated around
+a low lounge table with drinks, left to right as the camera sees them:
+ADRIAN on the LEFT (a Nigerian man in his mid-30s, athletic-broad build,
+deep-brown skin, closely cropped fade haircut, a full well-groomed black
+beard, a small silver stud in one ear, wearing a sharply tailored
+charcoal-grey blazer over a white shirt open at the collar), DAMI in the
+CENTER (a Nigerian man in his mid-30s, stocky-solid build, deep-brown
+skin, a low sharp fade, a full groomed beard, wearing a crisp fitted
+short-sleeve designer shirt in a bold print, a slim gold chain, a visibly
+expensive watch), and OBI on the RIGHT (a Nigerian man in his mid-30s,
+leaner build, warm mid-brown skin, closely shaved head, light stubble,
+wearing an open-collar linen shirt, dark trousers, a plain wristwatch).
+BEAT 2 (5-10s): CAMERA: handheld drift into a medium three-shot, all three
+men visible in their fixed left-center-right positions. DAMI, the man in
+the CENTER, raises his glass, loud and warm, Lagos-Nigerian accent,
+SPEAKING — his lips move, his voice is heard: DAMI (in the center):
+"To Friday. Finally."
+BEAT 3 (10-15s): CAMERA: same medium three-shot, holding, all three still
+in their fixed positions. OBI, the man on the RIGHT, clinks his glass
+against Dami's easily, no dialogue, silent action only. ADRIAN, the man
+on the LEFT, lifts his glass too, but barely, the gesture noticeably
+smaller and slower than the other two, his eyes elsewhere, no dialogue,
+silent action only.
+Mood: warm, easy male camaraderie — with one visibly off note already
+seeded before anyone comments on it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — "You good?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): medium three-shot easing into a tighter two-shot on Obi
+(right) and Adrian (left) as the check-in becomes more pointed.
+FIXED SEATING (same as every clip in this scene): left to right, ADRIAN
+(left) — DAMI (center, silent/listening this clip) — OBI (right). Do
+not swap which face says which line — the man on the RIGHT is Obi and
+speaks first in this clip; the man on the LEFT is Adrian and responds.
+IMPORTANT — MULTIPLE SPEAKERS ON SCREEN: all three men are visible
+throughout this clip; every line is spoken on-camera ONLY by the exact
+character named immediately before it, at his fixed seat position, with
+normal lip-synced dialogue — there is no phone or off-screen voice in this
+scene, so the earlier single-speaker rules do not apply here. Do not let
+Dami speak Obi's lines, and do not let Dami or Obi speak "I'm good"
+— only Adrian, the man on the LEFT, says that line.
+BEAT 1 (0-5s): CAMERA: medium three-shot, all three in fixed left-center-
+right positions. EXTERIOR — same upscale rooftop lounge bar, night. OBI,
+the man on the RIGHT — leaner build, warm mid-brown skin, closely shaved
+head, light stubble, open-collar linen shirt — studies Adrian (the man on
+the LEFT) for a beat, lower and more measured Lagos-Nigerian accent,
+SPEAKING: OBI (on the right, speaking): "You've been quiet since you got
+here."
+BEAT 2 (5-10s): CAMERA: push in to a tighter two-shot on Obi (right) and
+Adrian (left); Dami in the center is out of frame or at the edge, silent.
+OBI (on the right, continuing, speaking): "You good?"
+BEAT 3 (10-15s): CAMERA: same two-shot, holding on Adrian in the LEFT
+position. ADRIAN, the man on the LEFT — athletic-broad build, deep-
+brown skin, closely cropped fade, full groomed black beard, charcoal-grey
+blazer, white shirt open at the collar — not meeting Obi's eyes, deep
+baritone, deliberately flat, SPEAKING (only Adrian speaks this line, not
+Dami, not Obi): ADRIAN (on the left, speaking): "I'm good."
+Mood: a friend's casual check-in landing a beat too close to something
+real. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "Done"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): medium three-shot throughout, camera holding steady to
+let the reveal land without any flourish undercutting it.
+FIXED SEATING (same as every clip in this scene): left to right, ADRIAN
+(left) — DAMI (center) — OBI (right). The man in the CENTER is Dami and
+speaks first; the man on the LEFT is Adrian and delivers the reveal.
+BEAT 1 (0-5s): CAMERA: medium three-shot, all three in fixed positions.
+EXTERIOR — same upscale rooftop lounge bar, night. DAMI, the man in the
+CENTER — stocky-solid build, deep-brown skin, low sharp fade, full
+groomed beard, bold-print designer shirt, gold chain — leans in, teasing,
+loud warm Lagos-Nigerian accent, SPEAKING: DAMI (in the center, speaking):
+"You sure? Because normally by now you'd have shown us at least three
+photos of Bella."
+BEAT 2 (5-10s): CAMERA: cut to a close-up on Adrian in the LEFT
+position, camera static. ADRIAN, the man on the LEFT — athletic-broad
+build, deep-brown skin, closely cropped fade, full groomed black beard,
+charcoal-grey blazer — stares at his glass, not meeting either friend's
+eyes, deep baritone, flat, SPEAKING (only Adrian speaks this line): ADRIAN
+(on the left, speaking): "Me and Bella are done."
+BEAT 3 (10-15s): CAMERA: cut wide to catch both friends' reactions at
+once, all three still in fixed left-center-right positions. Dami (center)
+and Obi (right) both go completely still, drinks stopped halfway to their
+mouths, genuine shock on both faces, no dialogue this beat — no
+performance, no comic beat, just real silent surprise.
+Mood: the joke curdling instantly into something neither friend expected.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "That woman is not just fine"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): cuts among all three fixed positions, camera slightly
+unsteady with the rising energy.
+FIXED SEATING (same as every clip in this scene): left to right, ADRIAN
+(left) — DAMI (center) — OBI (right). Obi (right) speaks first, Adrian
+(left) answers, then Dami (center) erupts.
+BEAT 1 (0-5s): CAMERA: medium shot on Obi, on the RIGHT. EXTERIOR — same
+upscale rooftop lounge bar, night. OBI, the man on the RIGHT — leaner
+build, warm mid-brown skin, closely shaved head, light stubble,
+open-collar linen shirt — leans forward, lower Lagos-Nigerian accent,
+genuinely thrown, SPEAKING: OBI (on the right, speaking): "Done? Done
+how?"
+BEAT 2 (5-10s): CAMERA: cut to a close-up on Adrian, in the LEFT
+position. ADRIAN, the man on the LEFT — athletic-broad build, deep-
+brown skin, closely cropped fade, full groomed black beard, charcoal-grey
+blazer — flat, final, deep baritone, SPEAKING (only Adrian speaks this
+line): ADRIAN (on the left, speaking): "I ended it."
+BEAT 3 (10-15s): CAMERA: cut to Dami, in the CENTER, medium close-up.
+DAMI, the man in the CENTER — leaning in hard, loud warm Lagos-Nigerian
+accent rising with real disbelief, SPEAKING: DAMI (in the center,
+speaking): "You ended it? Adrian. That woman is not just fine, she's
+SHARP, she has her own money, she laughed at your jokes — even the bad
+ones—"
+Mood: rising, genuine disbelief from the people who know him best.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "It's complicated"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): medium three-shot easing into a close-up on Adrian as he
+stands, the camera tilting up slightly to follow him rising away from the
+table.
+FIXED SEATING (same as every clip in this scene): left to right, ADRIAN
+(left) — DAMI (center, silent this clip) — OBI (right). Obi (right)
+asks the question; Adrian (left) answers.
+BEAT 1 (0-5s): CAMERA: medium shot on Obi, on the RIGHT. EXTERIOR — same
+upscale rooftop lounge bar, night. OBI, the man on the RIGHT — leaner
+build, warm mid-brown skin, closely shaved head, light stubble — cuts
+straight to the point, lower Lagos-Nigerian accent, SPEAKING: OBI (on the
+right, speaking): "Why?"
+BEAT 2 (5-10s): CAMERA: close-up on Adrian, in the LEFT position, his
+jaw visibly tightening. ADRIAN, the man on the LEFT — athletic-broad
+build, deep-brown skin, closely cropped fade, full groomed black beard,
+charcoal-grey blazer — long pause before answering, deep baritone,
+guarded, SPEAKING (only Adrian speaks this line): ADRIAN (on the left,
+speaking): "It's complicated."
+BEAT 3 (10-15s): CAMERA: camera tilts up slightly, following Adrian (from
+his LEFT position) as he stands abruptly and steps back from the table,
+putting distance between himself and the question, moving toward the
+railing at the edge of frame. No dialogue this beat.
+Mood: a question he cannot sit still for. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — "Try us"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): a wider two-shot capturing the distance Adrian has put
+between himself and the table, holding that physical gap as its own visual
+statement.
+FIXED SEATING (same as every clip in this scene): Dami remains seated in
+the CENTER of the table, Obi remains seated on the RIGHT of the table;
+Adrian has physically stood up from his LEFT seat and moved away toward
+the railing. Obi (right) speaks first; Adrian (standing, away from his
+left-side seat) answers.
+BEAT 1 (0-5s): CAMERA: medium wide shot showing Adrian standing several
+feet from the table, back partially turned, Obi (still seated on the
+RIGHT of the table) watching him, Dami still seated in the CENTER.
+EXTERIOR — same upscale rooftop lounge bar, night. OBI, the man on the
+RIGHT — leaner build, warm mid-brown skin, closely shaved head, light
+stubble — calm, direct, lower Lagos-Nigerian accent, SPEAKING: OBI (on
+the right, speaking): "Try us."
+BEAT 2 (5-10s): CAMERA: cut to a close-up on Adrian's face in profile,
+standing apart from the table, not fully facing it. ADRIAN — athletic-
+broad build, deep-brown skin, closely cropped fade, full groomed black
+beard, charcoal-grey blazer — sharper now, deep baritone, ending the
+topic, SPEAKING (only Adrian speaks this line): ADRIAN (standing, apart
+from the table, speaking): "I said it's complicated, Obi."
+BEAT 3 (10-15s): CAMERA: pull back slightly as Adrian turns fully away and
+walks the remaining distance to the railing, city skyline behind him, Dami
+(center) and Obi (right) exchanging a brief, worried glance at the table
+behind him. No dialogue this beat.
+Mood: a door closing, visibly, on the question. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The wallpaper
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): cuts back to the table for this clip, medium close-up on
+Dami and the phone screen, timed precisely to the reveal.
+FIXED SEATING: Dami is in the CENTER of the table (where he has remained
+seated), Obi on the RIGHT; Adrian is away from the table at the railing,
+not in frame for most of this clip. Only Dami speaks in this clip.
+BEAT 1 (0-5s): CAMERA: medium shot at the table, Adrian visible at the
+railing in the soft-focus background. EXTERIOR — same upscale rooftop
+lounge bar, night. DAMI, the man in the CENTER of the table — stocky-solid
+build, deep-brown skin, low sharp fade, full groomed beard, bold-print
+designer shirt — reaches casually for Adrian's phone, left face-up on the
+table, meaning only to show Obi (seated to his right) something from
+earlier in the night. No dialogue this beat.
+BEAT 2 (5-10s): CAMERA: push in tight on the phone screen in Dami's hand —
+Bella's photo clearly visible as the lock-screen wallpaper — then whip up
+to Dami's face as he freezes, genuinely caught off guard. No dialogue this
+beat.
+BEAT 3 (10-15s): CAMERA: medium close-up on Dami, in the CENTER, phone
+still in hand, looking up toward Adrian at the railing, loud warm Lagos-
+Nigerian accent now quiet with surprise, SPEAKING (only Dami speaks this
+line): DAMI (in the center, speaking): "Bro. You still have her as your
+wallpaper?"
+Mood: an accidental, undeniable piece of evidence against everything
+Adrian just claimed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — "I forgot to change it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting,
+handheld camera with a sudden faster energy, shallow depth of field.
+CAMERA (overall): a quick handheld move tracking Adrian's fast walk back
+to the table, ending in a tight close-up on the snatch — the camera's
+sudden urgency mirrors his own.
+FIXED SEATING: Dami remains in the CENTER, Obi on the RIGHT, Adrian
+returns to stand over his LEFT position. Only Adrian speaks in this clip.
+BEAT 1 (0-5s): CAMERA: medium wide shot, Adrian turning sharply at the
+railing and crossing back toward the table fast, toward his LEFT
+position beside Dami (center) and Obi (right). EXTERIOR — same upscale
+rooftop lounge bar, night. ADRIAN — athletic-broad build, deep-brown skin,
+closely cropped fade, full groomed black beard, charcoal-grey blazer —
+moving with a speed that doesn't match his earlier claim of being "fine."
+No dialogue this beat.
+BEAT 2 (5-10s): CAMERA: tight close-up on Adrian's hand snatching the
+phone from Dami's grip (Dami in the center), too fast, too sharp. ADRIAN,
+forcing a laugh that doesn't land, deep baritone, SPEAKING (only Adrian
+speaks this line, not Dami): ADRIAN (speaking): "I forgot to change it.
+That's all."
+BEAT 3 (10-15s): CAMERA: medium three-shot, static, holding the silence,
+all three back in their fixed left-center-right positions. Neither Dami
+(center) nor Obi (right) says anything — both faces make clear neither one
+believes him. Adrian (left) pockets the phone, not looking at either of
+them. No dialogue this beat.
+Mood: a lie everyone at the table can see through, including Adrian
+himself. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — Alone at the rail
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm amber night lighting
+fading into cooler, darker tones toward the end, slow push-in, shallow
+depth of field.
+CAMERA (overall): a slow push-in on Adrian's back at the railing across
+the whole clip — this beat now leads into the next scene rather than
+closing the episode, so it ends on a held image, not a hard cut to black.
+FIXED SEATING: Dami (center) and Obi (right) remain at the table; Adrian
+has walked away from his LEFT seat to the railing, his back to camera.
+Only Dami speaks in this clip.
+BEAT 1 (0-5s): CAMERA: medium wide shot, Adrian walking back to the
+railing alone, back to camera, city skyline beyond him; Dami and Obi
+visible at the table behind him in their fixed center/right seats.
+EXTERIOR — same upscale rooftop lounge bar, night. DAMI, the man normally
+seated in the CENTER of the table (quietly, to Obi, loud warm Lagos-
+Nigerian accent now hushed, SPEAKING — only Dami speaks this line, not
+Obi): DAMI (speaking, quietly): "Something happened to this guy."
+BEAT 2 (5-10s): CAMERA: push-in continuing toward Adrian's back, Obi (on
+the right) saying nothing, just watching him, no dialogue. For one
+unguarded second as Adrian's profile catches the light, the same cold
+flicker of dread from his nightmare crosses his face — gone before either
+friend could see it.
+BEAT 3 (10-15s): CAMERA: push-in arrives close on the back of Adrian's
+head/shoulders against the lit skyline, holding on the image — no text
+overlay here, no hard cut; the episode continues into a different corner
+of Bella's life.
+Mood: unresolved, quietly haunted, the bridge into the episode's second
+half. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+================================================================================
+SCENE 4 — "THE SET-UP" (Clip 25 | 6:00-6:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — "One dinner"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm lamp-lit interior at night,
+handheld camera drift, shallow depth of field.
+CAMERA (overall): a static medium close-up on Bella throughout — a quiet,
+domestic phone-call scene, the calm before the next scene's disruption.
+IMPORTANT — SINGLE SPEAKER ON SCREEN: only Bella is visible in this clip.
+Mrs. Cole is heard only, never shown, calling from her own home. During
+every line marked "MRS. COLE (female V.O., audio-only)," Bella's mouth
+stays closed and does not move — she is silently listening. Mrs. Cole's
+dialogue is audio-only, spoken by an unseen caller, and must never be
+voiced or lip-synced by Bella. Bella only speaks the lines explicitly
+marked "BELLA (speaking)."
+BEAT 1 (0-5s): CAMERA: medium close-up on Bella, static. INTERIOR — Bella
+Cole's own upscale Lekki Phase 1 apartment living room, night, warm lamp
+light. BELLA COLE, a 34-year-old Nigerian woman — fuller hourglass build,
+warm light, fair skin, high cheekbones, large expressive hazel-green eyes,
+long dark wavy hair loose past her shoulders, wearing a soft, visibly
+expensive oversized designer t-shirt and jogger shorts (her at-home look)
+— phone to her ear, half-listening, half-resigned. A female voice, MRS.
+COLE, heard only through the phone, never shown on screen, warm but
+insistent Lagos-Nigerian matronly accent, audio-only, NOT spoken by
+Bella: MRS. COLE (female V.O., audio-only): "Bella, I found a very
+respectable young man for you. Nnamdi. Good family, doing well for
+himself."
+BEAT 2 (5-10s): CAMERA: same static medium close-up, holding on Bella's
+face, mouth moving only for her own line. BELLA (tired, cutting in, clear
+Lagos-Nigerian alto, SPEAKING): "Mummy, I told you, I'm not—"
+BEAT 3 (10-15s): CAMERA: same static framing, Bella's mouth closed and
+still during Mrs. Cole's line, then moving again for her own closing line.
+MRS. COLE (female V.O., audio-only, cutting her off gently but firmly):
+"One dinner. Just one. If you don't like him, fine — you will never hear
+from me about it again." Bella closes her eyes for a beat, exhales, and
+answers, SPEAKING: BELLA (resigned, speaking): "One dinner."
+Mood: quiet, familiar family pressure — the specific exhaustion of losing
+an argument you've had many times before. Duration: 15 seconds.
+
+================================================================================
+SCENE 5 — "THE BLIND DATE" (Clips 26-32 | 6:15-7:45)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "Realistic about what?"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, elegant table setting, soft out-of-focus patrons in the
+background, no loud crowd energy, shallow depth of field.
+CAMERA (overall): medium two-shot across the table for the compliment and
+the question, then a cut to a tighter shot on each speaker in turn as the
+tone shifts.
+FIXED FRAMING: Nnamdi and Bella are seated across from each other at a
+small table — Nnamdi camera-left, Bella camera-right, for the whole scene,
+repeated in every clip.
+ABSOLUTE SPEAKER ORDER THIS CLIP: NNAMDI, then BELLA, then NNAMDI, then
+BELLA. Only the named character speaks each line — do not swap which face
+delivers which line.
+BEAT 1 (0-5s): CAMERA: medium two-shot across the table. INTERIOR — an
+elegant, upscale Lagos restaurant at night: warm sophisticated lighting, a
+beautifully set table (white linen, candlelight, fine glassware), soft
+out-of-focus patrons at other tables, no loud crowd noise. NNAMDI
+(camera-left) — a Nigerian man in his late 30s, tall, trim-fit build,
+deep-brown skin, a neat short beard, closely cropped hair, confident
+upright posture, wearing a well-tailored navy blazer over a crisp white
+shirt open at the collar, a fine wristwatch — expensive, tasteful,
+understated, smiles warmly, SPEAKING: NNAMDI (speaking): "You're even
+prettier than Mrs. Cole said." BELLA (camera-right) — 34-year-old Nigerian
+woman, fuller hourglass build, warm light, fair skin, high cheekbones,
+large expressive hazel-green eyes, long dark wavy hair styled loose,
+wearing a fitted elegant deep-emerald wrap dress, delicate gold jewelry —
+gives a polite, practiced smile, no dialogue this half of the beat.
+BEAT 2 (5-10s): CAMERA: same two-shot, holding. NNAMDI (camera-left,
+SPEAKING): "Thirty-four, right?" Quick cut to Bella (camera-right),
+SPEAKING: BELLA (speaking): "Yes."
+BEAT 3 (10-15s): CAMERA: slight push toward Nnamdi, then a hard cut to
+Bella. NNAMDI (camera-left, tiny satisfied smile, SPEAKING): "Good."
+(beat) "Women past thirty are usually more realistic." CUT TO Bella
+(camera-right): her polite smile slowly disappears, SPEAKING: BELLA
+(speaking, the smile gone from her voice): "Realistic about what?"
+Mood: a charming opening curdling in real time — the first crack in the
+performance. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — He orders for her
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, shallow depth of field.
+CAMERA (overall): medium three-shot including a silent waiter, then a
+tight close-up on Bella for the final line.
+FIXED FRAMING: same as previous clip — Nnamdi camera-left, Bella camera-
+right, a WAITER present with zero dialogue, silent throughout.
+ABSOLUTE SPEAKER ORDER THIS CLIP: NNAMDI, then BELLA, then NNAMDI, then
+BELLA. The WAITER never speaks.
+BEAT 1 (0-4s): CAMERA: medium three-shot including the silent waiter
+standing at the table's edge. INTERIOR — same elegant upscale Lagos
+restaurant, night. Bella (camera-right) opens her menu. NNAMDI
+(camera-left) — same appearance as established: tall, trim-fit build,
+deep-brown skin, neat short beard, navy blazer, white shirt — closes his
+own menu first, SPEAKING, to the waiter (who reacts with a small nod,
+no dialogue): NNAMDI (speaking): "She'll have the grilled fish." Bella
+slowly looks up from her menu, no dialogue yet.
+BEAT 2 (4-7s): CAMERA: cut to Bella, camera-right. BELLA (speaking, flat
+disbelief): "I will?" NNAMDI (camera-left) smiles confidently, no
+dialogue this half.
+BEAT 3 (7-15s): CAMERA: cut back to Nnamdi, then a tight close-up on
+Bella for her line. NNAMDI (camera-left, SPEAKING): "Trust me. It's very
+good." CAMERA: tight close-up on Bella (camera-right), SPEAKING: BELLA
+(speaking, level and precise): "You've known me for seven minutes." Tiny
+pause. BELLA (continuing, speaking): "You're already making decisions for
+my stomach." Nnamdi laughs, genuinely thinking she's joking. Bella does
+not laugh.
+Mood: charm curdling into quiet, specific offense — the humor is in her
+restraint, not exaggeration. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — The man who never stops talking
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, a slow lateral camera move around the table, shallow depth of
+field.
+CAMERA (overall): a slow lateral move circling the table across the whole
+clip, ending in a push toward Bella.
+FIXED FRAMING: same as previous clips — Nnamdi camera-left, Bella
+camera-right.
+ABSOLUTE SPEAKER LOCK THIS CLIP: NNAMDI carries nearly all the dialogue.
+Bella speaks ONLY the four words "Well, I—" and is cut off. Do not give
+Nnamdi's lines to Bella, and do not let Bella finish her sentence.
+BEAT 1 (0-5s): CAMERA: slow lateral move around the table, starting on
+Nnamdi. INTERIOR — same elegant upscale Lagos restaurant, night. NNAMDI
+(camera-left) — tall, trim-fit build, deep-brown skin, neat short beard,
+navy blazer, confident — SPEAKING, warm and self-assured: NNAMDI
+(speaking): "I wake up at five. Gym at six. My next car is coming from
+Germany." Bella (camera-right) listens politely, no dialogue, a fixed
+polite expression.
+BEAT 2 (5-9s): CAMERA: lateral move continues. NNAMDI (camera-left,
+continuing, SPEAKING): "My last relationship failed because she couldn't
+handle my schedule." Bella tries to respond, leaning in slightly,
+SPEAKING: BELLA (speaking, cut off immediately after): "Well, I—"
+BEAT 3 (9-15s): CAMERA: push toward Bella as Nnamdi's voice continues
+naturally over the move, not cutting away from her face. NNAMDI
+(off-camera-adjacent or camera-left, immediately continuing over her,
+SPEAKING): "Anyway, as I was saying, people don't understand discipline."
+Bella's eyes briefly close. She exhales silently. Her untouched food sits
+in front of her, camera holding on her face, not exaggerating her
+reaction — small, real, contained.
+Mood: the comedy is entirely in Bella's stillness, not performed
+frustration. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 29 | 7:00-7:15 — The viral relationship debate
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, over-the-shoulder shot/reverse-shot pair, shallow depth of
+field.
+CAMERA (overall): over Bella's shoulder toward Nnamdi, then the reverse
+angle over Nnamdi's shoulder toward Bella — a clean, real shot/reverse-
+shot conversation, no melodrama.
+FIXED FRAMING: same as previous clips — Nnamdi camera-left, Bella
+camera-right.
+ABSOLUTE SPEAKER ORDER THIS CLIP: NNAMDI speaks first, BELLA speaks
+second, NNAMDI speaks last.
+BEAT 1 (0-6s): CAMERA: over Bella's shoulder toward Nnamdi. INTERIOR —
+same elegant upscale Lagos restaurant, night. NNAMDI (camera-left) — tall,
+trim-fit build, deep-brown skin, neat short beard, navy blazer —
+SPEAKING, polished and certain: NNAMDI (speaking): "Social media has
+confused relationships." Beat. NNAMDI (continuing, speaking): "Today it's
+provider man. Tomorrow it's soft life. Next tomorrow it's fifty-fifty."
+BEAT 2 (6-10s): CAMERA: reverse angle, over Nnamdi's shoulder toward
+Bella. BELLA (camera-right) — fuller hourglass build, warm light, fair
+skin, hazel-green eyes, long dark wavy hair, emerald wrap dress —
+SPEAKING, genuinely curious now, not performing: BELLA (speaking): "And
+what do you believe?"
+BEAT 3 (10-15s): CAMERA: holding the reverse angle on Nnamdi. NNAMDI
+(camera-left, SPEAKING): "A man should lead." Beat. NNAMDI (continuing,
+speaking): "Too many women want marriage without structure." Bella slowly
+sets her glass down, no dialogue, listening carefully now, no melodrama in
+her reaction.
+Mood: a real, recognizable modern debate, delivered without caricature —
+Bella listening harder, not reacting bigger. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 30 | 7:15-7:30 — "I'm translating it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, a medium close-up shot/reverse-shot pair, shallow depth of
+field.
+CAMERA (overall): medium close-up on Nnamdi, then a cut to Bella, holding
+each face for its full line — the episode's sharpest exchange, no camera
+flourish competing with the dialogue.
+FIXED FRAMING: same as previous clips — Nnamdi camera-left, Bella
+camera-right.
+ABSOLUTE SPEAKER ORDER THIS CLIP: NNAMDI, then BELLA, then NNAMDI, then
+BELLA.
+BEAT 1 (0-5s): CAMERA: medium close-up on Nnamdi. INTERIOR — same elegant
+upscale Lagos restaurant, night. NNAMDI (camera-left) — tall, trim-fit
+build, deep-brown skin, neat short beard, navy blazer — small smile,
+SPEAKING: NNAMDI (speaking): "I like ambitious women." Small smile
+widening. NNAMDI (continuing, speaking): "But marriage is different."
+BEAT 2 (5-8s): CAMERA: holding on Nnamdi. NNAMDI (camera-left, SPEAKING):
+"A woman's ambition has to know when to take off its crown." CUT HARD to
+Bella (camera-right), silence for half a second, no dialogue yet, her
+face processing what she just heard.
+BEAT 3 (8-15s): CAMERA: medium close-up on Bella, holding. BELLA
+(camera-right, speaking, level): "So you want a successful woman—" Beat.
+BELLA (continuing, speaking): "—who becomes smaller inside your house."
+Quick cut to Nnamdi (camera-left, SPEAKING, defensive): NNAMDI (speaking):
+"You're twisting my words." CUT to a tight close-up on Bella (camera-
+right, no smile, SPEAKING): BELLA (speaking, flat): "No." Beat. BELLA
+(continuing, speaking): "I'm translating them."
+Mood: the episode's strongest exchange — precise, controlled, devastating.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 31 | 7:30-7:45 — He crosses the line
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, a very slow push toward Bella across the whole clip, shallow
+depth of field.
+CAMERA (overall): a very slow, controlled push toward Bella across the
+entire clip, arriving close exactly as her final line lands.
+FIXED FRAMING: same as previous clips — Nnamdi camera-left, Bella
+camera-right.
+ABSOLUTE SPEAKER ORDER THIS CLIP: NNAMDI, then BELLA, then NNAMDI, then
+BELLA.
+BEAT 1 (0-5s): CAMERA: medium shot on Nnamdi, push beginning. INTERIOR —
+same elegant upscale Lagos restaurant, night. NNAMDI (camera-left) —
+tall, trim-fit build, deep-brown skin, neat short beard, navy blazer —
+casual, unbothered, SPEAKING: NNAMDI (speaking): "And realistically, at
+thirty-four, children shouldn't be delayed too much." Bella (camera-
+right) goes completely still, no dialogue.
+BEAT 2 (5-10s): CAMERA: push continuing, cut to Bella. BELLA (camera-
+right, SPEAKING, quiet): "Realistically?" CUT to Nnamdi (camera-left,
+SPEAKING, unbothered): NNAMDI (speaking): "I'm just being practical."
+BEAT 3 (10-15s): CAMERA: push arrives close on Bella. BELLA (camera-
+right, speaking, level and cold): "Practical is a dangerous word." Tiny
+beat. BELLA (continuing, speaking): "People put disrespect inside it and
+expect you to swallow it politely." Nnamdi's smile disappears, no
+dialogue, off camera-left edge or in soft focus behind her.
+Mood: the date's real turning point — quiet, precise, final. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 32 | 7:45-8:00 — Bella ends the date
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, warm sophisticated restaurant
+lighting, a calm medium two-shot easing into a slow controlled push,
+shallow depth of field.
+CAMERA (overall): medium two-shot for the confusion, then a slow,
+controlled push toward Bella as she delivers the closing line — calm
+throughout, no shouting, no dramatic score implied.
+FIXED FRAMING: same as previous clips — Nnamdi camera-left, Bella
+camera-right, until Bella stands and walks away.
+ABSOLUTE SPEAKER ORDER THIS CLIP: BELLA (action, no line), NNAMDI, BELLA,
+NNAMDI, BELLA.
+BEAT 1 (0-4s): CAMERA: medium two-shot. INTERIOR — same elegant upscale
+Lagos restaurant, night. BELLA (camera-right) — fuller hourglass build,
+warm light, fair skin, hazel-green eyes, emerald wrap dress — places her
+napkin neatly on the table and stands, calm, no dialogue yet. NNAMDI
+(camera-left) looks confused, SPEAKING: NNAMDI (speaking): "Where are you
+going?"
+BEAT 2 (4-8s): CAMERA: cut to Bella, standing. BELLA (camera-right,
+SPEAKING, calm): "Home." Cut to Nnamdi (camera-left, SPEAKING,
+incredulous): NNAMDI (speaking): "Because of one conversation?"
+BEAT 3 (8-15s): CAMERA: slow controlled push toward Bella. BELLA
+(camera-right, speaking, calm and level): "Nnamdi, you've been sitting
+across from me for almost an hour." Beat. BELLA (continuing, speaking):
+"And somehow—" she picks up her handbag — BELLA (continuing, speaking):
+"—the only person you've met is yourself." Hold on Nnamdi (camera-left),
+speechless, no dialogue. Bella walks out of frame.
+Mood: calm, total, devastating — no raised voice needed. Duration: 15
+seconds.
+
+================================================================================
+SCENE 6 — "OUTSIDE WITH FUNKE" (Clip 33 | 8:00-8:15)
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP 33 | 8:00-8:15 — "Their red flags wave themselves"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, quiet intimate night lighting,
+city lights through a windshield, static camera inside the car, shallow
+depth of field.
+CAMERA (overall): a static two-shot inside the parked car throughout — no
+camera movement, letting the quiet, non-comedic weight of the
+conversation land without any visual flourish.
+FIXED FRAMING: Funke in the driver's seat (camera-left), Bella in the
+passenger seat (camera-right), for the whole clip.
+ABSOLUTE SPEAKER ORDER: FUNKE, then BELLA, then FUNKE. This is NOT a
+comedy scene — no exaggerated reactions from either woman.
+BEAT 1 (0-3s): CAMERA: static two-shot. INTERIOR — Funke's car, parked
+outside the restaurant, night, city lights blurred through the
+windshield, quiet and intimate. FUNKE ADEBAYO — curvier build, big
+natural afro tied loosely, bold gold hoop earrings — in the driver's seat,
+studying Bella, SPEAKING, quiet and genuine (not her usual loud comic
+register): FUNKE (speaking, quiet): "That bad?"
+BEAT 2 (3-10s): CAMERA: same static two-shot, holding on Bella. BELLA
+(camera-right) — fuller hourglass build, warm light, fair skin, hazel-
+green eyes, emerald wrap dress — staring through the windshield, not at
+Funke, SPEAKING, quiet: BELLA (speaking): "The difficult ones are
+easier." Funke looks at her, no dialogue yet. BELLA (continuing,
+speaking): "At least their red flags wave themselves." Beat. BELLA
+(continuing, speaking): "The good ones leave you standing on an empty
+road with no signpost." (Funke understands, without being told, that she
+means Adrian.)
+BEAT 3 (10-15s): CAMERA: holding, static, on Funke. FUNKE (camera-left,
+SPEAKING, gentle, direct): "Then don't build your future around a man who
+refused to explain his exit." Bella turns to look at Funke, no reply, no
+dialogue this final beat.
+Mood: quiet, unguarded, genuinely sad — a real friendship moment, not
+comic relief. Duration: 15 seconds.
+
+================================================================================
+SCENE 7 — "THE TEXT" (Clip 34 | 8:15-8:30)
+================================================================================
+NOTE: this scene was rewritten per producer feedback — the original
+version ended on a supernatural "second shadow in the mirror" tease. That
+was cut because this show is not a horror series; the earlier sleep-
+paralysis material in Scene 1 is a deliberately ambiguous psychological/
+spiritual open question specific to Adrian's arc, not a signal that the
+whole show should reach for horror-movie devices. This scene now ends on
+a character-driven cliffhanger instead, paying off the wallpaper reveal
+from Scene 3 directly.
+
+--------------------------------------------------------------------------------
+CLIP 34 | 8:15-8:30 — Final hook
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic Nollywood domestic-drama style, low warm lamp lighting, quiet,
+no music, a slow tracking shot easing into a static close-up, shallow
+depth of field.
+CAMERA (overall): a low, quiet tracking shot behind Bella into her
+bedroom, settling into a static close-up on her face and phone for the
+final beat — stillness and a held expression sell this hook, not a jump
+cut or a horror device.
+BEAT 1 (0-5s): CAMERA: low, quiet tracking shot behind Bella as she enters
+her bedroom. INTERIOR — Bella Cole's own upscale Lekki Phase 1 apartment
+bedroom, late at night, low warm lamp light, otherwise dark. BELLA COLE —
+fuller hourglass build, warm light, fair skin, hazel-green eyes, long dark
+wavy hair, still in her emerald date-night dress — removes her heels,
+drops her handbag onto a chair, visibly exhausted. No dialogue this beat.
+BEAT 2 (5-9s): CAMERA: static, on Bella at her mirror. Bella looks at
+herself in the mirror. BELLA (quietly, SPEAKING): "Never again." She
+turns away from the mirror.
+BEAT 3 (9-15s): CAMERA: cut to a static close-up on Bella as her phone
+buzzes on the bed. She picks it up. Her expression shifts — surprise,
+then something more complicated — as she reads a name on the screen (not
+legible to camera, just her reaction to it). She does not smile. She does
+not type a reply. She sets the phone face-down on the bed, very
+deliberately, and goes completely still, staring at nothing. Hold on her
+face for a beat, then a hard cut to black. On-screen text overlay fades in
+against the black at the very end: "After months of silence, HE just
+texted her — the same night she tried to move on. Will she reply? COMMENT
+before Episode 3."
+Mood: a quiet, character-driven gut-punch — the wallpaper reveal from
+Scene 3 paying off immediately, in the same episode. Duration: 15
+seconds.
+
+================================================================================
+END OF EPISODE 02 GROK CLIP PACK — 34 CLIPS, 8:30 TOTAL RUNTIME
+================================================================================
+REVISION LOG: Episode 2 was rebuilt per producer feedback — the original
+version had only two locations and ended on a low-stakes note (the Eliot
+"wrong number" call). This version adds a rooftop café (Scene 2) and a
+rooftop lounge bar at night (Scene 3), removes the Eliot call entirely,
+and adds a new scene of Adrian with two friends (Dami, Obi) that ends on a
+genuine cliffhanger — Adrian still has Bella's photo as his phone
+wallpaper months after ending things, and cannot explain why. Eliot is now
+introduced fresh in Episode 3 instead.
+Next: once these have been test-generated and confirmed against EP01's
+established format, the same clip-pack breakdown, at this same depth, will
+be produced for Episodes 3 through 20.
+================================================================================

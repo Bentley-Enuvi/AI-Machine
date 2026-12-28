@@ -1,0 +1,796 @@
+================================================================================
+THE WOMAN THEY THOUGHT WAS POOR — PART 10 "ELEVEN DAYS"
+GROK VIDEO-GENERATION CLIP PACK — 15-SECOND SEGMENTS
+================================================================================
+
+HOW TO USE THIS FILE
+--------------------------------------------------------------------------------
+1. Separate production version of Part 10, built only for feeding Grok's video
+   generator. The screenplay file (PART10_Eleven_Days.txt) is the source of
+   truth for story/dialogue/character.
+2. NO PREGNANCY, NO ACCIDENT, NO MISCARRIAGE, NO ULTRASOUND, NO MEDICAL CRISIS
+   ANYWHERE IN THIS FILE. This has been fully removed from the series.
+3. Grok has no memory between prompts. Every clip is fully self-sufficient —
+   character, wardrobe, prop, lighting, and voice descriptions are repeated in
+   full, near-identical wording, every time, on purpose.
+4. WARDROBE: no outfit below repeats anything worn verbatim in Parts 01, 02,
+   03, 06, 07, or 09. Every new scene/day in this part gets a fresh,
+   occasion-appropriate outfit, called out at the top of that scene's clips —
+   held steady only for the duration of that one continuous scene. Ji-hoon's
+   overcoat carries across Scenes 3-4 deliberately (he never changed it,
+   having not slept) — this is intentional continuity, not a repeat violation.
+5. CLOCK-POSITION BLOCKING: every clip with 2+ people on screen restates fixed
+   clock positions and explicit spacing every single time — never left
+   implicit — so no character is ever staged directly behind or hidden by
+   another.
+6. CAMERA VARIETY: each clip's three beats use at least two distinct camera
+   setups (wide establishing, low-angle push-in, over-the-shoulder reverse,
+   high wide pull-back, tight reaction close-up) — never one static angle held
+   for all 15 seconds.
+7. PHONE-CALL RULE: in any clip where a character is on a call with an unseen
+   party, ONLY the visible speaker's own lines move their mouth. The unseen
+   party's lines are heard only as tinny, phone-filtered audio, and the
+   camera never cuts to them. This is marked explicitly in every such clip.
+8. Each clip closes with an explicit mood line and a duration tag. Generate
+   clips IN ORDER, 1 through 28. Total runtime: 28 clips x 15s = 7 minutes.
+
+================================================================================
+MASTER CHARACTER SHEET (canonical — from reference photos, 00_STORY_BIBLE.txt)
+================================================================================
+
+TENIOLA "TENI" ADENUGA (now KANG), 23 — Nigerian woman, 5'6" (168cm), fair, luminous light golden-honey skin that always glows on camera, a slim-thick hourglass figure (small defined waist, full bust, wide rounded hips, full thighs, long toned legs), a soft heart-shaped oval face with high cheekbones, a small straight nose, softly arched full dark brows, a tiny beauty mark on her left cheek just below the eye, large almond-shaped hazel-green eyes with long
+natural lashes, full lips, extremely long honey-blonde/caramel box braids.
+SCENE 2 WARDROBE: an oversized ivory cashmere sweater over fitted black
+leggings, braids gathered loosely over one shoulder, bare feet, no jewelry —
+a soft, private, at-home look, new to the series. SCENE 4 WARDROBE: a soft
+ivory silk shirtdress, sleeves rolled to the elbow, flat leather sandals,
+braids loose and simple down her back, no jewelry at all — the plainest she
+has dressed since before the reveal, deliberately unguarded rather than
+hidden. By the end of Scene 4 she wears a single plain gold band, newly
+placed on her ring finger. SCENE 6 WARDROBE: a simple sage-green linen wrap
+top and matching wide-leg trousers, braids in a loose low bun. Signature
+physical tell: under emotional strain, heat visibly rises up her neck into
+her face and her breathing goes shallow; her hands stay steady even when her
+voice doesn't. VOICE: elite, polished British Received Pronunciation (RP) English - crisp, upper-class, beautifully enunciated London/Oxbridge diction, warm and clear, NEVER a Nigerian or American accent, quietly devastated but
+never raised in Scene 2, gaining calm certainty by Scene 4.
+
+KANG JI-HOON, 31 — Korean-Nigerian billionaire heir, tall, lean build, dark
+tousled hair worn slightly long and unstructured, striking light grey-blue
+eyes, sharp jaw, an intense, moody, magnetic presence, almost exclusively
+fitted all-black. SCENE 2 WARDROBE: a black wool overcoat, damp from light
+rain, over a black crewneck sweater, keys still in hand. SCENES 3-4
+WARDROBE: the same black wool overcoat from the night before, now visibly
+creased, worn over a rumpled black shirt with sleeves pushed up, hair
+unkempt — a man who has not slept, deliberately continuous across both
+scenes. Signature physical tell: his jaw tightens and his voice drops lower
+and more controlled in the seconds before real emotion breaks through;
+by Scene 4 it fully breaks. VOICE: low, unhurried, cracking for the first
+time in the series into open, unguarded emotion.
+
+YOON HAE-RIN, 27 — Korean-Nigerian woman, tall (5'9"), long dark hair with
+soft face-framing bangs, sharp elegant features. SCENE 1 WARDROBE: a severe
+black silk shirt-dress with a stiff structured collar, no jewelry at all —
+the first time in the series she has dressed with nothing left to perform.
+SCENE 5 WARDROBE (days later): a plain charcoal-grey knit sweater, hair
+loose and unstyled, no makeup visible — a visible, total decline from her
+usual polish. Signature tell: her composure, once icy and total, now
+visibly trembles when unwatched. VOICE: cool and precise in Scene 1,
+cracking into flat, frightened stillness by Scene 5.
+
+CHOI YUNA, 26 — Korean-Nigerian woman, dark hair worn loose and wavy, 5'7",
+favors fitted tweed or structured designer dresses in dark colors with gold
+jewelry. SCENE 1 WARDROBE: a fitted burgundy velvet blazer-dress with gold
+buttons, a gold-chain clutch. Signature tell: fingers drift to her own
+earring a beat before she says something uneasy rather than untrue this
+time — nerves, not deception. VOICE: usually bright and superior, here
+noticeably quieter, genuinely frightened rather than performing. IN SCENE 5
+she is heard only as an unseen phone voice — never shown on screen.
+
+MADAM KANG (GRANDMOTHER KANG), 70 — Ji-hoon's paternal grandmother,
+silver-white hair in an elegant short updo, 5'5", a commanding but warm
+presence. SCENE 3 WARDROBE (first appearance in the series): a deep-plum
+silk house robe with a wide obi-style sash, embroidered at the cuffs in pale
+gold thread — a softer, at-home version of her formal black-and-gold robes,
+leaning lightly on a carved wooden cane. Signature tell: a dry, unhurried
+half-smile that vanishes instantly into total seriousness the moment she
+means something completely. VOICE: warm, dry, commanding, fiercely
+affectionate toward Teniola underneath every teasing line.
+
+HAN SEO-YEON, 23, Korean-Nigerian woman, tall (5'7"), long dark wavy hair.
+SCENE 6 WARDROBE: a plain, unstructured oatmeal cotton-knit dress, a single
+thin gold chain, hair pulled back simply, no other jewelry — the least
+performed she has looked in the entire series. VOICE: quiet, unrehearsed-
+sounding despite being rehearsed, none of her old brightness performing for
+anyone.
+
+CHAIRMAN KANG, 60s — Ji-hoon's father, tall, silver-haired, stern, unhurried
+bearing. SCENE 5 WARDROBE: a dark navy suit, plain silver-grey tie, reading
+glasses pushed up on his head. VOICE: measured, dry, precise, entirely
+without triumph.
+
+UNNAMED KANG GROUP LAWYER — a young corporate lawyer in a charcoal suit,
+standing at Chairman Kang's shoulder, folder in hand. VOICE: crisp, formal,
+matter-of-fact.
+
+================================================================================
+RECURRING SETTINGS
+================================================================================
+
+RECURRING SETTING — HAE-RIN'S PRIVATE STUDY, IKOYI: A cold, immaculate room,
+glass shelving, a single orchid (fresh in Scene 1, visibly wilting by Scene
+5), a narrow writing desk, no photographs anywhere. Visual grade: cold blue-
+white lamp light, sterile and shadowless.
+
+RECURRING SETTING — JI-HOON AND TENIOLA'S RESIDENCE, IKOYI: A modern glass-
+and-concrete house behind a walled garden, low warm lamps, a set dining
+table, a wine bottle breathing on the counter. Visual grade: warm amber
+interior light against a rain-dark window.
+
+RECURRING SETTING — THE KANG FAMILY MAIN RESIDENCE SITTING ROOM: Dark wood
+paneling, celadon-green silk wall panels, family portraits, a low lacquered
+tea table. Visual grade: soft, formal morning light through tall windows.
+
+RECURRING SETTING — THE IKOYI REGISTRY OFFICE: A low colonial-era limestone
+building, a wide flight of worn stone steps, black wrought-iron railings, an
+old flame tree shading one corner of the forecourt, red blossoms scattered
+on the lowest step. Visual grade: warm, low, golden evening light, long soft
+shadows.
+
+RECURRING SETTING — KANG GROUP LEGAL CONFERENCE ROOM, VICTORIA ISLAND: A
+glass-walled corporate conference room, a long dark table, the city skyline
+behind floor-to-ceiling windows. Visual grade: cool, neutral daylight,
+corporate and unsentimental.
+
+RECURRING SETTING — THE ADENUGA MANSION GARDEN ROOM, IKOYI: A softly lit
+glass-walled room off the rear terrace, potted frangipani, low gold
+afternoon light, a small rattan table. Visual grade: warm, low, forgiving
+late-afternoon light.
+
+AMBIENT SOUND BASELINE: in Hae-rin's study, near-total silence but for a
+ticking desk clock and, in Scene 5, a phone buzzing against wood; at the
+residence, soft rain against glass and a distant kitchen hum; at the Kang
+sitting room, the clink of a teacup and birdsong through open windows; at
+the registry, evening traffic murmur, wind through the flame tree, a
+security guard's radio crackling faintly indoors; at the legal conference
+room, HVAC hum and the soft rustle of paper; in the garden room, birdsong and
+a low breeze through the frangipani.
+
+================================================================================
+SCENE 1 — "THE LAST CARD" (Clips 1-4 | 0:00-1:00)
+================================================================================
+SUPER (on-screen text, Clip 1 only): ELEVEN DAYS REMAINING
+BLOCKING NOTE (restate every clip in this scene with 2 people): HAE-RIN
+seated at the desk at 6 o'clock, CHOI YUNA seated across from her at 12
+o'clock, a full arm's length apart, both faces fully open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 1 | 0:00-0:15 — The folder
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold blue-white lamp-lit style, static camera, shallow depth of
+field. INTERIOR — HAE-RIN'S PRIVATE STUDY, Ikoyi, night. ON SCREEN TEXT:
+"ELEVEN DAYS REMAINING."
+CAMERA (overall): a static wide shot of the room, tightening to a close
+insert on the folder.
+BEAT 1 (0-5s): CAMERA: wide shot, a cold immaculate room, glass shelving, a
+single fresh orchid, no photographs anywhere. YOON HAE-RIN, 27, tall,
+long dark hair with soft face-framing bangs, sharp elegant features, a
+severe black silk shirt-dress with a stiff structured collar, no jewelry at
+all, sits at a narrow writing desk.
+BEAT 2 (5-10s): CAMERA: close insert, a manila folder open in front of her —
+photocopied legal pages, a Kang Group letterhead, two signatures visible at
+the bottom.
+BEAT 3 (10-15s): CAMERA: medium two-shot, CHOI YUNA, 26, dark wavy hair, 5'7",
+a fitted burgundy velvet blazer-dress with gold buttons, a gold-chain clutch
+on one knee, sits across from her at 12 o'clock, a full arm's length away,
+both faces open to camera, her usual smug expression replaced by nerves.
+CHOI YUNA (SPEAKING; only Yuna speaks this line, touching her own earring,
+quieter than usual): CHOI YUNA: "Where did you even get this."
+Mood: a cold room with nothing left to perform in it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 2 | 0:15-0:30 — "Eleven days, Yuna"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold blue-white lamp-lit style, static camera, shallow depth of
+field. INTERIOR — HAE-RIN'S PRIVATE STUDY, continuous. BLOCKING (fixed,
+restate): HAE-RIN at 6 o'clock, CHOI YUNA at 12 o'clock, a full arm's length
+apart, faces open to camera.
+CAMERA (overall): a close two-shot across the desk.
+BEAT 1 (0-5s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, not
+looking up, flat): HAE-RIN: "It's a photocopy of a document two consenting
+adults signed in front of a registrar. There's no crime in reading your own
+father's old files."
+BEAT 2 (5-10s): CAMERA: close insert, Hae-rin's finger taps one clause on
+the page. HAE-RIN (SPEAKING; only Hae-rin speaks this line, precise, almost
+clinical): HAE-RIN: "A Declaration of Continuance, filed no later than
+eleven days before the anniversary. As of this afternoon, no Declaration has
+been filed. Not by him. Not by her."
+BEAT 3 (10-15s): CHOI YUNA (SPEAKING; only Yuna speaks this line, quiet):
+CHOI YUNA: "You don't know that he isn't going to file it tomorrow."
+Mood: cruelty dressed as arithmetic. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 3 | 0:30-0:45 — Yuna leaves
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold blue-white lamp-lit style, handheld camera, shallow depth of
+field. INTERIOR — HAE-RIN'S PRIVATE STUDY, continuous. BLOCKING (fixed,
+restate): HAE-RIN seated at 6 o'clock, CHOI YUNA standing at 12 o'clock,
+backing toward the door, a full arm's length and growing.
+CAMERA (overall): a wide shot capturing the growing distance between them.
+BEAT 1 (0-5s): CHOI YUNA (SPEAKING; only Yuna speaks this line, rising,
+genuinely frightened rather than performing): CHOI YUNA: "I have already
+lost two dinner invitations this month because my name sits next to yours
+in a headline I never asked to be in. I am not doing this one."
+BEAT 2 (5-10s): HAE-RIN (SPEAKING; only Hae-rin speaks this line, coldly,
+not looking up from the folder): HAE-RIN: "Then don't. Go home, Yuna."
+BEAT 3 (10-15s): CAMERA: wide shot, Yuna exits through the study door, which
+clicks shut behind her; HAE-RIN alone at the desk, unmoving.
+Mood: one more room emptying itself around her. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 4 | 0:45-1:00 — The call and the courier
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold blue-white lamp-lit style, static camera, shallow depth of
+field. INTERIOR — HAE-RIN'S PRIVATE STUDY, continuous.
+CAMERA (overall): a close, still shot on Hae-rin alone.
+BEAT 1 (0-5s): CAMERA: close on HAE-RIN, dialing a phone, unhurried.
+IMPORTANT: the person she calls is never shown and never given audible
+lines in this clip — only Hae-rin speaks. HAE-RIN (SPEAKING; only Hae-rin
+speaks this line, even, unhurried): HAE-RIN: "It's me. Run it tonight. Every
+page, exactly as I sent it."
+BEAT 2 (5-10s): HAE-RIN (SPEAKING; only Hae-rin speaks this line): HAE-RIN:
+"I don't need my name on it. I need his readers doing arithmetic by
+breakfast. Eleven days. Make sure that number is in the headline."
+BEAT 3 (10-15s): CAMERA: close insert, she ends the call, and her hand
+trembles once, briefly, against the desk before she steadies it and slides a
+second copy of the folder into a courier envelope already addressed in her
+own handwriting.
+Mood: the last card played, and the first crack in her composure, alone and
+unwatched. Duration: 15 seconds.
+
+================================================================================
+SCENE 2 — "THE DOCUMENT" (Clips 5-10 | 1:00-2:30)
+================================================================================
+SUPER (on-screen text, Clip 5 only): ELEVEN DAYS REMAINING
+
+--------------------------------------------------------------------------------
+CLIP 5 | 1:00-1:15 — The envelope
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber interior lamp-lit style against a rain-dark window,
+static camera, shallow depth of field. INTERIOR — JI-HOON AND TENIOLA'S
+RESIDENCE, IKOYI, night. ON SCREEN TEXT: "ELEVEN DAYS REMAINING."
+CAMERA (overall): a wide shot of the quiet living room, tightening to a
+close insert on the envelope.
+BEAT 1 (0-5s): CAMERA: wide shot, a warmly lit interior, low lamps, a set
+dining table, a wine bottle breathing on the counter. TENIOLA ADENUGA-KANG,
+23, fair light golden-honey skin, hazel-green eyes, long honey-blonde box braids
+gathered over one shoulder, an oversized ivory cashmere sweater over black
+leggings, bare feet, sits curled on a long linen sofa with a paperback.
+BEAT 2 (5-10s): CAMERA: close insert, a house staff member delivers a
+courier envelope on a small tray and withdraws; Teniola opens it without
+urgency.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face, seeing the Kang Group
+letterhead, going completely still.
+Mood: an ordinary evening about to end. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 6 | 1:15-1:30 — The headline
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber interior lamp-lit style, static camera, shallow depth of
+field. INTERIOR — THE RESIDENCE, continuous.
+CAMERA (overall): a close insert on a phone screen, then a close on Teniola's
+face.
+BEAT 1 (0-5s): CAMERA: close insert, Teniola's phone buzzing rapidly on the
+cushion; she turns it over. ON SCREEN (phone): "BREAKING — KANG HEIR'S
+MARRIAGE WAS ALWAYS A ONE-YEAR DEAL, LEAKED CONTRACT REVEALS — ELEVEN DAYS
+UNTIL IT LEGALLY EXPIRES."
+BEAT 2 (5-10s): CAMERA: close on TENIOLA, setting the phone down carefully,
+reading the photocopied contract in her hands slowly, twice.
+BEAT 3 (10-15s): CAMERA: close insert on the contract page, her lips moving
+faintly over the clause and the date, both their signatures visible at the
+bottom.
+Mood: a private fear becoming a headline before she can even process it
+alone. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 7 | 1:30-1:45 — He walks in
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber interior lamp-lit style, handheld camera, shallow depth
+of field. INTERIOR — THE RESIDENCE, continuous. BLOCKING (fixed, restate):
+TENIOLA seated at 6 o'clock on the sofa, JI-HOON entering and standing at 12
+o'clock near the door, a full arm's length of open floor between them, both
+faces open to camera.
+CAMERA (overall): a wide shot of the entrance, tightening to a two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, KANG JI-HOON, tall, dark tousled hair,
+light grey-blue eyes, a black wool overcoat damp from light rain over a
+black crewneck sweater, keys in hand, stepping in mid-sentence about
+traffic.
+BEAT 2 (5-10s): CAMERA: close on Ji-hoon, seeing Teniola's face, stopping
+completely. JI-HOON (SPEAKING; only Ji-hoon speaks this line, immediately
+alert): JI-HOON: "What happened."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, wordlessly holding up the folder,
+then turning her phone screen toward him.
+Mood: a conversation about to be taken entirely out of his hands. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 8 | 1:45-2:00 — "A form. With a date on it."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber interior lamp-lit style, handheld camera, shallow depth
+of field. INTERIOR — THE RESIDENCE, continuous. BLOCKING (fixed, restate):
+TENIOLA at 6 o'clock, JI-HOON at 12 o'clock, a full arm's length apart, both
+faces open to camera.
+CAMERA (overall): a close two-shot exchange.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, carefully,
+too carefully): JI-HOON: "Teni. I can explain the—"
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, quiet, not
+raising her voice): TENIOLA (in elite British RP accent): "Explain which part. The part where our
+marriage came with an expiration date, or the part where there are eleven
+days left on it, and you never once mentioned it to me."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, a beat,
+the wrong words coming out first): JI-HOON: "I didn't want you to find out
+like this."
+Mood: the truth arriving in the worst possible order. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 9 | 2:00-2:15 — "I refuse to let eleven days decide"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber interior lamp-lit style, handheld camera, shallow depth
+of field. INTERIOR — THE RESIDENCE, continuous. BLOCKING (fixed, restate):
+TENIOLA at 6 o'clock, standing now, JI-HOON at 12 o'clock, a full arm's
+length apart.
+CAMERA (overall): a slow push-in on Teniola's steadying resolve.
+BEAT 1 (0-5s): CAMERA: close on TENIOLA, standing, smoothing her sweater
+down with both hands. TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line,
+very steady): TENIOLA (in elite British RP accent): "I have eleven days to find out whether you love me
+enough to say so out loud before a form does it for you instead."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, stepping
+toward her, urgent): JI-HOON: "That's not fair, I have never once thought
+of you as something to check a box about—"
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, gently,
+and this is what breaks him): TENIOLA (in elite British RP accent): "I'm not leaving because I think you
+don't love me. I'm leaving because I refuse to let the next eleven days be
+the thing that decides whether you do."
+Mood: a woman choosing her own dignity over an ultimatum. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 10 | 2:15-2:30 — She walks into the rain
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm amber interior light spilling into cold blue rain-lit
+exterior, handheld camera, shallow depth of field. INTERIOR then EXTERIOR —
+THE RESIDENCE'S FRONT HALL AND DOORSTEP, continuous.
+CAMERA (overall): a wide shot following her to the door, then a static shot
+on Ji-hoon left behind.
+BEAT 1 (0-5s): CAMERA: wide shot, TENIOLA lifting a packed overnight bag,
+walking past JI-HOON, out through the front door into light rain.
+BEAT 2 (5-10s): CAMERA: static, JI-HOON standing frozen in the hallway, coat
+still damp, not following her to the car.
+BEAT 3 (10-15s): CAMERA: close insert, the folder open on the coffee table,
+the date circled in Hae-rin's handwriting: eleven days from tonight.
+Mood: the last ordinary night this house will have for a while. Duration:
+15 seconds.
+
+================================================================================
+SCENE 3 — "THE ONE PERSON WHO ISN'T AFRAID OF HIM" (Clips 11-13 | 2:30-3:15)
+================================================================================
+SUPER (on-screen text, Clip 11 only): TEN DAYS REMAINING
+BLOCKING NOTE (restate every clip): JI-HOON standing/pacing near the window
+at 12 o'clock, MADAM KANG seated in a chair at 6 o'clock, a full arm's
+length apart, both faces open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 11 | 2:30-2:45 — "A man who has misplaced something expensive"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft formal morning-light style, static camera, shallow depth of
+field. INTERIOR — THE KANG FAMILY MAIN RESIDENCE SITTING ROOM, morning. ON
+SCREEN TEXT: "TEN DAYS REMAINING."
+CAMERA (overall): a wide establishing shot, then a close insert on a phone
+screen.
+BEAT 1 (0-5s): CAMERA: wide shot, dark wood paneling, celadon-green silk wall
+panels, family portraits. JI-HOON, the same creased black wool overcoat from
+the night before over a rumpled black shirt, sleeves pushed up, hair
+unkempt, paces near the window, clearly having not slept.
+BEAT 2 (5-10s): CAMERA: close insert, his phone on the low table, screen lit:
+"TENIOLA (7)" missed calls.
+BEAT 3 (10-15s): CAMERA: medium shot, MADAM KANG, 70, silver-white hair in an
+elegant short updo, 5'5", a deep-plum silk house robe with a wide obi-style
+sash, gold thread at the cuffs, leaning on a carved wooden cane, enters and
+settles into a chair at 6 o'clock, pouring her own tea. MADAM KANG
+(SPEAKING; only Madam Kang speaks this line, dryly): MADAM KANG: "You look
+like a man who has misplaced something extremely expensive."
+Mood: dry comic warmth over real dread. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 12 | 2:45-3:00 — "I filed it two weeks ago"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft formal morning-light style, static camera, shallow depth of
+field. INTERIOR — THE SITTING ROOM, continuous. BLOCKING (fixed, restate):
+JI-HOON at 12 o'clock, MADAM KANG seated at 6 o'clock, a full arm's length
+apart, faces open to camera.
+CAMERA (overall): a close two-shot.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, stopping,
+something cracking): JI-HOON: "I filed the Declaration two weeks ago,
+Halmeoni. The night of the gala. It has been sitting completed in a court
+registry file since the morning after I told Hae-rin she'd never set foot in
+this family again."
+BEAT 2 (5-10s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+setting down her teacup with a small precise click, entirely serious now):
+MADAM KANG: "Then why, exactly, are you standing in my sitting room telling
+an old woman instead of telling her."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet):
+JI-HOON: "Because I don't know where she's gone."
+Mood: the truth finally spoken, one day and one confession too late. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 13 | 3:00-3:15 — "Stop telling me about it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic soft formal morning-light style, handheld camera, shallow depth of
+field. INTERIOR — THE SITTING ROOM, continuous. BLOCKING (fixed, restate):
+JI-HOON at 12 o'clock, MADAM KANG seated at 6 o'clock.
+CAMERA (overall): a close two-shot, then a wide shot of him leaving.
+BEAT 1 (0-5s): MADAM KANG (SPEAKING; only Madam Kang speaks this line,
+gentler now) MADAM KANG: "She is not waiting for you to find the right
+moment anymore, my darling boy. She is waiting to see if you will finally
+stop being careful long enough to chase one."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet,
+decided): JI-HOON: "The registry. Where we married. She'd go there before
+anywhere else."
+BEAT 3 (10-15s): CAMERA: wide shot, MADAM KANG (SPEAKING; only Madam Kang
+speaks this line, a small satisfied nod, already reaching for her tea):
+MADAM KANG: "Then stop telling me about it." Ji-hoon grabs his coat and is
+already moving toward the door.
+Mood: a grandmother's blunt love, sending him running. Duration: 15 seconds.
+
+================================================================================
+SCENE 4 — "THE STEPS" (Clips 14-20 | 3:15-5:15)
+================================================================================
+SUPER (on-screen text, Clip 14 only): TEN DAYS REMAINING
+BLOCKING NOTE (restate every clip in this scene): TENIOLA seated on the
+middle stone step at 12 o'clock, elevated; JI-HOON on the step below her at
+6 o'clock, a full arm's length lower and apart, both faces fully open to
+camera.
+
+--------------------------------------------------------------------------------
+CLIP 14 | 3:15-3:30 — Alone on the steps
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field. EXTERIOR — THE IKOYI REGISTRY OFFICE, evening. ON SCREEN TEXT:
+"TEN DAYS REMAINING."
+CAMERA (overall): a wide establishing shot of the steps, tightening to a
+close on Teniola.
+BEAT 1 (0-5s): CAMERA: wide shot, a low colonial-era limestone building, worn
+stone steps, black wrought-iron railings, an old flame tree shedding red
+blossoms on the lowest step, a security guard dozing near the entrance.
+BEAT 2 (5-10s): CAMERA: medium shot, TENIOLA, a soft ivory silk shirtdress,
+sleeves rolled to the elbow, flat leather sandals, braids loose and simple
+down her back, no jewelry, sits alone on the middle step, an overnight bag
+beside her.
+BEAT 3 (10-15s): CAMERA: close on TENIOLA's face, still, watching evening
+traffic, not crying, simply waiting.
+Mood: the plainest, most unguarded she has dressed since before the reveal.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 15 | 3:30-3:45 — He arrives
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, handheld camera, shallow
+depth of field. EXTERIOR — THE REGISTRY FORECOURT, continuous. BLOCKING
+(fixed, restate): TENIOLA on the middle step at 12 o'clock, JI-HOON entering
+from the car at 6 o'clock, closing distance, a full arm's length remaining.
+CAMERA (overall): a fast tracking shot slowing to a respectful stop.
+BEAT 1 (0-5s): CAMERA: wide shot, a car pulling up hard at the curb; JI-HOON,
+the same creased black overcoat, no tie, hair unkempt, gets out before it
+has fully stopped.
+BEAT 2 (5-10s): CAMERA: tracking shot, he crosses the forecourt at nearly a
+run before deliberately slowing the last ten feet.
+BEAT 3 (10-15s): CAMERA: medium shot, he stops a respectful few feet from the
+step, giving her room. TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, not
+looking up right away, even): TENIOLA (in elite British RP accent): "Your grandmother is smarter than
+both of us."
+Mood: a man forcing himself to slow down at the one moment that matters most.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 16 | 3:45-4:00 — He sits below her
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field. EXTERIOR — THE STEPS, continuous. BLOCKING (fixed, restate):
+TENIOLA seated on the middle step at 12 o'clock, JI-HOON sitting down on the
+step below her at 6 o'clock, deliberately lower, a full arm's length apart,
+both faces open to camera.
+CAMERA (overall): a close two-shot, low angle looking slightly up at Teniola.
+BEAT 1 (0-5s): CAMERA: wide shot, Ji-hoon sitting on the step below her, not
+beside her, close enough to speak quietly.
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet, a
+little out of breath): JI-HOON: "I filed the Declaration of Continuance the
+morning after the gala. Two weeks ago, Teniola. Before Hae-rin ever touched
+that folder."
+BEAT 3 (10-15s): CAMERA: close on TENIOLA, listening, very still.
+Mood: the confession finally arriving in person instead of on paper.
+Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 17 | 4:00-4:15 — The ring in his pocket
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field. EXTERIOR — THE STEPS, continuous. BLOCKING (fixed, restate):
+TENIOLA at 12 o'clock, JI-HOON at 6 o'clock, one step below, a full arm's
+length apart.
+CAMERA (overall): a slow push-in on Ji-hoon's hand.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quieter):
+JI-HOON: "I have been carrying a ring in my coat pocket for eleven days,
+trying to find a night that felt like it belonged to us instead of to a
+headline."
+BEAT 2 (5-10s): CAMERA: close insert, he reaches into his coat pocket and
+produces a simple gold band, worn smooth, clearly old.
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet):
+JI-HOON: "This was my grandmother's. I don't want it to be small anymore,
+Teni. I want it to just be true."
+Mood: a proposal that has been waiting eleven days to be spoken instead of
+filed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 18 | 4:15-4:30 — "You were never the only one"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field. EXTERIOR — THE STEPS, continuous. BLOCKING (fixed, restate):
+TENIOLA at 12 o'clock, JI-HOON at 6 o'clock, one step below.
+CAMERA (overall): a close two-shot exchange.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, voice
+thick, tears finally coming, but steady): TENIOLA (in elite British RP accent): "You should have told me.
+About the filing. Two weeks ago."
+BEAT 2 (5-10s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, not
+defending himself): JI-HOON: "I know."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon continues, quiet, absolutely
+certain): JI-HOON: "You were never the only one. You were just the only one
+who said it plainly, in front of an entire ballroom, while I was still
+hiding mine in a court filing I was too much of a coward to mention out
+loud."
+Mood: honesty finally arriving without armor on either side. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 19 | 4:30-4:45 — "Ask me properly"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field. EXTERIOR — THE STEPS, continuous. BLOCKING (fixed, restate):
+TENIOLA at 12 o'clock, JI-HOON at 6 o'clock, one step below, a full arm's
+length apart.
+CAMERA (overall): a close two-shot, then a low-angle push-in on Ji-hoon
+looking up at her.
+BEAT 1 (0-5s): CAMERA: close, Teniola reaching down, closing his fingers back
+around the ring gently rather than taking it yet. TENIOLA (SPEAKING; only
+Teniola speaks (elite British RP accent) this line, soft): TENIOLA (in elite British RP accent): "Ask me properly, then. Not on
+paper. Here. Out loud."
+BEAT 2 (5-10s): CAMERA: low-angle push-in on JI-HOON, looking up at her,
+undone. JI-HOON (SPEAKING; only Ji-hoon speaks this line, steady and full):
+JI-HOON: "Teniola Adenuga. Will you stay married to me — not because a form
+says we have to, but because I have spent every day since a courthouse
+mix-up trying to become a man worth staying for."
+BEAT 3 (10-15s): JI-HOON (SPEAKING; only Ji-hoon continues): JI-HOON: "Will
+you let this be the real one."
+Mood: a proposal spoken instead of filed, on the exact steps where the
+mistake began. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 20 | 4:45-5:00 — "Yes. Obviously, yes."
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field, flame-tree blossoms drifting gently in the breeze. EXTERIOR — THE
+STEPS, continuous. BLOCKING (fixed, restate): TENIOLA at 12 o'clock, JI-HOON
+at 6 o'clock, one step below.
+CAMERA (overall): a close two-shot, then a slow push-in on the ring being
+placed.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, through
+tears, a real, unguarded, wrecked smile): TENIOLA (in elite British RP accent): "Yes. Obviously, yes. I
+have been yes since the wine, Ji-hoon. I was just waiting for you to stop
+being afraid of the paperwork."
+BEAT 2 (5-10s): CAMERA: close insert, he slides the plain gold band onto her
+finger, right there on the middle step.
+BEAT 3 (10-15s): CAMERA: wide shot, the flame tree's red blossoms scattering
+slightly around them in the evening breeze, the security guard inside
+entirely unaware.
+Mood: the exact center of the entire story, finally spoken plainly. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 21 | 5:00-5:15 — The embrace
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low golden evening-light style, static camera, shallow depth
+of field. EXTERIOR — THE STEPS, continuous.
+CAMERA (overall): a slow wide pull-back, holding on the embrace.
+BEAT 1 (0-5s): CAMERA: medium shot, Ji-hoon pulling Teniola into him on the
+step.
+BEAT 2 (5-10s): CAMERA: wide pull-back, the two of them holding each other,
+neither speaking, the registry building quiet behind them.
+BEAT 3 (10-15s): CAMERA: static wide shot, evening light fading gently
+around the steps where this entire story began.
+Mood: two people finally finishing a sentence honestly. Duration: 15
+seconds.
+
+================================================================================
+SCENE 5 — "WHAT SHE HAS LEFT" (Clips 22-25 | 5:15-6:15)
+================================================================================
+SUPER (on-screen text, Clip 22 only): FIVE DAYS REMAINING
+
+--------------------------------------------------------------------------------
+CLIP 22 | 5:15-5:30 — The headlines turn
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold blue-white lamp-lit style, static camera, shallow depth of
+field. INTERIOR — HAE-RIN'S PRIVATE STUDY, days later. ON SCREEN TEXT: "FIVE
+DAYS REMAINING."
+CAMERA (overall): a wide shot of the room, now with a visibly wilting
+orchid, tightening to a close insert on her phone.
+BEAT 1 (0-5s): CAMERA: wide shot, the same cold study, the orchid on the
+shelf now wilting, unwatered. HAE-RIN, the same black silk shirt-dress
+replaced now by a plain charcoal-grey knit sweater, hair loose and
+unstyled, sits scrolling her phone.
+BEAT 2 (5-10s): CAMERA: close insert, stacked news alerts: "KANG HEIR FILED
+MARRIAGE DECLARATION WEEKS BEFORE LEAK — SOURCES NAME FORMER FIANCÉE IN
+DOCUMENT BREACH."
+BEAT 3 (10-15s): CAMERA: close on HAE-RIN's face — plain, unhidden fear, no
+performance left in it at all.
+Mood: the leak backfiring completely, in real time. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 23 | 5:30-5:45 — The call from Yuna
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cold blue-white lamp-lit style, static camera, shallow depth of
+field. INTERIOR — HAE-RIN'S STUDY, continuous.
+CAMERA (overall): a close, still shot on Hae-rin alone with the phone.
+BEAT 1 (0-5s): CAMERA: close on HAE-RIN, answering too quickly. IMPORTANT:
+Choi Yuna is the unseen caller in this clip — she is never shown on screen
+and her lines are heard only as tinny, phone-filtered audio; only Hae-rin's
+own lines move her mouth. HAE-RIN (SPEAKING; only Hae-rin speaks this line):
+HAE-RIN: "Yuna—"
+BEAT 2 (5-10s): CAMERA: close on HAE-RIN, listening, her composure finally,
+fully breaking, mouth completely still while the unseen caller's muffled
+voice plays. HAE-RIN (SPEAKING; only Hae-rin speaks this line): HAE-RIN:
+"Yuna, please, just—"
+BEAT 3 (10-15s): CAMERA: close insert on the phone screen, the call ended:
+"4 SECONDS." HAE-RIN (SPEAKING; only Hae-rin speaks this line, very quiet,
+to a phone that has already gone dead): HAE-RIN: "...Okay."
+Mood: the last ally leaving, and no audience left to perform for. Duration:
+15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 24 | 5:45-6:00 — The quiet ending
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool neutral daylight style, static camera, shallow depth of
+field. INTERIOR — KANG GROUP LEGAL CONFERENCE ROOM, Victoria Island,
+afternoon, the same day. BLOCKING (fixed, restate): CHAIRMAN KANG seated at
+the head of the table at 12 o'clock, the UNNAMED LAWYER standing at his
+shoulder at 1 o'clock, JI-HOON standing at the window at 6 o'clock, each a
+full arm's length apart, faces open to camera.
+CAMERA (overall): a wide establishing shot, tightening to a two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, a glass-walled conference room, the city
+skyline behind floor-to-ceiling windows. CHAIRMAN KANG, tall, silver-haired,
+a dark navy suit, plain silver-grey tie, folder open before him.
+BEAT 2 (5-10s): UNNAMED LAWYER (SPEAKING; only the lawyer speaks this line,
+precise): LAWYER: "The Yoon family's firm has confirmed Ms. Yoon accessed
+archived documents without authorization and disclosed them for
+publication."
+BEAT 3 (10-15s): CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this
+line, dry, final): CHAIRMAN KANG: "We don't need a courtroom for this one.
+The story already corrected itself in the only court that ever mattered to
+her — public opinion."
+Mood: a quiet institutional ending, no triumph in it. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 25 | 6:00-6:15 — No one left to call
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic cool neutral daylight style transitioning to cold blue-white
+lamp-lit style, static camera, shallow depth of field. INTERIOR — THE LEGAL
+CONFERENCE ROOM, then HAE-RIN'S STUDY, continuous.
+CAMERA (overall): a close shot on Ji-hoon, then a match-cut wide shot back
+in Hae-rin's study.
+BEAT 1 (0-5s): JI-HOON (SPEAKING; only Ji-hoon speaks this line, quiet, not
+turning from the window): JI-HOON: "And Hae-rin herself?"
+BEAT 2 (5-10s): CHAIRMAN KANG (SPEAKING; only Chairman Kang speaks this
+line, closing the folder): CHAIRMAN KANG: "Nobody is asking her to leave any
+room anymore. Nobody is inviting her into one to begin with."
+BEAT 3 (10-15s): CAMERA: wide shot, back in HAE-RIN'S STUDY, she sits alone
+in silence, looks at the wilting orchid, and does not reach for her phone
+again.
+Mood: total, quiet defeat — the loss of the power to hurt anyone at all.
+Duration: 15 seconds.
+
+================================================================================
+SCENE 6 — "WHAT SHE CAME TO SAY" (Clips 26-28 | 6:15-7:00)
+================================================================================
+SUPER (on-screen text, Clip 26 only): TWO DAYS REMAINING
+BLOCKING NOTE (restate every clip in this scene): TENIOLA seated at a rattan
+table at 6 o'clock, HAN SEO-YEON seated across from her at 12 o'clock, a
+full arm's length apart, both faces fully open to camera.
+
+--------------------------------------------------------------------------------
+CLIP 26 | 6:15-6:30 — "I know I don't have a right to this"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low gold afternoon-light style, static camera, shallow depth
+of field. INTERIOR — THE ADENUGA MANSION GARDEN ROOM, IKOYI, late afternoon.
+ON SCREEN TEXT: "TWO DAYS REMAINING."
+CAMERA (overall): a wide establishing shot, tightening to a two-shot.
+BEAT 1 (0-5s): CAMERA: wide shot, a softly lit glass-walled room, potted
+frangipani, gold low light. TENIOLA, a simple sage-green linen wrap top and
+wide-leg trousers, braids in a loose low bun, a plain gold band on her
+finger, sits at a small rattan table.
+BEAT 2 (5-10s): CAMERA: medium shot, HAN SEO-YEON, 23, tall, long dark wavy
+hair pulled back simply, a plain unstructured oatmeal cotton-knit dress, a
+single thin gold chain, shown in at the doorway, visibly unsure whether she
+may sit.
+BEAT 3 (10-15s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, even, not
+cold): TENIOLA (in elite British RP accent): "Sit down, Seo-yeon." SEO-YEON (SPEAKING; only Seo-yeon
+speaks this line, quiet): SEO-YEON: "Thank you for seeing me."
+Mood: the least performed either woman has looked all series. Duration: 15
+seconds.
+
+--------------------------------------------------------------------------------
+CLIP 27 | 6:30-6:45 — The apology
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low gold afternoon-light style, static camera, shallow depth
+of field. INTERIOR — THE GARDEN ROOM, continuous. BLOCKING (fixed, restate):
+TENIOLA at 6 o'clock, SEO-YEON at 12 o'clock, a full arm's length apart.
+CAMERA (overall): a close two-shot, unhurried.
+BEAT 1 (0-5s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, finally):
+SEO-YEON: "I poured a glass of wine on you in front of three hundred people
+because I was jealous of a woman I had already decided wasn't allowed to be
+more than what I needed her to be."
+BEAT 2 (5-10s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, steady,
+watching her): TENIOLA (in elite British RP accent): "You told me once I don't come from anything."
+BEAT 3 (10-15s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, not
+flinching from it): SEO-YEON: "I did. It was the cruelest thing I have ever
+said to anyone."
+Mood: an apology finally spoken instead of managed. Duration: 15 seconds.
+
+--------------------------------------------------------------------------------
+CLIP 28 | 6:45-7:00 — "Thank you for finally saying it"
+--------------------------------------------------------------------------------
+GROK PROMPT:
+Cinematic warm low gold afternoon-light style, static camera, shallow depth
+of field. INTERIOR — THE GARDEN ROOM, continuous. BLOCKING (fixed, restate):
+TENIOLA at 6 o'clock, SEO-YEON at 12 o'clock, a full arm's length apart.
+CAMERA (overall): a close two-shot, then a wide shot of Seo-yeon leaving.
+BEAT 1 (0-5s): TENIOLA (SPEAKING; only Teniola speaks (elite British RP accent) this line, gently):
+TENIOLA (in elite British RP accent): "I don't know if we will ever be what we were, Seo-yeon. But I
+believe you meant every word of what you just said. Thank you for finally
+saying it to my face."
+BEAT 2 (5-10s): SEO-YEON (SPEAKING; only Seo-yeon speaks this line, rising,
+something easing in her posture): SEO-YEON: "That's more than I came here
+expecting."
+BEAT 3 (10-15s): CAMERA: wide shot, Seo-yeon exits through the garden door;
+TENIOLA alone, turning the new ring on her finger once, looking out at the
+frangipani, entirely unafraid of what happens next.
+Mood: a door left ajar instead of slammed, and a woman finally at peace.
+Duration: 15 seconds.
+
+================================================================================
+END OF PART 10 GROK CLIP PACK — 28 CLIPS, 7:00 TOTAL RUNTIME
+================================================================================
